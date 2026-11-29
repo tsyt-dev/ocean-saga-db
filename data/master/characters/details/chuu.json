@@ -1,0 +1,39 @@
+{
+  "id": "char-056",
+  "slug": "chuu",
+  "name_en": "Chuu",
+  "name_th": "Chuu",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Chuu__216__Kartu.png",
+  "stats": {
+    "ATK": 565,
+    "HP": 2852,
+    "DEF": 283,
+    "SPD": 359
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Spitting [1]",
+      "name_th": "ถุยน้ำลาย [1]",
+      "description_en": "Rage: Deals damage (190% ATK) 1 random back-line enemies",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (190% ATK) สุ่มศัตรู 1 ตัวในแนวหลัง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_17.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Spitting [1]",
+      "description": "Rage: Deals damage (190% ATK) 1 random back-line enemies",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_17.png"
+    }
+  ]
+}

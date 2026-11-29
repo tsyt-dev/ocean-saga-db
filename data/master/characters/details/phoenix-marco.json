@@ -1,0 +1,90 @@
+{
+  "id": "char-170",
+  "slug": "phoenix-marco",
+  "name_en": "Phoenix Marco",
+  "name_th": "Phoenix Marco",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Phoenix-Marco__624__Kartu.png",
+  "stats": {
+    "ATK": 128700,
+    "HP": 1608665,
+    "DEF": 2072,
+    "SPD": 1480
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Phoenix Dance [3]",
+      "name_th": "ฟีนิกซ์แดนซ์ [3]",
+      "description_en": "Rage: Increases own True DMG by 40% for 4 round(s), attacks 3 enemies with the highest Rage, dealing damage 750% ATK plus 40% ATK damage for each Rage point the target has, and apply 1 stacks of the effect Fire Soul lasts 3 rounds. (Fire Soul: Before an enemy acts, reduces 25 Rage and deals damage equal to 25% of Max HP (max 2500% ATK)",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่มดาเมจแท้ (True DMG)ของตัวเอง 40% เป็นเวลา 4 เทิร์น โจมตีศัตรู 3 ตัวด้วยค่า Rageสูงสุด สร้างความเสียหาย 750% ATK บวก 40% ความเสียหาย ATK สำหรับแต่ละแต้มค่า Rageที่เป้าหมายมี และใช้เอฟเฟกต์ 1 สแต็ค วิญญาณไฟคงอยู่ 3 เทิร์น (วิญญาณไฟ: ก่อนที่ศัตรูจะลงมือ ลดค่า Rage 25 หน่วยและสร้างความเสียหายเท่ากับ 25% ของ HP สูงสุด (สูงสุด 2500% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_652.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Renowned Pirate [3]",
+      "name_th": "โจรสลัดชื่อดัง [3]",
+      "description_en": "Passive: Self: ATK +70%, HP +30%, Defense Penetration +30%, Rage +75, Speed +120, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's Immortality and Immunity effects. Basic Attack hits the 3 enemies with the highest Rage, dealing damage 350% ATK plus 20% ATK damage for each Rage point the target has, then reduce the enemy's Rage by 20 and has 50% chance to apply the effect Fire Soul on enemies for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, HP +30%, เจาะเกราะ +30%, โกรธ +75, ความเร็ว +120, ป้องกันความเสียหายโดยตรง +60% ความเสียหายของคุณมีโอกาส 50% ที่จะเพิกเฉยต่อเอฟเฟกต์ความเป็นอมตะและภูมิคุ้มกันของเป้าหมาย การโจมตีปกติโจมตีศัตรู 3 ตัวด้วยค่า Rageสูงสุด สร้างความเสียหาย 350% ATK บวก 20% ความเสียหาย ATK สำหรับแต่ละจุดค่า Rageที่เป้าหมายมี จากนั้นลดค่า Rageของศัตรูลง 20 และมีโอกาส 50% ที่จะใช้เอฟเฟกต์วิญญาณไฟกับศัตรูเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_653.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Immortal Phoenix [3]",
+      "name_th": "ฟีนิกซ์อมตะ [3]",
+      "description_en": "Passive: At the start of the battle, increase own Rage by 50 and Rage recovery by 25%, and increase damage dealt by 0.8% for each point of Rage owned. When attacked, damage taken is reduced by 0.8% for each point of Rage the enemy has less than self (excluding end-of-round damage), up to 99% (Rage is compared before acting)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มค่า Rageของตัวเอง 50 และการฟื้นฟูค่า Rage 25% และเพิ่มความเสียหายที่ทำได้ 0.8% สำหรับแต่ละแต้มของค่า Rageที่คเทิร์นครอง เมื่อถูกโจมตี ความเสียหายที่ได้รับจะลดลง 0.8% สำหรับแต่ละแต้มค่า Rageที่ศัตรูมีน้อยกว่าตนเอง (ไม่รวมความเสียหายเมื่อจบเทิร์น) สูงสุด 99% (เปรียบเทียบค่า Rageก่อนดำเนินการ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_654.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ancient Power [3]",
+      "name_th": "พลังโบราณ [3]",
+      "description_en": "Passive: When hit by a Basic Attack or Rage (including passives), self gains 20% ATK and 10% Max HP for 4 round(s), then counterattacks the enemy with a Basic Attack.",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage (รวมถึงติดตัวด้วย) ตัวเองจะได้รับ ATK 20% และ HP สูงสุด 10% เป็นเวลา 4 เทิร์น จากนั้นโจมตีตอบโต้ศัตรูด้วยการโจมตีปกติ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_655.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Phoenix Dance [3]",
+      "description": "Rage: Increases own True DMG by 40% for 4 round(s), attacks 3 enemies with the highest Rage, dealing damage 750% ATK plus 40% ATK damage for each Rage point the target has, and apply 1 stacks of the effect Fire Soul lasts 3 rounds. (Fire Soul: Before an enemy acts, reduces 25 Rage and deals damage equal to 25% of Max HP (max 2500% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_652.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Renowned Pirate [3]",
+      "description": "Passive: Self: ATK +70%, HP +30%, Defense Penetration +30%, Rage +75, Speed +120, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's Immortality and Immunity effects. Basic Attack hits the 3 enemies with the highest Rage, dealing damage 350% ATK plus 20% ATK damage for each Rage point the target has, then reduce the enemy's Rage by 20 and has 50% chance to apply the effect Fire Soul on enemies for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_653.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Immortal Phoenix [3]",
+      "description": "Passive: At the start of the battle, increase own Rage by 50 and Rage recovery by 25%, and increase damage dealt by 0.8% for each point of Rage owned. When attacked, damage taken is reduced by 0.8% for each point of Rage the enemy has less than self (excluding end-of-round damage), up to 99% (Rage is compared before acting)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_654.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Ancient Power [3]",
+      "description": "Passive: When hit by a Basic Attack or Rage (including passives), self gains 20% ATK and 10% Max HP for 4 round(s), then counterattacks the enemy with a Basic Attack.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_655.png"
+    }
+  ]
+}

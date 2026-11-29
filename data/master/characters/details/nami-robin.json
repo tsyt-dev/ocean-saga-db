@@ -1,0 +1,90 @@
+{
+  "id": "char-154",
+  "slug": "nami-robin",
+  "name_en": "Nami & Robin",
+  "name_th": "Nami & Robin",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Nami-Robin__609__Kartu.png",
+  "stats": {
+    "ATK": 91264,
+    "HP": 1678608,
+    "DEF": 3885,
+    "SPD": 1767
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Destruction Storm [3]",
+      "name_th": "พายุทำลายล้าง [3]",
+      "description_en": "Rage: Team: ATK +25%, HP +25% for 4 rounds. Hits all enemies, before attacking has 50% chance to remove all effects Stealth (if any), then deals direct damage equal to 500% ATK, plus damage equal to 200% of own Max HP; enemies hit also receive the effect Wind Pressure lasts 2 rounds. (Wind Pressure: Whenever anyone acts, deals direct damage equal to 750% ATK on enemies with the effect; damage dealt ignores Immortality, stacks, and cannot be removed)",
+      "description_th": "ค่า ท่าไม้ตาย: ทีม: ATK +25%, HP +25% เป็นเวลา 4 เทิร์น โจมตีศัตรูทั้งหมด ก่อนโจมตีมีโอกาส 50% ที่จะลบเอฟเฟกต์ทั้งหมดจากการซ่อนตัว (ถ้ามี) จากนั้นสร้างความเสียหายโดยตรงเท่ากับ 500% ATK บวกกับความเสียหายเท่ากับ 200% ของ HP สูงสุดของตัวเอง ศัตรูที่โดนยังได้รับเอฟเฟกต์ลมดันคงอยู่ 2 เทิร์น (แรงดันลม: เมื่อใดก็ตามที่ใครก็ตามกระทำการ จะสร้างความเสียหายโดยตรงเท่ากับ 750% ATK ต่อศัตรูด้วยเอฟเฟกต์ ความเสียหายที่สร้างจะไม่สนใจความเป็นอมตะ สแต็ค และไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_632.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lovely Lady [3]",
+      "name_th": "เลดี้น่ารัก [3]",
+      "description_en": "Passive: Self: HP +30%, ATK +30%, True DMG +80%, Immunity +30%, Rage +50, Speed +200, Direct DMG Immunity +60%, 25% chance to ignore damage and effects received. Basic Attack hits all enemies, dealing direct damage equal to 250% ATK, plus additional damage 30% ATK for each point of Rage the target currently has, then heal the whole team for 750% ATK self",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ATK +30%, True DMG +80%, ภูมิคุ้มกัน +30%, Rage +50, ความเร็ว +200, ภูมิคุ้มกัน DMG โดยตรง +60%, โอกาส 25% ที่จะเพิกเฉยความเสียหายและเอฟเฟกต์ที่ได้รับ การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหายโดยตรงเท่ากับ 250% ATK บวกกับความเสียหายเพิ่มเติม 30% ATK สำหรับแต่ละจุดของ Rage ที่เป้าหมายมีอยู่ จากนั้นรักษาทั้งทีมเป็น 750% ATK ด้วยตนเอง",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Binding Petals [3]",
+      "name_th": "มัดกลีบ [3]",
+      "description_en": "Passive: At the start of the battle, the whole team gains 300 Speed for 2 round(s), and also inflict the effect Petal lasts permanently on one random enemy. (Petal: Enemies with this effect have a 75% chance, when receiving debuffs and Marks, to spread them to all of that enemy's allies)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ทั้งทีมจะได้รับความเร็ว 300 หน่วยเป็นเวลา 2 เทิร์น และยังสร้างเอฟเฟกต์ Petal ที่จะคงอยู่ถาวรกับศัตรูแบบสุ่มตัวเดียว (กลีบดอก: ศัตรูที่มีเอฟเฟกต์นี้มีโอกาส 75% เมื่อได้รับดีบัฟและเครื่องหมาย ที่จะกระจายพวกมันไปยังพันธมิตรของศัตรูทั้งหมด)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_634.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "It Isn't Over Yet [3]",
+      "name_th": "ยังไม่จบ [3]",
+      "description_en": "Passive: When taking lethal damage, restores 50% of Max HP and then removes all basic control effects (triggers up to 4 time(s) per battle). If self is the last to be defeated, triggers It's All an Illusion, Own 75% chance to re-trigger the passive skill, then revive all fallen heroes on both sides with 100% HP and 100 Rage (surviving heroes will have all their effects and Marks removed). Except for self, most passive skills of other heroes are disabled (Triggers 1 time(s) per battle, counting both 2 sides)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายร้ายแรง ฟื้นฟู 50% ของ HP สูงสุด จากนั้นลบเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด (ทริกเกอร์สูงสุด 4 ครั้งต่อการต่อสู้) หากตนเองเป็นคนสุดท้ายที่พ่ายแพ้ ทำให้เกิดภาพลวงตา มีโอกาส 75% ที่จะเรียกใช้ทักษะติดตัวอีกครั้ง จากนั้นชุบชีวิตฮีโร่ที่ล้มลงทั้งสองข้างด้วย 100% HP และ 100 Rage (ฮีโร่ที่รอดชีวิตจะมีผลทั้งหมดและเครื่องหมายถูกลบออก) ยกเว้นตนเอง ทักษะติดตัวส่วนใหญ่ของฮีโร่ตัวอื่นจะถูกปิดการใช้งาน (ทริกเกอร์ 1 ครั้งต่อการต่อสู้ นับทั้งสองข้าง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_635.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Destruction Storm [3]",
+      "description": "Rage: Team: ATK +25%, HP +25% for 4 rounds. Hits all enemies, before attacking has 50% chance to remove all effects Stealth (if any), then deals direct damage equal to 500% ATK, plus damage equal to 200% of own Max HP; enemies hit also receive the effect Wind Pressure lasts 2 rounds. (Wind Pressure: Whenever anyone acts, deals direct damage equal to 750% ATK on enemies with the effect; damage dealt ignores Immortality, stacks, and cannot be removed)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_632.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Lovely Lady [3]",
+      "description": "Passive: Self: HP +30%, ATK +30%, True DMG +80%, Immunity +30%, Rage +50, Speed +200, Direct DMG Immunity +60%, 25% chance to ignore damage and effects received. Basic Attack hits all enemies, dealing direct damage equal to 250% ATK, plus additional damage 30% ATK for each point of Rage the target currently has, then heal the whole team for 750% ATK self",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Binding Petals [3]",
+      "description": "Passive: At the start of the battle, the whole team gains 300 Speed for 2 round(s), and also inflict the effect Petal lasts permanently on one random enemy. (Petal: Enemies with this effect have a 75% chance, when receiving debuffs and Marks, to spread them to all of that enemy's allies)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_634.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "It Isn't Over Yet [3]",
+      "description": "Passive: When taking lethal damage, restores 50% of Max HP and then removes all basic control effects (triggers up to 4 time(s) per battle). If self is the last to be defeated, triggers It's All an Illusion, Own 75% chance to re-trigger the passive skill, then revive all fallen heroes on both sides with 100% HP and 100 Rage (surviving heroes will have all their effects and Marks removed). Except for self, most passive skills of other heroes are disabled (Triggers 1 time(s) per battle, counting both 2 sides)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_635.png"
+    }
+  ]
+}

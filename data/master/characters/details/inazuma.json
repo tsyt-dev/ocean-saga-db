@@ -1,0 +1,90 @@
+{
+  "id": "char-090",
+  "slug": "inazuma",
+  "name_en": "Inazuma",
+  "name_th": "Inazuma",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Inazuma__94__Kartu.png",
+  "stats": {
+    "ATK": 28847,
+    "HP": 932918,
+    "DEF": 1683,
+    "SPD": 1195
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Great Pincer [3]",
+      "name_th": "ก้ามใหญ่ [3]",
+      "description_en": "Rage: Deals damage (146% ATK) the enemy team. If the enemy hero is a Support, they will be stunned for 2 round(s) and take extra damage equal to (160% ATK).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (146% ATK) ให้กับทีมศัตรู หากฮีโร่ศัตรูเป็นฝ่ายสนับสนุน พวกเขาจะถูกสตันเป็นเวลา 2 เทิร์น และได้รับความเสียหายเพิ่มเติมเท่ากับ (160% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Phoenix Wing [3]",
+      "name_th": "ฟีนิกซ์ วิง [3]",
+      "description_en": "Passive: Basic Attack reduces (11% ATK) enemies for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติจะลดศัตรู (11% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Heavenly Fortune [3]",
+      "name_th": "โชคลาภสวรรค์ [3]",
+      "description_en": "Passive: Self: Skill DMG +95%, HP +50% and Accuracy +30%",
+      "description_th": "ติดตัว: ตนเอง: ทักษะ DMG +95%, HP +50% และความแม่นยำ +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_184.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Rebel Army [3]",
+      "name_th": "กองทัพกบฎ [3]",
+      "description_en": "Passive: Basic Attack has a 80% chance to reduce enemy Crit by 15% and increase own (25% ATK) for 3 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 80% ที่จะลดคริติคอลของศัตรูลง 15% และเพิ่มของตัวเอง (25% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_164.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Great Pincer [3]",
+      "description": "Rage: Deals damage (146% ATK) the enemy team. If the enemy hero is a Support, they will be stunned for 2 round(s) and take extra damage equal to (160% ATK).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Phoenix Wing [3]",
+      "description": "Passive: Basic Attack reduces (11% ATK) enemies for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Heavenly Fortune [3]",
+      "description": "Passive: Self: Skill DMG +95%, HP +50% and Accuracy +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_184.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Rebel Army [3]",
+      "description": "Passive: Basic Attack has a 80% chance to reduce enemy Crit by 15% and increase own (25% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_164.png"
+    }
+  ]
+}

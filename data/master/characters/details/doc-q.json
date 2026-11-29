@@ -1,0 +1,90 @@
+{
+  "id": "char-063",
+  "slug": "doc-q",
+  "name_en": "Doc Q",
+  "name_th": "Doc Q",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Doc-Q__66__Kartu.png",
+  "stats": {
+    "ATK": 42550,
+    "HP": 876964,
+    "DEF": 1450,
+    "SPD": 1276
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Scythe of Fate [3]",
+      "name_th": "เคียวแห่งโชคชะตา [3]",
+      "description_en": "Rage: Deals damage (165% ATK) back-line enemies with 40% chance to petrify enemies for 2 round(s). Also increase all allies' Crit by 15% (including self) for 2 rounds.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (165% ATK) ศัตรูในแนวหลัง โดยมีโอกาส 40% ที่จะทำให้ศัตรูกลายเป็นหินเป็นเวลา 2 เทิร์น เพิ่ม Crit ของพันธมิตรทั้งหมด 15% (รวมตัวเองด้วย) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_50.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blood Transfusion [3]",
+      "name_th": "การถ่ายเลือด [3]",
+      "description_en": "Passive: Basic Attack poisons equal to (55% ATK) and heal 1 random ally(ies) for (60% ATK) for 2 rounds",
+      "description_th": "ติดตัว: พิษจากการโจมตีปกติเท่ากับ (55% ATK) และรักษาพันธมิตรแบบสุ่ม 1 ตัวสำหรับ (60% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Phi Hien [3]",
+      "name_th": "พี่เฮียน [3]",
+      "description_en": "Passive: Increase self 45% Accuracy, 45% ATK and 25% HP",
+      "description_th": "ติดตัว: เพิ่มความแม่นยำ 45% ให้กับตนเอง, 45% ATK และ 25% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_195.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Air Flash [3]",
+      "name_th": "แอร์แฟลช [3]",
+      "description_en": "Passive: When self HP drops below 50%, instantly has a 30% chance to petrify the enemy team for 2 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ของตัวเองลดลงต่ำกว่า 50% มีโอกาส 30% ที่จะทำให้ทีมศัตรูกลายเป็นหินทันที 2 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_120.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Scythe of Fate [3]",
+      "description": "Rage: Deals damage (165% ATK) back-line enemies with 40% chance to petrify enemies for 2 round(s). Also increase all allies' Crit by 15% (including self) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_50.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Blood Transfusion [3]",
+      "description": "Passive: Basic Attack poisons equal to (55% ATK) and heal 1 random ally(ies) for (60% ATK) for 2 rounds",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Phi Hien [3]",
+      "description": "Passive: Increase self 45% Accuracy, 45% ATK and 25% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_195.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Air Flash [3]",
+      "description": "Passive: When self HP drops below 50%, instantly has a 30% chance to petrify the enemy team for 2 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_120.png"
+    }
+  ]
+}

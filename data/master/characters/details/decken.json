@@ -1,0 +1,73 @@
+{
+  "id": "char-061",
+  "slug": "decken",
+  "name_en": "Decken",
+  "name_th": "Decken",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Decken__167__Kartu.png",
+  "stats": {
+    "ATK": 3444,
+    "HP": 27148,
+    "DEF": 675,
+    "SPD": 671
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Versatile [1]",
+      "name_th": "อเนกประสงค์ [1]",
+      "description_en": "Rage: Deals damage (75% ATK) the enemy team",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (75% ATK) แก่ทีมศัตรู",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_9.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Preaching [2]",
+      "name_th": "การเทศน์ [2]",
+      "description_en": "Passive: Increase self 20% Block for allies behind, and 20% HP for allies in front",
+      "description_th": "ติดตัว: เพิ่มบล็อกตัวเอง 20% สำหรับพันธมิตรที่อยู่ด้านหลัง และ 20% HP สำหรับพันธมิตรที่อยู่ข้างหน้า",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [2]",
+      "name_th": "การตอบโต้ [2]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, 70% chance to counter with (75% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ มีโอกาส 70% ที่จะตอบโต้ด้วย (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Versatile [1]",
+      "description": "Rage: Deals damage (75% ATK) the enemy team",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_9.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Preaching [2]",
+      "description": "Passive: Increase self 20% Block for allies behind, and 20% HP for allies in front",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Retaliation [2]",
+      "description": "Passive: When taking Rage & Basic Attack damage, 70% chance to counter with (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ]
+}

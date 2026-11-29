@@ -1,0 +1,73 @@
+{
+  "id": "char-202",
+  "slug": "smoker",
+  "name_en": "Smoker",
+  "name_th": "Smoker",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Smoker__186__Kartu.png",
+  "stats": {
+    "ATK": 3566,
+    "HP": 23464,
+    "DEF": 643,
+    "SPD": 655
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "White Smoke [2]",
+      "name_th": "ควันขาว [2]",
+      "description_en": "Rage: Deals damage (100% ATK) 3 random enemies with 35% chance to petrify for 2 round(s). Warrior enemies take extra damage (50% ATK)",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (100% ATK) ศัตรู 3 ตัวแบบสุ่ม โดยมีโอกาส 35% ที่จะทำให้กลายเป็นหินเป็นเวลา 2 เทิร์น ศัตรูนักรบได้รับความเสียหายพิเศษ (50% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_709.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Diffraction [2]",
+      "name_th": "การเลี้ยวเบน [2]",
+      "description_en": "Passive: Self: Skill DMG +75% and HP +30%",
+      "description_th": "ติดตัว: ตนเอง: ทักษะ DMG +75% และ HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_177.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lingering Smoke [2]",
+      "name_th": "ควันหลง [2]",
+      "description_en": "Passive: Basic Attack increases 21,9% Skill DMG",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มความเสียหายทักษะ 21.9%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "White Smoke [2]",
+      "description": "Rage: Deals damage (100% ATK) 3 random enemies with 35% chance to petrify for 2 round(s). Warrior enemies take extra damage (50% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_709.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Diffraction [2]",
+      "description": "Passive: Self: Skill DMG +75% and HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_177.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Lingering Smoke [2]",
+      "description": "Passive: Basic Attack increases 21,9% Skill DMG",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "char-152",
+  "slug": "ms-3",
+  "name_en": "Ms. 3",
+  "name_th": "Ms. 3",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Ms-3__197__Kartu.png",
+  "stats": {
+    "ATK": 1047,
+    "HP": 4186,
+    "DEF": 372,
+    "SPD": 473
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Color Trap [1]",
+      "name_th": "กับดักสี [1]",
+      "description_en": "Rage: Deals damage (112% ATK) front-line enemies and heal front-line allies (44% ATK)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (112% ATK) ศัตรูในแนวหน้า และรักษาพันธมิตรในแนวหน้า (44% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_699.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fear [1]",
+      "name_th": "ความกลัว [1]",
+      "description_en": "Passive: Basic Attack has a 35% chance to reduce enemy Accuracy by 20% for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 35% ที่จะลดความแม่นยำของศัตรูลง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Color Trap [1]",
+      "description": "Rage: Deals damage (112% ATK) front-line enemies and heal front-line allies (44% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_699.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fear [1]",
+      "description": "Passive: Basic Attack has a 35% chance to reduce enemy Accuracy by 20% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
+    }
+  ]
+}

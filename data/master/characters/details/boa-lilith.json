@@ -1,0 +1,90 @@
+{
+  "id": "char-030",
+  "slug": "boa-lilith",
+  "name_en": "Boa Lilith",
+  "name_th": "Boa Lilith",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "T0",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Boa-Lilith__516__Kartu.png",
+  "stats": {
+    "ATK": 68448,
+    "HP": 1293925,
+    "DEF": 1864,
+    "SPD": 1560
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage / -",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Nightmare Arrow [3]",
+      "name_th": "ไนท์แมร์แอร์โรว์ [3]",
+      "description_en": "Rage: Increase Team ATK +40% for 4 rounds, then hits all enemies 2 times, each hit dealing damage equal to 300% ATK and has 85% chance to apply the effect Possessed on enemies for 4 rounds.(Possessed: After an enemy with this Mark acts, deals direct damage to the entire enemy side equal to 25% of that enemy's Max HP (max 4000% ATK), does not stack).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของทีม +40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด 2 ครั้ง การโจมตีแต่ละครั้งจะสร้างความเสียหายเท่ากับ 300% ATK และมีโอกาส 85% ที่จะใช้เอฟเฟกต์ที่คเทิร์นครองโดยศัตรูเป็นเวลา 4 เทิร์น (ถูกคเทิร์นครอง: หลังจากที่ศัตรูที่มีเครื่องหมายนี้ทำหน้าที่ จะสร้างความเสียหายโดยตรงไปยังฝั่งศัตรูทั้งหมดเท่ากับ 25% ของ HP สูงสุดของศัตรูนั้น (สูงสุด 4000% ATK) จะไม่ซ้อนกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_500.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive / -",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Seductive Queen [3]",
+      "name_th": "ราชินีเย้ายวน [3]",
+      "description_en": "Passive: Self: ATK +30%, HP +30%, Pierce Immunity +50%, Speed +120, Rage +50, Immunity +50%. Basic Attack hits all enemies and reduces their Rage by 40, then you gain 20% ATK for 4 rounds",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, HP +30%, ภูมิคุ้มกันเจาะทะลุ +50%, ความเร็ว +120, ค่า Rage +50, ภูมิคุ้มกัน +50% การโจมตีปกติโจมตีศัตรูทั้งหมดและลดค่า Rageลง 40 จากนั้นคุณจะได้รับ ATK 20% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_501.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive / -",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mind-Bending Confusion [3]",
+      "name_th": "ความสับสนวุ่นวาย [3]",
+      "description_en": "Passive: At the start of the battle, inflict the effect Flower Dance on front-line enemies for 2 rounds, and self and allies in the same row are immune to all control-loss effects. (Flower Dance: Loses control of own skills and attacks allies in the same row; nullified if there is no target to attack)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Flower Dance กับศัตรูแนวหน้าเป็นเวลา 2 เทิร์น และตนเองและพันธมิตรในแถวเดียวกันจะไม่ได้รับเอฟเฟกต์ที่สูญเสียการควบคุมทั้งหมด (ระบำดอกไม้: สูญเสียการควบคุมทักษะของตัวเองและโจมตีพันธมิตรในแถวเดียวกัน; จะเป็นโมฆะหากไม่มีเป้าหมายที่จะโจมตี)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_502.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive / -",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "I Am the Demon Lord [3]",
+      "name_th": "ฉันคือจอมมาร [3]",
+      "description_en": "Passive: When using Ultimate, restore 75 Rage to self and have a 80% chance to apply a mark Believer lasts 2 rounds on all enemies. (Believer: When an enemy with this Mark deals damage to the Mark's creator, all damage dealt is converted into healing. If the target's Immunity is higher than own, this effect is nullified)",
+      "description_th": "ติดตัว: เมื่อใช้อัลติเมท ฟื้นฟู 75 Rage ให้กับตัวเอง และมีโอกาส 80% ที่จะติดเครื่องหมาย Believer คงอยู่ 2 เทิร์นกับศัตรูทั้งหมด (ผู้ศรัทธา: เมื่อศัตรูที่มีเครื่องหมายนี้สร้างความเสียหายให้กับผู้สร้างเครื่องหมาย ความเสียหายที่สร้างทั้งหมดจะถูกแปลงเป็นการรักษา หากภูมิคุ้มกันของเป้าหมายสูงกว่าตนเอง เอฟเฟกต์นี้จะถือเป็นโมฆะ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_503.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage / -",
+      "name": "Nightmare Arrow [3]",
+      "description": "Rage: Increase Team ATK +40% for 4 rounds, then hits all enemies 2 times, each hit dealing damage equal to 300% ATK and has 85% chance to apply the effect Possessed on enemies for 4 rounds.(Possessed: After an enemy with this Mark acts, deals direct damage to the entire enemy side equal to 25% of that enemy's Max HP (max 4000% ATK), does not stack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_500.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive / -",
+      "name": "Seductive Queen [3]",
+      "description": "Passive: Self: ATK +30%, HP +30%, Pierce Immunity +50%, Speed +120, Rage +50, Immunity +50%. Basic Attack hits all enemies and reduces their Rage by 40, then you gain 20% ATK for 4 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_501.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive / -",
+      "name": "Mind-Bending Confusion [3]",
+      "description": "Passive: At the start of the battle, inflict the effect Flower Dance on front-line enemies for 2 rounds, and self and allies in the same row are immune to all control-loss effects. (Flower Dance: Loses control of own skills and attacks allies in the same row; nullified if there is no target to attack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_502.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive / -",
+      "name": "I Am the Demon Lord [3]",
+      "description": "Passive: When using Ultimate, restore 75 Rage to self and have a 80% chance to apply a mark Believer lasts 2 rounds on all enemies. (Believer: When an enemy with this Mark deals damage to the Mark's creator, all damage dealt is converted into healing. If the target's Immunity is higher than own, this effect is nullified)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_503.png"
+    }
+  ]
+}

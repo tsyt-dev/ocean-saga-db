@@ -1,0 +1,56 @@
+{
+  "id": "char-176",
+  "slug": "rebecca",
+  "name_en": "Rebecca",
+  "name_th": "Rebecca",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Rebecca__202__Kartu.png",
+  "stats": {
+    "ATK": 496,
+    "HP": 4853,
+    "DEF": 431,
+    "SPD": 366
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sword Cyclone [1]",
+      "name_th": "ดาบไซโคลน [1]",
+      "description_en": "Rage: Deals damage (110% ATK) and inflict bleed equal to (60% ATK) for 2 rounds",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (110% ATK) และทำให้เลือดออกเท่ากับ (60% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_695.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Life-Locking Defense [1]",
+      "name_th": "เกราะป้องกันชีวิต [1]",
+      "description_en": "Passive: Self: Defense +16% and HP +10%",
+      "description_th": "ติดตัว: ตนเอง: การป้องกัน +16% และ HP +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sword Cyclone [1]",
+      "description": "Rage: Deals damage (110% ATK) and inflict bleed equal to (60% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_695.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Life-Locking Defense [1]",
+      "description": "Passive: Self: Defense +16% and HP +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    }
+  ]
+}

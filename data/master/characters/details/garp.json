@@ -1,0 +1,90 @@
+{
+  "id": "char-074",
+  "slug": "garp",
+  "name_en": "Garp",
+  "name_th": "Garp",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Garp__105__Kartu.png",
+  "stats": {
+    "ATK": 16467,
+    "HP": 706509,
+    "DEF": 1657,
+    "SPD": 1148
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cannon Throw [3]",
+      "name_th": "ขว้างปืนใหญ่ [3]",
+      "description_en": "Rage: Deals damage (185% ATK) front-line enemies and copy 35% of the enemy's Defense for 2 round(s). Also heal self (160% ATK) 6 round(s)",
+      "description_th": "โกรธแค้น: สร้างความเสียหาย (185% ATK) ศัตรูในแนวหน้า และคัดลอก 35% ของพลังป้องกันของศัตรูเป็นเวลา 2 เทิร์น รักษาตัวเองด้วย (160% ATK) 6 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_732.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Prestige [3]",
+      "name_th": "เพรสทีจ [3]",
+      "description_en": "Passive: When taking damage from Rage or Basic Attack, reduce that enemy's (15% ATK), 10% Crit for 2 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageหรือการโจมตีปกติ ลดพลังโจมตีของศัตรู (15% ATK) และคริติคอล 10% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Superhuman Constitution [3]",
+      "name_th": "รัฐธรรมนูญเหนือมนุษย์ [3]",
+      "description_en": "Passive: Self: HP +44% and Damage Reduction +15%",
+      "description_th": "ติดตัว: ตนเอง: HP +44% และลดความเสียหาย +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_178.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [3]",
+      "name_th": "การตอบโต้ [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, counter with (200% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ตอบโต้ด้วย (200% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cannon Throw [3]",
+      "description": "Rage: Deals damage (185% ATK) front-line enemies and copy 35% of the enemy's Defense for 2 round(s). Also heal self (160% ATK) 6 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_732.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Prestige [3]",
+      "description": "Passive: When taking damage from Rage or Basic Attack, reduce that enemy's (15% ATK), 10% Crit for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Superhuman Constitution [3]",
+      "description": "Passive: Self: HP +44% and Damage Reduction +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_178.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Retaliation [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, counter with (200% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ]
+}

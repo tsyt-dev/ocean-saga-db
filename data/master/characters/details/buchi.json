@@ -1,0 +1,56 @@
+{
+  "id": "char-038",
+  "slug": "buchi",
+  "name_en": "Buchi",
+  "name_th": "Buchi",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Buchi__220__Kartu.png",
+  "stats": {
+    "ATK": 256,
+    "HP": 2387,
+    "DEF": 403,
+    "SPD": 291
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Fire Ball [1]",
+      "name_th": "บอลไฟ [1]",
+      "description_en": "Rage: Deals damage (100% ATK) enemies and burn (45% ATK) for 2 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) ศัตรูและเผาไหม้ (45% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_26.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Boost [1]",
+      "name_th": "บูสต์ป้องกัน [1]",
+      "description_en": "Passive: Self: Defense +16%",
+      "description_th": "ติดตัว: ตนเอง: ป้องกัน +16%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Fire Ball [1]",
+      "description": "Rage: Deals damage (100% ATK) enemies and burn (45% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_26.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Defense Boost [1]",
+      "description": "Passive: Self: Defense +16%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    }
+  ]
+}

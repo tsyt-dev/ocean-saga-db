@@ -1,0 +1,56 @@
+{
+  "id": "char-117",
+  "slug": "kuroobi",
+  "name_en": "Kuroobi",
+  "name_th": "Kuroobi",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Kuroobi__217__Kartu.png",
+  "stats": {
+    "ATK": 256,
+    "HP": 3017,
+    "DEF": 289,
+    "SPD": 291
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Palm Strike [1]",
+      "name_th": "ฝ่ามือฟาด [1]",
+      "description_en": "Rage: Deals damage (90% ATK) enemies and stun them for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (90% ATK) ศัตรูและทำให้พวกมันมึนงง 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "HP Boost [1]",
+      "name_th": "บูสต์ HP [1]",
+      "description_en": "Passive: Self: HP +10%",
+      "description_th": "ติดตัว: ตนเอง: HP +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Palm Strike [1]",
+      "description": "Rage: Deals damage (90% ATK) enemies and stun them for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "HP Boost [1]",
+      "description": "Passive: Self: HP +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    }
+  ]
+}

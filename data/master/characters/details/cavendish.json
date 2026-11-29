@@ -1,0 +1,73 @@
+{
+  "id": "char-050",
+  "slug": "cavendish",
+  "name_en": "Cavendish",
+  "name_th": "Cavendish",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Cavendish__173__Kartu.png",
+  "stats": {
+    "ATK": 3890,
+    "HP": 25332,
+    "DEF": 621,
+    "SPD": 695
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sword Genius [2]",
+      "name_th": "อัจฉริยะดาบ [2]",
+      "description_en": "Rage: Deals damage (100% ATK) back-line enemies and reduce Crit by 12.5% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) ศัตรูในแนวหลัง และลดคริติคอลลง 12.5% ​​เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [2]",
+      "name_th": "บูสต์การโจมตี [2]",
+      "description_en": "Passive: Increase self 20% ATK and 25% HP",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20% และ HP 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Setting Sun [2]",
+      "name_th": "อาทิตย์อัสดง [2]",
+      "description_en": "Passive: Basic Attack has a 40% chance to burn equal to (37,5% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 40% ที่จะเผาไหม้เท่ากับ (37,5% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sword Genius [2]",
+      "description": "Rage: Deals damage (100% ATK) back-line enemies and reduce Crit by 12.5% for 2 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [2]",
+      "description": "Passive: Increase self 20% ATK and 25% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Setting Sun [2]",
+      "description": "Passive: Basic Attack has a 40% chance to burn equal to (37,5% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    }
+  ]
+}

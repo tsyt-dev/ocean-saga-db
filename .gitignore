@@ -1,5 +1,6 @@
 _translation_cache_th.json
 *.html
+!index.html
 *.tmp
 *.bak
 __pycache__/

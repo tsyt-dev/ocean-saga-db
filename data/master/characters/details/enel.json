@@ -1,0 +1,90 @@
+{
+  "id": "char-068",
+  "slug": "enel",
+  "name_en": "Enel",
+  "name_th": "Enel",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T5",
+  "portrait": "/assets/characters/Enel__74__Kartu.png",
+  "stats": {
+    "ATK": 44754,
+    "HP": 776354,
+    "DEF": 1450,
+    "SPD": 1195
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Thunder of Judgment [3]",
+      "name_th": "ฟ้าร้องแห่งการพิพากษา [3]",
+      "description_en": "Rage: Deals damage (120% ATK) the enemy team. If the enemy is a Warrior, 85% chance to silence. Increase own ATK by 30% for 3 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (120% ATK) ให้กับทีมศัตรู หากศัตรูเป็นนักรบ มีโอกาส 85% ที่จะเงียบ เพิ่ม ATK ของตัวเอง 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_718.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "False God [3]",
+      "name_th": "พระเจ้าจอมปลอม [3]",
+      "description_en": "Passive: Whenever an ally dies, self gains 25% Defense Penetration and 25% ATK",
+      "description_th": "ติดตัว: เมื่อใดก็ตามที่พันธมิตรตาย ตัวเองจะได้รับค่าเจาะเกราะ 25% และ ATK 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Mantra",
+      "name_th": "[3] มันตรา",
+      "description_en": "Passive: Self gains 32% Defense Penetration, 30% HP and 30% ATK",
+      "description_th": "ติดตัว: ตนเองได้รับค่าเจาะเกราะ 32%, HP 30% และ ATK 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_193.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "World-Ending Thunder [3]",
+      "name_th": "สายฟ้าสิ้นโลก [3]",
+      "description_en": "Passive: When dying, deals damage to the enemy team equal to (140% ATK).",
+      "description_th": "ติดตัว: เมื่อตาย สร้างความเสียหายให้กับทีมศัตรูเท่ากับ (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_204.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Thunder of Judgment [3]",
+      "description": "Rage: Deals damage (120% ATK) the enemy team. If the enemy is a Warrior, 85% chance to silence. Increase own ATK by 30% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_718.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "False God [3]",
+      "description": "Passive: Whenever an ally dies, self gains 25% Defense Penetration and 25% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Mantra",
+      "description": "Passive: Self gains 32% Defense Penetration, 30% HP and 30% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_193.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "World-Ending Thunder [3]",
+      "description": "Passive: When dying, deals damage to the enemy team equal to (140% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_204.png"
+    }
+  ]
+}

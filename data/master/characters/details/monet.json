@@ -1,0 +1,56 @@
+{
+  "id": "char-143",
+  "slug": "monet",
+  "name_en": "Monet",
+  "name_th": "Monet",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Monet__196__Kartu.png",
+  "stats": {
+    "ATK": 496,
+    "HP": 5793,
+    "DEF": 481,
+    "SPD": 366
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Flying Bird [1]",
+      "name_th": "นกบิน [1]",
+      "description_en": "Rage: Deals damage (112% ATK) front-line enemies and reduce their Defense by 21% for 2 round(s), with 50% chance to freeze Warrior heroes for 1 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (112% ATK) ศัตรูในแนวหน้า และลดพลังป้องกัน 21% เป็นเวลา 2 เทิร์น โดยมีโอกาส 50% ที่จะแช่แข็งฮีโร่ Warrior เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Boost [1]",
+      "name_th": "บูสต์ป้องกัน [1]",
+      "description_en": "Passive: Self: Defense +32%",
+      "description_th": "ติดตัว: ตนเอง: ป้องกัน +32%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Flying Bird [1]",
+      "description": "Rage: Deals damage (112% ATK) front-line enemies and reduce their Defense by 21% for 2 round(s), with 50% chance to freeze Warrior heroes for 1 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Defense Boost [1]",
+      "description": "Passive: Self: Defense +32%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    }
+  ]
+}

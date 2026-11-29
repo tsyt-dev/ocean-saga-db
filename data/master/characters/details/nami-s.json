@@ -1,0 +1,90 @@
+{
+  "id": "char-155",
+  "slug": "nami-s",
+  "name_en": "Nami - S",
+  "name_th": "Nami - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Nami-S__85__Kartu.png",
+  "stats": {
+    "ATK": 24009,
+    "HP": 793894,
+    "DEF": 1579,
+    "SPD": 1265
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lightning Rod [3]",
+      "name_th": "สายล่อฟ้า [3]",
+      "description_en": "Rage: Deals damage (95% ATK) the enemy team. Also reduce the enemy team's ATK by 10% and increase our team's ATK by 10% for 3 round(s). Also 10% chance to Crit Mark the enemy team. Crit Mark: When triggered by a critical hit from any ally, deals additional damage (210% ATK) (Triggers 1 time(s))",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (95% ATK) ให้กับทีมศัตรู ลด ATK ของทีมศัตรูลง 10% และเพิ่ม ATK ของทีมเรา 10% เป็นเวลา 3 เทิร์น มีโอกาส 10% ที่จะติดคริติคอลให้กับทีมศัตรู เครื่องหมายคริติคอล: เมื่อถูกกระตุ้นด้วยการโจมตีคริติคอลจากพันธมิตรใดๆ จะสร้างความเสียหายเพิ่มเติม (210% ATK) (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_31.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "HP Boost [3]",
+      "name_th": "บูสต์ HP [3]",
+      "description_en": "Passive: Self: HP +40%",
+      "description_th": "ติดตัว: ตนเอง: HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Weather Influence [3]",
+      "name_th": "อิทธิพลของสภาพอากาศ [3]",
+      "description_en": "Passive: On Basic Attack, reduce the enemy team's Defense by 20% for 3 round(s)",
+      "description_th": "ติดตัว: ในการโจมตีปกติ ลดพลังป้องกันของทีมศัตรูลง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_738.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Combat Environment [3]",
+      "name_th": "สภาพแวดล้อมการต่อสู้ [3]",
+      "description_en": "Passive: When HP drops below 50%, instantly gains (29% ATK) our team and reduce the enemy team's Defense by 29% for 3 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับ (29% ATK) ทีมของเราทันที และลดพลังป้องกันของทีมศัตรูลง 29% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lightning Rod [3]",
+      "description": "Rage: Deals damage (95% ATK) the enemy team. Also reduce the enemy team's ATK by 10% and increase our team's ATK by 10% for 3 round(s). Also 10% chance to Crit Mark the enemy team. Crit Mark: When triggered by a critical hit from any ally, deals additional damage (210% ATK) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_31.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "HP Boost [3]",
+      "description": "Passive: Self: HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Weather Influence [3]",
+      "description": "Passive: On Basic Attack, reduce the enemy team's Defense by 20% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_738.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Combat Environment [3]",
+      "description": "Passive: When HP drops below 50%, instantly gains (29% ATK) our team and reduce the enemy team's Defense by 29% for 3 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    }
+  ]
+}

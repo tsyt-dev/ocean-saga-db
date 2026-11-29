@@ -1,0 +1,90 @@
+{
+  "id": "char-108",
+  "slug": "kin-emon",
+  "name_en": "Kin emon",
+  "name_th": "Kin emon",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Kin-emon__420__Kartu.png",
+  "stats": {
+    "ATK": 57553,
+    "HP": 1144894,
+    "DEF": 1554,
+    "SPD": 1185
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Karyu Issen",
+      "name_th": "[3] คาริว อิซเซ่น",
+      "description_en": "Rage: Attack 3 targets with the highest ATK, dealing damage (350% ATK). Increases own True DMG by 75% for 3 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตี 3 เป้าหมายด้วย ATK สูงสุด สร้างความเสียหาย (350% ATK) เพิ่ม True DMG ของตัวเอง 75% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_356.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Fox School [3]",
+      "name_th": "โรงเรียนจิ้งจอกไฟ [3]",
+      "description_en": "Passive: Increase ATK 40%, HP 40%, Defense Penetration 80%, Crit 30%, Crit DMG Reduction 30%",
+      "description_th": "ติดตัว: เพิ่ม ATK 40%, HP 40%, เจาะเกราะ 80%, คริติคอล 30%, ลดความเสียหายคริติคอล 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_357.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Fox Special Technique [3]",
+      "name_th": "เทคนิคพิเศษจิ้งจอกไฟ [3]",
+      "description_en": "Passive: At the start of each round, create Fire Fox on the whole team for 1 rounds (Fire Fox: blocks damage equal to 15% of the ally's Max HP). Also creates 1 stack(s) Flame lasts for the whole battle on 3 enemies with the highest ATK (Flame: for every 1 Marks created, own DMG dealt to Marked targets increases by 75%.)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง Fire Fox กับทั้งทีมเป็นเวลา 1 เทิร์น (Fire Fox: บล็อกความเสียหายเท่ากับ 15% ของ HP สูงสุดของพันธมิตร) นอกจากนี้ยังสร้าง 1 สแต็ค เปลวไฟคงอยู่ตลอดการต่อสู้กับศัตรู 3 ตัวที่มีพลังโจมตีสูงสุด (เปลวไฟ: สำหรับทุก ๆ 1 เครื่องหมายที่สร้างขึ้น ความเสียหายของตัวเองที่ทำต่อเป้าหมายที่ติดเครื่องหมายจะเพิ่มขึ้น 75%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_358.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Homura Saki",
+      "name_th": "[3] โฮมุระ ซากิ",
+      "description_en": "Passive: Basic Attack deals damage (200% ATK) on 3 enemies with the highest ATK. Increase own True DMG by 75% for 3 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (200% ATK) กับศัตรู 3 ตัวที่มี ATK สูงสุด เพิ่ม True DMG ของตัวเอง 75% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_359.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Karyu Issen",
+      "description": "Rage: Attack 3 targets with the highest ATK, dealing damage (350% ATK). Increases own True DMG by 75% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_356.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fire Fox School [3]",
+      "description": "Passive: Increase ATK 40%, HP 40%, Defense Penetration 80%, Crit 30%, Crit DMG Reduction 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_357.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fire Fox Special Technique [3]",
+      "description": "Passive: At the start of each round, create Fire Fox on the whole team for 1 rounds (Fire Fox: blocks damage equal to 15% of the ally's Max HP). Also creates 1 stack(s) Flame lasts for the whole battle on 3 enemies with the highest ATK (Flame: for every 1 Marks created, own DMG dealt to Marked targets increases by 75%.)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_358.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Homura Saki",
+      "description": "Passive: Basic Attack deals damage (200% ATK) on 3 enemies with the highest ATK. Increase own True DMG by 75% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_359.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-177",
+  "slug": "reiju",
+  "name_en": "Reiju",
+  "name_th": "Reiju",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Reiju__372__Kartu.png",
+  "stats": {
+    "ATK": 68448,
+    "HP": 1119070,
+    "DEF": 2072,
+    "SPD": 1438
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Flower Dance Radiant Fist [3]",
+      "name_th": "หมัดรัศมีร่ายรำดอกไม้ [3]",
+      "description_en": "Rage: Attack 4 random targets, dealing damage (350% ATK), plus Poison damage (300% ATK) 5 round(s), reduce the target's Rage by 30. Also increase own DMG against poisoned targets by 100% for 5 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีเป้าหมายแบบสุ่ม 4 เป้าหมาย สร้างความเสียหาย (350% ATK) บวกความเสียหายพิษ (300% ATK) 5 เทิร์น ลดค่า Rageของเป้าหมายลง 30 และยังเพิ่ม DMG ของตัวเองต่อเป้าหมายที่ติดพิษ 100% เป็นเวลา 5 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_340.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Gene Mutation [3]",
+      "name_th": "การกลายพันธุ์ของยีน [3]",
+      "description_en": "Passive: Increase HP 30%, ATK 30%, SPD 100, Healing Received 30%, reduce End-of-Round DMG by 30% and Crit DMG by 30%.",
+      "description_th": "ติดตัว: เพิ่ม HP 30%, ATK 30%, SPD 100, การรักษาที่ได้รับ 30%, ลด DMG เมื่อจบเทิร์นลง 30% และ Crit DMG ลง 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_341.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Confused Mind [3]",
+      "name_th": "จิตใจสับสน [3]",
+      "description_en": "Passive: At the start of the battle, 50% chance to create a Mark Flower Dance on 2 front-line enemies for 1 rounds. (Flower Dance: loses control of own skills and attacks allies in the same row, Flower Dance is nullified when there are no targets to attack and targets in the back-line).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ มีโอกาส 50% ที่จะสร้างการเต้นรำแบบมาร์คฟลาวเวอร์กับศัตรูแนวหน้า 2 คนเป็นเวลา 1 เทิร์น (ฟลาวเวอร์ฟ้อนต์: สูญเสียการควบคุมทักษะของตนเองและโจมตีพันธมิตรในแถวเดียวกัน ฟลาวเวอร์ฟ้อนต์จะไร้ผลเมื่อไม่มีเป้าหมายที่จะโจมตีและเป้าหมายในแนวหลัง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_342.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Germa Princess [3]",
+      "name_th": "เจอร์ม่า ปริ๊นเซส [3]",
+      "description_en": "Passive: When hit by a Basic Attack or Rage, inflicts Poison (200% ATK) to enemies for 5 rounds, reducing their Rage by 20. Also increase self DMG against poisoned targets by 50% for 5 rounds and recover 20 Rage.",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะทำให้ศัตรูติดพิษ (200% ATK) เป็นเวลา 5 เทิร์น ซึ่งจะลดค่า Rageลง 20 หน่วย นอกจากนี้ยังเพิ่ม DMG ตัวเองต่อเป้าหมายที่ติดพิษ 50% เป็นเวลา 5 เทิร์น และฟื้นฟูค่า Rage 20 หน่วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_343.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Flower Dance Radiant Fist [3]",
+      "description": "Rage: Attack 4 random targets, dealing damage (350% ATK), plus Poison damage (300% ATK) 5 round(s), reduce the target's Rage by 30. Also increase own DMG against poisoned targets by 100% for 5 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_340.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Gene Mutation [3]",
+      "description": "Passive: Increase HP 30%, ATK 30%, SPD 100, Healing Received 30%, reduce End-of-Round DMG by 30% and Crit DMG by 30%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_341.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Confused Mind [3]",
+      "description": "Passive: At the start of the battle, 50% chance to create a Mark Flower Dance on 2 front-line enemies for 1 rounds. (Flower Dance: loses control of own skills and attacks allies in the same row, Flower Dance is nullified when there are no targets to attack and targets in the back-line).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_342.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Germa Princess [3]",
+      "description": "Passive: When hit by a Basic Attack or Rage, inflicts Poison (200% ATK) to enemies for 5 rounds, reducing their Rage by 20. Also increase self DMG against poisoned targets by 50% for 5 rounds and recover 20 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_343.png"
+    }
+  ]
+}

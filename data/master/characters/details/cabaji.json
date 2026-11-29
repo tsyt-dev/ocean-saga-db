@@ -1,0 +1,39 @@
+{
+  "id": "char-042",
+  "slug": "cabaji",
+  "name_en": "Cabaji",
+  "name_th": "Cabaji",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Cabaji__222__Kartu.png",
+  "stats": {
+    "ATK": 375,
+    "HP": 2905,
+    "DEF": 330,
+    "SPD": 380
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Fire Train [1]",
+      "name_th": "รถไฟดับเพลิง [1]",
+      "description_en": "Rage: Deals damage (171% ATK) the enemy with the lowest HP",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (171% ATK) ศัตรูที่มี HP ต่ำสุด",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Fire Train [1]",
+      "description": "Rage: Deals damage (171% ATK) the enemy with the lowest HP",
+      "icon_url": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-011",
+  "slug": "aokiji-kuzan",
+  "name_en": "Aokiji Kuzan",
+  "name_th": "Aokiji Kuzan",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Aokiji-Kuzan__519__Kartu.png",
+  "stats": {
+    "ATK": 121926,
+    "HP": 1000708,
+    "DEF": 1942,
+    "SPD": 1503
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ice Phoenix [3]",
+      "name_th": "ไอซ์ฟีนิกซ์ [3]",
+      "description_en": "Rage: Before attacking, gain 20% ATK and 150 Speed for 4 round(s), with a 65% chance to apply the effect Ice Prison on all enemies for 2 rounds, then attack all enemies 2 times, each time dealing DMG equal to 350% ATK plus 20% of the target's Max HP (max 1000% ATK) and inflicts a random 2 to 4 stack(s) Frostbite on the target for 4 rounds. (Ice Prison: Cannot act. 50% of the damage enemies take during the round is converted into damage dealt at the end of the round, can be removed).",
+      "description_th": "ท่าไม้ตาย: ก่อนโจมตี ได้รับ ATK 20% และความเร็ว 150 เป็นเวลา 4 เทิร์น โดยมีโอกาส 65% ที่จะใช้เอฟเฟกต์ Ice Prison กับศัตรูทั้งหมดเป็นเวลา 2 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด 2 ครั้ง แต่ละครั้งจะสร้างความเสียหายเท่ากับ 350% ATK บวก 20% ของ HP สูงสุดของเป้าหมาย (สูงสุด 1000% ATK) และสุ่มสร้าง Frostbite 2 ถึง 4 สแต็กบน เป้าหมาย 4 เทิร์น (คุกน้ำแข็ง: ไม่สามารถดำเนินการได้ 50% ของความเสียหายที่ศัตรูได้รับในระหว่างเทิร์นจะถูกแปลงเป็นความเสียหายที่เกิดขึ้นเมื่อสิ้นสุดเทิร์น และสามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_512.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Increase self 70% ATK, 135 Speed, 75 Rage, 30% True DMG, 30% Immunity, and end-of-round damage dealt by self increases 70%. Basic Attack hits all targets 2 time(s), each dealing damage equal to 150% ATK plus the effect Frostbite lasts 4 rounds. (Frostbite: At the end of the round, deals direct damage equal to 150% ATK self for each stack, with no stack limit)",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 70%, ความเร็ว 135, ค่า Rage 75, ดาเมจแท้ (True DMG) 30%, ภูมิคุ้มกัน 30% และความเสียหายเมื่อจบเทิร์นที่สร้างโดยตัวเองเพิ่มขึ้น 70% การโจมตีปกติโจมตีเป้าหมายทั้งหมด 2 ครั้ง โดยแต่ละครั้งสร้างความเสียหายเท่ากับ 150% ATK บวกกับเอฟเฟกต์ Frostbite อยู่ 4 เทิร์น (Frostbite: เมื่อสิ้นสุดเทิร์น สร้างความเสียหายโดยตรงเท่ากับ 150% ATK ตัวเองสำหรับแต่ละสแต็ค โดยไม่จำกัดสแต็ก)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_513.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ice Armor Guard [3]",
+      "name_th": "การ์ดเกราะน้ำแข็ง [3]",
+      "description_en": "Passive: At the start of each round, reduce 35 Rage from all enemies, then create the effect of Ice Armor lasts 2 rounds on the whole team (Ice Armor: Reduces damage taken from multi-target attacks by 60%. When attacked, 85% chance to reduce the attacker's True DMG by 8% and inflict 1 stack(s) of the effect Frostbite for 4 rounds) (Frostbite: End-of-round damage taken increases by 25% per stack, stacking up to 10 stack(s), cannot be removed)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ลด 35 Rage จากศัตรูทั้งหมด จากนั้นสร้างเอฟเฟกต์ของเกราะน้ำแข็งคงอยู่ 2 เทิร์นให้กับทั้งทีม (เกราะน้ำแข็ง: ลดความเสียหายที่ได้รับจากการโจมตีแบบหลายเป้าหมาย 60% เมื่อถูกโจมตี มีโอกาส 85% ที่จะลด True DMG ของผู้โจมตีลง 8% และสร้างเอฟเฟกต์ Frostbite 1 สแต็กเป็นเวลา 4 เทิร์น) (Frostbite: ความเสียหายเมื่อสิ้นสุดเทิร์น เพิ่มขึ้น 25% ต่อสแต็ค ซ้อนได้สูงสุด 10 สแต็ค ไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_514.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ice Age [3]",
+      "name_th": "ยุคน้ำแข็ง [3]",
+      "description_en": "Passive: At the start of the battle, permanently reduce all enemies' Speed by 150; when attacking, own damage increases by 40% for each stack Frostbite currently on the target.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ลดความเร็วของศัตรูทั้งหมดอย่างถาวร 150; เมื่อทำการโจมตี ความเสียหายของตัวเองจะเพิ่มขึ้น 40% สำหรับแต่ละสแต็ค Frostbite ที่อยู่บนเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_515.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ice Phoenix [3]",
+      "description": "Rage: Before attacking, gain 20% ATK and 150 Speed for 4 round(s), with a 65% chance to apply the effect Ice Prison on all enemies for 2 rounds, then attack all enemies 2 times, each time dealing DMG equal to 350% ATK plus 20% of the target's Max HP (max 1000% ATK) and inflicts a random 2 to 4 stack(s) Frostbite on the target for 4 rounds. (Ice Prison: Cannot act. 50% of the damage enemies take during the round is converted into damage dealt at the end of the round, can be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_512.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Navy Admiral [3]",
+      "description": "Passive: Increase self 70% ATK, 135 Speed, 75 Rage, 30% True DMG, 30% Immunity, and end-of-round damage dealt by self increases 70%. Basic Attack hits all targets 2 time(s), each dealing damage equal to 150% ATK plus the effect Frostbite lasts 4 rounds. (Frostbite: At the end of the round, deals direct damage equal to 150% ATK self for each stack, with no stack limit)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_513.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Ice Armor Guard [3]",
+      "description": "Passive: At the start of each round, reduce 35 Rage from all enemies, then create the effect of Ice Armor lasts 2 rounds on the whole team (Ice Armor: Reduces damage taken from multi-target attacks by 60%. When attacked, 85% chance to reduce the attacker's True DMG by 8% and inflict 1 stack(s) of the effect Frostbite for 4 rounds) (Frostbite: End-of-round damage taken increases by 25% per stack, stacking up to 10 stack(s), cannot be removed)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_514.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Ice Age [3]",
+      "description": "Passive: At the start of the battle, permanently reduce all enemies' Speed by 150; when attacking, own damage increases by 40% for each stack Frostbite currently on the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_515.png"
+    }
+  ]
+}

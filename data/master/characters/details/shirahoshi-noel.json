@@ -1,0 +1,90 @@
+{
+  "id": "char-200",
+  "slug": "shirahoshi-noel",
+  "name_en": "Shirahoshi Noel",
+  "name_th": "Shirahoshi Noel",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Shirahoshi-Noel__627__Kartu.png",
+  "stats": {
+    "ATK": 52421,
+    "HP": 1393996,
+    "DEF": 2331,
+    "SPD": 1506
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Heaven-Sent Gift [3]",
+      "name_th": "ของขวัญจากสวรรค์ [3]",
+      "description_en": "Rage: Increase whole team Max HP equal to 25% HP self for 4 rounds, plus Blessing Shield equal to 150% HP of own Max for 4 rounds. Then convert all of the whole team's current Base Stat reduction effects into the corresponding stat increase effects, remove 3 Immortality and Immunity effects, and apply the effect Frost lasts 3 rounds on the whole enemy side. (Blessing Shield: While the Shield exists, takes 75% less damage from all sources, including direct damage and DOT DMG).",
+      "description_th": "ท่าไม้ตาย: เพิ่ม HP สูงสุดทั้งทีมเท่ากับ 25% HP ของตัวเองเป็นเวลา 4 เทิร์น และ Blessing Shield เท่ากับ 150% HP สูงสุดของตัวเองเป็นเวลา 4 เทิร์น จากนั้นแปลงเอฟเฟกต์การลดสถิติพื้นฐานปัจจุบันของทั้งทีมไปเป็นเอฟเฟกต์การเพิ่มสถิติที่สอดคล้องกัน ลบเอฟเฟกต์อมตะและภูมิคุ้มกัน 3 รายการออก และใช้เอฟเฟกต์ Frost คงอยู่ 3 เทิร์นกับฝั่งศัตรูทั้งหมด (Blessing Shield: ในขณะที่มีโล่อยู่ จะได้รับความเสียหายน้อยลง 75% จากทุกแหล่ง รวมถึงความเสียหายโดยตรงและ DOT DMG)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_656.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Christmas Princess [3]",
+      "name_th": "เจ้าหญิงคริสต์มาส [3]",
+      "description_en": "Passive: Self: HP +70%, Defense Penetration Resist +70%, Crit DMG Reduction +30%, Rage +75, Speed +12%, Direct DMG Immunity +60%, your damage ignores 75% of the target's Dodge. Basic Attack hits all enemies, dealing damage 350% ATK of the ally hero with the highest current ATK, plus damage equal to 120% HP own max.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ต้านทานการเจาะเกราะ +70%, ลดความเสียหายคริติคอล +30%, โกรธ +75, ความเร็ว +12%, ป้องกันความเสียหายโดยตรง +60%, ความเสียหายของคุณจะไม่สนใจ 75% ของการหลบหลีกของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 350% ATK ของฮีโร่ฝ่ายเดียวกันด้วย ATK ปัจจุบันสูงสุด บวกกับความเสียหายเท่ากับ 120% HP สูงสุดของตัวเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_657.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mermaid's Blessing [3]",
+      "name_th": "คำอวยพรของนางเงือก [3]",
+      "description_en": "Passive: Immune to effects that cause loss of self-control. For the first 4 round(s) of battle, when in the front line, takes 80% of all damage that back-line allies would receive in their place, while reducing the shared damage by 40% before taking it. When in the back line, the whole team's damage dealt increases by 75% and self receives 5 times this effect. (Front-line and back-line buffs can exist at the same time but do not stack)",
+      "description_th": "ติดตัว: ภูมิคุ้มกันต่อผลกระทบที่ทำให้สูญเสียการควบคุมตนเอง สำหรับ 4 เทิร์นแรกของการรบ เมื่ออยู่ในแนวหน้า รับความเสียหาย 80% ของความเสียหายทั้งหมดที่พันธมิตรในแนวหลังจะได้รับแทน ขณะที่ลดความเสียหายร่วมลง 40% ก่อนที่จะรับ เมื่ออยู่ในแนวหลัง ความเสียหายของทั้งทีมจะเพิ่มขึ้น 75% และตนเองจะได้รับเอฟเฟกต์นี้ 5 เท่า (บัฟแนวหน้าและแนวหลังสามารถมีได้พร้อมกันแต่ไม่สามารถทับซ้อนกันได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_658.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Christmas Night Party [3]",
+      "name_th": "ปาร์ตี้คืนคริสต์มาส [3]",
+      "description_en": "Passive: When an ally uses a Basic Attack or Rage, the whole team gains 4% Damage Reduction and 20% Block for 4 round(s). Self deals damage 350% ATK of the ally hero with the highest current ATK, plus damage equal to 120% HP own max, then has 80% chance to apply the effect Frost lasts 2 rounds on the enemy that was hit. (Frost: Limits the target to acting no more than 1 time(s) within 1 round(s)).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรใช้การโจมตีปกติหรือค่า Rage ทั้งทีมจะได้รับการลดความเสียหาย 4% และบล็อก 20% เป็นเวลา 4 เทิร์น สร้างความเสียหายให้กับตัวเอง 350% ATK ของฮีโร่ฝ่ายเดียวกันด้วย ATK ปัจจุบันสูงสุด บวกกับความเสียหายเท่ากับ 120% HP สูงสุดของตัวเอง จากนั้นมีโอกาส 80% ที่จะใช้เอฟเฟกต์ Frost คงอยู่ 2 เทิร์นกับศัตรูที่ถูกโจมตี (ฟรอสต์: จำกัดเป้าหมายให้แสดงได้ไม่เกิน 1 ครั้งภายใน 1 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_659.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Heaven-Sent Gift [3]",
+      "description": "Rage: Increase whole team Max HP equal to 25% HP self for 4 rounds, plus Blessing Shield equal to 150% HP of own Max for 4 rounds. Then convert all of the whole team's current Base Stat reduction effects into the corresponding stat increase effects, remove 3 Immortality and Immunity effects, and apply the effect Frost lasts 3 rounds on the whole enemy side. (Blessing Shield: While the Shield exists, takes 75% less damage from all sources, including direct damage and DOT DMG).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_656.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Christmas Princess [3]",
+      "description": "Passive: Self: HP +70%, Defense Penetration Resist +70%, Crit DMG Reduction +30%, Rage +75, Speed +12%, Direct DMG Immunity +60%, your damage ignores 75% of the target's Dodge. Basic Attack hits all enemies, dealing damage 350% ATK of the ally hero with the highest current ATK, plus damage equal to 120% HP own max.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_657.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Mermaid's Blessing [3]",
+      "description": "Passive: Immune to effects that cause loss of self-control. For the first 4 round(s) of battle, when in the front line, takes 80% of all damage that back-line allies would receive in their place, while reducing the shared damage by 40% before taking it. When in the back line, the whole team's damage dealt increases by 75% and self receives 5 times this effect. (Front-line and back-line buffs can exist at the same time but do not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_658.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Christmas Night Party [3]",
+      "description": "Passive: When an ally uses a Basic Attack or Rage, the whole team gains 4% Damage Reduction and 20% Block for 4 round(s). Self deals damage 350% ATK of the ally hero with the highest current ATK, plus damage equal to 120% HP own max, then has 80% chance to apply the effect Frost lasts 2 rounds on the enemy that was hit. (Frost: Limits the target to acting no more than 1 time(s) within 1 round(s)).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_659.png"
+    }
+  ]
+}

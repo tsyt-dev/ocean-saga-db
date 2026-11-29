@@ -1,0 +1,73 @@
+{
+  "id": "char-003",
+  "slug": "absalom",
+  "name_en": "Absalom",
+  "name_th": "Absalom",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Absalom__200__Kartu.png",
+  "stats": {
+    "ATK": 972,
+    "HP": 5839,
+    "DEF": 400,
+    "SPD": 448
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Illusion [1]",
+      "name_th": "มายา [1]",
+      "description_en": "Rage: Deals damage (110% ATK) 1 random enemies and stun for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (110% ATK) สุ่มศัตรู 1 ตัว และสตัน 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_34.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Block [1]",
+      "name_th": "บล็อค [1]",
+      "description_en": "Passive: Increase self 10% Block",
+      "description_th": "ติดตัว: เพิ่มการบล็อกตัวเอง 10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_106.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Transformation [1]",
+      "name_th": "การเปลี่ยนแปลง [1]",
+      "description_en": "Passive: Self: HP +10% and Speed +20",
+      "description_th": "ติดตัว: ตนเอง: HP +10% และความเร็ว +20",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Illusion [1]",
+      "description": "Rage: Deals damage (110% ATK) 1 random enemies and stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_34.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Block [1]",
+      "description": "Passive: Increase self 10% Block",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_106.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Transformation [1]",
+      "description": "Passive: Self: HP +10% and Speed +20",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
+    }
+  ]
+}

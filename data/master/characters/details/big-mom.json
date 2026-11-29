@@ -1,0 +1,90 @@
+{
+  "id": "char-023",
+  "slug": "big-mom",
+  "name_en": "Big Mom",
+  "name_th": "Big Mom",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Big-Mom__387__Kartu.png",
+  "stats": {
+    "ATK": 52652,
+    "HP": 1205152,
+    "DEF": 3108,
+    "SPD": 1460
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Emperor Slash [3]",
+      "name_th": "จักรพรรดิ์สแลช [3]",
+      "description_en": "Rage: Attack 3 random enemies, dealing damage (250% ATK), plus direct damage equal to 20% of own Max HP (max (500% ATK) self), and reduce the target's Immunity by 15% for 2 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูแบบสุ่ม 3 ตัว สร้างความเสียหาย (250% ATK) บวกกับความเสียหายโดยตรงเท่ากับ 20% ของ HP สูงสุดของตัวเอง (สูงสุด (500% ATK) ของตัวเอง) และลดภูมิคุ้มกันของเป้าหมายลง 15% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_352.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Power of Yonko [3]",
+      "name_th": "พลังแห่งยองโกะ [3]",
+      "description_en": "Passive: Increase self 40% HP, 50% Defense, 30% Defense Penetration Resist, 100 Speed, 20% Damage Reduction.",
+      "description_th": "ติดตัว: เพิ่ม HP ของตัวเอง 40%, พลังป้องกัน 50%, ต้านทานการเจาะเกราะ 30%, ความเร็ว 100 หน่วย, ลดความเสียหาย 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_353.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Soul Manipulation [3]",
+      "name_th": "การจัดการวิญญาณ [3]",
+      "description_en": "Passive: At the start of the battle, 70% chance to create a Mark Soul Snatch on 2 random allies except self for 15 rounds. (Soul Snatch: 70% chance to summon the Soul of the Marked person after they die with 50% HP, triggers only 1 time(s). Soul Snatch does not stack and does not interact with heroes who have a revive passive)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ มีโอกาส 70% ที่จะสร้าง Mark Soul Snatch บนพันธมิตรแบบสุ่ม 2 คน ยกเว้นตัวเอง เป็นเวลา 15 เทิร์น (Soul Snatch: มีโอกาส 70% ที่จะเรียก Soul of the Marked person หลังจากที่พวกเขาตายด้วย HP 50% ใช้งานได้เพียง 1 ครั้ง Soul Snatch จะไม่ทับซ้อนและไม่มีการโต้ตอบกับฮีโร่ที่มี Passive ฟื้นคืนชีพ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_354.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lion Roar [3]",
+      "name_th": "สิงโตคำราม [3]",
+      "description_en": "Passive: When hit by a Basic Attack or Rage, deals direct damage equal to 5% of own Max HP to 2 random enemies, with a 25% chance to petrify or stun the target for 1 round(s).",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะสร้างความเสียหายโดยตรงเท่ากับ 5% ของ HP สูงสุดของตนเอง ต่อศัตรูแบบสุ่ม 2 ตัว โดยมีโอกาส 25% ที่จะทำให้เป้าหมายกลายเป็นหินหรือสตันเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_355.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Emperor Slash [3]",
+      "description": "Rage: Attack 3 random enemies, dealing damage (250% ATK), plus direct damage equal to 20% of own Max HP (max (500% ATK) self), and reduce the target's Immunity by 15% for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_352.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Power of Yonko [3]",
+      "description": "Passive: Increase self 40% HP, 50% Defense, 30% Defense Penetration Resist, 100 Speed, 20% Damage Reduction.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_353.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Soul Manipulation [3]",
+      "description": "Passive: At the start of the battle, 70% chance to create a Mark Soul Snatch on 2 random allies except self for 15 rounds. (Soul Snatch: 70% chance to summon the Soul of the Marked person after they die with 50% HP, triggers only 1 time(s). Soul Snatch does not stack and does not interact with heroes who have a revive passive)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_354.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Lion Roar [3]",
+      "description": "Passive: When hit by a Basic Attack or Rage, deals direct damage equal to 5% of own Max HP to 2 random enemies, with a 25% chance to petrify or stun the target for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_355.png"
+    }
+  ]
+}

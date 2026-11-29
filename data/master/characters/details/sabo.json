@@ -1,0 +1,90 @@
+{
+  "id": "char-189",
+  "slug": "sabo",
+  "name_en": "Sabo",
+  "name_th": "Sabo",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Sabo__88__Kartu.png",
+  "stats": {
+    "ATK": 67338,
+    "HP": 1119070,
+    "DEF": 1605,
+    "SPD": 1245
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Fire Dragon Fist [3]",
+      "name_th": "หมัดมังกรไฟ [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage (155% ATK) and applying 2 stack(s) of Ignite to the targets. Self reduces Crit damage taken by 50% for 2 round(s) and restores 50 Rage. (Ignite: lasts permanently and stacks infinitely; for every 1 stack(s) of Ignite, enemies take an extra 150% damage from Sabo's Rage attacks)",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด สร้างความเสียหาย (155% ATK) และทำให้ติดไฟ 2 สแต็คกับเป้าหมาย ตัวเองจะลดความเสียหายคริติคอลที่ได้รับลง 50% เป็นเวลา 2 เทิร์น และฟื้นฟู Rage 50 หน่วย (ลุกไหม้: คงอยู่อย่างถาวรและสแต็คไม่มีที่สิ้นสุด ทุกๆ 1 สแต็คของการลุกไหม้ ศัตรูจะได้รับความเสียหายพิเศษ 150% จากการโจมตีด้วยค่า Rageของ Sabo)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_242.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Fist Will [3]",
+      "name_th": "หมัดไฟพินัยกรรม [3]",
+      "description_en": "Passive: Increases ATK by 20%, HP by 30%, DMG Reduction by 20%, Freeze Resist by 100%. Sabo's attacks cannot crit, but in return they do not increase enemy Rage.",
+      "description_th": "ติดตัว: เพิ่ม ATK 20%, HP 30%, ลดความเสียหาย 20%, ต้านทานการแช่แข็ง 100% การโจมตีของ Sabo ไม่สามารถติดคริติคอลได้ แต่จะไม่เพิ่มค่า Rageของศัตรูเป็นการตอบแทน",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_244.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dragon Claw Hand [3]",
+      "name_th": "มือกรงเล็บมังกร [3]",
+      "description_en": "Passive: Basic Attack hits 2 random enemies and applies 2 stack(s) of the effect to each target Ignite.",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรู 2 ตัวแบบสุ่ม และสร้างเอฟเฟกต์ 2 สแต็คให้กับแต่ละเป้าหมายที่ลุกไหม้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_239.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Burning Fruit [3]",
+      "name_th": "ผลไม้ไหม้ [3]",
+      "description_en": "Passive: Each time an enemy is hit by an allied crew member's Rage attack, Sabo applies 1 stack(s) of the effect to them Ignite.",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูถูกโจมตีด้วยการโจมตีด้วยค่า Rageของสมาชิกลูกเรือที่เป็นพันธมิตร Sabo จะสร้างเอฟเฟกต์ 1 สแต็คให้กับพวกเขา ลุกไหม้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_243.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Fire Dragon Fist [3]",
+      "description": "Rage: Attack all enemies, dealing damage (155% ATK) and applying 2 stack(s) of Ignite to the targets. Self reduces Crit damage taken by 50% for 2 round(s) and restores 50 Rage. (Ignite: lasts permanently and stacks infinitely; for every 1 stack(s) of Ignite, enemies take an extra 150% damage from Sabo's Rage attacks)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_242.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fire Fist Will [3]",
+      "description": "Passive: Increases ATK by 20%, HP by 30%, DMG Reduction by 20%, Freeze Resist by 100%. Sabo's attacks cannot crit, but in return they do not increase enemy Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_244.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Dragon Claw Hand [3]",
+      "description": "Passive: Basic Attack hits 2 random enemies and applies 2 stack(s) of the effect to each target Ignite.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_239.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Burning Fruit [3]",
+      "description": "Passive: Each time an enemy is hit by an allied crew member's Rage attack, Sabo applies 1 stack(s) of the effect to them Ignite.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_243.png"
+    }
+  ]
+}

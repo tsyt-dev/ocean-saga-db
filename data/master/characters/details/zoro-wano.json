@@ -1,0 +1,90 @@
+{
+  "id": "char-237",
+  "slug": "zoro-wano",
+  "name_en": "Zoro Wano",
+  "name_th": "Zoro Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Zoro-Wano__453__Kartu.png",
+  "stats": {
+    "ATK": 68780,
+    "HP": 1321902,
+    "DEF": 2201,
+    "SPD": 1296
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Asura Demon Sword Art [3]",
+      "name_th": "ดาบอสูรอสูร [3]",
+      "description_en": "Rage: Deals 300% ATK to all enemies, plus direct damage equal to 25% Max HP of the target with the highest HP to the remaining enemies (max 2500% ATK self). The target has 75% chance to take extra damage equal to 350% ATK. Also increases own ATK by 35% and True DMG by 50% for 4 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย 300% ให้กับศัตรูทั้งหมด บวกกับความเสียหายโดยตรงเท่ากับ 25% HP สูงสุดของเป้าหมายพร้อม HP สูงสุดแก่ศัตรูที่เหลือ (สูงสุด 2500% ATK ด้วยตนเอง) เป้าหมายมีโอกาส 75% ที่จะได้รับความเสียหายพิเศษเท่ากับ 350% ATK เพิ่ม ATK ของตัวเอง 35% และ True DMG 50% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_416.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pirate Hunter [3]",
+      "name_th": "นักล่าโจรสลัด [3]",
+      "description_en": "Passive: Increase HP 35%, ATK 45%, True DMG 50%, DMG Reduction 30%, Immunity 50%, Lifesteal 20%.",
+      "description_th": "ติดตัว: เพิ่ม HP 35%, ATK 45%, True DMG 50%, ลด DMG 30%, ภูมิคุ้มกัน 50%, ดูดเลือด (Lifesteal) 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_417.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dark Energy [3]",
+      "name_th": "พลังงานมืด [3]",
+      "description_en": "Passive: At the start of each round, reduce the whole enemy team's Crit by 25% for 1 round(s). Also gain 1 shield(s) that block 1 instance(s) of damage for 1 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ลดคริติคอลของทีมศัตรูทั้งหมด 25% เป็นเวลา 1 เทิร์น นอกจากนี้ยังได้รับโล่ 1 อันที่บล็อกความเสียหาย 1 อันเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_418.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Purgatory Demon Slash [3]",
+      "name_th": "นรกชำระปีศาจสแลช [3]",
+      "description_en": "Passive: Whenever any hero uses Rage, gain 20% ATK and 30% True Damage for 5 round(s), and also deal 300% ATK, plus direct damage equal to 20% Max HP of the target with the highest HP to 3 targets with the highest ATK (max 2000% ATK self).",
+      "description_th": "ติดตัว: เมื่อใดก็ตามที่ฮีโร่ใช้ Rage ได้รับ 20% ATK และ 30% True Damage เป็นเวลา 5 เทิร์น และยังสร้าง ATK 300% บวกกับความเสียหายโดยตรงเท่ากับ 20% HP สูงสุดของเป้าหมายที่มี HP สูงสุด ถึง 3 เป้าหมายที่มี ATK สูงสุด (สูงสุด 2000% ATK ด้วยตนเอง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_419.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Asura Demon Sword Art [3]",
+      "description": "Rage: Deals 300% ATK to all enemies, plus direct damage equal to 25% Max HP of the target with the highest HP to the remaining enemies (max 2500% ATK self). The target has 75% chance to take extra damage equal to 350% ATK. Also increases own ATK by 35% and True DMG by 50% for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_416.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Pirate Hunter [3]",
+      "description": "Passive: Increase HP 35%, ATK 45%, True DMG 50%, DMG Reduction 30%, Immunity 50%, Lifesteal 20%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_417.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Dark Energy [3]",
+      "description": "Passive: At the start of each round, reduce the whole enemy team's Crit by 25% for 1 round(s). Also gain 1 shield(s) that block 1 instance(s) of damage for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_418.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Purgatory Demon Slash [3]",
+      "description": "Passive: Whenever any hero uses Rage, gain 20% ATK and 30% True Damage for 5 round(s), and also deal 300% ATK, plus direct damage equal to 20% Max HP of the target with the highest HP to 3 targets with the highest ATK (max 2000% ATK self).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_419.png"
+    }
+  ]
+}

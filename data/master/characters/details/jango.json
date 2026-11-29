@@ -1,0 +1,56 @@
+{
+  "id": "char-096",
+  "slug": "jango",
+  "name_en": "Jango",
+  "name_th": "Jango",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Jango__225__Kartu.png",
+  "stats": {
+    "ATK": 553,
+    "HP": 2438,
+    "DEF": 300,
+    "SPD": 359
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Heart Pierce [1]",
+      "name_th": "ฮาร์ตเพียร์ซ [1]",
+      "description_en": "Deals damage equal to 65% ATK to the enemy back line and poisons those targets for 2 rounds. Poison deals damage equal to 18% ATK.",
+      "description_th": "สร้างความเสียหายเท่ากับ 65% ATK ไปยังแนวหลังของศัตรู และทำให้เป้าหมายเหล่านั้นเป็นพิษเป็นเวลา 2 เทิร์น พิษสร้างความเสียหายเท่ากับ 18% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_38.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sneak Attack [1]",
+      "name_th": "แอบโจมตี [1]",
+      "description_en": "Basic attacks deal 50% damage to the enemy back line.",
+      "description_th": "การโจมตีปกติจะสร้างความเสียหาย 50% ให้กับแนวหลังของศัตรู",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Heart Pierce [1]",
+      "description": "Deals damage equal to 65% ATK to the enemy back line and poisons those targets for 2 rounds. Poison deals damage equal to 18% ATK.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_38.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Sneak Attack [1]",
+      "description": "Basic attacks deal 50% damage to the enemy back line.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
+    }
+  ]
+}

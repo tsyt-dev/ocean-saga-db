@@ -1,0 +1,90 @@
+{
+  "id": "char-128",
+  "slug": "luffy-nika",
+  "name_en": "Luffy Nika",
+  "name_th": "Luffy Nika",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "SSS",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Luffy-Nika__510__Kartu.png",
+  "stats": {
+    "ATK": 121926,
+    "HP": 1250346,
+    "DEF": 2460,
+    "SPD": 1440
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gear 5 Power [3]",
+      "name_th": "เกียร์ 5 พาวเวอร์ [3]",
+      "description_en": "Rage: Removes all debuffs from self and attacks the enemy with the lowest HP, dealing 1500% ATK plus DMG equal to 40% of the Max HP of the enemy with the highest HP (max 1500% ATK), then gains the effect Sun God lasts 2 rounds. (Sun God: Reflects all debuffs aimed at self, and own attacks ignore the target's damage-sharing effect).",
+      "description_th": "ค่า ท่าไม้ตาย: ลบดีบัฟทั้งหมดออกจากตัวเองและโจมตีศัตรูด้วย HP ต่ำสุด สร้าง 1500% ATK บวก DMG เท่ากับ 40% ของ HP สูงสุดของศัตรูที่มี HP สูงสุด (สูงสุด 1500% ATK) จากนั้นได้รับเอฟเฟกต์ Sun God คงอยู่ 2 เทิร์น (เทพแห่งดวงอาทิตย์: สะท้อนดีบัฟทั้งหมดที่เล็งไปที่ตัวเอง และการโจมตีของตัวเองจะไม่สนใจเอฟเฟกต์การแบ่งความเสียหายของเป้าหมาย)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_488.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Nika Nika Nomi [3]",
+      "name_th": "นิก้า นิก้า โนมิ [3]",
+      "description_en": "Passive: Increase self 70% ATK, 40% HP, 120 Speed, 50 Rage, 40% True DMG, 60% Direct Damage Reduction. Basic Attack hits the lowest-HP enemy 3 time(s), each dealing damage equal to 250% ATK and has 100%/50%/30%/15% chance to deal 2/3/5/10 times the damage.",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 70%, HP 40%, ความเร็ว 120, 50 Rage, 40% True DMG, ลดความเสียหายโดยตรง 60% การโจมตีปกติโจมตีศัตรูที่มี HP ต่ำสุด 3 ครั้ง โดยแต่ละครั้งสร้างความเสียหายเท่ากับ 250% ATK และมีโอกาส 100%/50%/30%/15% ที่จะสร้างความเสียหาย 2/3/5/10 เท่าของความเสียหาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_489.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Yonko Overwhelming Aura [3]",
+      "name_th": "ยอนโกะ ออร่าท่วมท้น [3]",
+      "description_en": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), immediately reduce the attacker's Rage by 40, then gain 40% ATK for 4 round(s) and counter the attacker with a Basic Attack.",
+      "description_th": "ติดตัว: ทุกครั้งที่ตนเองได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage (รวมถึงทักษะติดตัว) ลดค่า Rageของผู้โจมตีลง 40 ทันที จากนั้นได้รับพลังโจมตี 40% เป็นเวลา 4 เทิร์น และตอบโต้ผู้โจมตีด้วยการโจมตีปกติ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_490.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Immortal Ability [3]",
+      "name_th": "ความสามารถอมตะ [3]",
+      "description_en": "Passive: When self HP drops below 80%, instantly remove all debuffs and act immediately, then have a 100% chance to gain the effect of Indestructible plus increase True DMG by 70% for self and the ally with the lowest HP for 2 rounds. (Indestructible: Completely immune to damage from all sources)",
+      "description_th": "ติดตัว: เมื่อ HP ของตัวเองลดลงต่ำกว่า 80% ลบดีบัฟทั้งหมดทันทีและดำเนินการทันที จากนั้นมีโอกาส 100% ที่จะได้รับผลของ Indestructible บวกกับเพิ่ม True DMG 70% สำหรับตนเองและพันธมิตรที่มี HP ต่ำสุดเป็นเวลา 2 เทิร์น (ทำลายไม่ได้: ต้านทานความเสียหายจากทุกแหล่งโดยสมบูรณ์)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_491.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gear 5 Power [3]",
+      "description": "Rage: Removes all debuffs from self and attacks the enemy with the lowest HP, dealing 1500% ATK plus DMG equal to 40% of the Max HP of the enemy with the highest HP (max 1500% ATK), then gains the effect Sun God lasts 2 rounds. (Sun God: Reflects all debuffs aimed at self, and own attacks ignore the target's damage-sharing effect).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_488.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Nika Nika Nomi [3]",
+      "description": "Passive: Increase self 70% ATK, 40% HP, 120 Speed, 50 Rage, 40% True DMG, 60% Direct Damage Reduction. Basic Attack hits the lowest-HP enemy 3 time(s), each dealing damage equal to 250% ATK and has 100%/50%/30%/15% chance to deal 2/3/5/10 times the damage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_489.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Yonko Overwhelming Aura [3]",
+      "description": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), immediately reduce the attacker's Rage by 40, then gain 40% ATK for 4 round(s) and counter the attacker with a Basic Attack.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_490.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Immortal Ability [3]",
+      "description": "Passive: When self HP drops below 80%, instantly remove all debuffs and act immediately, then have a 100% chance to gain the effect of Indestructible plus increase True DMG by 70% for self and the ally with the lowest HP for 2 rounds. (Indestructible: Completely immune to damage from all sources)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_491.png"
+    }
+  ]
+}

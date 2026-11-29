@@ -1,0 +1,90 @@
+{
+  "id": "char-226",
+  "slug": "yamato",
+  "name_en": "Yamato",
+  "name_th": "Yamato",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Yamato__465__Kartu.png",
+  "stats": {
+    "ATK": 44444,
+    "HP": 958371,
+    "DEF": 2331,
+    "SPD": 1376
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ve Lang Great Mouth God [3]",
+      "name_th": "เวหลางเทพปากร้าย [3]",
+      "description_en": "Rage: Attack all enemies, dealing total damage 200% ATK, for every 1% of own HP lost, the attack's damage increases by 10%, with a 50% chance to Ice Seal the target being attacked for 2 rounds. Self gains 100% ATK for 3 rounds. Ice Seal: Frozen and 1 random passive skill(s) disabled (cannot be dispelled)",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด สร้างความเสียหายรวม 200% ATK ทุกๆ 1% ของ HP ของตัวเองที่สูญเสียไป ความเสียหายของการโจมตีจะเพิ่มขึ้น 10% โดยมีโอกาส 50% ที่จะปิดผนึกน้ำแข็งเป้าหมายที่ถูกโจมตีเป็นเวลา 2 เทิร์น ตนเองได้รับพลังโจมตี 100% เป็นเวลา 3 เทิร์น Ice Seal: แช่แข็ง และ 1 ทักษะติดตัวแบบสุ่มปิดการใช้งาน (ไม่สามารถลบล้างได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_444.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Samurai Haki [3]",
+      "name_th": "ซามูไร ฮากิ [3]",
+      "description_en": "Passive: Self: HP +80%, Immunity +50%, Pierce Immunity +25%, Speed +150. Additionally, for every 1% HP lost, Basic Attack damage increases by 20%.",
+      "description_th": "ติดตัว: ตนเอง: HP +80%, ภูมิคุ้มกัน +50%, ภูมิคุ้มกันเจาะทะลุ +25%, ความเร็ว +150 นอกจากนี้ ทุกๆ 1% HP ที่สูญเสียไป ความเสียหายจากการโจมตีปกติจะเพิ่มขึ้น 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_445.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wano Protection [3]",
+      "name_th": "วาโนะโพรเทคชั่น [3]",
+      "description_en": "Passive: When an ally is attacked (Basic Attack or Rage), 1 random enemies have a 50% chance to be Ice Seal 1 round(s). Self has 50% chance to remove 1 control effect(s) (stun, petrify, freeze, silence).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรถูกโจมตี (การโจมตีปกติหรือค่า Rage) ศัตรูแบบสุ่ม 1 ตัวจะมีโอกาส 50% ที่จะผนึกน้ำแข็ง 1 เทิร์น ตนเองมีโอกาส 50% ที่จะลบเอฟเฟกต์ควบคุม 1 รายการ (สตัน, กลายเป็นหิน, แช่แข็ง, เงียบ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_446.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Icy Breath [3]",
+      "name_th": "ลมหายใจน้ำแข็ง [3]",
+      "description_en": "Passive: At the start of each round, create Icy Breath on the 3 allies with the lowest HP (excluding self) for 1 rounds. Self has 75% chance to receive the status Divine Guard 1 round(s). (Divine Guard: Damage taken per instance cannot exceed 5% of Max HP, excluding end-of-round DMG). (Icy Breath: While the Mark exists, whenever damage is taken, 75% of the damage is transferred to the Mark's creator; does not stack and is nullified if the target already has the same kind of Mark)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง Icy Breath กับพันธมิตร 3 ตัวที่มี HP ต่ำที่สุด (ไม่รวมตัวเอง) เป็นเวลา 1 เทิร์น ตนเองมีโอกาส 75% ที่จะได้รับสถานะ Divine Guard 1 เทิร์น (Divine Guard: ความเสียหายที่ได้รับต่อครั้งต้องไม่เกิน 5% ของ HP สูงสุด ไม่รวม DMG เมื่อจบเทิร์น) (Icy Breath: ในขณะที่มี Mark อยู่ เมื่อใดก็ตามที่ได้รับความเสียหาย 75% ของความเสียหายจะถูกโอนไปยังผู้สร้าง Mark; จะไม่ซ้อนกันและจะไม่มีผลหากเป้าหมายมี Mark ชนิดเดียวกันอยู่แล้ว)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_447.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ve Lang Great Mouth God [3]",
+      "description": "Rage: Attack all enemies, dealing total damage 200% ATK, for every 1% of own HP lost, the attack's damage increases by 10%, with a 50% chance to Ice Seal the target being attacked for 2 rounds. Self gains 100% ATK for 3 rounds. Ice Seal: Frozen and 1 random passive skill(s) disabled (cannot be dispelled)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_444.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Samurai Haki [3]",
+      "description": "Passive: Self: HP +80%, Immunity +50%, Pierce Immunity +25%, Speed +150. Additionally, for every 1% HP lost, Basic Attack damage increases by 20%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_445.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Wano Protection [3]",
+      "description": "Passive: When an ally is attacked (Basic Attack or Rage), 1 random enemies have a 50% chance to be Ice Seal 1 round(s). Self has 50% chance to remove 1 control effect(s) (stun, petrify, freeze, silence).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_446.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Icy Breath [3]",
+      "description": "Passive: At the start of each round, create Icy Breath on the 3 allies with the lowest HP (excluding self) for 1 rounds. Self has 75% chance to receive the status Divine Guard 1 round(s). (Divine Guard: Damage taken per instance cannot exceed 5% of Max HP, excluding end-of-round DMG). (Icy Breath: While the Mark exists, whenever damage is taken, 75% of the damage is transferred to the Mark's creator; does not stack and is nullified if the target already has the same kind of Mark)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_447.png"
+    }
+  ]
+}

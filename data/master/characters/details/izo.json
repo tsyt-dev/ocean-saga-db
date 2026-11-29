@@ -1,0 +1,90 @@
+{
+  "id": "char-093",
+  "slug": "izo",
+  "name_en": "Izo",
+  "name_th": "Izo",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Izo__130__Kartu.png",
+  "stats": {
+    "ATK": 43510,
+    "HP": 969772,
+    "DEF": 1579,
+    "SPD": 1211
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Bullet Storm [3]",
+      "name_th": "บุลเล็ตสตอร์ม [3]",
+      "description_en": "Rage: Deals damage (150% ATK) 4 random enemies. Also reduce their Speed by 30 and inflict poison (60% ATK) for 3 rounds.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (150% ATK) ศัตรู 4 ตัวแบบสุ่ม ลดความเร็วลง 30 และสร้างพิษ (60% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_700.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Captain of Team 16 [3]",
+      "name_th": "กัปตันทีม 16 [3]",
+      "description_en": "Passive: Increase self 40% Crit, 30% ATK, 25% HP and 20% Immunity",
+      "description_th": "ติดตัว: เพิ่มคริติคอลให้ตัวเอง 40%, ATK 30%, HP 25% และภูมิคุ้มกัน 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poison [3]",
+      "name_th": "ยาพิษ [3]",
+      "description_en": "Passive: A critical Basic Attack poisons equal to (150% ATK).",
+      "description_th": "ติดตัว: พิษจากการโจมตีปกติคริติคอลเท่ากับ (150% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Hundred Poisons [3]",
+      "name_th": "พิษร้อยชนิด [3]",
+      "description_en": "Passive: Poisoned enemies take extra damage (160% ATK).",
+      "description_th": "ติดตัว: ศัตรูที่ติดพิษจะได้รับความเสียหายเพิ่มเติม (160% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_171.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Bullet Storm [3]",
+      "description": "Rage: Deals damage (150% ATK) 4 random enemies. Also reduce their Speed by 30 and inflict poison (60% ATK) for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_700.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Captain of Team 16 [3]",
+      "description": "Passive: Increase self 40% Crit, 30% ATK, 25% HP and 20% Immunity",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Poison [3]",
+      "description": "Passive: A critical Basic Attack poisons equal to (150% ATK).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Hundred Poisons [3]",
+      "description": "Passive: Poisoned enemies take extra damage (160% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_171.png"
+    }
+  ]
+}

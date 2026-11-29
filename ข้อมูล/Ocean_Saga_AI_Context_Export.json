@@ -28,7 +28,14 @@
     "ข้อมูล/haki.json",
     "ข้อมูล/tier_list_guragon.json",
     "โปรแกรม/crawler.py",
-    "assets/ (779 images & icons)"
+    "assets/ (779 images & icons)",
+    "index.html",
+    "app.js",
+    "data/master/",
+    "data/user/template_roster.json",
+    "supabase_schema.sql",
+    "เปิดเว็บแอป_Ocean_Saga.bat",
+    "โปรแกรม/web_server.py"
   ],
   "ai_instructions": [
     "Use real_tier_list as the primary meta reference for the user's current server patch (Ace & Sabo + Boa Lilith era).",
@@ -456,5 +463,17 @@
     "total_haki_tiers": 15,
     "total_tier_list_ratings": 193,
     "total_downloaded_assets": 779
+  },
+  "cloud_web_app": {
+    "status": "100% Cloud Ready",
+    "auth": "Supabase Auth & Local Offline Ready",
+    "database": "Supabase PostgreSQL + Modular JSON",
+    "default_new_user_values": 0,
+    "features": [
+      "Roster Manager",
+      "Team Builder 6-Slots",
+      "Encyclopedia 5 Categories",
+      "Cloud Sync"
+    ]
   }
 }

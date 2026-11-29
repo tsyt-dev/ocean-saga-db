@@ -1,0 +1,90 @@
+{
+  "id": "char-081",
+  "slug": "hancock",
+  "name_en": "Hancock",
+  "name_th": "Hancock",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Hancock__149__Kartu.png",
+  "stats": {
+    "ATK": 52595,
+    "HP": 1054509,
+    "DEF": 1528,
+    "SPD": 1221
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Charm [3]",
+      "name_th": "เสน่ห์ [3]",
+      "description_en": "Rage: Deals damage (98% ATK) the enemy team with 50% chance to petrify the target for 2 round(s) and 50% chance to reduce the target's Rage by 30 and increase Damage Reduction by 40% for 2 round(s)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (98% ATK) ทีมศัตรู โดยมีโอกาส 50% ที่จะทำให้เป้าหมายกลายเป็นหินเป็นเวลา 2 เทิร์น และโอกาส 50% ที่จะลดค่า Rageของเป้าหมายลง 30 และเพิ่มการลดความเสียหาย 40% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_684.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Petrify [3]",
+      "name_th": "กลายเป็นหิน [3]",
+      "description_en": "Passive: Basic Attack reduces enemy Rage by 50 and petrifies for 1 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติจะลดค่า Rageของศัตรูลง 50 และทำให้กลายเป็นหินเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pirate Queen [3]",
+      "name_th": "ราชินีโจรสลัด [3]",
+      "description_en": "Passive: Self: Skill DMG +100%, HP +40% and Speed +60",
+      "description_th": "ติดตัว: ตนเอง: ทักษะ DMG +100%, HP +40% และความเร็ว +60",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_174.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Anger [3]",
+      "name_th": "ค่า Rage [3]",
+      "description_en": "Passive: When HP drops below 50%, instantly gains (180% ATK) for 3 rounds (triggers 1 times)",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับ (180% ATK) ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_158.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Charm [3]",
+      "description": "Rage: Deals damage (98% ATK) the enemy team with 50% chance to petrify the target for 2 round(s) and 50% chance to reduce the target's Rage by 30 and increase Damage Reduction by 40% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_684.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Petrify [3]",
+      "description": "Passive: Basic Attack reduces enemy Rage by 50 and petrifies for 1 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Pirate Queen [3]",
+      "description": "Passive: Self: Skill DMG +100%, HP +40% and Speed +60",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_174.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Anger [3]",
+      "description": "Passive: When HP drops below 50%, instantly gains (180% ATK) for 3 rounds (triggers 1 times)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_158.png"
+    }
+  ]
+}

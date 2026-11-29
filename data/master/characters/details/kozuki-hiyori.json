@@ -1,0 +1,90 @@
+{
+  "id": "char-112",
+  "slug": "kozuki-hiyori",
+  "name_en": "Kozuki Hiyori",
+  "name_th": "Kozuki Hiyori",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Kozuki-Hiyori__522__Kartu.png",
+  "stats": {
+    "ATK": 77574,
+    "HP": 1398838,
+    "DEF": 2072,
+    "SPD": 1552
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cheering Encouragement [3]",
+      "name_th": "กำลังใจ [3]",
+      "description_en": "Rage: Attack all enemies 2 times, each time dealing DMG equal to 200% ATK of the target (max DMG equal to 2500% ATK self), then inspire all allies, giving them 75 Rage, healing 40% Max HP and removing 1 debuffs.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด 2 ครั้ง แต่ละครั้งสร้างความเสียหายเท่ากับ 200% ATK ของเป้าหมาย (ความเสียหายสูงสุดเท่ากับ 2500% ATK ของตัวเอง) จากนั้นสร้างแรงบันดาลใจให้พันธมิตรทั้งหมด มอบค่า Rage 75 หน่วย รักษา HP สูงสุด 40% และลบดีบัฟ 1 รายการ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_516.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wano Country [3]",
+      "name_th": "วาโนะคันทรี่ [3]",
+      "description_en": "Passive: Increase self 30% ATK, 30% HP, 120 Speed, 50 Rage, 30% Immunity, 60% Direct Damage Reduction, 30% Damage Reduction. Basic Attack hits all enemies 2 time(s), each dealing damage equal to 100% ATK of the target (max equal to 1500% ATK self), grant the whole team 35 Rage, with 100% chance to remove 1 buffs from the target.",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%, HP 30%, ความเร็ว 120, 50 Rage, ภูมิคุ้มกัน 30%, ลดความเสียหายโดยตรง 60%, ลดความเสียหาย 30% การโจมตีปกติโจมตีศัตรูทั้งหมด 2 ครั้ง โดยแต่ละครั้งสร้างความเสียหายเท่ากับ 100% ATK ของเป้าหมาย (สูงสุดเท่ากับ 1500% ATK ของตัวเอง) ทำให้ทั้งทีมได้รับ 35 Rage โดยมีโอกาส 100% ที่จะลบบัฟ 1 บัฟออกจากเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_517.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Peerless Beauty [3]",
+      "name_th": "ความงามที่ไม่มีใครเทียบได้ [3]",
+      "description_en": "Passive: When self is defeated, revive with 75% Max HP, recover 75 Rage, and gain the effect of Indestructible lasts 1 rounds (max 1 times per battle). (Indestructible: Completely immune to damage from all sources).",
+      "description_th": "ติดตัว: เมื่อตนเองพ่ายแพ้ ฟื้นคืนชีพด้วย HP สูงสุด 75% ฟื้นฟู 75 Rage และได้รับผลของ Indestructible เป็นเวลา 1 เทิร์น (สูงสุด 1 ครั้งต่อการต่อสู้) (ทำลายไม่ได้: ต้านทานความเสียหายจากทุกแหล่งโดยสมบูรณ์)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_518.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Spreading Melody [3]",
+      "name_th": "แผ่เมโลดี้ [3]",
+      "description_en": "Passive: When an ally is defeated, self sacrifices 50% of current HP to revive that ally with 75% Max HP, grants them 75 Rage and 40% ATK for 2 round(s). (Revives at most 6 time(s) per battle).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรพ่ายแพ้ สังเวยตัวเอง 50% ของ HP ปัจจุบันเพื่อชุบชีวิตพันธมิตรนั้นด้วย HP สูงสุด 75% ทำให้พวกเขาได้รับ Rage 75 และ ATK 40% เป็นเวลา 2 เทิร์น (ฟื้นคืนชีพได้มากสุด 6 ครั้งต่อการต่อสู้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_519.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cheering Encouragement [3]",
+      "description": "Rage: Attack all enemies 2 times, each time dealing DMG equal to 200% ATK of the target (max DMG equal to 2500% ATK self), then inspire all allies, giving them 75 Rage, healing 40% Max HP and removing 1 debuffs.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_516.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Wano Country [3]",
+      "description": "Passive: Increase self 30% ATK, 30% HP, 120 Speed, 50 Rage, 30% Immunity, 60% Direct Damage Reduction, 30% Damage Reduction. Basic Attack hits all enemies 2 time(s), each dealing damage equal to 100% ATK of the target (max equal to 1500% ATK self), grant the whole team 35 Rage, with 100% chance to remove 1 buffs from the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_517.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Peerless Beauty [3]",
+      "description": "Passive: When self is defeated, revive with 75% Max HP, recover 75 Rage, and gain the effect of Indestructible lasts 1 rounds (max 1 times per battle). (Indestructible: Completely immune to damage from all sources).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_518.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Spreading Melody [3]",
+      "description": "Passive: When an ally is defeated, self sacrifices 50% of current HP to revive that ally with 75% Max HP, grants them 75 Rage and 40% ATK for 2 round(s). (Revives at most 6 time(s) per battle).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_519.png"
+    }
+  ]
+}

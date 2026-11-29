@@ -1,0 +1,90 @@
+{
+  "id": "char-027",
+  "slug": "blackbeard-yonko",
+  "name_en": "Blackbeard Yonko",
+  "name_th": "Blackbeard Yonko",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Blackbeard-Yonko__546__Kartu.png",
+  "stats": {
+    "ATK": 128700,
+    "HP": 1328897,
+    "DEF": 2460,
+    "SPD": 1480
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dark Tremor [3]",
+      "name_th": "แรงสั่นสะเทือนแห่งความมืด [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies dealing damage equal to 600% ATK, reduces their ATK by 40% and True DMG by 40% for 2 round(s), and enemies whose current HP is lower than own current ATK have a 60% chance to be instantly Slaughter (Slaughter: instantly kills the enemy, ignoring immortality, dodge, damage resistance...).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมดที่สร้างความเสียหายเท่ากับ 600% ATK ลด ATK ของพวกเขาลง 40% และ True DMG ลง 40% เป็นเวลา 2 เทิร์น และศัตรูที่มี HP ปัจจุบันต่ำกว่า ATK ปัจจุบันของตัวเองจะมีโอกาส 60% ที่จะสังหารทันที (Slaughter: สังหารศัตรูทันที โดยไม่สนใจความเป็นอมตะ หลบหลีก ต้านทานความเสียหาย...)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_548.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Yonko Tyrant [3]",
+      "name_th": "ยอนโกะ ทรราช [3]",
+      "description_en": "Passive: Increase self 70% ATK, 30% HP, 120 Speed, 50 Rage, 70% Immunity, 60% Direct Damage Reduction. Basic Attack hits all enemies, dealing damage equal to 350% of own ATK and absorbing 35 Rage from the target.",
+      "description_th": "ติดตัว: เพิ่ม ATK 70% ของตัวเอง, HP 30%, ความเร็ว 120, 50 Rage, ภูมิคุ้มกัน 70%, ลดความเสียหายโดยตรง 60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 350% ของ ATK ของตัวเอง และดูดซับ Rage 35 จากเป้าหมาย",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Spreading Darkness [3]",
+      "name_th": "แผ่ความมืดมิด [3]",
+      "description_en": "Passive: While self is in battle, the whole team gains 800% Crit Resist with 100% True DMG and 50% Damage Reduction (the effect does not disappear after being revived). Whenever an ally is defeated, self inherits 20% of that ally's ATK (each ally can be inherited at most 1 time(s)).",
+      "description_th": "ติดตัว: ขณะที่ตัวเองอยู่ในการต่อสู้ ทั้งทีมจะได้รับความต้านทานคริติคอล 800% พร้อม True DMG 100% และลดความเสียหาย 50% (เอฟเฟกต์จะไม่หายไปหลังจากฟื้นคืนชีพ) เมื่อใดก็ตามที่พันธมิตรพ่ายแพ้ ตนเองจะได้รับ 20% ของ ATK ของพันธมิตรนั้น (พันธมิตรแต่ละคนสามารถสืบทอดได้สูงสุด 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_550.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Yonko Haki [3]",
+      "name_th": "ยงโกะ ฮากิ [3]",
+      "description_en": "Passive: Damage dealt to enemies with lower current ATK than self increases by 200%, with a 40% chance to ignore damage and effects they inflict.",
+      "description_th": "ติดตัว: ความเสียหายที่ทำกับศัตรูที่มี ATK ปัจจุบันต่ำกว่าตัวเองจะเพิ่มขึ้น 200% โดยมีโอกาส 40% ที่จะเพิกเฉยต่อความเสียหายและเอฟเฟกต์ที่พวกเขาสร้าง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_551.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dark Tremor [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies dealing damage equal to 600% ATK, reduces their ATK by 40% and True DMG by 40% for 2 round(s), and enemies whose current HP is lower than own current ATK have a 60% chance to be instantly Slaughter (Slaughter: instantly kills the enemy, ignoring immortality, dodge, damage resistance...).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_548.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Yonko Tyrant [3]",
+      "description": "Passive: Increase self 70% ATK, 30% HP, 120 Speed, 50 Rage, 70% Immunity, 60% Direct Damage Reduction. Basic Attack hits all enemies, dealing damage equal to 350% of own ATK and absorbing 35 Rage from the target.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Spreading Darkness [3]",
+      "description": "Passive: While self is in battle, the whole team gains 800% Crit Resist with 100% True DMG and 50% Damage Reduction (the effect does not disappear after being revived). Whenever an ally is defeated, self inherits 20% of that ally's ATK (each ally can be inherited at most 1 time(s)).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_550.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Yonko Haki [3]",
+      "description": "Passive: Damage dealt to enemies with lower current ATK than self increases by 200%, with a 40% chance to ignore damage and effects they inflict.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_551.png"
+    }
+  ]
+}

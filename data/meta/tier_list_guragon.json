@@ -1,0 +1,1757 @@
+{
+  "source_url": "https://guragon.com/ocean-saga/tier-list",
+  "scraped_at": "2026-11-29 14:38:00",
+  "tiers": {
+    "T0": [
+      {
+        "name": "Kaido Hybrid",
+        "slug": "kaido-hybrid",
+        "tier": "T0",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kaido-Hybrid__495__Kartu.png"
+      },
+      {
+        "name": "Luffy Nika",
+        "slug": "luffy-nika",
+        "tier": "T0",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-Nika__510__Kartu.png"
+      },
+      {
+        "name": "Brook Wano",
+        "slug": "brook-wano",
+        "tier": "T0",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Brook-Wano__498__Kartu.png"
+      },
+      {
+        "name": "Yamato",
+        "slug": "yamato",
+        "tier": "T0",
+        "element": "intelligence",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Yamato__465__Kartu.png"
+      },
+      {
+        "name": "Uta",
+        "slug": "uta",
+        "tier": "T0",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Uta__456__Kartu.png"
+      },
+      {
+        "name": "Jinbe Wano",
+        "slug": "jinbe-wano",
+        "tier": "T0",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Jinbe-Wano__480__Kartu.png"
+      },
+      {
+        "name": "Ace & Sabo",
+        "slug": "ace-sabo",
+        "tier": "T0",
+        "element": "psycho",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Ace-Sabo__504__Kartu.png"
+      },
+      {
+        "name": "Boa Lilith",
+        "slug": "boa-lilith",
+        "tier": "T0",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Boa-Lilith__516__Kartu.png"
+      },
+      {
+        "name": "Aokiji Kuzan",
+        "slug": "aokiji-kuzan",
+        "tier": "T0",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Aokiji-Kuzan__519__Kartu.png"
+      },
+      {
+        "name": "Kozuki Hiyori",
+        "slug": "kozuki-hiyori",
+        "tier": "T0",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kozuki-Hiyori__522__Kartu.png"
+      }
+    ],
+    "T1": [
+      {
+        "name": "Zoro Wano",
+        "slug": "zoro-wano",
+        "tier": "T1",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Zoro-Wano__453__Kartu.png"
+      },
+      {
+        "name": "Shirahoshi",
+        "slug": "shirahoshi",
+        "tier": "T1",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Shirahoshi__501__Kartu.png"
+      },
+      {
+        "name": "Law Wano",
+        "slug": "law-wano",
+        "tier": "T1",
+        "element": "dexterity",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Law-Wano__459__Kartu.png"
+      },
+      {
+        "name": "Robin Wano",
+        "slug": "robin-wano",
+        "tier": "T1",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Robin-Wano__447__Kartu.png"
+      },
+      {
+        "name": "Yonko Buggy",
+        "slug": "yonko-buggy",
+        "tier": "T1",
+        "element": "vitality",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Yonko-Buggy__477__Kartu.png"
+      },
+      {
+        "name": "Usop Wano",
+        "slug": "usop-wano",
+        "tier": "T1",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Usop-Wano__507__Kartu.png"
+      },
+      {
+        "name": "Kid Wano",
+        "slug": "kid-wano",
+        "tier": "T1",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kid-Wano__450__Kartu.png"
+      },
+      {
+        "name": "Nami N.W",
+        "slug": "nami-n-w",
+        "tier": "T1",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Nami-N-W__402__Kartu.png"
+      },
+      {
+        "name": "Kaido",
+        "slug": "kaido",
+        "tier": "T1",
+        "element": "psycho",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kaido__408__Kartu.png"
+      },
+      {
+        "name": "Hidden Black Sanji",
+        "slug": "hidden-black-sanji",
+        "tier": "T1",
+        "element": "psycho",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hidden-Black-Sanji__474__Kartu.png"
+      },
+      {
+        "name": "Katakuri",
+        "slug": "katakuri",
+        "tier": "T1",
+        "element": "psycho",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Katakuri__414__Kartu.png"
+      },
+      {
+        "name": "Nekomamushi",
+        "slug": "nekomamushi",
+        "tier": "T1",
+        "element": "agility",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Nekomamushi__444__Kartu.png"
+      },
+      {
+        "name": "King",
+        "slug": "king",
+        "tier": "T1",
+        "element": "psycho",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/King__441__Kartu.png"
+      },
+      {
+        "name": "Kin emon",
+        "slug": "kin-emon",
+        "tier": "T1",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kin-emon__420__Kartu.png"
+      },
+      {
+        "name": "Bullet",
+        "slug": "bullet",
+        "tier": "T1",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Bullet__489__Kartu.png"
+      },
+      {
+        "name": "Mecha Franky",
+        "slug": "mecha-franky",
+        "tier": "T1",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mecha-Franky__492__Kartu.png"
+      },
+      {
+        "name": "Chopper N.W",
+        "slug": "chopper-n-w",
+        "tier": "T1",
+        "element": "psycho",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Chopper-N-W__297__Kartu.png"
+      },
+      {
+        "name": "Law N.W",
+        "slug": "law-n-w",
+        "tier": "T1",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Law-N-W__393__Kartu.png"
+      },
+      {
+        "name": "Nami Wano",
+        "slug": "nami-wano",
+        "tier": "T1",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Nami-Wano__471__Kartu.png"
+      }
+    ],
+    "T2": [
+      {
+        "name": "Shanks",
+        "slug": "shanks",
+        "tier": "T2",
+        "element": "intelligence",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Shanks__390__Kartu.png"
+      },
+      {
+        "name": "Benn Beckman",
+        "slug": "benn-beckman",
+        "tier": "T2",
+        "element": "intelligence",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Benn-Beckman__399__Kartu.png"
+      },
+      {
+        "name": "Luffy Wano",
+        "slug": "luffy-wano",
+        "tier": "T2",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-Wano__468__Kartu.png"
+      },
+      {
+        "name": "Luffy SM",
+        "slug": "luffy-sm",
+        "tier": "T2",
+        "element": "intelligence",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-SM__417__Kartu.png"
+      },
+      {
+        "name": "Oden",
+        "slug": "oden",
+        "tier": "T2",
+        "element": "intelligence",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Oden__411__Kartu.png"
+      },
+      {
+        "name": "Doflamingo",
+        "slug": "doflamingo",
+        "tier": "T2",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Doflamingo__131__Kartu.png"
+      },
+      {
+        "name": "Inuarashi",
+        "slug": "inuarashi",
+        "tier": "T2",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Inuarashi__438__Kartu.png"
+      },
+      {
+        "name": "Yasopp",
+        "slug": "yasopp",
+        "tier": "T2",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Yasopp__396__Kartu.png"
+      },
+      {
+        "name": "Whitebeard",
+        "slug": "whitebeard",
+        "tier": "T2",
+        "element": "intelligence",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Whitebeard__381__Kartu.png"
+      },
+      {
+        "name": "Sanji Vinsmoke",
+        "slug": "sanji-vinsmoke",
+        "tier": "T2",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sanji-Vinsmoke__405__Kartu.png"
+      },
+      {
+        "name": "Mihawk",
+        "slug": "mihawk",
+        "tier": "T2",
+        "element": "intelligence",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mihawk__141__Kartu.png"
+      },
+      {
+        "name": "Marco",
+        "slug": "marco",
+        "tier": "T2",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Marco__122__Kartu.png"
+      },
+      {
+        "name": "Kuma",
+        "slug": "kuma",
+        "tier": "T2",
+        "element": "psycho",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kuma__148__Kartu.png"
+      },
+      {
+        "name": "Reiju",
+        "slug": "reiju",
+        "tier": "T2",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Reiju__372__Kartu.png"
+      },
+      {
+        "name": "Ichiji",
+        "slug": "ichiji",
+        "tier": "T2",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Ichiji__366__Kartu.png"
+      },
+      {
+        "name": "Niji",
+        "slug": "niji",
+        "tier": "T2",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Niji__369__Kartu.png"
+      },
+      {
+        "name": "Capone Bege",
+        "slug": "capone-bege",
+        "tier": "T2",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Capone-Bege__432__Kartu.png"
+      }
+    ],
+    "T3": [
+      {
+        "name": "Carina",
+        "slug": "carina",
+        "tier": "T3",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Carina__360__Kartu.png"
+      },
+      {
+        "name": "Robin N.W",
+        "slug": "robin-n-w",
+        "tier": "T3",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Robin-N-W__336__Kartu.png"
+      },
+      {
+        "name": "Rayleigh",
+        "slug": "rayleigh",
+        "tier": "T3",
+        "element": "intelligence",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Rayleigh__113__Kartu.png"
+      },
+      {
+        "name": "Raizo",
+        "slug": "raizo",
+        "tier": "T3",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Raizo__435__Kartu.png"
+      },
+      {
+        "name": "Jack",
+        "slug": "jack",
+        "tier": "T3",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Jack__423__Kartu.png"
+      },
+      {
+        "name": "Queen",
+        "slug": "queen",
+        "tier": "T3",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Queen__426__Kartu.png"
+      },
+      {
+        "name": "Sanji N.W",
+        "slug": "sanji-n-w",
+        "tier": "T3",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sanji-N-W__328__Kartu.png"
+      },
+      {
+        "name": "Usopp N.W",
+        "slug": "usopp-n-w",
+        "tier": "T3",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Usopp-N-W__339__Kartu.png"
+      },
+      {
+        "name": "Brook N.W",
+        "slug": "brook-n-w",
+        "tier": "T3",
+        "element": "agility",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Brook-N-W__307__Kartu.png"
+      },
+      {
+        "name": "Moria",
+        "slug": "moria",
+        "tier": "T3",
+        "element": "agility",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Moria__89__Kartu.png"
+      },
+      {
+        "name": "Blackbeard",
+        "slug": "blackbeard",
+        "tier": "T3",
+        "element": "psycho",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Blackbeard__384__Kartu.png"
+      },
+      {
+        "name": "Luffy BM",
+        "slug": "luffy-bm",
+        "tier": "T3",
+        "element": "psycho",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-BM__378__Kartu.png"
+      },
+      {
+        "name": "Zoro N.W",
+        "slug": "zoro-n-w",
+        "tier": "T3",
+        "element": "psycho",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Zoro-N-W__331__Kartu.png"
+      },
+      {
+        "name": "Kizaru",
+        "slug": "kizaru",
+        "tier": "T3",
+        "element": "psycho",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kizaru__150__Kartu.png"
+      },
+      {
+        "name": "Aokiji",
+        "slug": "aokiji",
+        "tier": "T3",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Aokiji__140__Kartu.png"
+      },
+      {
+        "name": "Sabo",
+        "slug": "sabo",
+        "tier": "T3",
+        "element": "strength",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sabo__88__Kartu.png"
+      },
+      {
+        "name": "Cracker",
+        "slug": "cracker",
+        "tier": "T3",
+        "element": "agility",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Cracker__429__Kartu.png"
+      },
+      {
+        "name": "Hancock",
+        "slug": "hancock",
+        "tier": "T3",
+        "element": "psycho",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hancock__149__Kartu.png"
+      }
+    ],
+    "T4": [
+      {
+        "name": "Crocodile",
+        "slug": "crocodile",
+        "tier": "T4",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Crocodile__142__Kartu.png"
+      },
+      {
+        "name": "Sengoku",
+        "slug": "sengoku",
+        "tier": "T4",
+        "element": "psycho",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sengoku__147__Kartu.png"
+      },
+      {
+        "name": "Ace",
+        "slug": "ace",
+        "tier": "T4",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Ace__107__Kartu.png"
+      },
+      {
+        "name": "Magellan",
+        "slug": "magellan",
+        "tier": "T4",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Magellan__73__Kartu.png"
+      },
+      {
+        "name": "Franky N.W",
+        "slug": "franky-n-w",
+        "tier": "T4",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Franky-N-W__316__Kartu.png"
+      },
+      {
+        "name": "Luffy N.W",
+        "slug": "luffy-n-w",
+        "tier": "T4",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-N-W__319__Kartu.png"
+      },
+      {
+        "name": "Burgess",
+        "slug": "burgess",
+        "tier": "T4",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Burgess__71__Kartu.png"
+      },
+      {
+        "name": "Big Mom",
+        "slug": "big-mom",
+        "tier": "T4",
+        "element": "intelligence",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Big-Mom__387__Kartu.png"
+      },
+      {
+        "name": "Akainu",
+        "slug": "akainu",
+        "tier": "T4",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Akainu__143__Kartu.png"
+      }
+    ],
+    "T5": [
+      {
+        "name": "Jinbe",
+        "slug": "jinbe",
+        "tier": "T5",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Jinbe__86__Kartu.png"
+      },
+      {
+        "name": "Carrot",
+        "slug": "carrot",
+        "tier": "T5",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Carrot__375__Kartu.png"
+      },
+      {
+        "name": "Fujitora",
+        "slug": "fujitora",
+        "tier": "T5",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Fujitora__104__Kartu.png"
+      },
+      {
+        "name": "Enel",
+        "slug": "enel",
+        "tier": "T5",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Enel__74__Kartu.png"
+      },
+      {
+        "name": "Law",
+        "slug": "law",
+        "tier": "T5",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "ss",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Law__129__Kartu.png"
+      }
+    ],
+    "Unranked": [
+      {
+        "name": "Califa",
+        "slug": "califa",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Califa__182__Kartu.png"
+      },
+      {
+        "name": "Nami",
+        "slug": "nami",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Nami__161__Kartu.png"
+      },
+      {
+        "name": "Brook",
+        "slug": "brook",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Brook__156__Kartu.png"
+      },
+      {
+        "name": "Blamenco",
+        "slug": "blamenco",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Blamenco__157__Kartu.png"
+      },
+      {
+        "name": "Zoro",
+        "slug": "zoro",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "slasher",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Zoro__164__Kartu.png"
+      },
+      {
+        "name": "Hina",
+        "slug": "hina",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hina__165__Kartu.png"
+      },
+      {
+        "name": "Dalmatian",
+        "slug": "dalmatian",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Dalmatian__169__Kartu.png"
+      },
+      {
+        "name": "Momonga",
+        "slug": "momonga",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Momonga__175__Kartu.png"
+      },
+      {
+        "name": "Gladius",
+        "slug": "gladius",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Gladius__171__Kartu.png"
+      },
+      {
+        "name": "Chopper",
+        "slug": "chopper",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Chopper__176__Kartu.png"
+      },
+      {
+        "name": "Robin",
+        "slug": "robin",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Robin__185__Kartu.png"
+      },
+      {
+        "name": "Ryuma",
+        "slug": "ryuma",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "slasher",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Ryuma__184__Kartu.png"
+      },
+      {
+        "name": "Kumadori",
+        "slug": "kumadori",
+        "tier": "Unranked",
+        "element": "intelligence",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kumadori__188__Kartu.png"
+      },
+      {
+        "name": "Hordy",
+        "slug": "hordy",
+        "tier": "Unranked",
+        "element": "psycho",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hordy__191__Kartu.png"
+      },
+      {
+        "name": "Koby",
+        "slug": "koby",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Koby__154__Kartu.png"
+      },
+      {
+        "name": "Margaret",
+        "slug": "margaret",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Margaret__155__Kartu.png"
+      },
+      {
+        "name": "Onigumo",
+        "slug": "onigumo",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Onigumo__158__Kartu.png"
+      },
+      {
+        "name": "T Bone",
+        "slug": "t-bone",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/T-Bone__159__Kartu.png"
+      },
+      {
+        "name": "Baby 5",
+        "slug": "baby-5",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Baby-5__160__Kartu.png"
+      },
+      {
+        "name": "Mr 2",
+        "slug": "mr-2",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mr-2__162__Kartu.png"
+      },
+      {
+        "name": "Helmeppo",
+        "slug": "helmeppo",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Helmeppo__163__Kartu.png"
+      },
+      {
+        "name": "Franky",
+        "slug": "franky",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Franky__166__Kartu.png"
+      },
+      {
+        "name": "Decken",
+        "slug": "decken",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Decken__167__Kartu.png"
+      },
+      {
+        "name": "Sentomaru",
+        "slug": "sentomaru",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sentomaru__168__Kartu.png"
+      },
+      {
+        "name": "Tashigis",
+        "slug": "tashigis",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Tashigis__170__Kartu.png"
+      },
+      {
+        "name": "Kaku",
+        "slug": "kaku",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kaku__172__Kartu.png"
+      },
+      {
+        "name": "Cavendish",
+        "slug": "cavendish",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Cavendish__173__Kartu.png"
+      },
+      {
+        "name": "Sanji",
+        "slug": "sanji",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sanji__174__Kartu.png"
+      },
+      {
+        "name": "Jabra",
+        "slug": "jabra",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Jabra__177__Kartu.png"
+      },
+      {
+        "name": "Usopp",
+        "slug": "usopp",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Usopp__178__Kartu.png"
+      },
+      {
+        "name": "Fukuro",
+        "slug": "fukuro",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Fukuro__179__Kartu.png"
+      },
+      {
+        "name": "Diamante",
+        "slug": "diamante",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Diamante__180__Kartu.png"
+      },
+      {
+        "name": "Mr 1",
+        "slug": "mr-1",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "slasher",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mr-1__181__Kartu.png"
+      },
+      {
+        "name": "Blueno",
+        "slug": "blueno",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Blueno__183__Kartu.png"
+      },
+      {
+        "name": "Smoker",
+        "slug": "smoker",
+        "tier": "Unranked",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Smoker__186__Kartu.png"
+      },
+      {
+        "name": "Bartolomeo",
+        "slug": "bartolomeo",
+        "tier": "Unranked",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Bartolomeo__187__Kartu.png"
+      },
+      {
+        "name": "Perona",
+        "slug": "perona",
+        "tier": "Unranked",
+        "element": "psycho",
+        "profession": "support",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Perona__189__Kartu.png"
+      },
+      {
+        "name": "Luffy Kid",
+        "slug": "luffy-kid",
+        "tier": "Unranked",
+        "element": "psycho",
+        "profession": "fighter",
+        "rarity": "a",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-Kid__190__Kartu.png"
+      },
+      {
+        "name": "Bellamy",
+        "slug": "bellamy",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Bellamy__192__Kartu.png"
+      },
+      {
+        "name": "Kyrus",
+        "slug": "kyrus",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kyrus__193__Kartu.png"
+      },
+      {
+        "name": "ArLong",
+        "slug": "arlong",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "captain",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/ArLong__194__Kartu.png"
+      },
+      {
+        "name": "Valentine",
+        "slug": "valentine",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Valentine__195__Kartu.png"
+      },
+      {
+        "name": "Monet",
+        "slug": "monet",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Monet__196__Kartu.png"
+      },
+      {
+        "name": "Ms. 3",
+        "slug": "ms-3",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Ms-3__197__Kartu.png"
+      },
+      {
+        "name": "Lulu",
+        "slug": "lulu",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "slasher",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Lulu__198__Kartu.png"
+      },
+      {
+        "name": "Hogback",
+        "slug": "hogback",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hogback__199__Kartu.png"
+      },
+      {
+        "name": "Absalom",
+        "slug": "absalom",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Absalom__200__Kartu.png"
+      },
+      {
+        "name": "Mr 4",
+        "slug": "mr-4",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mr-4__201__Kartu.png"
+      },
+      {
+        "name": "Rebecca",
+        "slug": "rebecca",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Rebecca__202__Kartu.png"
+      },
+      {
+        "name": "Buggy",
+        "slug": "buggy",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Buggy__203__Kartu.png"
+      },
+      {
+        "name": "Mr. 3",
+        "slug": "mr-3",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "shooter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mr-3__204__Kartu.png"
+      },
+      {
+        "name": "Zeff",
+        "slug": "zeff",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Zeff__205__Kartu.png"
+      },
+      {
+        "name": "Violet",
+        "slug": "violet",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "shooter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Violet__206__Kartu.png"
+      },
+      {
+        "name": "Tilestone",
+        "slug": "tilestone",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Tilestone__207__Kartu.png"
+      },
+      {
+        "name": "Pell",
+        "slug": "pell",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Pell__208__Kartu.png"
+      },
+      {
+        "name": "Chaka",
+        "slug": "chaka",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Chaka__209__Kartu.png"
+      },
+      {
+        "name": "Paulie",
+        "slug": "paulie",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Paulie__210__Kartu.png"
+      },
+      {
+        "name": "Doublefinger",
+        "slug": "doublefinger",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Doublefinger__211__Kartu.png"
+      },
+      {
+        "name": "Krieg",
+        "slug": "krieg",
+        "tier": "Unranked",
+        "element": "intelligence",
+        "profession": "captain",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Krieg__212__Kartu.png"
+      },
+      {
+        "name": "Mr 5",
+        "slug": "mr-5",
+        "tier": "Unranked",
+        "element": "psycho",
+        "profession": "slasher",
+        "rarity": "",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mr-5__213__Kartu.png"
+      },
+      {
+        "name": "Dalton",
+        "slug": "dalton",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "captain",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Dalton__214__Kartu.png"
+      },
+      {
+        "name": "Pearl",
+        "slug": "pearl",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Pearl__215__Kartu.png"
+      },
+      {
+        "name": "Chuu",
+        "slug": "chuu",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Chuu__216__Kartu.png"
+      },
+      {
+        "name": "Kuroobi",
+        "slug": "kuroobi",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kuroobi__217__Kartu.png"
+      },
+      {
+        "name": "Kuro",
+        "slug": "kuro",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "captain",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kuro__218__Kartu.png"
+      },
+      {
+        "name": "Sham",
+        "slug": "sham",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sham__219__Kartu.png"
+      },
+      {
+        "name": "Buchi",
+        "slug": "buchi",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Buchi__220__Kartu.png"
+      },
+      {
+        "name": "Zambai",
+        "slug": "zambai",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Zambai__221__Kartu.png"
+      },
+      {
+        "name": "Cabaji",
+        "slug": "cabaji",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Cabaji__222__Kartu.png"
+      },
+      {
+        "name": "Hacchan",
+        "slug": "hacchan",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hacchan__223__Kartu.png"
+      },
+      {
+        "name": "Gin",
+        "slug": "gin",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Gin__224__Kartu.png"
+      },
+      {
+        "name": "Jango",
+        "slug": "jango",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "shooter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Jango__225__Kartu.png"
+      },
+      {
+        "name": "Mohji",
+        "slug": "mohji",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "slasher",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Mohji__226__Kartu.png"
+      },
+      {
+        "name": "Patty",
+        "slug": "patty",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Patty__227__Kartu.png"
+      },
+      {
+        "name": "Alwida",
+        "slug": "alwida",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "c",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Alwida__228__Kartu.png"
+      },
+      {
+        "name": "Spearman",
+        "slug": "spearman",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Spearman__229__Kartu.png"
+      },
+      {
+        "name": "Morgan",
+        "slug": "morgan",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "captain",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Morgan__230__Kartu.png"
+      },
+      {
+        "name": "Swordsman",
+        "slug": "swordsman",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Swordsman__231__Kartu.png"
+      },
+      {
+        "name": "Marine",
+        "slug": "marine",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Marine__232__Kartu.png"
+      },
+      {
+        "name": "Nezumi",
+        "slug": "nezumi",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Nezumi__233__Kartu.png"
+      },
+      {
+        "name": "Rich Kid",
+        "slug": "rich-kid",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Rich-Kid__234__Kartu.png"
+      },
+      {
+        "name": "1 Pirates",
+        "slug": "1-pirates",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hai-tac-1__235__Kartu.png"
+      },
+      {
+        "name": "2 Pirates",
+        "slug": "2-pirates",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hai-tac-2__236__Kartu.png"
+      },
+      {
+        "name": "Bandit",
+        "slug": "bandit",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Bandit__237__Kartu.png"
+      },
+      {
+        "name": "Swordsman",
+        "slug": "swordsman-238",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "slasher",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Swordsman__238__Kartu.png"
+      },
+      {
+        "name": "Gunner",
+        "slug": "gunner",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Gunner__239__Kartu.png"
+      },
+      {
+        "name": "Cannoneer",
+        "slug": "cannoneer",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "d",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Cannoneer__240__Kartu.png"
+      },
+      {
+        "name": "Garp",
+        "slug": "garp",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Garp__105__Kartu.png"
+      },
+      {
+        "name": "Franky - S",
+        "slug": "franky-s",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "shooter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Franky-S__110__Kartu.png"
+      },
+      {
+        "name": "Urouge",
+        "slug": "urouge",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Urouge__111__Kartu.png"
+      },
+      {
+        "name": "Drake",
+        "slug": "drake",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "slasher",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Drake__112__Kartu.png"
+      },
+      {
+        "name": "Luffy - S",
+        "slug": "luffy-s",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Luffy-S__109__Kartu.png"
+      },
+      {
+        "name": "Ivankov",
+        "slug": "ivankov",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "captain",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Ivankov__106__Kartu.png"
+      },
+      {
+        "name": "Kid",
+        "slug": "kid",
+        "tier": "Unranked",
+        "element": "strength",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Kid__108__Kartu.png"
+      },
+      {
+        "name": "Caesar",
+        "slug": "caesar",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Caesar__123__Kartu.png"
+      },
+      {
+        "name": "Lucci",
+        "slug": "lucci",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Lucci__128__Kartu.png"
+      },
+      {
+        "name": "Bepo",
+        "slug": "bepo",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Bepo__124__Kartu.png"
+      },
+      {
+        "name": "Bonney",
+        "slug": "bonney",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Bonney__127__Kartu.png"
+      },
+      {
+        "name": "Izo",
+        "slug": "izo",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "shooter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Izo__130__Kartu.png"
+      },
+      {
+        "name": "Vergo",
+        "slug": "vergo",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Vergo__125__Kartu.png"
+      },
+      {
+        "name": "Apoo",
+        "slug": "apoo",
+        "tier": "Unranked",
+        "element": "dexterity",
+        "profession": "captain",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Apoo__126__Kartu.png"
+      },
+      {
+        "name": "Robin - S",
+        "slug": "robin-s",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Robin-S__90__Kartu.png"
+      },
+      {
+        "name": "Nami - S",
+        "slug": "nami-s",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Nami-S__85__Kartu.png"
+      },
+      {
+        "name": "Smoker - S",
+        "slug": "smoker-s",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Smoker-S__87__Kartu.png"
+      },
+      {
+        "name": "Sogeking",
+        "slug": "sogeking",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "shooter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sogeking__93__Kartu.png"
+      },
+      {
+        "name": "Killer",
+        "slug": "killer",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "slasher",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Killer__92__Kartu.png"
+      },
+      {
+        "name": "Inazuma",
+        "slug": "inazuma",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "captain",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Inazuma__94__Kartu.png"
+      },
+      {
+        "name": "Hawkins",
+        "slug": "hawkins",
+        "tier": "Unranked",
+        "element": "agility",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Hawkins__91__Kartu.png"
+      },
+      {
+        "name": "Vista",
+        "slug": "vista",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Vista__72__Kartu.png"
+      },
+      {
+        "name": "Shiryu",
+        "slug": "shiryu",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Shiryu__67__Kartu.png"
+      },
+      {
+        "name": "Sanji - S",
+        "slug": "sanji-s",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Sanji-S__68__Kartu.png"
+      },
+      {
+        "name": "Augur",
+        "slug": "augur",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "shooter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Augur__70__Kartu.png"
+      },
+      {
+        "name": "Doc Q",
+        "slug": "doc-q",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "support",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Doc-Q__66__Kartu.png"
+      },
+      {
+        "name": "Zoro - S",
+        "slug": "zoro-s",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "slasher",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Zoro-S__69__Kartu.png"
+      },
+      {
+        "name": "Jozu",
+        "slug": "jozu",
+        "tier": "Unranked",
+        "element": "vitality",
+        "profession": "fighter",
+        "rarity": "s",
+        "image_url": "https://guragon.com/assets/ocean-saga/characters/Jozu__75__Kartu.png"
+      }
+    ]
+  }
+}

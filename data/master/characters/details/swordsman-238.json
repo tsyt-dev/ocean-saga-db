@@ -1,0 +1,39 @@
+{
+  "id": "char-209",
+  "slug": "swordsman-238",
+  "name_en": "Swordsman",
+  "name_th": "Swordsman",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Swordsman__238__Kartu.png",
+  "stats": {
+    "ATK": 286,
+    "HP": 1451,
+    "DEF": 249,
+    "SPD": 313
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Slash [1]",
+      "name_th": "สแลช [1]",
+      "description_en": "Rage: Deals damage (180% ATK) 1 enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู 1 ตัว",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_706.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Slash [1]",
+      "description": "Rage: Deals damage (180% ATK) 1 enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_706.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-019",
+  "slug": "basil-hawkins",
+  "name_en": "Basil Hawkins",
+  "name_th": "Basil Hawkins",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Basil-Hawkins__570__Kartu.png",
+  "stats": {
+    "ATK": 102143,
+    "HP": 1022228,
+    "DEF": 2201,
+    "SPD": 1503
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Goma No So: Death Sentence [3]",
+      "name_th": "โกมะ โนะ โซ: ประโยคแห่งความตาย [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies 2 time(s), each dealing damage 300% ATK, the enemy with the highest HP takes additional True DMG equal to 750% the Max HP difference (higher or lower) between self and the target (max 4000% ATK).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด 2 ครั้ง โดยแต่ละครั้งสร้างความเสียหาย 300% ATK ศัตรูที่มี HP สูงสุดจะได้รับ True DMG เพิ่มเติมเท่ากับ 750% ของความแตกต่าง HP สูงสุด (สูงหรือต่ำกว่า) ระหว่างตนเองและเป้าหมาย (สูงสุด 4000% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_580.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Astrologer [3]",
+      "name_th": "โหราจารย์ [3]",
+      "description_en": "Passive: Self: ATK +70%, Defense Penetration +30%, Crit DMG +30%, Speed +120, Rage +50, Immunity +70%. Basic Attack hits all enemies, dealing damage 300% ATK plus True DMG equal to 75% the Max HP difference (higher or lower) between self and the target (max 400% ATK), increases own Crit by 20% for 3 round(s).",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, เจาะเกราะ +30%, Crit DMG +30%, ความเร็ว +120, Rage +50, ภูมิคุ้มกัน +70% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 300% ATK บวก True DMG เท่ากับ 75% ของความแตกต่าง HP สูงสุด (สูงหรือต่ำกว่า) ระหว่างตัวเองและเป้าหมาย (สูงสุด 400% ATK) เพิ่มคริติคอลของตัวเอง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_581.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Card of Fate [3]",
+      "name_th": "การ์ดแห่งโชคชะตา [3]",
+      "description_en": "Passive: At the start of each round, restore 50 Rage, then apply a Mark Destiny on the enemy with the highest HP for 2 rounds (Destiny: Whenever an ally is attacked, takes extra damage equal to 30% of the damage that ally receives. If the Marked target has no allies left alive, takes 150% extra damage, excluding end-of-round DMG, stackable).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ฟื้นฟู Rage 50 หน่วย จากนั้นใช้ Mark Destiny กับศัตรูที่มี HP สูงสุดเป็นเวลา 2 เทิร์น (Destiny: เมื่อใดก็ตามที่พันธมิตรถูกโจมตี จะได้รับความเสียหายเพิ่มเติมเท่ากับ 30% ของความเสียหายที่พันธมิตรได้รับ หากเป้าหมายที่ถูกทำเครื่องหมายไม่มีพันธมิตรเหลือรอด จะได้รับความเสียหายเพิ่มเติม 150% ไม่รวม DMG เมื่อจบเทิร์น ซึ่งซ้อนกันได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wara Wara No Mi [3]",
+      "name_th": "วาระ วาระ โนะ มิ [3]",
+      "description_en": "Passive: (Priority) At the start of battle, finds a random enemy to become Scapegoat lasts 4 rounds. (Scapegoat: When the Mark's creator is attacked, takes 90% of the damage in their place (excluding end-of-round DMG), when Scapegoat is defeated, there is a 75% chance to find Scapegoat new ones, searching at most 2 times per battle, does not stack and cannot be removed). (Priority: When triggered at the start of battle, skips the Speed comparison mechanic).",
+      "description_th": "ติดตัว: (ลำดับความสำคัญ) เมื่อเริ่มการต่อสู้ ค้นหาศัตรูแบบสุ่มที่จะกลายเป็นแพะรับบาปเป็นเวลา 4 เทิร์น (แพะรับบาป: เมื่อผู้สร้าง Mark ถูกโจมตี รับความเสียหาย 90% ไปแทนที่ (ไม่รวม DMG เมื่อจบเทิร์น) เมื่อกำจัดแพะรับบาปได้ มีโอกาส 75% ที่จะพบแพะรับบาปตัวใหม่ ค้นหาได้สูงสุด 2 ครั้งต่อการต่อสู้ ไม่ซ้อนกันและไม่สามารถลบออกได้) (ลำดับความสำคัญ: เมื่อเริ่มทำงานเมื่อเริ่มการต่อสู้ ข้ามกลไกการเปรียบเทียบความเร็ว)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_583.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Goma No So: Death Sentence [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies 2 time(s), each dealing damage 300% ATK, the enemy with the highest HP takes additional True DMG equal to 750% the Max HP difference (higher or lower) between self and the target (max 4000% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_580.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Astrologer [3]",
+      "description": "Passive: Self: ATK +70%, Defense Penetration +30%, Crit DMG +30%, Speed +120, Rage +50, Immunity +70%. Basic Attack hits all enemies, dealing damage 300% ATK plus True DMG equal to 75% the Max HP difference (higher or lower) between self and the target (max 400% ATK), increases own Crit by 20% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_581.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Card of Fate [3]",
+      "description": "Passive: At the start of each round, restore 50 Rage, then apply a Mark Destiny on the enemy with the highest HP for 2 rounds (Destiny: Whenever an ally is attacked, takes extra damage equal to 30% of the damage that ally receives. If the Marked target has no allies left alive, takes 150% extra damage, excluding end-of-round DMG, stackable).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Wara Wara No Mi [3]",
+      "description": "Passive: (Priority) At the start of battle, finds a random enemy to become Scapegoat lasts 4 rounds. (Scapegoat: When the Mark's creator is attacked, takes 90% of the damage in their place (excluding end-of-round DMG), when Scapegoat is defeated, there is a 75% chance to find Scapegoat new ones, searching at most 2 times per battle, does not stack and cannot be removed). (Priority: When triggered at the start of battle, skips the Speed comparison mechanic).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_583.png"
+    }
+  ]
+}

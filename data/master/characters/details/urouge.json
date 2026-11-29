@@ -1,0 +1,90 @@
+{
+  "id": "char-214",
+  "slug": "urouge",
+  "name_en": "Urouge",
+  "name_th": "Urouge",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Urouge__111__Kartu.png",
+  "stats": {
+    "ATK": 18119,
+    "HP": 636179,
+    "DEF": 2247,
+    "SPD": 1145
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Frenzy Boost [3]",
+      "name_th": "บูสต์ความบ้าคลั่ง [3]",
+      "description_en": "Rage: Deals damage (119% ATK) back-line enemies with 32% chance to stun enemies for 2 round(s). Also 20% chance to Mark the target and deal damage (250% ATK) after 2 rounds.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (119% ATK) ศัตรูในแนวหลัง โดยมีโอกาส 32% ที่จะทำให้ศัตรูมึนงง 2 เทิร์น มีโอกาส 20% ที่จะทำเครื่องหมายเป้าหมายและสร้างความเสียหาย (250% ATK) หลังจาก 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_712.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Boost [3]",
+      "name_th": "บูสต์ป้องกัน [3]",
+      "description_en": "Passive: Self: Defense +40% and HP +40%",
+      "description_th": "ติดตัว: ตนเอง: การป้องกัน +40% และ HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [3]",
+      "name_th": "การตอบโต้ [3]",
+      "description_en": "Passive: When taking a critical hit from Rage or Basic Attack, counter with (320% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับการโจมตีคริติคอลจากค่า Rageหรือการโจมตีปกติ ตอบโต้ด้วย (320% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Frenzy Transformation [3]",
+      "name_th": "การแปลงร่างอันบ้าคลั่ง [3]",
+      "description_en": "Passive: When HP drops below 50%, self gains 45% Damage Reduction for 3 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ตัวเองจะได้รับการลดความเสียหาย 45% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_237.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Frenzy Boost [3]",
+      "description": "Rage: Deals damage (119% ATK) back-line enemies with 32% chance to stun enemies for 2 round(s). Also 20% chance to Mark the target and deal damage (250% ATK) after 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_712.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Defense Boost [3]",
+      "description": "Passive: Self: Defense +40% and HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Retaliation [3]",
+      "description": "Passive: When taking a critical hit from Rage or Basic Attack, counter with (320% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Frenzy Transformation [3]",
+      "description": "Passive: When HP drops below 50%, self gains 45% Damage Reduction for 3 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_237.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-218",
+  "slug": "uta",
+  "name_en": "Uta",
+  "name_th": "Uta",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Uta__456__Kartu.png",
+  "stats": {
+    "ATK": 78096,
+    "HP": 1385926,
+    "DEF": 2331,
+    "SPD": 1303
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Total Attack Power [3]",
+      "name_th": "พลังโจมตีทั้งหมด [3]",
+      "description_en": "Hits the 4 enemies with the highest ATK in 3 waves, each dealing 300% ATK. Waves 2/3 also apply High Note/Low Note, respectively. High Note deals 10% ATK per point of Rage the target has. Low Note deals 20% of the target's HP (up to 800% ATK) and removes 1 stack of a buff from the target.",
+      "description_th": "โจมตีศัตรู 4 ตัวด้วย ATK สูงสุดใน 3 เวฟ โดยแต่ละเวฟสร้าง ATK 300% Waves 2/3 ยังใช้ High Note/Low Note ตามลำดับ High Note จะสร้าง ATK 10% ต่อแต้ม Rage ที่เป้าหมายมี Low Note จะสร้าง 20% ของ HP ของเป้าหมาย (สูงสุด 800% ATK) และลบบัฟ 1 แต้มออกจากเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_432.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Talented Singer [3]",
+      "name_th": "นักร้องมากความสามารถ [3]",
+      "description_en": "Passive: Increase HP 40%, ATK 40%, Immunity 50%, DMG Reduction 25%, Defense Penetration 65%. Self has 50% chance to dodge incoming damage (except End-of-Round DMG).",
+      "description_th": "ติดตัว: เพิ่ม HP 40%, ATK 40%, ภูมิคุ้มกัน 50%, ลดความเสียหาย 25%, เจาะเกราะ 65% ตนเองมีโอกาส 50% ที่จะหลบเลี่ยงความเสียหายที่ได้รับ (ยกเว้น DMG เมื่อสิ้นสุดเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_433.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Uta's World [3]",
+      "name_th": "โลกของอุตะ [3]",
+      "description_en": "At the start of each round, reduces Immunity by 35% for the 3 enemies with the highest Rage and has a 50% chance to Silence them for 1 round.",
+      "description_th": "เมื่อเริ่มแต่ละเทิร์น ลดภูมิคุ้มกันลง 35% สำหรับศัตรู 3 ตัวที่มีระดับค่า Rageสูงสุด และมีโอกาส 50% ที่จะทำให้พวกเขาติดใบ้เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_434.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pierce [3]",
+      "name_th": "เพียร์ซ [3]",
+      "description_en": "Passive: When an ally attacks (including Basic Attack or Rage), deal 300% ATK plus direct DMG equal to 15% of the target's Max HP (max 600% ATK) on the 3 enemy(ies) with the highest ATK, plus increases own True DMG by 25% for 3 round(s).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรโจมตี (รวมถึงการโจมตีปกติหรือค่า Rage) สร้าง 300% ATK บวก DMG โดยตรงเท่ากับ 15% ของ HP สูงสุดของเป้าหมาย (สูงสุด 600% ATK) กับศัตรู 3 ตัวที่มี ATK สูงสุด บวกเพิ่ม True DMG ของตัวเอง 25% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_435.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Total Attack Power [3]",
+      "description": "Hits the 4 enemies with the highest ATK in 3 waves, each dealing 300% ATK. Waves 2/3 also apply High Note/Low Note, respectively. High Note deals 10% ATK per point of Rage the target has. Low Note deals 20% of the target's HP (up to 800% ATK) and removes 1 stack of a buff from the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_432.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Talented Singer [3]",
+      "description": "Passive: Increase HP 40%, ATK 40%, Immunity 50%, DMG Reduction 25%, Defense Penetration 65%. Self has 50% chance to dodge incoming damage (except End-of-Round DMG).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_433.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Uta's World [3]",
+      "description": "At the start of each round, reduces Immunity by 35% for the 3 enemies with the highest Rage and has a 50% chance to Silence them for 1 round.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_434.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Pierce [3]",
+      "description": "Passive: When an ally attacks (including Basic Attack or Rage), deal 300% ATK plus direct DMG equal to 15% of the target's Max HP (max 600% ATK) on the 3 enemy(ies) with the highest ATK, plus increases own True DMG by 25% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_435.png"
+    }
+  ]
+}

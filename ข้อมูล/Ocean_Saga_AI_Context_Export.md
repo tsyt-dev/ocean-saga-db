@@ -32,9 +32,12 @@
   - `crawler.py` — สคริปต์ดึงข้อมูลและรูปภาพจาก Guragon แบบ Polite Crawler กันโดนบล็อค IP
 - **โฟลเดอร์ `อื่นๆ/`:**
   - `Ocean_Saga_AI_AutoSync_HowTo_TH.pdf` — คู่มือการตั้งค่า Auto-Sync
-- **ด้านหน้าโฟลเดอร์หลัก (Root):**
-  - `เปิดโปรแกรมจัดการตัวละคร_SS.bat` — ดับเบิลคลิกเพื่อเปิดโปรแกรม GUI ได้ทันที
-  - `README.md` — คู่มือและลิงก์สำหรับ AI ทั่วโลก
+- **ด้านหน้าโฟลเดอร์หลัก (Root) & Cloud Web App:**
+  - index.html & pp.js — ระบบเว็บแอปพลิเคชันคลาวด์ 100% (จัดการตัวละคร, จัดทีม 6 ตัว, สารานุกรม, ล็อกอิน/สมัครสมาชิก และซิงค์ Supabase Cloud)
+  - เปิดเว็บแอป_Ocean_Saga.bat — ดับเบิลคลิกเปิดเว็บแอปบนเบราว์เซอร์ได้ทันที
+  - supabase_schema.sql — สคริปต์สร้างตารางฐานข้อมูลและ Row Level Security (RLS) บน Supabase สำหรับโฮสต์ฟรี
+  - data/ — โครงสร้างฐานข้อมูลแบบ Modular แยก Master Data, Meta Data, Locales และ User State (สำหรับ New User ค่าเริ่มต้นคือ 0)
+  - README.md — คู่มือและลิงก์สำหรับ AI ทั่วโลก
 
 
 ---

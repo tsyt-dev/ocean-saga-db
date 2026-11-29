@@ -1,0 +1,90 @@
+{
+  "id": "char-103",
+  "slug": "karasu",
+  "name_en": "Karasu",
+  "name_th": "Karasu",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Karasu__552__Kartu.png",
+  "stats": {
+    "ATK": 98418,
+    "HP": 1022228,
+    "DEF": 2201,
+    "SPD": 1464
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Death Crow Storm [3]",
+      "name_th": "พายุอีกาแห่งความตาย [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies, dealing damage equal to 40% of the Max HP of the enemy with the highest HP (max 1500% of own ATK), and has a 80% chance to detonate all effects Coal Dust currently on the enemy (Coal Dust: Marks the target and explodes after 2 round(s), dealing direct damage equal to 800% ATK and stunning the target for 2 round(s). Enemies killed by this Mark's damage cannot be revived and cannot be removed).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 40% ของ HP สูงสุดของศัตรูที่มี HP สูงสุด (สูงสุด 1500% ของ ATK ของตัวเอง) และมีโอกาส 80% ที่จะระเบิดเอฟเฟกต์ทั้งหมด Coal Dust ที่อยู่ในปัจจุบันบนศัตรู (Coal Dust: ทำเครื่องหมายเป้าหมายและระเบิดหลังจาก 2 เทิร์น สร้างความเสียหายโดยตรงเท่ากับ 800% ATK และทำให้เป้าหมายมึนงง 2 เทิร์น ศัตรูที่ถูกสังหารด้วยความเสียหายของมาร์คนี้ไม่สามารถฟื้นคืนชีพได้และไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_556.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Revolutionary Commander [3]",
+      "name_th": "ผู้บัญชาการคณะปฏิวัติ [3]",
+      "description_en": "Passive: Self: ATK +30%, Defense Penetration +30%, True DMG +30%, Speed +120, Rage +50, Immunity +30%, Direct DMG Reduction +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK has 80% chance to also apply 1 stacks Coal Dust on the target.",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, เจาะเกราะ +30%, สร้างดาเมจแท้ (True DMG) +30%, ความเร็ว +120, โกรธ +50, ภูมิคุ้มกัน +30%, ลดความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมดสร้างความเสียหายเท่ากับ 250% ATK มีโอกาส 80% ที่จะสร้าง Coal Dust 1 สแต็คให้กับเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_557.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Flammable Compound [3]",
+      "name_th": "สารประกอบไวไฟ (3)",
+      "description_en": "Passive: At the start of each round, create a Mark Black Crow on the whole team for 2 rounds, and self permanently gains Defense Penetration 30% and True DMG 30%. (Black Crow: when the Mark's owner attacks with a normal attack, Rage or passive, 80% chance to also apply the effect Coal Dust on enemies, the damage of Coal Dust calculated from the ATK of the Mark owner).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง Mark Black Crow ให้ทั้งทีมเป็นเวลา 2 เทิร์น และตนเองจะได้รับค่าเจาะเกราะ 30% และ True DMG 30% อย่างถาวร (อีกาดำ: เมื่อเจ้าของมาร์คโจมตีด้วยการโจมตีปกติ ค่า Rageหรือติดตัว มีโอกาส 80% ที่จะใช้เอฟเฟกต์ Coal Dust กับศัตรูด้วย ความเสียหายของ Coal Dust จะคำนวณจาก ATK ของเจ้าของมาร์ค)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_558.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mythical Power [3]",
+      "name_th": "พลังแห่งตำนาน [3]",
+      "description_en": "Passive: Triggers once per battle: when HP drops below 80%, remove all effects and debuffs from self and inflict 1 stack(s) Coal Dust on all enemies, then receive the effect Indestructible lasts 1 rounds, with 50% chance to receive Indestructible lasts 2 rounds (Indestructible: Immune to all damage, cannot be removed)",
+      "description_th": "ติดตัว: ทริกเกอร์หนึ่งครั้งต่อการต่อสู้: เมื่อ HP ลดลงต่ำกว่า 80% ลบเอฟเฟกต์และดีบัฟทั้งหมดออกจากตัวเอง และสร้าง Coal Dust 1 สแต็คใส่ศัตรูทั้งหมด จากนั้นได้รับเอฟเฟกต์ Indestructible นาน 1 เทิร์น โดยมีโอกาส 50% ที่จะได้รับ Indestructible นาน 2 เทิร์น (ทำลายไม่ได้: ต้านทานความเสียหายทั้งหมด ไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_559.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Death Crow Storm [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies, dealing damage equal to 40% of the Max HP of the enemy with the highest HP (max 1500% of own ATK), and has a 80% chance to detonate all effects Coal Dust currently on the enemy (Coal Dust: Marks the target and explodes after 2 round(s), dealing direct damage equal to 800% ATK and stunning the target for 2 round(s). Enemies killed by this Mark's damage cannot be revived and cannot be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_556.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Revolutionary Commander [3]",
+      "description": "Passive: Self: ATK +30%, Defense Penetration +30%, True DMG +30%, Speed +120, Rage +50, Immunity +30%, Direct DMG Reduction +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK has 80% chance to also apply 1 stacks Coal Dust on the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_557.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Flammable Compound [3]",
+      "description": "Passive: At the start of each round, create a Mark Black Crow on the whole team for 2 rounds, and self permanently gains Defense Penetration 30% and True DMG 30%. (Black Crow: when the Mark's owner attacks with a normal attack, Rage or passive, 80% chance to also apply the effect Coal Dust on enemies, the damage of Coal Dust calculated from the ATK of the Mark owner).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_558.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Mythical Power [3]",
+      "description": "Passive: Triggers once per battle: when HP drops below 80%, remove all effects and debuffs from self and inflict 1 stack(s) Coal Dust on all enemies, then receive the effect Indestructible lasts 1 rounds, with 50% chance to receive Indestructible lasts 2 rounds (Indestructible: Immune to all damage, cannot be removed)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_559.png"
+    }
+  ]
+}

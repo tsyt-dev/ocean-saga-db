@@ -1,0 +1,90 @@
+{
+  "id": "char-180",
+  "slug": "robin",
+  "name_en": "Robin",
+  "name_th": "Robin",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Robin__185__Kartu.png",
+  "stats": {
+    "ATK": 7794,
+    "HP": 110943,
+    "DEF": 908,
+    "SPD": 891
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Flower Foot [2]",
+      "name_th": "ตีนดอกไม้ [2]",
+      "description_en": "Rage: Deals damage (74% ATK) the enemy team, heal all allies (185% ATK)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (74% ATK) ทีมศัตรู รักษาพันธมิตรทั้งหมด (185% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [2]",
+      "name_th": "การฟื้นตัว [2]",
+      "description_en": "Passive: Basic Attack heals front-line allies equal to (75% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติจะรักษาพันธมิตรในแนวหน้าเท่ากับ (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "HP Boost [2]",
+      "name_th": "บูสต์ HP [2]",
+      "description_en": "Passive: Self: HP +30%",
+      "description_th": "ติดตัว: ตนเอง: HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lotus Bloom [2]",
+      "name_th": "ดอกบัวบาน [2]",
+      "description_en": "Passive: When dying, instantly heals our team for (120% ATK) and increase team Crit by 11% for 3 round(s)",
+      "description_th": "ติดตัว: เมื่อตาย จะรักษาทีมของเราทันที (120% ATK) และเพิ่มคริติคอลของทีม 11% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_742.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Flower Foot [2]",
+      "description": "Rage: Deals damage (74% ATK) the enemy team, heal all allies (185% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Recovery [2]",
+      "description": "Passive: Basic Attack heals front-line allies equal to (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "HP Boost [2]",
+      "description": "Passive: Self: HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Lotus Bloom [2]",
+      "description": "Passive: When dying, instantly heals our team for (120% ATK) and increase team Crit by 11% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_742.png"
+    }
+  ]
+}

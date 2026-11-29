@@ -1,0 +1,90 @@
+{
+  "id": "char-221",
+  "slug": "vergo",
+  "name_en": "Vergo",
+  "name_th": "Vergo",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Vergo__125__Kartu.png",
+  "stats": {
+    "ATK": 25413,
+    "HP": 866202,
+    "DEF": 1657,
+    "SPD": 1261
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Bamboo Demon [3]",
+      "name_th": "ปีศาจไม้ไผ่ [3]",
+      "description_en": "Rage: Deals damage (116% ATK) the enemy team and reduce enemy Accuracy by 40% for 3 round(s). Increase all allies' Speed by 30 and ATK by 20% for 3 round(s)",
+      "description_th": "โกรธ: สร้างความเสียหาย (116% ATK) ทีมศัตรู และลดความแม่นยำของศัตรูลง 40% เป็นเวลา 3 เทิร์น เพิ่มความเร็วของพันธมิตรทั้งหมด 30 และ ATK 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_218.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Shock Suppression [3]",
+      "name_th": "ระบบกันสะเทือน [3]",
+      "description_en": "Passive: Self: HP +40% and Speed +50",
+      "description_th": "ติดตัว: ตนเอง: HP +40% และความเร็ว +50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Tiger Fool [3]",
+      "name_th": "เสือโง่ [3]",
+      "description_en": "Passive: Basic Attack deals damage (80% ATK) 3 random enemies and reduce their Crit by 20% for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหาย (80% ATK) ศัตรู 3 ตัวแบบสุ่ม และลดคริติคอลลง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_130.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sutra Teaching [3]",
+      "name_th": "การสอนพระสูตร [3]",
+      "description_en": "Passive: When HP is below 50%, immediately increases (29% ATK) the whole team and reduce the enemy team's Defense by 29% for 3 rounds (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 50% จะเพิ่ม (29% ATK) ทั้งทีมทันที และลดพลังป้องกันของทีมศัตรูลง 29% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Bamboo Demon [3]",
+      "description": "Rage: Deals damage (116% ATK) the enemy team and reduce enemy Accuracy by 40% for 3 round(s). Increase all allies' Speed by 30 and ATK by 20% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_218.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Shock Suppression [3]",
+      "description": "Passive: Self: HP +40% and Speed +50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Tiger Fool [3]",
+      "description": "Passive: Basic Attack deals damage (80% ATK) 3 random enemies and reduce their Crit by 20% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_130.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sutra Teaching [3]",
+      "description": "Passive: When HP is below 50%, immediately increases (29% ATK) the whole team and reduce the enemy team's Defense by 29% for 3 rounds (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    }
+  ]
+}

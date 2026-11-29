@@ -1,0 +1,90 @@
+{
+  "id": "char-139",
+  "slug": "mihawk-samurai",
+  "name_en": "Mihawk Samurai",
+  "name_th": "Mihawk Samurai",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mihawk-Samurai__537__Kartu.png",
+  "stats": {
+    "ATK": 85382,
+    "HP": 968427,
+    "DEF": 2331,
+    "SPD": 1634
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Yoru Swift Sword [3]",
+      "name_th": "ดาบโยรุสวิฟท์ [3]",
+      "description_en": "Rage: Attack all enemies, dealing DMG 700% ATK and has 85% chance to reduce the target's Rage by 100. For every 1 SPD that self has over the target, this damage increases by 5% (max +3000%), then self recovers 100 Rage. Each time a Rage skill is triggered, the DMG dealt by the next Rage skill permanently increases by 80% (max +400%).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด สร้างความเสียหาย 700% ของ ATK และมีโอกาส 85% ที่จะลดค่า Rageของเป้าหมายลง 100 ทุกๆ 1 SPD ที่ตนเองมีเหนือเป้าหมาย ความเสียหายนี้จะเพิ่มขึ้น 5% (สูงสุด +3000%) จากนั้นตนเองจะฟื้นฟูค่า Rage 100 แต่ละครั้งที่มีการใช้ทักษะค่า Rage ความเสียหายที่สร้างโดยทักษะค่า Rageครั้งถัดไปจะเพิ่มขึ้น 80% อย่างถาวร (สูงสุด +400%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_536.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Advanced Haki [3]",
+      "name_th": "ฮาคิขั้นสูง [3]",
+      "description_en": "Passive: Increase self 50% ATK, 150 Speed, 50 Rage, 30% Crit, 50% Crit Damage, 50% Immunity Penetration, 30% True DMG; attacks by self have a 50% chance to ignore the target's per-hit damage cap. Basic Attack hits all enemies, dealing damage 300% ATK for every 1 Speed own Speed exceeds the target, this attack's DMG increases by 5% (up to 1000%) and reduces the target's Speed by 150 for 4 round(s).",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 50%, ความเร็ว 150, ค่า Rage 50, คริติคอล 30%, ความเสียหายคริติคอล 50%, การเจาะเกราะ 50%, ดาเมจแท้ (True DMG) 30%; การโจมตีด้วยตนเองมีโอกาส 50% ที่จะเพิกเฉยต่อความเสียหายสูงสุดต่อการโจมตีของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 300% ATK ทุกๆ 1 ความเร็วของตัวเอง ความเร็วเกินเป้าหมาย ความเสียหายของการโจมตีนี้จะเพิ่มขึ้น 5% (สูงสุด 1,000%) และลดความเร็วของเป้าหมายลง 150 เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_537.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Keen Vision [3]",
+      "name_th": "วิสัยทัศน์ที่เฉียบแหลม [3]",
+      "description_en": "Passive: Increases own Speed by 5% and gives a 80% chance to Dodge damage (excluding end-of-round DMG).",
+      "description_th": "ติดตัว: เพิ่มความเร็วของตัวเอง 5% และมีโอกาส 80% ที่จะหลบเลี่ยงความเสียหาย (ไม่รวม DMG เมื่อจบเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_538.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strongest Swordsman [3]",
+      "name_th": "นักดาบที่แข็งแกร่งที่สุด [3]",
+      "description_en": "Passive: At the start of each round, permanently increase Speed by 70 with 50% chance to inflict Intimidate and reduce DEF by 60% on enemies with lower SPD for 1 rounds. (Intimidate: cannot act, cannot recover Rage).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่มความเร็วอย่างถาวร 70 โดยมีโอกาส 50% ที่จะสร้างภัยคุกคาม และลด DEF 60% สำหรับศัตรูที่มี SPD ต่ำกว่าเป็นเวลา 1 เทิร์น (ข่มขู่: ไม่สามารถกระทำได้, ไม่สามารถฟื้นฟูค่า Rageได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_539.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Yoru Swift Sword [3]",
+      "description": "Rage: Attack all enemies, dealing DMG 700% ATK and has 85% chance to reduce the target's Rage by 100. For every 1 SPD that self has over the target, this damage increases by 5% (max +3000%), then self recovers 100 Rage. Each time a Rage skill is triggered, the DMG dealt by the next Rage skill permanently increases by 80% (max +400%).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_536.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Advanced Haki [3]",
+      "description": "Passive: Increase self 50% ATK, 150 Speed, 50 Rage, 30% Crit, 50% Crit Damage, 50% Immunity Penetration, 30% True DMG; attacks by self have a 50% chance to ignore the target's per-hit damage cap. Basic Attack hits all enemies, dealing damage 300% ATK for every 1 Speed own Speed exceeds the target, this attack's DMG increases by 5% (up to 1000%) and reduces the target's Speed by 150 for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_537.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Keen Vision [3]",
+      "description": "Passive: Increases own Speed by 5% and gives a 80% chance to Dodge damage (excluding end-of-round DMG).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_538.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Strongest Swordsman [3]",
+      "description": "Passive: At the start of each round, permanently increase Speed by 70 with 50% chance to inflict Intimidate and reduce DEF by 60% on enemies with lower SPD for 1 rounds. (Intimidate: cannot act, cannot recover Rage).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_539.png"
+    }
+  ]
+}

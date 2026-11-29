@@ -1,0 +1,90 @@
+{
+  "id": "char-040",
+  "slug": "bullet",
+  "name_en": "Bullet",
+  "name_th": "Bullet",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Bullet__489__Kartu.png",
+  "stats": {
+    "ATK": 38176,
+    "HP": 978870,
+    "DEF": 2331,
+    "SPD": 1226
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "War Machine [3]",
+      "name_th": "วอร์แมชชีน [3]",
+      "description_en": "Rage: Attack all enemies 2 times, each time dealing total damage equal to 100% of own Max HP split evenly among the targets, with 30% Suppression the target for 2 rounds. If the target's HP is lower than self, has 60% Suppression to them for 2 rounds. (Suppression: cannot act, cannot recover Rage).",
+      "description_th": "ค่า Rageเกรี้ยว: โจมตีศัตรูทั้งหมด 2 ครั้ง แต่ละครั้งสร้างความเสียหายรวมเท่ากับ 100% ของ HP สูงสุดของตัวเอง แบ่งเท่าๆ กันระหว่างเป้าหมาย โดยมีการปราบปรามเป้าหมาย 30% เป็นเวลา 2 เทิร์น หาก HP ของเป้าหมายต่ำกว่าตนเอง จะมีการป้องกัน 60% เป็นเวลา 2 เทิร์น (ปราบปราม: ไม่สามารถกระทำ, ไม่สามารถฟื้นฟูค่า Rageได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Heir of the Devil [3]",
+      "name_th": "ทายาทปีศาจ [3]",
+      "description_en": "Passive: Self: HP +50%, Rage +50, Defense Penetration Resist +50%, End-of-Round DMG Reduction +25%. Attacks have a 5% chance to ignore damage-resist effects(Immunity, Immortality,...) of the target. Basic Attack hits all enemies 2 times, each hit dealing total damage equal to 50% of your Max HP, split evenly among targets.",
+      "description_th": "ติดตัว: ตนเอง: HP +50%, ค่า Rage +50, ต้านทานการเจาะเกราะ +50%, ลดความเสียหายเมื่อจบเทิร์น +25% การโจมตีมีโอกาส 5% ที่จะเพิกเฉยต่อเอฟเฟกต์ต้านทานความเสียหาย (ภูมิคุ้มกัน, ความเป็นอมตะ,...) ของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด 2 ครั้ง โดยแต่ละครั้งจะสร้างความเสียหายรวมเท่ากับ 50% ของ HP สูงสุดของคุณ โดยแบ่งตามเป้าหมายเท่าๆ กัน",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mechanical Berserker [3]",
+      "name_th": "แมคานิคอลเบอร์เซิร์กเกอร์ [3]",
+      "description_en": "Passive: Each time damage is taken (including Basic Attack, Rage and damaging passives), gain 10% Max HP for 1 round(s), and 25% chance to remove 1 debuff(s) from self (including stat reductions, harmful marks, etc.).",
+      "description_th": "ติดตัว: แต่ละครั้งที่ได้รับความเสียหาย (รวมถึงการโจมตีปกติ ค่า Rage และพาสซีฟที่สร้างความเสียหาย) ได้รับ HP สูงสุด 10% เป็นเวลา 1 เทิร์น และมีโอกาส 25% ที่จะลบดีบัฟ 1 อันออกจากตัวเอง (รวมถึงการลดค่าสถานะ เครื่องหมายที่เป็นอันตราย ฯลฯ)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Rokushiki Second Style [3]",
+      "name_th": "โรคุชิกิแบบที่ 2 [3]",
+      "description_en": "Passive: Whenever a Rage skill is used in battle (excluding self), gain 10% Crit for 3 round(s).",
+      "description_th": "ติดตัว: เมื่อใดก็ตามที่ใช้ทักษะค่า Rageในการต่อสู้ (ไม่รวมตัวเอง) จะได้รับคริติคอล 10% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_463.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "War Machine [3]",
+      "description": "Rage: Attack all enemies 2 times, each time dealing total damage equal to 100% of own Max HP split evenly among the targets, with 30% Suppression the target for 2 rounds. If the target's HP is lower than self, has 60% Suppression to them for 2 rounds. (Suppression: cannot act, cannot recover Rage).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Heir of the Devil [3]",
+      "description": "Passive: Self: HP +50%, Rage +50, Defense Penetration Resist +50%, End-of-Round DMG Reduction +25%. Attacks have a 5% chance to ignore damage-resist effects(Immunity, Immortality,...) of the target. Basic Attack hits all enemies 2 times, each hit dealing total damage equal to 50% of your Max HP, split evenly among targets.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Mechanical Berserker [3]",
+      "description": "Passive: Each time damage is taken (including Basic Attack, Rage and damaging passives), gain 10% Max HP for 1 round(s), and 25% chance to remove 1 debuff(s) from self (including stat reductions, harmful marks, etc.).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Rokushiki Second Style [3]",
+      "description": "Passive: Whenever a Rage skill is used in battle (excluding self), gain 10% Crit for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_463.png"
+    }
+  ]
+}

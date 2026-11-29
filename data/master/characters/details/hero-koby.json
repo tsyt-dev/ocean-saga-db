@@ -1,0 +1,90 @@
+{
+  "id": "char-084",
+  "slug": "hero-koby",
+  "name_en": "Hero Koby",
+  "name_th": "Hero Koby",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hero-Koby__618__Kartu.png",
+  "stats": {
+    "ATK": 138184,
+    "HP": 1022228,
+    "DEF": 2149,
+    "SPD": 1496
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Honest Punch [3]",
+      "name_th": "ซื่อสัตย์พันช์ [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s). Attacks the enemy with the lowest HP, dealing damage 750% ATK plus direct DMG equal to 100% of the target's lost HP (max 5000% of own ATK). Self gains 50 Rage and applies a Mark Judgment of Justice on the target. If this skill defeats an enemy, deal 100% of the previous damage to all enemies. (Judgment of Justice: At the end of the round, deals direct damage equal to 50% of the damage the Mark's creator dealt that round. If below 35% Max HP, directly Executes the target and applies the same effect to the entire enemy side)",
+      "description_th": "ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น โจมตีศัตรูด้วย HP ต่ำสุด สร้างความเสียหาย 750% ATK บวก DMG โดยตรงเท่ากับ 100% ของ HP ที่สูญเสียของเป้าหมาย (สูงสุด 5,000% ของ ATK ของตัวเอง) ตนเองได้รับ Rage 50 และทำให้เป้าหมายติด Mark Judgement of Justice หากทักษะนี้เอาชนะศัตรูได้ สร้างความเสียหาย 100% ของความเสียหายก่อนหน้าให้กับศัตรูทั้งหมด (การตัดสินแห่งความยุติธรรม: เมื่อสิ้นสุดเทิร์น จะสร้างความเสียหายโดยตรงเท่ากับ 50% ของความเสียหายที่ผู้สร้างของ Mark สร้างในเทิร์นนั้น หาก HP ต่ำกว่า 35% สูงสุด โจมตีเป้าหมายโดยตรงและใช้เอฟเฟกต์เดียวกันนี้กับฝั่งศัตรูทั้งหมด)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_644.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy SWORD [3]",
+      "name_th": "ดาบกองทัพเรือ [3]",
+      "description_en": "Passive: Self: ATK +70%, Defense Penetration +70%, True DMG +30%, Rage +50, Speed +120, Direct DMG Immunity +60%, your damage ignores the target's Immortality. Basic Attack hits all enemies, dealing damage 250% ATK plus direct DMG equal to 50% of the target's lost HP (max 2500% of own ATK) and reduce the target's Healing Received by 100% for 2 rounds",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, เจาะเกราะ +70%, สร้างดาเมจแท้ (True DMG) +30%, โกรธ +50, ความเร็ว +120, ป้องกันความเสียหายโดยตรง +60% ความเสียหายของคุณจะไม่สนใจความเป็นอมตะของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK บวก DMG โดยตรงเท่ากับ 50% ของ HP ที่สูญเสียของเป้าหมาย (สูงสุด 2500% ของ ATK ของตัวเอง) และลดการรักษาของเป้าหมายที่ได้รับ 100% เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Justice [3]",
+      "name_th": "ผู้พิพากษากองทัพเรือ [3]",
+      "description_en": "Passive: Damage dealt to enemies below 50% HP increases by 75%. At the start of battle, apply a mark Judgment of Justice on all enemies, and self gains 5 stacks Justice reduces by 1 stacks after every 2 rounds (Justice: Each stack increases ATK by 50% and True DMG by 50%).",
+      "description_th": "ติดตัว: ความเสียหายที่ทำกับศัตรูที่ต่ำกว่า 50% HP เพิ่มขึ้น 75% เมื่อเริ่มการต่อสู้ ใช้เครื่องหมาย Judgement of Justice กับศัตรูทั้งหมด และตัวเองได้รับ 5 สแต็ค Justice จะลดลง 1 สแต็คหลังจากทุกๆ 2 เทิร์น (ความยุติธรรม: แต่ละสแต็คจะเพิ่ม ATK 50% และ True DMG ขึ้น 50%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_646.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Rokushiki Techniques [3]",
+      "name_th": "เทคนิคโรคุชิกิ [3]",
+      "description_en": "Passive: Has a 60% chance to Dodge damage and increases Normal Attack DMG Reduction by 80%",
+      "description_th": "ติดตัว: มีโอกาส 60% ที่จะหลบเลี่ยงความเสียหาย และเพิ่มการลดความเสียหายจากการโจมตีปกติ 80%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_647.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Honest Punch [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s). Attacks the enemy with the lowest HP, dealing damage 750% ATK plus direct DMG equal to 100% of the target's lost HP (max 5000% of own ATK). Self gains 50 Rage and applies a Mark Judgment of Justice on the target. If this skill defeats an enemy, deal 100% of the previous damage to all enemies. (Judgment of Justice: At the end of the round, deals direct damage equal to 50% of the damage the Mark's creator dealt that round. If below 35% Max HP, directly Executes the target and applies the same effect to the entire enemy side)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_644.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Navy SWORD [3]",
+      "description": "Passive: Self: ATK +70%, Defense Penetration +70%, True DMG +30%, Rage +50, Speed +120, Direct DMG Immunity +60%, your damage ignores the target's Immortality. Basic Attack hits all enemies, dealing damage 250% ATK plus direct DMG equal to 50% of the target's lost HP (max 2500% of own ATK) and reduce the target's Healing Received by 100% for 2 rounds",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Navy Justice [3]",
+      "description": "Passive: Damage dealt to enemies below 50% HP increases by 75%. At the start of battle, apply a mark Judgment of Justice on all enemies, and self gains 5 stacks Justice reduces by 1 stacks after every 2 rounds (Justice: Each stack increases ATK by 50% and True DMG by 50%).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_646.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Rokushiki Techniques [3]",
+      "description": "Passive: Has a 60% chance to Dodge damage and increases Normal Attack DMG Reduction by 80%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_647.png"
+    }
+  ]
+}

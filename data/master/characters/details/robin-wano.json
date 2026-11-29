@@ -1,0 +1,90 @@
+{
+  "id": "char-184",
+  "slug": "robin-wano",
+  "name_en": "Robin Wano",
+  "name_th": "Robin Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Robin-Wano__447__Kartu.png",
+  "stats": {
+    "ATK": 42121,
+    "HP": 1295001,
+    "DEF": 2123,
+    "SPD": 1462
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Giant Flower [3]",
+      "name_th": "ดอกยักษ์ [3]",
+      "description_en": "Rage: Deals 250% ATK to 4 enemies with the highest ATK, plus reduce 35 Rage of the target; the target has 50% chance to receive the effect Bloom lasts 2 rounds.(Bloom: Randomly reduces the target's Immunity by 35% or Speed by 50).",
+      "description_th": "ท่าไม้ตาย: สร้างพลังโจมตี 250% ต่อศัตรู 4 ตัวที่มี ATK สูงสุด บวกกับลด Rage ของเป้าหมาย 35 หน่วย เป้าหมายมีโอกาส 50% ที่จะได้รับเอฟเฟกต์ Bloom นาน 2 เทิร์น (Bloom: สุ่มลดภูมิคุ้มกันของเป้าหมาย 35% หรือความเร็ว 50)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_408.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Brilliant Archaeologist [3]",
+      "name_th": "นักโบราณคดีผู้เก่งกาจ [3]",
+      "description_en": "Passive: Increase HP 45%, SPD 100, DMG Reduction 20%, Block 65%, Rage 50.",
+      "description_th": "ติดตัว: เพิ่ม HP 45%, SPD 100, ลดความเสียหาย 20%, บล็อก 65%, ค่า Rage 50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_409.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Devil's Favor [3]",
+      "name_th": "ความโปรดปรานของปีศาจ [3]",
+      "description_en": "Passive: At the start of each round, increase the whole team's Speed by 50 and damage reduction by 10% for 3 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่มความเร็วของทั้งทีม 50 และลดความเสียหายลง 10% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_410.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Bend and Twist [3]",
+      "name_th": "งอและบิด [3]",
+      "description_en": "Passive: Basic Attack deals 200% ATK to 2 targets with the highest ATK, reducing the target's Rage by 25, with 50% chance to apply a similar effect to the target.",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย 200% ให้กับเป้าหมาย 2 เป้าหมายที่มี ATK สูงสุด ซึ่งจะลดค่า Rageของเป้าหมายลง 25 โดยมีโอกาส 50% ที่จะสร้างเอฟเฟกต์ที่คล้ายกันกับเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_411.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Giant Flower [3]",
+      "description": "Rage: Deals 250% ATK to 4 enemies with the highest ATK, plus reduce 35 Rage of the target; the target has 50% chance to receive the effect Bloom lasts 2 rounds.(Bloom: Randomly reduces the target's Immunity by 35% or Speed by 50).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_408.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Brilliant Archaeologist [3]",
+      "description": "Passive: Increase HP 45%, SPD 100, DMG Reduction 20%, Block 65%, Rage 50.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_409.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Devil's Favor [3]",
+      "description": "Passive: At the start of each round, increase the whole team's Speed by 50 and damage reduction by 10% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_410.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Bend and Twist [3]",
+      "description": "Passive: Basic Attack deals 200% ATK to 2 targets with the highest ATK, reducing the target's Rage by 25, with 50% chance to apply a similar effect to the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_411.png"
+    }
+  ]
+}

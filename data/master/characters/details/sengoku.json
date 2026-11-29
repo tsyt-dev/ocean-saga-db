@@ -1,0 +1,90 @@
+{
+  "id": "char-194",
+  "slug": "sengoku",
+  "name_en": "Sengoku",
+  "name_th": "Sengoku",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Sengoku__147__Kartu.png",
+  "stats": {
+    "ATK": 61760,
+    "HP": 910320,
+    "DEF": 1605,
+    "SPD": 1177
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Great Buddha Curse [3]",
+      "name_th": "คำสาปพระพุทธเจ้าผู้ยิ่งใหญ่ [3]",
+      "description_en": "Rage: Deals damage (188% ATK) 4 random enemies and heal 3 random allies (265% ATK). Also increases True DMG of 3 allies by 25%",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (188% ATK) ศัตรู 4 ตัวแบบสุ่ม และรักษาพันธมิตรแบบสุ่ม 3 ตัว (265% ATK) เพิ่ม True DMG ของพันธมิตร 3 คน 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_729.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Giantification [3]",
+      "name_th": "ยักษ์ [3]",
+      "description_en": "Passive: On Basic Attack, self-heal equal to (195% ATK) and increase True DMG by 20% for 4 round(s)",
+      "description_th": "ติดตัว: สำหรับการโจมตีปกติ จะรักษาตัวเองเท่ากับ (195% ATK) และเพิ่ม True DMG 20% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_182.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fleet Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Self: True DMG +60%, ATK +25%, HP +20% and Crit +20%",
+      "description_th": "ติดตัว: ตนเอง: สร้างดาเมจแท้ (True DMG) +60%, ATK +25%, HP +20% และคริติคอล +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_175.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Great Buddha [3]",
+      "name_th": "พระใหญ่ [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (40% ATK) and increase True ATK by 20% for 3 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ จะรักษาตัวเองเท่ากับ (40% ATK) และเพิ่ม True ATK 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Great Buddha Curse [3]",
+      "description": "Rage: Deals damage (188% ATK) 4 random enemies and heal 3 random allies (265% ATK). Also increases True DMG of 3 allies by 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_729.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Giantification [3]",
+      "description": "Passive: On Basic Attack, self-heal equal to (195% ATK) and increase True DMG by 20% for 4 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_182.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fleet Admiral [3]",
+      "description": "Passive: Self: True DMG +60%, ATK +25%, HP +20% and Crit +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_175.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Great Buddha [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (40% ATK) and increase True ATK by 20% for 3 round(s)",
+      "icon_url": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "char-118",
+  "slug": "kyrus",
+  "name_en": "Kyrus",
+  "name_th": "Kyrus",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Kyrus__193__Kartu.png",
+  "stats": {
+    "ATK": 881,
+    "HP": 4989,
+    "DEF": 358,
+    "SPD": 457
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Swift Sword [1]",
+      "name_th": "ดาบที่รวดเร็ว [1]",
+      "description_en": "Rage: Deals damage (170% ATK) enemies and reduce their Defense by 24% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (170% ATK) ศัตรู และลดพลังป้องกัน 24% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_13.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Freeze [1]",
+      "name_th": "แช่แข็ง [1]",
+      "description_en": "Passive: Basic Attack has a 25% chance to freeze the enemy for 1 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 25% ที่จะทำให้ศัตรูแช่แข็งเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Swift Sword [1]",
+      "description": "Rage: Deals damage (170% ATK) enemies and reduce their Defense by 24% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_13.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Freeze [1]",
+      "description": "Passive: Basic Attack has a 25% chance to freeze the enemy for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
+    }
+  ]
+}

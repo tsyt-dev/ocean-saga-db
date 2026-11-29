@@ -1,0 +1,90 @@
+{
+  "id": "char-185",
+  "slug": "ryokugyu",
+  "name_en": "Ryokugyu",
+  "name_th": "Ryokugyu",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Ryokugyu__594__Kartu.png",
+  "stats": {
+    "ATK": 107519,
+    "HP": 1370862,
+    "DEF": 2460,
+    "SPD": 1496
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Kinniku Mori Mori [3]",
+      "name_th": "คินนิกุ โมริ โมริ [3]",
+      "description_en": "Rage: Deals damage 500% ATK on all enemies and apply the effect Plant Seed on enemies for 2 rounds; if the enemy has the effect Plant Seed deal extra Direct DMG equal to 1000% ATK of self.(Plant Seed: Cannot be removed. Before an enemy acts, deals Direct DMG equal to 1000% ATK, can stack).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย 500% ATK ต่อศัตรูทั้งหมด และใช้เอฟเฟกต์ Plant Seed กับศัตรูเป็นเวลา 2 เทิร์น หากศัตรูมีเอฟเฟกต์ Plant Seed จะสร้างความเสียหายโดยตรงเพิ่มเติมเท่ากับ 1,000% ATK ของตัวเอง (เมล็ดพืช: ไม่สามารถลบออกได้ ก่อนที่ศัตรูจะลงมือ จะสร้างความเสียหายโดยตรงเท่ากับ 1,000% ATK สามารถซ้อนได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Self: ATK +70%, HP +30%, Damage Reduction +30%, Rage +50, Speed +120, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's Immortality, Indestructible and Immunity effects. Basic Attack hits all enemies, dealing damage 250% ATK on all enemies and has 50% chance to apply the effect Plant Seed on enemies for 2 rounds; if the enemy has the effect Plant Seed deal extra Direct DMG equal to 500% ATK of self.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, HP +30%, ลดความเสียหาย +30%, โกรธ +50, ความเร็ว +120, ป้องกันความเสียหายโดยตรง +60% ความเสียหายของคุณมีโอกาส 50% ที่จะเพิกเฉยต่อเอฟเฟกต์ความเป็นอมตะ ทำลายไม่ได้ และภูมิคุ้มกันของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK กับศัตรูทั้งหมด และมีโอกาส 50% ที่จะใช้เอฟเฟกต์ Plant Seed กับศัตรูเป็นเวลา 2 เทิร์น หากศัตรูมีเอฟเฟกต์ Plant Seed จะสร้างความเสียหายโดยตรงเพิ่มเติมเท่ากับ 500% ATK ของตัวเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_613.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Haki-Resistant Constitution [3]",
+      "name_th": "รัฐธรรมนูญต่อต้านฮาคิ [3]",
+      "description_en": "Passive: Completely immune to stat increase/decrease effects and basic control. Whenever an attempt is made to apply 1 beneficial or harmful statuses to self (including stat increase/decrease effects, all kinds of Marks..., whether or not they succeed in taking effect), permanently gains 1 stack(s) Growth (Growth: each stack increases HP by 7% and ATK by 7%, stacking up to 30 stack(s)).",
+      "description_th": "ติดตัว: มีภูมิคุ้มกันอย่างสมบูรณ์ต่อเอฟเฟกต์การเพิ่ม/ลดสถานะและการควบคุมขั้นพื้นฐาน เมื่อใดก็ตามที่พยายามที่จะใช้สถานะที่เป็นประโยชน์หรือเป็นอันตราย 1 สถานะกับตนเอง (รวมถึงเอฟเฟกต์การเพิ่ม/ลดสถิติ เครื่องหมายทุกชนิด... ไม่ว่าจะสำเร็จหรือไม่ก็ตาม) จะได้รับการเติบโต 1 สแต็กอย่างถาวร (การเติบโต: แต่ละสแต็กจะเพิ่ม HP 7% และ ATK 7% สแต็กได้สูงสุด 30 สแต็ก)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_614.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Drain Life [3]",
+      "name_th": "ท่อระบายน้ำ [3]",
+      "description_en": "Passive: At the start of the battle, self receives the effect Empowered Plants lasts 4 rounds, then reduce the 1 enemies with the highest ATK by 150 Rage and 75% ATK for 4 rounds, after which they are Suppression for 2 rounds. (Suppression: cannot act, cannot recover Rage, can be removed). (Empowered Plants: Increases ATK by 12% of the total ATK of all enemy heroes).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับเอฟเฟกต์ Empowered Plants เป็นเวลา 4 เทิร์น จากนั้นลดศัตรู 1 ตัวที่มี ATK สูงสุดลง 150 Rage และ 75% ATK เป็นเวลา 4 เทิร์น หลังจากนั้นพวกมันจะถูกปราบปรามเป็นเวลา 2 เทิร์น (ปราบปราม: ไม่สามารถกระทำได้ ไม่สามารถฟื้นฟูค่า Rageได้ สามารถลบออกได้) (พืชเสริมพลัง: เพิ่ม ATK 12% ของ ATK ทั้งหมดของฮีโร่ศัตรูทั้งหมด)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Kinniku Mori Mori [3]",
+      "description": "Rage: Deals damage 500% ATK on all enemies and apply the effect Plant Seed on enemies for 2 rounds; if the enemy has the effect Plant Seed deal extra Direct DMG equal to 1000% ATK of self.(Plant Seed: Cannot be removed. Before an enemy acts, deals Direct DMG equal to 1000% ATK, can stack).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Navy Admiral [3]",
+      "description": "Passive: Self: ATK +70%, HP +30%, Damage Reduction +30%, Rage +50, Speed +120, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's Immortality, Indestructible and Immunity effects. Basic Attack hits all enemies, dealing damage 250% ATK on all enemies and has 50% chance to apply the effect Plant Seed on enemies for 2 rounds; if the enemy has the effect Plant Seed deal extra Direct DMG equal to 500% ATK of self.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_613.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Haki-Resistant Constitution [3]",
+      "description": "Passive: Completely immune to stat increase/decrease effects and basic control. Whenever an attempt is made to apply 1 beneficial or harmful statuses to self (including stat increase/decrease effects, all kinds of Marks..., whether or not they succeed in taking effect), permanently gains 1 stack(s) Growth (Growth: each stack increases HP by 7% and ATK by 7%, stacking up to 30 stack(s)).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_614.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Drain Life [3]",
+      "description": "Passive: At the start of the battle, self receives the effect Empowered Plants lasts 4 rounds, then reduce the 1 enemies with the highest ATK by 150 Rage and 75% ATK for 4 rounds, after which they are Suppression for 2 rounds. (Suppression: cannot act, cannot recover Rage, can be removed). (Empowered Plants: Increases ATK by 12% of the total ATK of all enemy heroes).",
+      "icon_url": ""
+    }
+  ]
+}

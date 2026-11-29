@@ -1,0 +1,56 @@
+{
+  "id": "char-150",
+  "slug": "mr-5",
+  "name_en": "Mr 5",
+  "name_th": "Mr 5",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mr-5__213__Kartu.png",
+  "stats": {
+    "ATK": 1057,
+    "HP": 4953,
+    "DEF": 379,
+    "SPD": 457
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Flick Blast [1]",
+      "name_th": "สะบัดระเบิด [1]",
+      "description_en": "Rage: Deals damage (110% ATK) 1 random enemies and stun for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (110% ATK) สุ่มศัตรู 1 ตัว และสตัน 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_4.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Passion [1]",
+      "name_th": "ความหลงใหล [1]",
+      "description_en": "Passive: Self: True DMG +18% and ATK +20%",
+      "description_th": "ติดตัว: ตนเอง: สร้างดาเมจแท้ (True DMG) +18% และ ATK +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Flick Blast [1]",
+      "description": "Rage: Deals damage (110% ATK) 1 random enemies and stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_4.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Passion [1]",
+      "description": "Passive: Self: True DMG +18% and ATK +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
+    }
+  ]
+}

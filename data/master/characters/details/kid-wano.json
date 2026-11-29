@@ -1,0 +1,90 @@
+{
+  "id": "char-106",
+  "slug": "kid-wano",
+  "name_en": "Kid Wano",
+  "name_th": "Kid Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Kid-Wano__450__Kartu.png",
+  "stats": {
+    "ATK": 50369,
+    "HP": 932745,
+    "DEF": 2331,
+    "SPD": 1218
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Electromagnetic Storm [3]",
+      "name_th": "พายุแม่เหล็กไฟฟ้า [3]",
+      "description_en": "Rage: Deals 250% ATK to all enemies; for each stack of Burn, Poison and Bleed on an enemy, deal extra direct damage equal to 2% Max HP of the target (each effect lasts at most 5 rounds) (max 1000% ATK self), then remove all Burn, Poison and Bleed effects from the target.",
+      "description_th": "ท่าไม้ตาย: สร้างพลังโจมตี 250% ให้กับศัตรูทั้งหมด สำหรับแต่ละสแต็คของ Burn, Poison และ Bleed บนศัตรู สร้างความเสียหายโดยตรงเพิ่มเติมเท่ากับ 2% HP สูงสุดของเป้าหมาย (แต่ละเอฟเฟกต์จะอยู่ได้ไม่เกิน 5 เทิร์น) (สูงสุด 1,000% ATK ด้วยตัวเอง) จากนั้นลบเอฟเฟกต์ Burn, Poison และ Bleed ทั้งหมดออกจากเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_412.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mechanical Body [3]",
+      "name_th": "ตัวเครื่องกล [3]",
+      "description_en": "Passive: Increase HP 50%, ATK 30%, DMG Reduction 20%, Defense Penetration Resist 50%, Immunity 50%.",
+      "description_th": "ติดตัว: เพิ่ม HP 50%, ATK 30%, ลดความเสียหาย 20%, ต้านทานการเจาะเกราะ 50%, ภูมิคุ้มกัน 50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_413.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Magnetic Force [3]",
+      "name_th": "แรงแม่เหล็ก [3]",
+      "description_en": "Passive: At the start of each round, create 1 stack(s) of Bleed dealing damage equal to 300% ATK on 4 random enemies for 4 rounds, plus 70/50% create an additional 1/2 stacks of Bleed with the same effect. Also create Force Field surrounds self for 1 rounds. (Force Field: Blocks all damage equal to 45% HP own max)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง 1 สแต็คของ Bleed สร้างความเสียหายเท่ากับ 300% ATK กับศัตรู 4 ตัวแบบสุ่มเป็นเวลา 4 เทิร์น บวก 70/50% สร้าง 1/2 สแต็คของ Bleed เพิ่มเติมด้วยเอฟเฟกต์เดียวกัน สร้างสนามพลังล้อมเทิร์นตัวเอง 1 เทิร์น (สนามพลัง: บล็อกความเสียหายทั้งหมดเท่ากับ 45% HP สูงสุดของตัวเอง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_414.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Jet Arm [3]",
+      "name_th": "เจ็ตอาร์ม [3]",
+      "description_en": "Passive: When an ally is hit by a Basic Attack or Rage, deal 200% ATK To 3 random enemies, applies 1 stack(s) of Bleed dealing damage equal to 350% ATK Lasts 5 round(s).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage สร้างความเสียหาย 200% ให้กับศัตรูแบบสุ่ม 3 ตัว ใช้งานเลือดออก 1 สแต็ก สร้างความเสียหายเท่ากับ 350% ATK คงอยู่ 5 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_415.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Electromagnetic Storm [3]",
+      "description": "Rage: Deals 250% ATK to all enemies; for each stack of Burn, Poison and Bleed on an enemy, deal extra direct damage equal to 2% Max HP of the target (each effect lasts at most 5 rounds) (max 1000% ATK self), then remove all Burn, Poison and Bleed effects from the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_412.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Mechanical Body [3]",
+      "description": "Passive: Increase HP 50%, ATK 30%, DMG Reduction 20%, Defense Penetration Resist 50%, Immunity 50%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_413.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Magnetic Force [3]",
+      "description": "Passive: At the start of each round, create 1 stack(s) of Bleed dealing damage equal to 300% ATK on 4 random enemies for 4 rounds, plus 70/50% create an additional 1/2 stacks of Bleed with the same effect. Also create Force Field surrounds self for 1 rounds. (Force Field: Blocks all damage equal to 45% HP own max)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_414.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Jet Arm [3]",
+      "description": "Passive: When an ally is hit by a Basic Attack or Rage, deal 200% ATK To 3 random enemies, applies 1 stack(s) of Bleed dealing damage equal to 350% ATK Lasts 5 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_415.png"
+    }
+  ]
+}

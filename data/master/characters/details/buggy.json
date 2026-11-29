@@ -1,0 +1,56 @@
+{
+  "id": "char-039",
+  "slug": "buggy",
+  "name_en": "Buggy",
+  "name_th": "Buggy",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Buggy__203__Kartu.png",
+  "stats": {
+    "ATK": 895,
+    "HP": 5381,
+    "DEF": 400,
+    "SPD": 421
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[1] Boom Buggy",
+      "name_th": "[1] บูมบักกี้",
+      "description_en": "Rage: Deals damage (147% ATK) front-line enemies. If the enemy is a Warrior, reduce their Defense by 21% for 2 round(s).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (147% ATK) ศัตรูแนวหน้า หากศัตรูเป็นนักรบ ลดพลังป้องกันลง 21% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_18.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [1]",
+      "name_th": "ฟื้นฟู [1]",
+      "description_en": "Passive: Basic Attack self-heals equal to (20% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติรักษาตัวเองเท่ากับ (20% ATK)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[1] Boom Buggy",
+      "description": "Rage: Deals damage (147% ATK) front-line enemies. If the enemy is a Warrior, reduce their Defense by 21% for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_18.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Recovery [1]",
+      "description": "Passive: Basic Attack self-heals equal to (20% ATK)",
+      "icon_url": ""
+    }
+  ]
+}

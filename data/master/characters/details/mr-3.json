@@ -1,0 +1,73 @@
+{
+  "id": "char-151",
+  "slug": "mr-3",
+  "name_en": "Mr. 3",
+  "name_th": "Mr. 3",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mr-3__204__Kartu.png",
+  "stats": {
+    "ATK": 1437,
+    "HP": 4596,
+    "DEF": 365,
+    "SPD": 434
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Wax Sword [1]",
+      "name_th": "ดาบขี้ผึ้ง [1]",
+      "description_en": "Rage: Deals damage (105% ATK) back-line enemies",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (105% ATK) ศัตรูในแนวหลัง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_43.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [1]",
+      "name_th": "บูสต์การโจมตี [1]",
+      "description_en": "Passive: Increase self 15% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wax Sealing [1]",
+      "name_th": "แว๊กซ์ซีล [1]",
+      "description_en": "Passive: Basic Attack reduces enemy Crit by 5% for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติจะลดคริติคอลของศัตรูลง 5% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Wax Sword [1]",
+      "description": "Rage: Deals damage (105% ATK) back-line enemies",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_43.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [1]",
+      "description": "Passive: Increase self 15% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Wax Sealing [1]",
+      "description": "Passive: Basic Attack reduces enemy Crit by 5% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
+    }
+  ]
+}

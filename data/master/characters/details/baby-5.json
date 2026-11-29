@@ -1,0 +1,73 @@
+{
+  "id": "char-015",
+  "slug": "baby-5",
+  "name_en": "Baby 5",
+  "name_th": "Baby 5",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Baby-5__160__Kartu.png",
+  "stats": {
+    "ATK": 3987,
+    "HP": 27162,
+    "DEF": 446,
+    "SPD": 662
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sword Heel [2]",
+      "name_th": "ส้นดาบ [2]",
+      "description_en": "Rage: Deals damage (140% ATK) front-line enemies. If the enemy hero is a Warrior, deal extra damage equal to (80% ATK)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (140% ATK) ศัตรูแนวหน้า หากฮีโร่ศัตรูเป็นนักรบ สร้างความเสียหายเพิ่มเติมเท่ากับ (80% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_702.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Peach Transformation [2]",
+      "name_th": "การแปลงร่างพีช [2]",
+      "description_en": "Passive: Self: Defense Penetration +32% and ATK +20%",
+      "description_th": "ติดตัว: ตนเอง: เจาะเกราะป้องกัน +32% และ ATK +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Great Sea [2]",
+      "name_th": "ทะเลอันยิ่งใหญ่ [2]",
+      "description_en": "Passive: If the enemy is a Fighter, increase damage (35% ATK)",
+      "description_th": "ติดตัว: หากศัตรูเป็นนักสู้ เพิ่มความเสียหาย (35% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sword Heel [2]",
+      "description": "Rage: Deals damage (140% ATK) front-line enemies. If the enemy hero is a Warrior, deal extra damage equal to (80% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_702.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Peach Transformation [2]",
+      "description": "Passive: Self: Defense Penetration +32% and ATK +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Great Sea [2]",
+      "description": "Passive: If the enemy is a Fighter, increase damage (35% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
+    }
+  ]
+}

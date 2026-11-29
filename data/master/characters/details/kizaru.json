@@ -1,0 +1,90 @@
+{
+  "id": "char-110",
+  "slug": "kizaru",
+  "name_en": "Kizaru",
+  "name_th": "Kizaru",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Kizaru__150__Kartu.png",
+  "stats": {
+    "ATK": 49934,
+    "HP": 912603,
+    "DEF": 1579,
+    "SPD": 1264
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Destruction Light [3]",
+      "name_th": "แสงแห่งการทำลายล้าง [3]",
+      "description_en": "Rage: Deals damage (310% ATK) 2 enemies. If the enemy has higher HP, deal extra damage equal to 25% of the enemy's total HP (not exceeding 1500% ATK). Also increases own Crit by 45% for 3 round(s).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (310% ATK) ศัตรู 2 ตัว หากศัตรูมี HP สูงกว่า สร้างความเสียหายเพิ่มเติมเท่ากับ 25% ของ HP รวมของศัตรู (ไม่เกิน 1500% ATK) เพิ่มคริติคอลของตัวเอง 45% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_261.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fuku Shi [3]",
+      "name_th": "ฟูกุ ชิ [3]",
+      "description_en": "Passive: When an ally uses Rage, gain 30 Rage and self-heal equal to (130% ATK).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรใช้ค่า Rage ได้รับค่า Rage 30 หน่วยและการรักษาตัวเองเท่ากับ (130% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_262.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Self: HP +30%, Speed +60, ATK +30% and immunity to Silence",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ความเร็ว +60, ATK +30% และต้านทานใบ้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_263.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Light Strike [3]",
+      "name_th": "ไลท์สไตรค์ [3]",
+      "description_en": "Passive: Basic Attack deals damage (130% ATK) 1 back-line enemies and reduce 50 Rage.",
+      "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหาย (130% ATK) ศัตรูแนวหลัง 1 ตัว และลดค่าค่า Rage 50 หน่วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Destruction Light [3]",
+      "description": "Rage: Deals damage (310% ATK) 2 enemies. If the enemy has higher HP, deal extra damage equal to 25% of the enemy's total HP (not exceeding 1500% ATK). Also increases own Crit by 45% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_261.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fuku Shi [3]",
+      "description": "Passive: When an ally uses Rage, gain 30 Rage and self-heal equal to (130% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_262.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Navy Admiral [3]",
+      "description": "Passive: Self: HP +30%, Speed +60, ATK +30% and immunity to Silence",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_263.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Light Strike [3]",
+      "description": "Passive: Basic Attack deals damage (130% ATK) 1 back-line enemies and reduce 50 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
+    }
+  ]
+}

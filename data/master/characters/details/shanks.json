@@ -1,0 +1,90 @@
+{
+  "id": "char-197",
+  "slug": "shanks",
+  "name_en": "Shanks",
+  "name_th": "Shanks",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Shanks__390__Kartu.png",
+  "stats": {
+    "ATK": 53442,
+    "HP": 1105081,
+    "DEF": 1554,
+    "SPD": 1314
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Bird-Lion Poison Hand Slash [3]",
+      "name_th": "ดาบพิษสิงห์-นก [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage (215% ATK), each target has a 80% chance to be branded with a Mark Bird Master lasts 2 rounds. Bird Master: when attacked by a Rage or Normal attack, 50% chance to suffer 1 control effect(s) (Stun, Silence, Petrify, Freeze) for 1 round(s).",
+      "description_th": "โกรธ: โจมตีศัตรูทั้งหมด สร้างความเสียหาย (215% ATK) แต่ละเป้าหมายมีโอกาส 80% ที่จะถูกประทับตราด้วย Mark Bird Master เป็นเวลา 2 เทิร์น Bird Master: เมื่อถูกโจมตีด้วยค่า Rageหรือการโจมตีปกติ มีโอกาส 50% ที่จะได้รับเอฟเฟกต์ควบคุม 1 แบบ (Stun, Silence, Petrify, Freeze) เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_324.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sky-Piercing Haki [3]",
+      "name_th": "ฮาคิเจาะฟ้า [3]",
+      "description_en": "Passive: Self: HP +30%, ATK +30%, Speed +50, Damage Reduction +30% and Immunity +25%",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ATK +30%, ความเร็ว +50, ลดความเสียหาย +30% และภูมิคุ้มกัน +25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_325.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Yonko Might [3]",
+      "name_th": "ยองโกะ ไมท์ [3]",
+      "description_en": "Passive: Basic Attack deals 200% ATK damage to 3 random enemies, plus damage equal to 25% of the target's Max HP (max (1500% ATK) self). Also each target has 80% chance to be branded with a Mark Bird Master lasts 1 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหาย 200% ATK ให้กับศัตรูแบบสุ่ม 3 ตัว บวกกับความเสียหายเท่ากับ 25% ของ HP สูงสุดของเป้าหมาย (สูงสุด (1500% ATK) ของตัวเอง) นอกจากนี้แต่ละเป้าหมายยังมีโอกาส 80% ที่จะตราสัญลักษณ์ Mark Bird Master เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_326.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Red-Haired Shanks [3]",
+      "name_th": "แชงคูสผมแดง [3]",
+      "description_en": "Passive: At the end of each round, permanently gain 30% True Damage. Also, for each enemy under crowd control (Stun, Petrify, Freeze, Silence), permanently gain 30% ATK and 30% Skill Damage. (An enemy under multiple crowd-control effects counts only as 1)",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น ได้รับดาเมจแท้ (True DMG) 30% อย่างถาวร นอกจากนี้ สำหรับศัตรูแต่ละตัวที่อยู่ภายใต้การควบคุมฝูงชน (Stun, Petrify, Freeze, Silence) จะได้รับ ATK 30% และความเสียหายจากทักษะ 30% อย่างถาวร (ศัตรูที่อยู่ภายใต้เอฟเฟกต์ควบคุมฝูงชนหลายรายการนับเป็น 1 เท่านั้น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_327.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Bird-Lion Poison Hand Slash [3]",
+      "description": "Rage: Attack all enemies, dealing damage (215% ATK), each target has a 80% chance to be branded with a Mark Bird Master lasts 2 rounds. Bird Master: when attacked by a Rage or Normal attack, 50% chance to suffer 1 control effect(s) (Stun, Silence, Petrify, Freeze) for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_324.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Sky-Piercing Haki [3]",
+      "description": "Passive: Self: HP +30%, ATK +30%, Speed +50, Damage Reduction +30% and Immunity +25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_325.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Yonko Might [3]",
+      "description": "Passive: Basic Attack deals 200% ATK damage to 3 random enemies, plus damage equal to 25% of the target's Max HP (max (1500% ATK) self). Also each target has 80% chance to be branded with a Mark Bird Master lasts 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_326.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Red-Haired Shanks [3]",
+      "description": "Passive: At the end of each round, permanently gain 30% True Damage. Also, for each enemy under crowd control (Stun, Petrify, Freeze, Silence), permanently gain 30% ATK and 30% Skill Damage. (An enemy under multiple crowd-control effects counts only as 1)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_327.png"
+    }
+  ]
+}

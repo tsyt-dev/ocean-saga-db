@@ -1,0 +1,90 @@
+{
+  "id": "char-105",
+  "slug": "kid",
+  "name_en": "Kid",
+  "name_th": "Kid",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Kid__108__Kartu.png",
+  "stats": {
+    "ATK": 33162,
+    "HP": 596206,
+    "DEF": 1528,
+    "SPD": 1128
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Magnet Punch [3]",
+      "name_th": "หมัดแม่เหล็ก [3]",
+      "description_en": "Deals damage equal to 132% ATK to the enemy team and inflicts Bleed for 2 rounds at 150% ATK. Reduces enemy Crit Rate by 20% and Crit DMG by 30% for 3 rounds.",
+      "description_th": "สร้างความเสียหายเท่ากับ 132% ATK แก่ทีมศัตรู และทำให้เลือดออกเป็นเวลา 2 เทิร์นที่ 150% ATK ลดอัตราคริติคอลของศัตรูลง 20% และความเสียหายคริติคอลลง 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_46.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Black Shadow [3]",
+      "name_th": "เงาดำ [3]",
+      "description_en": "On basic attacks, reduces enemy Crit Rate by 15% and raises own Crit Rate by 20% for 3 rounds. Has a 50% chance to gain 30% Crit DMG for 2 rounds.",
+      "description_th": "ในการโจมตีปกติ ลดอัตราคริติคอลของศัตรูลง 15% และเพิ่มอัตราคริติคอลของตัวเองลง 20% เป็นเวลา 3 เทิร์น มีโอกาส 50% ที่จะได้รับความเสียหายคริติคอล 30% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fury [3]",
+      "name_th": "โกรธ [3]",
+      "description_en": "Increases own ATK by 50%, Crit DMG by 20%, and HP by 25%.",
+      "description_th": "เพิ่ม ATK ของตัวเอง 50%, Crit DMG 20% และ HP 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_182.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [3]",
+      "name_th": "การตอบโต้ [3]",
+      "description_en": "Counters for 200% ATK after taking damage from a Rage skill or basic attack.",
+      "description_th": "ตอบโต้ 200% ATK หลังจากได้รับความเสียหายจากทักษะ Rage หรือการโจมตีปกติ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Magnet Punch [3]",
+      "description": "Deals damage equal to 132% ATK to the enemy team and inflicts Bleed for 2 rounds at 150% ATK. Reduces enemy Crit Rate by 20% and Crit DMG by 30% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_46.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Black Shadow [3]",
+      "description": "On basic attacks, reduces enemy Crit Rate by 15% and raises own Crit Rate by 20% for 3 rounds. Has a 50% chance to gain 30% Crit DMG for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fury [3]",
+      "description": "Increases own ATK by 50%, Crit DMG by 20%, and HP by 25%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_182.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Retaliation [3]",
+      "description": "Counters for 200% ATK after taking damage from a Rage skill or basic attack.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ]
+}

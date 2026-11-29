@@ -1,0 +1,90 @@
+{
+  "id": "char-157",
+  "slug": "nami-wano",
+  "name_en": "Nami Wano",
+  "name_th": "Nami Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Nami-Wano__471__Kartu.png",
+  "stats": {
+    "ATK": 42824,
+    "HP": 1457483,
+    "DEF": 1631,
+    "SPD": 1446
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Electromagnetic Thunder Ball [3]",
+      "name_th": "บอลสายฟ้าสายฟ้า [3]",
+      "description_en": "Rage: Deals damage 2 time(s) 105% ATK to all enemies, each time with 45% chance to remove 1 buffs from the target. Also has 50% Charm up to 2 targets with the highest ATK for 2 rounds.(Charm: Loses control of own skills and attacks 1 random allies; nullified if there is no target to attack).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย 2 ครั้ง 105% ATK ให้กับศัตรูทั้งหมด แต่ละครั้งมีโอกาส 45% ที่จะลบบัฟ 1 บัฟออกจากเป้าหมาย นอกจากนี้ยังมีเสน่ห์ 50% สูงสุด 2 เป้าหมายที่มีพลังโจมตีสูงสุดเป็นเวลา 2 เทิร์น (เสน่ห์: สูญเสียการควบคุมทักษะของตัวเองและโจมตีพันธมิตรแบบสุ่ม 1 คน; จะไร้ผลหากไม่มีเป้าหมายที่จะโจมตี)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_452.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "New Yonko Navigator",
+      "name_th": "ใหม่ Yonko Navigator",
+      "description_en": "Passive: Self: HP +50%, Speed +70, Rage +50, Immunity +35%. Basic Attack has 50% chance to remove 1 buff(s) from the target.",
+      "description_th": "ติดตัว: ตนเอง: HP +50%, ความเร็ว +70, ค่า Rage +50, ภูมิคุ้มกัน +35% การโจมตีปกติมีโอกาส 50% ที่จะลบบัฟ 1 แต้มออกจากเป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_453.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Supernatural Storm Gathering [3]",
+      "name_th": "การรวมตัวพายุเหนือธรรมชาติ [3]",
+      "description_en": "Passive: When HP drops below 30%, has a 50% chance to remove debuffs from allies. Self recovers 200 Rage and gains a shield that absorbs damage equal to 500% of Max HP for 2 round(s). (Triggers only 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% มีโอกาส 50% ที่จะลบดีบัฟออกจากพันธมิตร ตนเองฟื้นฟู 200 Rage และได้รับโล่ที่ดูดซับความเสียหายเท่ากับ 500% ของ HP สูงสุดเป็นเวลา 2 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_454.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Weather Witch [3]",
+      "name_th": "แม่มดสภาพอากาศ [3]",
+      "description_en": "Passive: At the start of the battle, each team member has a 40% chance to gain Freeze 2 round(s). (Freeze: Marks the ally's current HP; when the Mark expires, it restores the ally's HP to the marked amount. If the ally dies before the Mark expires, they are revived and become immune to damage for 2 enemy action round(s). The revive effect only works 1 time(s) per battle)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สมาชิกในทีมแต่ละคนมีโอกาส 40% ที่จะได้รับแช่แข็ง 2 เทิร์น (แช่แข็ง: ทำเครื่องหมาย HP ปัจจุบันของพันธมิตร; เมื่อเครื่องหมายหมดอายุ จะฟื้นฟู HP ของพันธมิตรเป็นจำนวนที่ทำเครื่องหมายไว้ หากพันธมิตรตายก่อนที่เครื่องหมายจะหมดอายุ พวกเขาจะถูกฟื้นคืนชีพและต้านทานความเสียหายสำหรับการดำเนินการของศัตรู 2 เทิร์น เอฟเฟกต์การฟื้นคืนชีพจะทำงานเพียง 1 ครั้งต่อการต่อสู้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_455.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Electromagnetic Thunder Ball [3]",
+      "description": "Rage: Deals damage 2 time(s) 105% ATK to all enemies, each time with 45% chance to remove 1 buffs from the target. Also has 50% Charm up to 2 targets with the highest ATK for 2 rounds.(Charm: Loses control of own skills and attacks 1 random allies; nullified if there is no target to attack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_452.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "New Yonko Navigator",
+      "description": "Passive: Self: HP +50%, Speed +70, Rage +50, Immunity +35%. Basic Attack has 50% chance to remove 1 buff(s) from the target.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_453.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Supernatural Storm Gathering [3]",
+      "description": "Passive: When HP drops below 30%, has a 50% chance to remove debuffs from allies. Self recovers 200 Rage and gains a shield that absorbs damage equal to 500% of Max HP for 2 round(s). (Triggers only 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_454.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Weather Witch [3]",
+      "description": "Passive: At the start of the battle, each team member has a 40% chance to gain Freeze 2 round(s). (Freeze: Marks the ally's current HP; when the Mark expires, it restores the ally's HP to the marked amount. If the ally dies before the Mark expires, they are revived and become immune to damage for 2 enemy action round(s). The revive effect only works 1 time(s) per battle)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_455.png"
+    }
+  ]
+}

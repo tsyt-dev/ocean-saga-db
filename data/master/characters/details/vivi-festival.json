@@ -1,0 +1,90 @@
+{
+  "id": "char-224",
+  "slug": "vivi-festival",
+  "name_en": "Vivi Festival",
+  "name_th": "Vivi Festival",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Vivi-Festival__513__Kartu.png",
+  "stats": {
+    "ATK": 45632,
+    "HP": 1682910,
+    "DEF": 2718,
+    "SPD": 1536
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Night Blooming Flower [3]",
+      "name_th": "ดอกไม้บานยามราตรี [3]",
+      "description_en": "Rage: 60% chance to convert all of the enemy's current base stat buffs into the corresponding stat debuffs, then create a Shield on the whole team that blocks damage equal to 70% of own Max HP for 4 round(s). While the Shield lasts, the whole team also gains 60% Direct Damage Reduction.",
+      "description_th": "ค่า ท่าไม้ตาย: โอกาส 60% ที่จะแปลงบัฟสถานะพื้นฐานของศัตรูปัจจุบันทั้งหมดให้เป็นดีบัฟสถานะที่สอดคล้องกัน จากนั้นสร้างโล่ให้กับทั้งทีมที่บล็อกความเสียหายเท่ากับ 70% ของ HP สูงสุดของตัวเองเป็นเวลา 4 เทิร์น ในขณะที่โล่คงอยู่ ทั้งทีมจะได้รับการลดความเสียหายโดยตรง 60%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_492.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Beautiful Princess [3]",
+      "name_th": "เจ้าหญิงแสนสวย [3]",
+      "description_en": "Passive: Self: HP +70%, Defense +40%, Speed +120, Rage +50, Immunity +30%, Damage Reduction +30%. Basic Attack deals damage equal to 150% ATK, plus damage equal to 25% of your Max HP to all enemies, then has 60% chance to create a shield that blocks 1 hit(s) of damage for the whole team.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ป้องกัน +40%, ความเร็ว +120, ค่า Rage +50, ภูมิคุ้มกัน +30%, ลดความเสียหาย +30% การโจมตีปกติจะสร้างความเสียหายเท่ากับ 150% ATK บวกกับความเสียหายเท่ากับ 25% ของ HP สูงสุดของคุณแก่ศัตรูทั้งหมด จากนั้นมีโอกาส 60% ที่จะสร้างโล่ที่บล็อกความเสียหาย 1 ครั้งสำหรับทั้งทีม",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_493.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Joyful Festival [3]",
+      "name_th": "เทศกาลแห่งความสุข [3]",
+      "description_en": "Passive: At the start of each round, increase own Max HP by 15% for 4 round(s) and reduce all enemies' Immunity by 20% for 2 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่ม HP สูงสุดของตนเอง 15% เป็นเวลา 4 เทิร์น และลดภูมิคุ้มกันของศัตรูทั้งหมด 20% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_494.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Summer Night Vacation [3]",
+      "name_th": "วันหยุดฤดูร้อน [3]",
+      "description_en": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), the whole team gains 4% Damage Reduction and 10% Damage Reduction cap for 2 round(s), then 85% chance to permanently create the effect Bubble on whoever just attacked. (Bubble: Enemies with this effect take 100% extra damage from normal attacks and passives. This effect disappears immediately after the enemy takes the extra damage from the effect).",
+      "description_th": "ติดตัว: ทุกครั้งที่ตัวเองได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage (รวมถึงทักษะติดตัว) ทั้งทีมจะได้รับการลดความเสียหาย 4% และการลดความเสียหายสูงสุด 10% เป็นเวลา 2 เทิร์น จากนั้นมีโอกาส 85% ที่จะสร้างเอฟเฟกต์ฟองอย่างถาวรกับใครก็ตามที่เพิ่งโจมตี (บับเบิ้ล: ศัตรูที่มีเอฟเฟกต์นี้จะได้รับความเสียหายเพิ่มเติม 100% จากการโจมตีปกติและพาสซีฟ เอฟเฟกต์นี้จะหายไปทันทีหลังจากที่ศัตรูได้รับความเสียหายเพิ่มเติมจากเอฟเฟกต์นี้)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Night Blooming Flower [3]",
+      "description": "Rage: 60% chance to convert all of the enemy's current base stat buffs into the corresponding stat debuffs, then create a Shield on the whole team that blocks damage equal to 70% of own Max HP for 4 round(s). While the Shield lasts, the whole team also gains 60% Direct Damage Reduction.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_492.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Beautiful Princess [3]",
+      "description": "Passive: Self: HP +70%, Defense +40%, Speed +120, Rage +50, Immunity +30%, Damage Reduction +30%. Basic Attack deals damage equal to 150% ATK, plus damage equal to 25% of your Max HP to all enemies, then has 60% chance to create a shield that blocks 1 hit(s) of damage for the whole team.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_493.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Joyful Festival [3]",
+      "description": "Passive: At the start of each round, increase own Max HP by 15% for 4 round(s) and reduce all enemies' Immunity by 20% for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_494.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Summer Night Vacation [3]",
+      "description": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), the whole team gains 4% Damage Reduction and 10% Damage Reduction cap for 2 round(s), then 85% chance to permanently create the effect Bubble on whoever just attacked. (Bubble: Enemies with this effect take 100% extra damage from normal attacks and passives. This effect disappears immediately after the enemy takes the extra damage from the effect).",
+      "icon_url": ""
+    }
+  ]
+}

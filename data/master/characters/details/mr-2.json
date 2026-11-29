@@ -1,0 +1,73 @@
+{
+  "id": "char-148",
+  "slug": "mr-2",
+  "name_en": "Mr 2",
+  "name_th": "Mr 2",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mr-2__162__Kartu.png",
+  "stats": {
+    "ATK": 5258,
+    "HP": 19897,
+    "DEF": 632,
+    "SPD": 652
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Crane Fist [2]",
+      "name_th": "หมัดนกกระเรียน [2]",
+      "description_en": "Rage: Deals damage (95% ATK) back-line enemies and increase own ATK by 30% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (95% ATK) ศัตรูในแนวหลัง และเพิ่ม ATK ของตัวเอง 30% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_708.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Valiant [2]",
+      "name_th": "วาเลียนท์ [2]",
+      "description_en": "Passive: Increase ATK 25% and HP 30%",
+      "description_th": "ติดตัว: เพิ่ม ATK 25% และ HP 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_191.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wreak Havoc [1]",
+      "name_th": "สร้างความหายนะ [1]",
+      "description_en": "Passive: On Basic Attack, deal damage (75% ATK) 2 random enemies.",
+      "description_th": "ติดตัว: เมื่อโจมตีปกติ สร้างความเสียหาย (75% ATK) ศัตรู 2 ตัวแบบสุ่ม",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_203.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Crane Fist [2]",
+      "description": "Rage: Deals damage (95% ATK) back-line enemies and increase own ATK by 30% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_708.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Valiant [2]",
+      "description": "Passive: Increase ATK 25% and HP 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_191.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Wreak Havoc [1]",
+      "description": "Passive: On Basic Attack, deal damage (75% ATK) 2 random enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_203.png"
+    }
+  ]
+}

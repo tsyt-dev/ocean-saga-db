@@ -1,0 +1,73 @@
+{
+  "id": "char-111",
+  "slug": "koby",
+  "name_en": "Koby",
+  "name_th": "Koby",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Koby__154__Kartu.png",
+  "stats": {
+    "ATK": 1787,
+    "HP": 27402,
+    "DEF": 621,
+    "SPD": 600
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dragon Kick [2]",
+      "name_th": "ดราก้อนคิก [2]",
+      "description_en": "Rage: Deals damage (180% ATK) 1 enemies and heal self (135% ATK)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู 1 ตัว และรักษาตัวเอง (135% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_720.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Swift Blade [2]",
+      "name_th": "สวิฟต์เบลด [2]",
+      "description_en": "Passive: When an enemy blocks an attack, self-heal equal to (100% ATK)",
+      "description_th": "ติดตัว: เมื่อศัตรูบล็อกการโจมตี จะรักษาตัวเองเท่ากับ (100% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "HP Boost [2]",
+      "name_th": "บูสต์ HP [2]",
+      "description_en": "Passive: Self: HP +40%",
+      "description_th": "ติดตัว: ตนเอง: HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dragon Kick [2]",
+      "description": "Rage: Deals damage (180% ATK) 1 enemies and heal self (135% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_720.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Swift Blade [2]",
+      "description": "Passive: When an enemy blocks an attack, self-heal equal to (100% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "HP Boost [2]",
+      "description": "Passive: Self: HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    }
+  ]
+}

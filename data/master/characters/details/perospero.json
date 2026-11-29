@@ -1,0 +1,90 @@
+{
+  "id": "char-169",
+  "slug": "perospero",
+  "name_en": "Perospero",
+  "name_th": "Perospero",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Perospero__639__Kartu.png",
+  "stats": {
+    "ATK": 99454,
+    "HP": 1183633,
+    "DEF": 2020,
+    "SPD": 1503
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Troublesome Demon Candy [3]",
+      "name_th": "ลูกอมปีศาจเจ้าปัญหา [3]",
+      "description_en": "Rage: Increases own Defense Penetration by 40% for 4 round(s). Attacks all enemies 2 time(s), each dealing damage 250% ATK plus the effect Explosive Candy on the target for 1 rounds. (Explosive Candy: At the end of the round, deals direct damage equal to 10% of the target's Max HP (max 1000% ATK the effect creator), and when it disappears it spreads to 2 random enemy targets (can hit the same target again), stackable, up to 70 stacks per target).",
+      "description_th": "ท่าไม้ตาย: เพิ่มการเจาะเกราะป้องกันของตัวเอง 40% เป็นเวลา 4 เทิร์น โจมตีศัตรูทั้งหมด 2 ครั้ง โดยแต่ละครั้งสร้างความเสียหาย 250% ATK บวกกับเอฟเฟกต์ Explosive Candy บนเป้าหมายเป็นเวลา 1 เทิร์น (ลูกอมระเบิด: เมื่อสิ้นสุดเทิร์น สร้างความเสียหายโดยตรงเท่ากับ 10% ของ HP สูงสุดของเป้าหมาย (ผู้สร้างเอฟเฟกต์ ATK สูงสุด 1000%) และเมื่อมันหายไป มันจะกระจายไปยังเป้าหมายศัตรูแบบสุ่ม 2 เป้าหมาย (สามารถโจมตีเป้าหมายเดิมได้อีกครั้ง) สามารถซ้อนกันได้ สูงสุด 70 สแต็คต่อเป้าหมาย)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Charlotte Family [3]",
+      "name_th": "ชาร์ลอตต์ แฟมิลี่ [3]",
+      "description_en": "Passive: Self: ATK +30%, Defense Penetration +70%, Damage Reduction +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK plus 25% chance to Stun the target for 2 rounds; the Stun ignores Immunity.",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, เจาะเกราะ +70%, ลดความเสียหาย +30%, โกรธ +50, ความเร็ว +120, ภูมิคุ้มกันสร้างความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK บวกโอกาส 25% ที่จะทำให้เป้าหมายมึนงงเป็นเวลา 2 เทิร์น สตันจะเพิกเฉยต่อภูมิคุ้มกัน",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Power Absorption [3]",
+      "name_th": "การดูดซับพลังงาน [3]",
+      "description_en": "Passive: While self is alive, at the end of each round, for each effect Explosive Candy currently on the enemy, permanently increase own Defense Penetration by 2%. Also heal all allies for 75% ATK multiplied by the number of stacks Explosive Candy currently on the enemy.",
+      "description_th": "ติดตัว: ขณะที่ตัวเองยังมีชีวิตอยู่ เมื่อสิ้นสุดแต่ละเทิร์น สำหรับแต่ละเอฟเฟกต์ Explosive Candy ที่อยู่บนศัตรู จะเพิ่มการเจาะเกราะป้องกันของตัวเองอย่างถาวร 2% รักษาพันธมิตรทั้งหมดด้วย ATK 75% คูณด้วยจำนวน Stacks Explosive Candy ที่ศัตรูมีอยู่",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Candy Controller [3]",
+      "name_th": "ตัวควบคุมลูกกวาด [3]",
+      "description_en": "Passive: At the start of each round, permanently increase own End-of-Round DMG dealt by 35%, then remove 1 Immortality, Indestructible, Immunity, etc. effect(s) from the whole enemy team, and for every 1% Defense Penetration, increase own ATK by 5% for 1 round(s). Also damage taken each time does not exceed 35% of own Max HP (excluding end-of-round damage).",
+      "description_th": "ติดตัว: เมื่อเริ่มต้นแต่ละเทิร์น เพิ่ม DMG เมื่อสิ้นสุดเทิร์นของตัวเองอย่างถาวร 35% จากนั้นลบเอฟเฟกต์อมตะ ทำลายไม่ได้ ภูมิคุ้มกัน ฯลฯ 1 รายการออกจากทีมศัตรูทั้งหมด และสำหรับทุก ๆ 1% การเจาะเกราะป้องกัน เพิ่ม ATK ของตัวเอง 5% เป็นเวลา 1 เทิร์น นอกจากนี้ความเสียหายที่ได้รับในแต่ละครั้งจะไม่เกิน 35% ของ HP สูงสุดของตัวเอง (ไม่รวมความเสียหายเมื่อจบเทิร์น)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Troublesome Demon Candy [3]",
+      "description": "Rage: Increases own Defense Penetration by 40% for 4 round(s). Attacks all enemies 2 time(s), each dealing damage 250% ATK plus the effect Explosive Candy on the target for 1 rounds. (Explosive Candy: At the end of the round, deals direct damage equal to 10% of the target's Max HP (max 1000% ATK the effect creator), and when it disappears it spreads to 2 random enemy targets (can hit the same target again), stackable, up to 70 stacks per target).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Charlotte Family [3]",
+      "description": "Passive: Self: ATK +30%, Defense Penetration +70%, Damage Reduction +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK plus 25% chance to Stun the target for 2 rounds; the Stun ignores Immunity.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Power Absorption [3]",
+      "description": "Passive: While self is alive, at the end of each round, for each effect Explosive Candy currently on the enemy, permanently increase own Defense Penetration by 2%. Also heal all allies for 75% ATK multiplied by the number of stacks Explosive Candy currently on the enemy.",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Candy Controller [3]",
+      "description": "Passive: At the start of each round, permanently increase own End-of-Round DMG dealt by 35%, then remove 1 Immortality, Indestructible, Immunity, etc. effect(s) from the whole enemy team, and for every 1% Defense Penetration, increase own ATK by 5% for 1 round(s). Also damage taken each time does not exceed 35% of own Max HP (excluding end-of-round damage).",
+      "icon_url": ""
+    }
+  ]
+}

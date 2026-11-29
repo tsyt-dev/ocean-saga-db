@@ -1,0 +1,90 @@
+{
+  "id": "char-146",
+  "slug": "moria",
+  "name_en": "Moria",
+  "name_th": "Moria",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Moria__89__Kartu.png",
+  "stats": {
+    "ATK": 71403,
+    "HP": 1008777,
+    "DEF": 1735,
+    "SPD": 1209
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Demon Bat [3]",
+      "name_th": "ค้างคาวปีศาจ [3]",
+      "description_en": "Rage: Deals damage (148% ATK) the enemy team with 50% chance to freeze enemies for 2 round(s). Self gains 50 Rage.",
+      "description_th": "โกรธ: สร้างความเสียหาย (148% ATK) ทีมศัตรู โดยมีโอกาส 50% ที่จะทำให้ศัตรูแช่แข็งเป็นเวลา 2 เทิร์น ตนเองได้รับค่าค่า Rage 50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_714.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Metal Breaker [3]",
+      "name_th": "เครื่องสกัดโลหะ (3)",
+      "description_en": "Passive: Increase Defense Penetration 40%, ATK 40% and HP 25%",
+      "description_th": "ติดตัว: เพิ่มการเจาะเกราะ 40%, ATK 40% และ HP 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_190.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Corpse Heart [3]",
+      "name_th": "หัวใจศพ [3]",
+      "description_en": "Passive: Taking damage from Rage skills or basic attacks reduces (9% ATK) that enemy, and self gains (20% ATK) for 3 rounds",
+      "description_th": "ติดตัว: การได้รับความเสียหายจากทักษะค่า Rageหรือการโจมตีปกติจะลด (9% ATK) ศัตรูนั้น และตัวเองได้รับ (20% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_139.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Control [3]",
+      "name_th": "คอนโทรล [3]",
+      "description_en": "Passive: Frozen enemies take increased damage (160% ATK)",
+      "description_th": "ติดตัว: ศัตรูที่ถูกแช่แข็งได้รับความเสียหายเพิ่มขึ้น (160% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_172.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Demon Bat [3]",
+      "description": "Rage: Deals damage (148% ATK) the enemy team with 50% chance to freeze enemies for 2 round(s). Self gains 50 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_714.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Metal Breaker [3]",
+      "description": "Passive: Increase Defense Penetration 40%, ATK 40% and HP 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_190.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Corpse Heart [3]",
+      "description": "Passive: Taking damage from Rage skills or basic attacks reduces (9% ATK) that enemy, and self gains (20% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_139.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Control [3]",
+      "description": "Passive: Frozen enemies take increased damage (160% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_172.png"
+    }
+  ]
+}

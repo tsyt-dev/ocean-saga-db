@@ -1,0 +1,90 @@
+{
+  "id": "char-049",
+  "slug": "carrot-sulong",
+  "name_en": "Carrot Sulong",
+  "name_th": "Carrot Sulong",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Carrot-Sulong__543__Kartu.png",
+  "stats": {
+    "ATK": 45583,
+    "HP": 1219746,
+    "DEF": 2641,
+    "SPD": 1410
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Killer Blow [3]",
+      "name_th": "คิลเลอร์ โบลว์ [3]",
+      "description_en": "Rage: Attack the single enemy with the highest HP, dealing damage equal to 80% of own Max HP and Stunning the target for 2 rounds. For every 1% of own HP lost, this damage increases by 25% (max +2500%). Then self is empowered, gaining 40% Max HP and 20% DMG Reduction for 4 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูเดี่ยวด้วย HP สูงสุด สร้างความเสียหายเท่ากับ 80% ของ HP สูงสุดของตัวเอง และสตันเป้าหมายเป็นเวลา 2 เทิร์น ทุกๆ 1% ของ HP ที่เสียไป ความเสียหายนี้จะเพิ่มขึ้น 25% (สูงสุด +2500%) จากนั้นตนเองจะได้รับการเสริมพลัง โดยได้รับ HP สูงสุด 40% และลดความเสียหาย 20% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_544.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mink Tribe [3]",
+      "name_th": "ชนเผ่ามิงค์ [3]",
+      "description_en": "Passive: Self: HP +70%, Speed +120, Rage +50, Immunity +70%, Crit DMG Reduction +60%. Basic Attack hits the highest-HP enemy, dealing damage equal to 35% Max HP of self, for every 1% HP lost this attack's damage increase 15% (max +1500%), then you restore 25% of Max HP.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ความเร็ว +120, ค่า Rage +50, ภูมิคุ้มกัน +70%, ลดความเสียหายคริติคอล +60% การโจมตีปกติโจมตีศัตรูที่มี HP สูงสุด สร้างความเสียหายเท่ากับ 35% HP สูงสุดของตัวเอง ทุกๆ 1% HP ที่สูญเสียไป ความเสียหายของการโจมตีนี้จะเพิ่มขึ้น 15% (สูงสุด +1500%) จากนั้นคุณจะฟื้นฟู 25% ของ Max HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_545.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Resilient Constitution [3]",
+      "name_th": "รัฐธรรมนูญที่ยืดหยุ่น [3]",
+      "description_en": "Passive: At the start of the battle, inflict the effect Taunt on all enemies for 2 rounds. (Taunt: Cannot use Rage skills and is forced to attack the one who applied the effect, can be removed).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ยั่วยุให้กับศัตรูทั้งหมดเป็นเวลา 2 เทิร์น (ยั่วยุ: ไม่สามารถใช้ทักษะค่า Rageได้ และถูกบังคับให้โจมตีผู้ที่ใช้เอฟเฟกต์ สามารถลบออกได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sulong Awakening [3]",
+      "name_th": "ปลุกพลังสุหลง [3]",
+      "description_en": "Passive: At the start of each round, convert 90% of current HP into Moonlight Shield lasts 5 rounds (Moonlight Shield: while it exists, gains 65% Direct DMG Reduction, and when broken, deals True DMG equal to 300% of the value of Moonlight Shield to the attacker, stackable; if broken by End-of-Round DMG or it disappears on its own, it will not deal damage).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น แปลง 90% ของ HP ปัจจุบันเป็น Moonlight Shield เป็นเวลา 5 เทิร์น (Moonlight Shield: ขณะที่มีอยู่ จะได้รับลด DMG โดยตรง 65% และเมื่อพังจะสร้าง True DMG เท่ากับ 300% ของมูลค่าของ Moonlight Shield ให้กับผู้โจมตี ซ้อนกันได้ หากหักด้วย DMG เมื่อจบเทิร์นหรือหายไปเอง จะไม่สร้างความเสียหาย)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_547.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Killer Blow [3]",
+      "description": "Rage: Attack the single enemy with the highest HP, dealing damage equal to 80% of own Max HP and Stunning the target for 2 rounds. For every 1% of own HP lost, this damage increases by 25% (max +2500%). Then self is empowered, gaining 40% Max HP and 20% DMG Reduction for 4 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_544.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Mink Tribe [3]",
+      "description": "Passive: Self: HP +70%, Speed +120, Rage +50, Immunity +70%, Crit DMG Reduction +60%. Basic Attack hits the highest-HP enemy, dealing damage equal to 35% Max HP of self, for every 1% HP lost this attack's damage increase 15% (max +1500%), then you restore 25% of Max HP.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_545.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Resilient Constitution [3]",
+      "description": "Passive: At the start of the battle, inflict the effect Taunt on all enemies for 2 rounds. (Taunt: Cannot use Rage skills and is forced to attack the one who applied the effect, can be removed).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sulong Awakening [3]",
+      "description": "Passive: At the start of each round, convert 90% of current HP into Moonlight Shield lasts 5 rounds (Moonlight Shield: while it exists, gains 65% Direct DMG Reduction, and when broken, deals True DMG equal to 300% of the value of Moonlight Shield to the attacker, stackable; if broken by End-of-Round DMG or it disappears on its own, it will not deal damage).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_547.png"
+    }
+  ]
+}

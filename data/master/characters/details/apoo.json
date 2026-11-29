@@ -1,0 +1,90 @@
+{
+  "id": "char-012",
+  "slug": "apoo",
+  "name_en": "Apoo",
+  "name_th": "Apoo",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Apoo__126__Kartu.png",
+  "stats": {
+    "ATK": 35223,
+    "HP": 549850,
+    "DEF": 1476,
+    "SPD": 1231
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Poison Sound [3]",
+      "name_th": "เสียงพิษ [3]",
+      "description_en": "Rage: Deals damage (72% ATK) the enemy team and poison the enemy team (102% ATK) 3 round(s)",
+      "description_th": "โกรธ: สร้างความเสียหาย (72% ATK) ทีมศัตรู และวางยาพิษทีมศัตรู (102% ATK) 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_686.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Absorb [3]",
+      "name_th": "ดูดซับ [3]",
+      "description_en": "Passive: Basic Attack has a 80% chance to poison equal to (80% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 80% ที่จะสร้างพิษเท่ากับ (80% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Soul Fury [3]",
+      "name_th": "โซลฟิวรี่ [3]",
+      "description_en": "Passive: When dying, poisons the entire enemy team with (105% ATK) for 3 rounds",
+      "description_th": "ติดตัว: เมื่อตาย จะทำให้ศัตรูทั้งทีมติดพิษ (105% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_157.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poison Armor [3]",
+      "name_th": "เกราะพิษ [3]",
+      "description_en": "Passive: When taking damage from a Basic Attack or Rage, 60% chance to poison equal to (72% ATK) for 3 rounds",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage มีโอกาส 60% ที่จะติดพิษเท่ากับ (72% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_205.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Poison Sound [3]",
+      "description": "Rage: Deals damage (72% ATK) the enemy team and poison the enemy team (102% ATK) 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_686.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Absorb [3]",
+      "description": "Passive: Basic Attack has a 80% chance to poison equal to (80% ATK) for 2 rounds",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Soul Fury [3]",
+      "description": "Passive: When dying, poisons the entire enemy team with (105% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_157.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Poison Armor [3]",
+      "description": "Passive: When taking damage from a Basic Attack or Rage, 60% chance to poison equal to (72% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_205.png"
+    }
+  ]
+}

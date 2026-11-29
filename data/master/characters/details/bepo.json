@@ -1,0 +1,90 @@
+{
+  "id": "char-022",
+  "slug": "bepo",
+  "name_en": "Bepo",
+  "name_th": "Bepo",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Bepo__124__Kartu.png",
+  "stats": {
+    "ATK": 26817,
+    "HP": 613336,
+    "DEF": 1528,
+    "SPD": 1298
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Kungfu Panda",
+      "name_th": "[3] กังฟูแพนด้า",
+      "description_en": "Rage: Deals damage (230% ATK) 1 random back-line enemies. Assassin enemies will be poisoned (70% ATK) for 2 rounds.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (230% ATK) สุ่มศัตรู 1 ตัวในแนวหลัง ศัตรูนักฆ่าจะถูกวางพิษ (70% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Feign Death [3]",
+      "name_th": "แกล้งตาย [3]",
+      "description_en": "Passive: Increase self 30% Crit and 50% Crit Damage",
+      "description_th": "ติดตัว: เพิ่มความเสียหายคริติคอลให้กับตนเอง 30% และความเสียหายคริติคอล 50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_179.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Return Journey [3]",
+      "name_th": "เดินทางกลับ [3]",
+      "description_en": "Passive: On Basic Attack, deal damage (120% ATK) the enemy with the lowest HP and reduce ATK by 20% for 3 round(s)",
+      "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (120% ATK) ศัตรูที่มี HP ต่ำสุด และลด ATK ลง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poison [3]",
+      "name_th": "ยาพิษ [3]",
+      "description_en": "Passive: Basic Attack has 50% chance to poison equal to (125% ATK) for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะสร้างพิษเท่ากับ (125% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Kungfu Panda",
+      "description": "Rage: Deals damage (230% ATK) 1 random back-line enemies. Assassin enemies will be poisoned (70% ATK) for 2 rounds.",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Feign Death [3]",
+      "description": "Passive: Increase self 30% Crit and 50% Crit Damage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_179.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Return Journey [3]",
+      "description": "Passive: On Basic Attack, deal damage (120% ATK) the enemy with the lowest HP and reduce ATK by 20% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Poison [3]",
+      "description": "Passive: Basic Attack has 50% chance to poison equal to (125% ATK) for 2 rounds.",
+      "icon_url": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-024",
+  "slug": "black-cage-hina",
+  "name_en": "Black Cage Hina",
+  "name_th": "Black Cage Hina",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Black-Cage-Hina__600__Kartu.png",
+  "stats": {
+    "ATK": 135474,
+    "HP": 1022228,
+    "DEF": 2201,
+    "SPD": 1448
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Iron Prison Lockdown [3]",
+      "name_th": "ล็อกดาวน์เรือนจำเหล็ก [3]",
+      "description_en": "Rage: Increases own True DMG by 15% and Immunity by 15% for 4 round(s), then attacks all enemies, dealing damage 500% ATK, plus True DMG equal to 700% ATK of the target (max 2000% of own ATK). Also targets hit have 65% chance to receive a Mark Binding lasts 2 rounds (Binding: Cannot act. When attacked, is guaranteed to be hit; Immortality, Immunity, Dodge... effects are all nullified (excluding damage-and-effect skipping), not affected by Immunity, can be removed)",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม True DMG ของตัวเอง 15% และภูมิคุ้มกัน 15% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหาย 500% ATK บวก True DMG เท่ากับ 700% ATK ของเป้าหมาย (สูงสุด 2000% ของ ATK ของตัวเอง) นอกจากนี้เป้าหมายที่โดนยังมีโอกาส 65% ที่จะได้รับ Mark Binding เป็นเวลา 2 เทิร์น (Binding: ไม่สามารถกระทำได้ เมื่อถูกโจมตี รับประกันว่าจะถูกโจมตี; Immortality, Immunity, Dodge... เอฟเฟกต์ทั้งหมดจะไร้ผล (ไม่รวมการข้ามความเสียหายและเอฟเฟกต์) ไม่ได้รับผลกระทบจาก Immunity สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_620.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Iron Ring Lock [3]",
+      "name_th": "ห่วงล็อคเหล็ก (3)",
+      "description_en": "Passive: Self: ATK +70%, True DMG +30%, Immunity +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 200% ATK, plus True DMG equal to 300% ATK of the target (max 1200% of own ATK), and self gains 8% DMG Reduction for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, ดาเมจแท้ (True DMG) +30%, ภูมิคุ้มกัน +30%, ค่า Rage +50, ความเร็ว +120, ภูมิคุ้มกันความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 200% ATK บวกกับ True DMG เท่ากับ 300% ATK ของเป้าหมาย (สูงสุด 1200% ของ ATK ของตัวเอง) และตัวเองจะได้รับลด DMG 8% เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mobile Trap [3]",
+      "name_th": "กับดักเคลื่อนที่ [3]",
+      "description_en": "Passive: When hit by a Basic Attack or Rage (including passives), self gains 30% ATK and 5% Max HP for 4 round(s), then counterattacks all enemies with a Basic Attack.",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage (รวมถึงติดตัวด้วย) ตัวเองจะได้รับ ATK 30% และ HP สูงสุด 5% เป็นเวลา 4 เทิร์น จากนั้นโจมตีสวนกลับศัตรูทั้งหมดด้วยการโจมตีปกติ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_622.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Iron Prison Defense [3]",
+      "name_th": "การป้องกันเรือนจำเหล็ก [3]",
+      "description_en": "Passive: At the start of the battle, permanently increase own Damage Reduction by 25%; damage taken each time does not exceed 30% of own Max HP (excluding end-of-round damage)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มการลดความเสียหายของตัวเองอย่างถาวร 25%; ความเสียหายที่ได้รับในแต่ละครั้งไม่เกิน 30% ของ HP สูงสุดของตัวเอง (ไม่รวมความเสียหายเมื่อจบเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_623.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Iron Prison Lockdown [3]",
+      "description": "Rage: Increases own True DMG by 15% and Immunity by 15% for 4 round(s), then attacks all enemies, dealing damage 500% ATK, plus True DMG equal to 700% ATK of the target (max 2000% of own ATK). Also targets hit have 65% chance to receive a Mark Binding lasts 2 rounds (Binding: Cannot act. When attacked, is guaranteed to be hit; Immortality, Immunity, Dodge... effects are all nullified (excluding damage-and-effect skipping), not affected by Immunity, can be removed)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_620.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Iron Ring Lock [3]",
+      "description": "Passive: Self: ATK +70%, True DMG +30%, Immunity +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 200% ATK, plus True DMG equal to 300% ATK of the target (max 1200% of own ATK), and self gains 8% DMG Reduction for 2 rounds.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Mobile Trap [3]",
+      "description": "Passive: When hit by a Basic Attack or Rage (including passives), self gains 30% ATK and 5% Max HP for 4 round(s), then counterattacks all enemies with a Basic Attack.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_622.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Iron Prison Defense [3]",
+      "description": "Passive: At the start of the battle, permanently increase own Damage Reduction by 25%; damage taken each time does not exceed 30% of own Max HP (excluding end-of-round damage)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_623.png"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "char-075",
+  "slug": "gin",
+  "name_en": "Gin",
+  "name_th": "Gin",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Gin__224__Kartu.png",
+  "stats": {
+    "ATK": 313,
+    "HP": 2175,
+    "DEF": 348,
+    "SPD": 291
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dagger [1]",
+      "name_th": "กริช [1]",
+      "description_en": "Rage: Deals damage (100% ATK) enemies and stun for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) ศัตรูและสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_20.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Boost [1]",
+      "name_th": "บูสต์ป้องกัน [1]",
+      "description_en": "Passive: Self: Defense +16%",
+      "description_th": "ติดตัว: ตนเอง: ป้องกัน +16%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dagger [1]",
+      "description": "Rage: Deals damage (100% ATK) enemies and stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_20.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Defense Boost [1]",
+      "description": "Passive: Self: Defense +16%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    }
+  ]
+}

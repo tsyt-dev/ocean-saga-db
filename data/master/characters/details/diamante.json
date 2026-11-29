@@ -1,0 +1,73 @@
+{
+  "id": "char-062",
+  "slug": "diamante",
+  "name_en": "Diamante",
+  "name_th": "Diamante",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Diamante__180__Kartu.png",
+  "stats": {
+    "ATK": 3034,
+    "HP": 25263,
+    "DEF": 621,
+    "SPD": 703
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Snake Sword [2]",
+      "name_th": "ดาบงู [2]",
+      "description_en": "Rage: Deals damage (160% ATK) enemies and heal front-line allies (90% ATK)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (160% ATK) ศัตรู และรักษาพันธมิตรในแนวหน้า (90% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_687.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Arena Hero Lv. 2 [2]",
+      "name_th": "อารีน่าฮีโร่ Lv. 2 [2]",
+      "description_en": "Passive: On Basic Attack, reduce enemy Defense Penetration by 20% for 3 round(s).",
+      "description_th": "ติดตัว: ในการโจมตีปกติ ลดการเจาะป้องกันของศัตรูลง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_156.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [2]",
+      "name_th": "การฟื้นตัว [2]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, 50% chance to self-heal equal to (55% ATK).",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ โอกาส 50% ที่จะรักษาตัวเองเท่ากับ (55% ATK)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Snake Sword [2]",
+      "description": "Rage: Deals damage (160% ATK) enemies and heal front-line allies (90% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_687.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Arena Hero Lv. 2 [2]",
+      "description": "Passive: On Basic Attack, reduce enemy Defense Penetration by 20% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_156.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Recovery [2]",
+      "description": "Passive: When taking Rage & Basic Attack damage, 50% chance to self-heal equal to (55% ATK).",
+      "icon_url": ""
+    }
+  ]
+}

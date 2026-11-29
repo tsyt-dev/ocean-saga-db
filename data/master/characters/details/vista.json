@@ -1,0 +1,90 @@
+{
+  "id": "char-223",
+  "slug": "vista",
+  "name_en": "Vista",
+  "name_th": "Vista",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Vista__72__Kartu.png",
+  "stats": {
+    "ATK": 18215,
+    "HP": 1089159,
+    "DEF": 1579,
+    "SPD": 1223
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Flower Dance [3]",
+      "name_th": "ระบำดอกไม้ [3]",
+      "description_en": "Rage: Deals damage (260% ATK) the enemy with the lowest HP and reduce (30% ATK) enemies for 2 round(s) with 75% chance to inflict extra bleed (520% ATK) 1 round(s)",
+      "description_th": "โกรธ: สร้างความเสียหาย (260% ATK) ศัตรูที่มี HP ต่ำสุด และลดศัตรู (30% ATK) เป็นเวลา 2 เทิร์น โดยมีโอกาส 75% ที่จะทำให้เลือดออกพิเศษ (520% ATK) 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_42.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Great Swordsman [3]",
+      "name_th": "นักดาบผู้ยิ่งใหญ่ [3]",
+      "description_en": "Passive: Self: HP +40% and Defense Penetration +36%",
+      "description_th": "ติดตัว: ตนเอง: HP +40% และเจาะเกราะป้องกัน +36%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_750.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Earth Shatter [3]",
+      "name_th": "แผ่นดินแตก [3]",
+      "description_en": "Passive: Basic Attack increases 16,8% Defense Penetration and 14% Crit",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มการเจาะเกราะป้องกัน 16.8% และคริติคอล 14%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_167.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Angry Gentleman [3]",
+      "name_th": "สุภาพบุรุษขี้โมโห [3]",
+      "description_en": "Passive: When HP drops below 50%, instantly gains (100% ATK) for 3 rounds (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับ (100% ATK) ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Flower Dance [3]",
+      "description": "Rage: Deals damage (260% ATK) the enemy with the lowest HP and reduce (30% ATK) enemies for 2 round(s) with 75% chance to inflict extra bleed (520% ATK) 1 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_42.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Great Swordsman [3]",
+      "description": "Passive: Self: HP +40% and Defense Penetration +36%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_750.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Earth Shatter [3]",
+      "description": "Passive: Basic Attack increases 16,8% Defense Penetration and 14% Crit",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_167.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Angry Gentleman [3]",
+      "description": "Passive: When HP drops below 50%, instantly gains (100% ATK) for 3 rounds (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ]
+}

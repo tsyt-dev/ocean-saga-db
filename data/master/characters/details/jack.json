@@ -1,0 +1,90 @@
+{
+  "id": "char-095",
+  "slug": "jack",
+  "name_en": "Jack",
+  "name_th": "Jack",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Jack__423__Kartu.png",
+  "stats": {
+    "ATK": 41109,
+    "HP": 1411749,
+    "DEF": 6604,
+    "SPD": 1185
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Fierce Thunder Slash [3]",
+      "name_th": "สายฟ้าฟาดอันดุเดือด [3]",
+      "description_en": "Rage: Deals damage (350% ATK), plus direct damage equal to 15% of own Max HP to the enemy front line (Max (1000% ATK) self). Increase self DEF 30% and Healing Received 30% for 2 rounds.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (350% ATK) บวกกับความเสียหายโดยตรง 15% ของ HP สูงสุดของตนเองไปยังแนวหน้าของศัตรู (สูงสุด (1000% ATK) ด้วยตนเอง) เพิ่ม DEF ตนเอง 30% และรับการรักษา 30% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_360.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Immortal Body [3]",
+      "name_th": "ร่างกายอมตะ [3]",
+      "description_en": "Passive: Self: HP +60%, Defense +70%, Defense Penetration Resist +30%",
+      "description_th": "ติดตัว: ตนเอง: HP +60%, ป้องกัน +70%, ต้านทานการเจาะเกราะ +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_361.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Drought Disaster [3]",
+      "name_th": "ภัยแล้ง [3]",
+      "description_en": "Passive: At the start of each round, imprint a Mark Drought on front-line enemies for 1 rounds.(Drought: enemies with the brand take 50% of the damage Jack takes (excluding end-of-round DMG), up to 100% of Jack's Max HP, Drought does not stack)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ประทับตรา Drought บนศัตรูแนวหน้าเป็นเวลา 1 เทิร์น (ภัยแล้ง: ศัตรูที่มีแบรนด์จะได้รับความเสียหาย 50% ของความเสียหายที่แจ็คได้รับ (ไม่รวม DMG เมื่อสิ้นสุดเทิร์น) สูงสุด 100% ของ HP สูงสุดของแจ็ค ความแห้งแล้งจะไม่ทับซ้อนกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_362.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ancient Mammoth [3]",
+      "name_th": "แมมมอธโบราณ [3]",
+      "description_en": "Passive: When hit by Basic Attacks and Rage, recovers 3% Max HP. Also has a 30% chance to remove 1 debuff mark(s) from self.",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติและค่า Rage จะฟื้นฟู HP สูงสุด 3% มีโอกาส 30% ที่จะลบเครื่องหมายดีบัฟ 1 อันออกจากตนเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_363.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Fierce Thunder Slash [3]",
+      "description": "Rage: Deals damage (350% ATK), plus direct damage equal to 15% of own Max HP to the enemy front line (Max (1000% ATK) self). Increase self DEF 30% and Healing Received 30% for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_360.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Immortal Body [3]",
+      "description": "Passive: Self: HP +60%, Defense +70%, Defense Penetration Resist +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_361.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Drought Disaster [3]",
+      "description": "Passive: At the start of each round, imprint a Mark Drought on front-line enemies for 1 rounds.(Drought: enemies with the brand take 50% of the damage Jack takes (excluding end-of-round DMG), up to 100% of Jack's Max HP, Drought does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_362.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Ancient Mammoth [3]",
+      "description": "Passive: When hit by Basic Attacks and Rage, recovers 3% Max HP. Also has a 30% chance to remove 1 debuff mark(s) from self.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_363.png"
+    }
+  ]
+}

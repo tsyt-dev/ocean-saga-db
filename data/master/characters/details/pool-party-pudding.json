@@ -1,0 +1,90 @@
+{
+  "id": "char-171",
+  "slug": "pool-party-pudding",
+  "name_en": "Pool Party Pudding",
+  "name_th": "Pool Party Pudding",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Pool-Party-Pudding__486__Kartu.png",
+  "stats": {
+    "ATK": 50597,
+    "HP": 1350956,
+    "DEF": 2460,
+    "SPD": 1436
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Acting Genius",
+      "name_th": "[3] การแสดงอัจฉริยะ",
+      "description_en": "Rage: Attack all enemies 2 times, each time dealing damage equal to 250% ATK of the ally hero with the highest current ATK, to each target, with 85% chance to apply a Mark Memory of Chaos on the target for 4 rounds, and the enemy with the highest ATK also receives a 50% ATK reduction for 3 rounds. The higher the Crit and Crit DMG, the higher the damage dealt. (Memory of Chaos: Enemies with the Mark cannot be Revived).",
+      "description_th": "ท่าไม้ตาย: โจมตีศัตรูทั้งหมด 2 ครั้ง แต่ละครั้งสร้างความเสียหายเท่ากับ 250% ATK ของฮีโร่พันธมิตรที่มี ATK ปัจจุบันสูงสุดให้กับแต่ละเป้าหมาย โดยมีโอกาส 85% ที่จะติด Mark Memory of Chaos บนเป้าหมายเป็นเวลา 4 เทิร์น และศัตรูที่มี ATK สูงสุดยังจะได้รับการลด ATK 50% เป็นเวลา 3 เทิร์น ยิ่งคริติคอลและความเสียหายคริติคอลสูง ความเสียหายที่สร้างก็จะยิ่งมากขึ้นเท่านั้น (ความทรงจำแห่งความโกลาหล: ศัตรูที่มีเครื่องหมายไม่สามารถฟื้นคืนชีพได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_468.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Unique Swim Ring",
+      "name_th": "[3] ห่วงยางว่ายน้ำอันเป็นเอกลักษณ์",
+      "description_en": "Passive: Self: HP +35%, True DMG +70%, Speed +100, Rage +50, Crit +35%, Crit DMG +70%, Immunity +50%. Basic Attack hits the back-line enemy, dealing direct damage equal to 200% of the current ATK of your highest-ATK hero and has 50% chance to inflict Silence for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: HP +35%, ดาเมจแท้ (True DMG) +70%, ความเร็ว +100, ค่า Rage +50, คริติคอล +35%, ความเสียหายคริติคอล +70%, ภูมิคุ้มกัน +50% การโจมตีปกติโจมตีศัตรูในแนวหลัง สร้างความเสียหายโดยตรงเท่ากับ 200% ของ ATK ปัจจุบันของฮีโร่ที่ ATK สูงสุดของคุณ และมีโอกาส 50% ที่จะสร้างความเงียบเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_469.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Memory of Protection",
+      "name_th": "[3] ความทรงจำแห่งการปกป้อง",
+      "description_en": "Passive: At the start of the battle, create the effect Memory Guard on our whole side for 4 rounds, and the effect gains 50% Immunity for 2 rounds. (Memory Guard: Reduces all damage taken by 20% (including end-of-round DMG), and allies with this effect share the damage taken (shared damage excludes end-of-round DMG)).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Memory Guard ทั่วทั้งฝั่งของเราเป็นเวลา 4 เทิร์น และเอฟเฟกต์นี้จะได้รับการต้านทาน 50% เป็นเวลา 2 เทิร์น (Memory Guard: ลดความเสียหายทั้งหมดที่ได้รับ 20% (รวม DMG เมื่อจบเทิร์น) และพันธมิตรที่มีเอฟเฟกต์นี้จะแบ่งความเสียหายที่ได้รับ (ความเสียหายร่วมกันไม่รวม DMG เมื่อจบเทิร์น))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_470.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Joyful Cocktail",
+      "name_th": "[3] จอยฟูลค็อกเทล",
+      "description_en": "Passive: During the first 4 round(s) of battle, the first time self takes lethal damage it will not be defeated and instead restores 30% Max HP, then dispels all basic control effects on self. (This effect refreshes at the start of each new round).",
+      "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ ครั้งแรกที่ตนเองได้รับความเสียหายร้ายแรง จะไม่ถูกพ่ายแพ้ และจะฟื้นฟู HP สูงสุด 30% แทน จากนั้นจะลบล้างเอฟเฟกต์การควบคุมพื้นฐานทั้งหมดที่มีต่อตนเอง (เอฟเฟกต์นี้จะรีเฟรชเมื่อเริ่มเทิร์นใหม่แต่ละเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_471.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Acting Genius",
+      "description": "Rage: Attack all enemies 2 times, each time dealing damage equal to 250% ATK of the ally hero with the highest current ATK, to each target, with 85% chance to apply a Mark Memory of Chaos on the target for 4 rounds, and the enemy with the highest ATK also receives a 50% ATK reduction for 3 rounds. The higher the Crit and Crit DMG, the higher the damage dealt. (Memory of Chaos: Enemies with the Mark cannot be Revived).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_468.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Unique Swim Ring",
+      "description": "Passive: Self: HP +35%, True DMG +70%, Speed +100, Rage +50, Crit +35%, Crit DMG +70%, Immunity +50%. Basic Attack hits the back-line enemy, dealing direct damage equal to 200% of the current ATK of your highest-ATK hero and has 50% chance to inflict Silence for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_469.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Memory of Protection",
+      "description": "Passive: At the start of the battle, create the effect Memory Guard on our whole side for 4 rounds, and the effect gains 50% Immunity for 2 rounds. (Memory Guard: Reduces all damage taken by 20% (including end-of-round DMG), and allies with this effect share the damage taken (shared damage excludes end-of-round DMG)).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_470.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Joyful Cocktail",
+      "description": "Passive: During the first 4 round(s) of battle, the first time self takes lethal damage it will not be defeated and instead restores 30% Max HP, then dispels all basic control effects on self. (This effect refreshes at the start of each new round).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_471.png"
+    }
+  ]
+}

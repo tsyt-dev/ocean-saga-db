@@ -1,0 +1,56 @@
+{
+  "id": "char-116",
+  "slug": "kuro",
+  "name_en": "Kuro",
+  "name_th": "Kuro",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Kuro__218__Kartu.png",
+  "stats": {
+    "ATK": 710,
+    "HP": 2304,
+    "DEF": 306,
+    "SPD": 796
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Wolf Claw [1]",
+      "name_th": "กรงเล็บหมาป่า [1]",
+      "description_en": "Deal damage (133% ATK) to front-line enemies and reduce Speed by 20 for 2 round(s)",
+      "description_th": "สร้างความเสียหาย (133% ATK) ต่อศัตรูแนวหน้า และลดความเร็วลง 20 เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_693.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [1]",
+      "name_th": "บูสต์การโจมตี [1]",
+      "description_en": "Passive: Increase self 10% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Wolf Claw [1]",
+      "description": "Deal damage (133% ATK) to front-line enemies and reduce Speed by 20 for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_693.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [1]",
+      "description": "Passive: Increase self 10% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    }
+  ]
+}

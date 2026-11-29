@@ -1,0 +1,90 @@
+{
+  "id": "char-193",
+  "slug": "sanji-vinsmoke",
+  "name_en": "Sanji Vinsmoke",
+  "name_th": "Sanji Vinsmoke",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Sanji-Vinsmoke__405__Kartu.png",
+  "stats": {
+    "ATK": 48146,
+    "HP": 675129,
+    "DEF": 1683,
+    "SPD": 1246
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Demon Leg Sky Strike [3]",
+      "name_th": "ขาปีศาจฟาดฟ้า [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage (105% ATK), burns the target (350% ATK) plus damage equal to 35% of the target's Max HP for 5 rounds (max (2000% ATK) self for each Burn stack). Increase self Immunity 50% and DMG Reduction 50% for 3 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด สร้างความเสียหาย (105% ATK) เผาเป้าหมาย (350% ATK) บวกกับความเสียหายเท่ากับ 35% ของ HP สูงสุดของเป้าหมายเป็นเวลา 5 เทิร์น (สูงสุด (2000% ATK) ด้วยตนเองสำหรับแต่ละ Stack Burn) เพิ่มภูมิคุ้มกันตนเอง 50% และลดความเสียหาย 50% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_328.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Chef's Heart [3]",
+      "name_th": "หัวใจเชฟ [3]",
+      "description_en": "Passive: Increase HP 30%, ATK 30%, SPD 50, reduce End-of-Round DMG by 55%.",
+      "description_th": "ติดตัว: เพิ่ม HP 30%, ATK 30%, SPD 50, ลด DMG เมื่อจบเทิร์น 55%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_329.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Haki-Coated Black Leg [3]",
+      "name_th": "ขาเคลือบฮากิ สีดำ [3]",
+      "description_en": "Passive: Basic Attack hits the front-line and burns the target, dealing damage equal to 25% of the target's Max HP for 5 round(s) (up to 2000% of own ATK per Burn stack)",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีแนวหน้าและเผาเป้าหมาย สร้างความเสียหายเท่ากับ 25% ของ HP สูงสุดของเป้าหมายเป็นเวลา 5 เทิร์น (สูงสุด 2000% ของ ATK ของตัวเองต่อสแต็คการเผา)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_330.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Vinsmoke Prince [3]",
+      "name_th": "วินสโมค พรินซ์ [3]",
+      "description_en": "Passive: At the end of each round, burn deals 20% ATK damage for 5 round(s) for every 1 Rage the enemy has.",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น การเผาไหม้จะสร้างความเสียหาย 20% ATK เป็นเวลา 5 เทิร์น สำหรับทุก ๆ 1 Rage ที่ศัตรูมี",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Demon Leg Sky Strike [3]",
+      "description": "Rage: Attack all enemies, dealing damage (105% ATK), burns the target (350% ATK) plus damage equal to 35% of the target's Max HP for 5 rounds (max (2000% ATK) self for each Burn stack). Increase self Immunity 50% and DMG Reduction 50% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_328.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Chef's Heart [3]",
+      "description": "Passive: Increase HP 30%, ATK 30%, SPD 50, reduce End-of-Round DMG by 55%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_329.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Haki-Coated Black Leg [3]",
+      "description": "Passive: Basic Attack hits the front-line and burns the target, dealing damage equal to 25% of the target's Max HP for 5 round(s) (up to 2000% of own ATK per Burn stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_330.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Vinsmoke Prince [3]",
+      "description": "Passive: At the end of each round, burn deals 20% ATK damage for 5 round(s) for every 1 Rage the enemy has.",
+      "icon_url": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-174",
+  "slug": "raizo",
+  "name_en": "Raizo",
+  "name_th": "Raizo",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Raizo__435__Kartu.png",
+  "stats": {
+    "ATK": 82878,
+    "HP": 1420358,
+    "DEF": 1554,
+    "SPD": 1324
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lightning Shuriken [3]",
+      "name_th": "ชูริเคนสายฟ้า [3]",
+      "description_en": "Rage: Deals damage (150% ATK), plus direct damage equal to 15% of own Max HP (max (1000% ATK) self) on all enemies, and each target has 30% chance to be Seal (cannot recover Rage)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (150% ATK) บวกกับความเสียหายโดยตรง 15% ของ HP สูงสุดของตัวเอง (สูงสุด (1000% ATK) ของตัวเอง) กับศัตรูทั้งหมด และแต่ละเป้าหมายมีโอกาส 30% ที่จะปิดผนึก (ไม่สามารถฟื้นฟู Rage ได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_380.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Genius Ninja [3]",
+      "name_th": "นินจาอัจฉริยะ [3]",
+      "description_en": "Passive: Increases own ATK by 30%, HP by 50%, Immunity by 30% and Speed by 50.",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%, HP 50%, ภูมิคุ้มกัน 30% และความเร็ว 50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_381.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Time Travel [3]",
+      "name_th": "การเดินทางข้ามเวลา [3]",
+      "description_en": "Passive: At the start of each round, create Shield surrounds self (lasts 1 rounds). Allies have 50% chance to receive Shield but the effect is reduced by 50%. (Shield: Blocks all damage equal to 20% of own Max HP. When the blocked damage reaches the maximum, it Bursts and deals damage (500% ATK) on the enemy that destroys it, Shield will not Explode if it is destroyed by End-of-Round DMG, does not stack)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้างโล่ล้อมเทิร์นตัวเอง (คงอยู่ 1 เทิร์น) พันธมิตรมีโอกาส 50% ที่จะได้รับโล่ แต่เอฟเฟกต์ลดลง 50% (โล่: บล็อกความเสียหายทั้งหมดเท่ากับ 20% ของ HP สูงสุดของตนเอง เมื่อความเสียหายที่บล็อกไว้ถึงสูงสุด มันจะระเบิดและสร้างความเสียหาย (500% ATK) กับศัตรูที่ทำลายมัน โล่จะไม่ระเบิดหากถูกทำลายด้วย DMG เมื่อจบเทิร์น ไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_382.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Seal Fruit [3]",
+      "name_th": "ผลไม้ซีล [3]",
+      "description_en": "Passive: On Basic Attack, attack 2 random enemies and deal damage (130% ATK) plus direct DMG equal to 10% of own Max HP (max (1000% ATK) self), and has 30% chance to Seal the target for 1 rounds.",
+      "description_th": "ติดตัว: ในการโจมตีปกติ โจมตีศัตรูแบบสุ่ม 2 ตัวและสร้างความเสียหาย (130% ATK) บวก DMG โดยตรงเท่ากับ 10% ของ HP สูงสุดของตัวเอง (สูงสุด (1000% ATK) ตัวเอง) และมีโอกาส 30% ที่จะปิดผนึกเป้าหมายเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_383.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lightning Shuriken [3]",
+      "description": "Rage: Deals damage (150% ATK), plus direct damage equal to 15% of own Max HP (max (1000% ATK) self) on all enemies, and each target has 30% chance to be Seal (cannot recover Rage)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_380.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Genius Ninja [3]",
+      "description": "Passive: Increases own ATK by 30%, HP by 50%, Immunity by 30% and Speed by 50.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_381.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Time Travel [3]",
+      "description": "Passive: At the start of each round, create Shield surrounds self (lasts 1 rounds). Allies have 50% chance to receive Shield but the effect is reduced by 50%. (Shield: Blocks all damage equal to 20% of own Max HP. When the blocked damage reaches the maximum, it Bursts and deals damage (500% ATK) on the enemy that destroys it, Shield will not Explode if it is destroyed by End-of-Round DMG, does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_382.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Seal Fruit [3]",
+      "description": "Passive: On Basic Attack, attack 2 random enemies and deal damage (130% ATK) plus direct DMG equal to 10% of own Max HP (max (1000% ATK) self), and has 30% chance to Seal the target for 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_383.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-046",
+  "slug": "capone-bege",
+  "name_en": "Capone Bege",
+  "name_th": "Capone Bege",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Capone-Bege__432__Kartu.png",
+  "stats": {
+    "ATK": 59767,
+    "HP": 1452641,
+    "DEF": 1554,
+    "SPD": 1257
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Firetank Fortress [3]",
+      "name_th": "ป้อมถังดับเพลิง [3]",
+      "description_en": "Rage: Launch 3 waves of attacks at the enemy team, each wave dealing total damage equal to 50% of own Max HP split evenly among surviving enemy heroes (total damage per wave cannot exceed (2000% ATK) self).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตี 3 ระลอกใส่ทีมศัตรู แต่ละระลอกสร้างความเสียหายรวมเท่ากับ 50% ของ HP สูงสุดของตัวเอง แบ่งเท่าๆ กันระหว่างฮีโร่ศัตรูที่รอดชีวิต (ความเสียหายรวมต่อระลอกต้องไม่เกิน (2000% ATK) ของตัวเอง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_376.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mafia Captain [3]",
+      "name_th": "กัปตันมาเฟีย [3]",
+      "description_en": "Passive: Self: HP +50%, Defense Penetration +50%, Defense Penetration Resist +50%, True DMG +50%",
+      "description_th": "ติดตัว: ตนเอง: HP +50%, เจาะเกราะ +50%, ต้านทานเจาะเกราะ +50%, สร้างดาเมจแท้ (True DMG) +50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_377.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Untouchable [3]",
+      "name_th": "ไม่อาจแตะต้องได้ [3]",
+      "description_en": "Passive: At the end of each round, Purify self. (Purify: removes all stat-reducing debuffs)",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น ชำระล้างตัวเอง (ชำระล้าง: ลบดีบัฟลดสถานะทั้งหมด)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_378.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fortress Fruit [3]",
+      "name_th": "ผลไม้ป้อม [3]",
+      "description_en": "Passive: When an ally uses Rage, the fortress has a 50% chance to attack the enemy team, dealing total damage equal to 50% of its Max HP split evenly among surviving enemy heroes. (Total damage cannot exceed (2000% ATK) self)",
+      "description_th": "ติดตัว: เมื่อพันธมิตรใช้ Rage ป้อมปราการจะมีโอกาส 50% ที่จะโจมตีทีมศัตรู สร้างความเสียหายทั้งหมดเท่ากับ 50% ของ HP สูงสุด โดยแบ่งเท่า ๆ กันระหว่างฮีโร่ศัตรูที่รอดชีวิต (ความเสียหายรวมไม่เกิน (2000% ATK) ด้วยตนเอง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_379.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Firetank Fortress [3]",
+      "description": "Rage: Launch 3 waves of attacks at the enemy team, each wave dealing total damage equal to 50% of own Max HP split evenly among surviving enemy heroes (total damage per wave cannot exceed (2000% ATK) self).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_376.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Mafia Captain [3]",
+      "description": "Passive: Self: HP +50%, Defense Penetration +50%, Defense Penetration Resist +50%, True DMG +50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_377.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Untouchable [3]",
+      "description": "Passive: At the end of each round, Purify self. (Purify: removes all stat-reducing debuffs)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_378.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Fortress Fruit [3]",
+      "description": "Passive: When an ally uses Rage, the fortress has a 50% chance to attack the enemy team, dealing total damage equal to 50% of its Max HP split evenly among surviving enemy heroes. (Total damage cannot exceed (2000% ATK) self)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_379.png"
+    }
+  ]
+}

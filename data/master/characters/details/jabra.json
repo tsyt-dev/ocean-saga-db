@@ -1,0 +1,73 @@
+{
+  "id": "char-094",
+  "slug": "jabra",
+  "name_en": "Jabra",
+  "name_th": "Jabra",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Jabra__177__Kartu.png",
+  "stats": {
+    "ATK": 2267,
+    "HP": 20275,
+    "DEF": 654,
+    "SPD": 603
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ice Wolf [2]",
+      "name_th": "หมาป่าน้ำแข็ง [2]",
+      "description_en": "Rage: Deals damage (90% ATK) back-line enemies and reduce Skill DMG by 35% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (90% ATK) ศัตรูในแนวหลัง และลด DMG ทักษะลง 35% เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "HP Boost [2]",
+      "name_th": "บูสต์ HP [2]",
+      "description_en": "Passive: Self: HP +30%",
+      "description_th": "ติดตัว: ตนเอง: HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Storm [2]",
+      "name_th": "พายุ [2]",
+      "description_en": "Passive: When taking damage from a Basic Attack or Rage, gain 35% Skill DMG for 2 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage จะได้รับความเสียหายทักษะ 35% เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ice Wolf [2]",
+      "description": "Rage: Deals damage (90% ATK) back-line enemies and reduce Skill DMG by 35% for 2 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "HP Boost [2]",
+      "description": "Passive: Self: HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Storm [2]",
+      "description": "Passive: When taking damage from a Basic Attack or Rage, gain 35% Skill DMG for 2 round(s)",
+      "icon_url": ""
+    }
+  ]
+}

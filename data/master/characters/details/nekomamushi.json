@@ -1,0 +1,90 @@
+{
+  "id": "char-158",
+  "slug": "nekomamushi",
+  "name_en": "Nekomamushi",
+  "name_th": "Nekomamushi",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Nekomamushi__444__Kartu.png",
+  "stats": {
+    "ATK": 64194,
+    "HP": 1321902,
+    "DEF": 1683,
+    "SPD": 1330
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Red Cat Dance [3]",
+      "name_th": "การเต้นรำของแมวแดง [3]",
+      "description_en": "Rage: Deals damage (200% ATK) plus direct DMG equal to 25% of the target's Max HP (max (1500% ATK) of self) on 4 random targets.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (200% ATK) บวก DMG โดยตรงเท่ากับ 25% ของ HP สูงสุดของเป้าหมาย (สูงสุด (1500% ATK) ของตัวเอง) บนเป้าหมายแบบสุ่ม 4 เป้าหมาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_392.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ruler of Dusk [3]",
+      "name_th": "ผู้ปกครองแห่งราตรี [3]",
+      "description_en": "Passive: ATK +45%, HP +35%, Immunity +35%, Damage Reduction +20%, Speed +50",
+      "description_th": "ติดตัว: ATK +45%, HP +35%, ภูมิคุ้มกัน +35%, ลดความเสียหาย +20%, ความเร็ว +50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_393.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sulong Transformation [3]",
+      "name_th": "การแปลงร่างซูหลง [3]",
+      "description_en": "Passive: At the start of each round, increase own Speed by 40 and ATK by 20% for 4 round(s). Also deal Paralysis to up to 3 random enemies (Paralysis: 50% chance to inflict Stun and 50% Cannot recover Rage lasts 1 rounds).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่มความเร็วของตัวเอง 40 และ ATK 20% เป็นเวลา 4 เทิร์น นอกจากนี้ยังสร้างอัมพาตให้กับศัตรูแบบสุ่มสูงสุด 3 ตัว (อัมพาต: มีโอกาส 50% ที่จะทำให้ติดสถานะมึนงง และ 50% ไม่สามารถฟื้นฟูค่า Rageได้นาน 1 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_394.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cat Strike [3]",
+      "name_th": "แคทสไตรค์ [3]",
+      "description_en": "Passive: When an ally uses a Basic Attack or Rage, deal (150% ATK) plus direct DMG equal to 20% of the target's Max HP (max (1200% ATK)) on 1 random enemies.",
+      "description_th": "ติดตัว: เมื่อพันธมิตรใช้การโจมตีปกติหรือค่า Rage สร้าง (150% ATK) บวก DMG โดยตรงเท่ากับ 20% ของ HP สูงสุดของเป้าหมาย (สูงสุด (1200% ATK)) กับศัตรูแบบสุ่ม 1 ตัว",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_395.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Red Cat Dance [3]",
+      "description": "Rage: Deals damage (200% ATK) plus direct DMG equal to 25% of the target's Max HP (max (1500% ATK) of self) on 4 random targets.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_392.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ruler of Dusk [3]",
+      "description": "Passive: ATK +45%, HP +35%, Immunity +35%, Damage Reduction +20%, Speed +50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_393.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Sulong Transformation [3]",
+      "description": "Passive: At the start of each round, increase own Speed by 40 and ATK by 20% for 4 round(s). Also deal Paralysis to up to 3 random enemies (Paralysis: 50% chance to inflict Stun and 50% Cannot recover Rage lasts 1 rounds).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_394.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Cat Strike [3]",
+      "description": "Passive: When an ally uses a Basic Attack or Rage, deal (150% ATK) plus direct DMG equal to 20% of the target's Max HP (max (1200% ATK)) on 1 random enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_395.png"
+    }
+  ]
+}

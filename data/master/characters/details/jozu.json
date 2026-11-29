@@ -1,0 +1,90 @@
+{
+  "id": "char-099",
+  "slug": "jozu",
+  "name_en": "Jozu",
+  "name_th": "Jozu",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Jozu__75__Kartu.png",
+  "stats": {
+    "ATK": 30921,
+    "HP": 589372,
+    "DEF": 1502,
+    "SPD": 1160
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Diamond War God [3]",
+      "name_th": "เทพสงครามเพชร [3]",
+      "description_en": "Rage: Deals damage (220% ATK) 2 random back-line enemies, also inflicting bleed (66% ATK) for 6 rounds, with 50% chance to Stun them for 2 rounds. Also self gains 50% DMG Reduction for 2 rounds",
+      "description_th": "โกรธ: สร้างความเสียหาย (220% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง และยังทำให้เลือดออก (66% ATK) เป็นเวลา 6 เทิร์น โดยมีโอกาส 50% ที่จะทำให้พวกเขามึนงงเป็นเวลา 2 เทิร์น ตนเองจะได้รับลดความเสียหาย 50% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_216.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Captain of Team 3 [3]",
+      "name_th": "กัปตันทีม 3 [3]",
+      "description_en": "Passive: Self: Defense Penetration +20%, ATK +35% and HP +15%. Deals extra damage to enemies suffering Bleed (20% ATK)",
+      "description_th": "ติดตัว: ตัวเอง: เจาะเกราะ +20%, ATK +35% และ HP +15% สร้างความเสียหายเพิ่มเติมแก่ศัตรูที่ติดสถานะเลือดออก (20% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_226.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Diamond Fist [3]",
+      "name_th": "หมัดเพชร [3]",
+      "description_en": "Passive: Basic Attack is guaranteed to stun for 2 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติรับประกันว่าจะสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blood Bath [3]",
+      "name_th": "เลือดอาบ [3]",
+      "description_en": "Passive: When self HP drops below 50%, instantly inflicts Bleed on 1 back-line enemies with (200% ATK) for 4 rounds. (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ของตัวเองลดลงต่ำกว่า 50% จะทำให้ศัตรู 1 ตัวในแนวหลังติดสถานะเลือดออกทันที (200% ATK) เป็นเวลา 4 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Diamond War God [3]",
+      "description": "Rage: Deals damage (220% ATK) 2 random back-line enemies, also inflicting bleed (66% ATK) for 6 rounds, with 50% chance to Stun them for 2 rounds. Also self gains 50% DMG Reduction for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_216.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Captain of Team 3 [3]",
+      "description": "Passive: Self: Defense Penetration +20%, ATK +35% and HP +15%. Deals extra damage to enemies suffering Bleed (20% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_226.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Diamond Fist [3]",
+      "description": "Passive: Basic Attack is guaranteed to stun for 2 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Blood Bath [3]",
+      "description": "Passive: When self HP drops below 50%, instantly inflicts Bleed on 1 back-line enemies with (200% ATK) for 4 rounds. (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
+    }
+  ]
+}

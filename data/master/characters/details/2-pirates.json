@@ -1,0 +1,39 @@
+{
+  "id": "char-002",
+  "slug": "2-pirates",
+  "name_en": "2 Pirates",
+  "name_th": "2 Pirates",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hai-tac-2__236__Kartu.png",
+  "stats": {
+    "ATK": 434,
+    "HP": 1423,
+    "DEF": 230,
+    "SPD": 283
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Chop and Slash [1]",
+      "name_th": "สับและเฉือน [1]",
+      "description_en": "Rage: Deals damage (180% ATK) 1 random enemies. Archer enemies take extra damage (50% ATK).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรูแบบสุ่ม 1 ตัว ศัตรูนักธนูได้รับความเสียหายเพิ่มเติม (50% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_25.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Chop and Slash [1]",
+      "description": "Rage: Deals damage (180% ATK) 1 random enemies. Archer enemies take extra damage (50% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_25.png"
+    }
+  ]
+}

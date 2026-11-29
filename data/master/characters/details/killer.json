@@ -1,0 +1,90 @@
+{
+  "id": "char-107",
+  "slug": "killer",
+  "name_en": "Killer",
+  "name_th": "Killer",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Killer__92__Kartu.png",
+  "stats": {
+    "ATK": 32584,
+    "HP": 641312,
+    "DEF": 1657,
+    "SPD": 1234
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lightning Scythe [3]",
+      "name_th": "เคียวสายฟ้า [3]",
+      "description_en": "Rage: Deals damage (235% ATK) 2 random back-line enemies and inflict bleed (115% ATK) for 4 rounds",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (235% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง และทำให้เลือดออก (115% ATK) เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_716.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Bleed [3]",
+      "name_th": "เลือดออก [3]",
+      "description_en": "Passive: Basic Attack causes bleed equal to (96% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติทำให้เลือดออกเท่ากับ (96% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Slaughter Fighter [3]",
+      "name_th": "นักสู้สังหาร [3]",
+      "description_en": "Passive: Increases own Block by 25% and ATK by 40%",
+      "description_th": "ติดตัว: เพิ่มบล็อคของตัวเอง 25% และ ATK 40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_186.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Killer",
+      "name_th": "[3] นักฆ่า",
+      "description_en": "Passive: Basic Attack targets the lowest-HP enemy and deals damage (120% ATK) and copy (15% ATK) for 3 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติกำหนดเป้าหมายศัตรูที่มี HP ต่ำสุดและสร้างความเสียหาย (120% ATK) และคัดลอก (15% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lightning Scythe [3]",
+      "description": "Rage: Deals damage (235% ATK) 2 random back-line enemies and inflict bleed (115% ATK) for 4 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_716.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Bleed [3]",
+      "description": "Passive: Basic Attack causes bleed equal to (96% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Slaughter Fighter [3]",
+      "description": "Passive: Increases own Block by 25% and ATK by 40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_186.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Killer",
+      "description": "Passive: Basic Attack targets the lowest-HP enemy and deals damage (120% ATK) and copy (15% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    }
+  ]
+}

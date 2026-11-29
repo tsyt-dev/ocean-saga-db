@@ -1,0 +1,90 @@
+{
+  "id": "char-004",
+  "slug": "ace",
+  "name_en": "Ace",
+  "name_th": "Ace",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Ace__107__Kartu.png",
+  "stats": {
+    "ATK": 21058,
+    "HP": 608506,
+    "DEF": 3142,
+    "SPD": 1148
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Fire Fist [3]",
+      "name_th": "หมัดไฟ [3]",
+      "description_en": "Rage: Deals damage (166% ATK) 3 random enemies. Also reduce their Defense by 30% for 3 round(s) and inflict burn (54% ATK) for 4 rounds. Each Rage use increases damage (86% ATK) against burning enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (166% ATK) ศัตรู 3 ตัวแบบสุ่ม ลดการป้องกันลง 30% เป็นเวลา 3 เทิร์น และสร้างความเสียหายให้เผาไหม้ (54% ATK) เป็นเวลา 4 เทิร์น การใช้ Rage แต่ละครั้งจะเพิ่มความเสียหาย (86% ATK) ต่อศัตรูที่ติดไฟ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_239.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Slash [3]",
+      "name_th": "ไฟสแลช [3]",
+      "description_en": "Passive: Basic Attack burns equal to (45% ATK) and reduce Defense by 24% for 4 round(s). Burning enemies take extra damage (40% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติจะเผาไหม้เท่ากับ (45% ATK) และลดการป้องกันลง 24% เป็นเวลา 4 เทิร์น ศัตรูที่ถูกเผาไหม้จะได้รับความเสียหายเพิ่มเติม (40% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_26.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Transformation [3]",
+      "name_th": "การแปลงร่างไฟ [3]",
+      "description_en": "Passive: Defense +48%, ATK +20% and HP +30%",
+      "description_th": "ติดตัว: พลังป้องกัน +48%, ATK +20% และ HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_241.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ace's Spirit [3]",
+      "name_th": "วิญญาณของเอส [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage from an enemy with lower Defense than self, counter with (180% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติจากศัตรูที่มีค่าพลังป้องกันต่ำกว่าตนเอง ให้ตอบโต้ด้วย (180% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_240.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Fire Fist [3]",
+      "description": "Rage: Deals damage (166% ATK) 3 random enemies. Also reduce their Defense by 30% for 3 round(s) and inflict burn (54% ATK) for 4 rounds. Each Rage use increases damage (86% ATK) against burning enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_239.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fire Slash [3]",
+      "description": "Passive: Basic Attack burns equal to (45% ATK) and reduce Defense by 24% for 4 round(s). Burning enemies take extra damage (40% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_26.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fire Transformation [3]",
+      "description": "Passive: Defense +48%, ATK +20% and HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_241.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Ace's Spirit [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage from an enemy with lower Defense than self, counter with (180% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_240.png"
+    }
+  ]
+}

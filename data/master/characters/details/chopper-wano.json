@@ -1,0 +1,90 @@
+{
+  "id": "char-055",
+  "slug": "chopper-wano",
+  "name_en": "Chopper Wano",
+  "name_th": "Chopper Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Chopper-Wano__573__Kartu.png",
+  "stats": {
+    "ATK": 132766,
+    "HP": 1398838,
+    "DEF": 2149,
+    "SPD": 1328
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cherry Great Cannon [3]",
+      "name_th": "เชอร์รี เกรท แคนนอน [3]",
+      "description_en": "Rage: Increases own Defense Penetration by 40% for 4 round(s), then attacks all enemies 3 time(s), each dealing damage 200% ATK plus damage equal to 15% of the target's Max HP (max 1000% of own ATK), then has 50% chance to Stun the target for 2 rounds. Each time a Rage skill is used, the next Rage DMG permanently increases by 40% (max +400%).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่มการเจาะป้องกันของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด 3 ครั้ง โดยแต่ละครั้งสร้างความเสียหาย 200% ATK บวกกับความเสียหายเท่ากับ 15% ของ HP สูงสุดของเป้าหมาย (สูงสุด 1,000% ของ ATK ของตัวเอง) จากนั้นมีโอกาส 50% ที่จะทำให้เป้าหมายมึนงงเป็นเวลา 2 เทิร์น แต่ละครั้งที่มีการใช้ทักษะค่า Rage ความเสียหายค่า Rageครั้งต่อไปจะเพิ่มขึ้น 40% อย่างถาวร (สูงสุด +400%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_584.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Samurai Spirit [3]",
+      "name_th": "วิญญาณซามูไร [3]",
+      "description_en": "Passive: Self: ATK +70%, HP +30%, Damage Reduction +30%, Rage +50, Immunity +30%, Direct DMG Reduction +60%. Basic Attack restores 20% Max HP and 35 Rage to the whole team.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, HP +30%, ลดความเสียหาย +30%, ค่า Rage +50, ภูมิคุ้มกัน +30%, ลดความเสียหายโดยตรง +60% การโจมตีปกติจะฟื้นฟู HP สูงสุด 20% และ Rage 35 ให้กับทั้งทีม",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Virus Ice Oni [3]",
+      "name_th": "ไวรัส ไอซ์ โอนิ [3]",
+      "description_en": "Passive: At the start of each round, Speed drops to 0; in return, permanently increase own ATK by 35%, Max HP by 35% and Defense Penetration Resist by 50%, and gain the effect Immortal lasts 1 rounds. While self is alive, whenever an ally uses Rage, that ally has 40% chance to gain an extra action (max 2 per round) (Immortal: While the Mark exists, self cannot be defeated).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ความเร็วจะลดลงเหลือ 0; ในทางกลับกัน เพิ่ม ATK ของตัวเอง 35% อย่างถาวร, HP สูงสุด 35% และต้านทานการเจาะเกราะ 50% และได้รับเอฟเฟกต์อมตะคงอยู่ 1 เทิร์น ขณะที่ตัวเองยังมีชีวิตอยู่ เมื่อใดก็ตามที่พันธมิตรใช้ Rage พันธมิตรนั้นจะมีโอกาส 40% ที่จะได้รับการกระทำพิเศษ (สูงสุด 2 ครั้งต่อเทิร์น) (อมตะ: ขณะที่มีเครื่องหมายอยู่ ตนเองจะไม่สามารถเอาชนะตนเองได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_586.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Medical Miracle [3]",
+      "name_th": "ปาฏิหาริย์ทางการแพทย์ [3]",
+      "description_en": "Passive: Each time an ally uses a Rage skill, 60% chance to trigger own Rage skill.",
+      "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรใช้ทักษะค่า Rage มีโอกาส 60% ที่จะเรียกใช้ทักษะค่า Rageของตัวเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_587.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cherry Great Cannon [3]",
+      "description": "Rage: Increases own Defense Penetration by 40% for 4 round(s), then attacks all enemies 3 time(s), each dealing damage 200% ATK plus damage equal to 15% of the target's Max HP (max 1000% of own ATK), then has 50% chance to Stun the target for 2 rounds. Each time a Rage skill is used, the next Rage DMG permanently increases by 40% (max +400%).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_584.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Samurai Spirit [3]",
+      "description": "Passive: Self: ATK +70%, HP +30%, Damage Reduction +30%, Rage +50, Immunity +30%, Direct DMG Reduction +60%. Basic Attack restores 20% Max HP and 35 Rage to the whole team.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Virus Ice Oni [3]",
+      "description": "Passive: At the start of each round, Speed drops to 0; in return, permanently increase own ATK by 35%, Max HP by 35% and Defense Penetration Resist by 50%, and gain the effect Immortal lasts 1 rounds. While self is alive, whenever an ally uses Rage, that ally has 40% chance to gain an extra action (max 2 per round) (Immortal: While the Mark exists, self cannot be defeated).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_586.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Medical Miracle [3]",
+      "description": "Passive: Each time an ally uses a Rage skill, 60% chance to trigger own Rage skill.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_587.png"
+    }
+  ]
+}

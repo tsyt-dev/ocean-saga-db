@@ -1,0 +1,90 @@
+{
+  "id": "char-162",
+  "slug": "oden",
+  "name_en": "Oden",
+  "name_th": "Oden",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Oden__411__Kartu.png",
+  "stats": {
+    "ATK": 61665,
+    "HP": 1097549,
+    "DEF": 4403,
+    "SPD": 1258
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Peach Garden White Dragon [3]",
+      "name_th": "พีชการ์เด้น มังกรขาว [3]",
+      "description_en": "Rage: Deals damage (350% ATK) 3 random targets, with direct damage equal to 70% of the target's lost HP (max (1000% ATK) self) and has 55% chance to remove all of the target's Rage. Also increase self True DMG 50% and SPD 100 for 3 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (350% ATK) แบบสุ่ม 3 เป้าหมาย โดยสร้างความเสียหายโดยตรงเท่ากับ 70% ของ HP ที่สูญเสียของเป้าหมาย (สูงสุด (1000% ATK) ของตัวเอง) และมีโอกาส 55% ที่จะลบค่า Rageของเป้าหมายทั้งหมด เพิ่ม True DMG ของตัวเอง 50% และ SPD 100 เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_364.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Samurai Haki [3]",
+      "name_th": "ซามูไร ฮากิ [3]",
+      "description_en": "Passive: Self: ATK +30%, HP +20%, Defense Penetration +50%, Crit +30%, Crit DMG +30%",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, HP +20%, เจาะเกราะ +50%, คริติคอล +30%, ความเสียหายคริติคอล +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_365.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Oden Two-Sword Style [3]",
+      "name_th": "ดาบสองเล่มโอเด้ง [3]",
+      "description_en": "Passive: Basic Attack hits 1 random targets, dealing damage (155% ATK), plus direct damage equal to 35% of lost HP (Max (1000% ATK) self) and has 75% chance to remove all of the target's Rage.",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีเป้าหมายแบบสุ่ม 1 เป้าหมาย สร้างความเสียหาย (155% ATK) บวกกับความเสียหายโดยตรงเท่ากับ 35% ของ HP ที่สูญเสียไป (สูงสุด (1000% ATK) ของตัวเอง) และมีโอกาส 75% ที่จะลบค่า Rageของเป้าหมายทั้งหมด",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lord of Wano [3]",
+      "name_th": "เจ้าเมืองวาโนะ [3]",
+      "description_en": "Passive: At the start of each round, create 1 shield(s) that block 2 instance(s) of damage.",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้างโล่ 1 อันที่ป้องกันความเสียหาย 2 อัน",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_367.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Peach Garden White Dragon [3]",
+      "description": "Rage: Deals damage (350% ATK) 3 random targets, with direct damage equal to 70% of the target's lost HP (max (1000% ATK) self) and has 55% chance to remove all of the target's Rage. Also increase self True DMG 50% and SPD 100 for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_364.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Samurai Haki [3]",
+      "description": "Passive: Self: ATK +30%, HP +20%, Defense Penetration +50%, Crit +30%, Crit DMG +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_365.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Oden Two-Sword Style [3]",
+      "description": "Passive: Basic Attack hits 1 random targets, dealing damage (155% ATK), plus direct damage equal to 35% of lost HP (Max (1000% ATK) self) and has 75% chance to remove all of the target's Rage.",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Lord of Wano [3]",
+      "description": "Passive: At the start of each round, create 1 shield(s) that block 2 instance(s) of damage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_367.png"
+    }
+  ]
+}

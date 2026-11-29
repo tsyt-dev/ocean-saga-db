@@ -1,0 +1,90 @@
+{
+  "id": "char-227",
+  "slug": "yasopp",
+  "name_en": "Yasopp",
+  "name_th": "Yasopp",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Yasopp__396__Kartu.png",
+  "stats": {
+    "ATK": 81444,
+    "HP": 1310604,
+    "DEF": 2590,
+    "SPD": 1264
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Fire Blast Demolition [3]",
+      "name_th": "เครื่องทำลายล้างด้วยไฟ (3)",
+      "description_en": "Rage: Deals (300% ATK) on 4 random enemies; if the target is in the back line, deal extra Crit DMG equal to 100% DMG just dealt. Then 75% chance that for 1 round(s), damage taken per round does not exceed 20% of own Max HP (excluding end-of-round damage).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (300% ATK) กับศัตรูแบบสุ่ม 4 ตัว; หากเป้าหมายอยู่ในแนวหลัง สร้างความเสียหายคริติคอลเพิ่มเติมเท่ากับ 100% DMG ที่เพิ่งสร้าง จากนั้นมีโอกาส 75% ที่สำหรับ 1 เทิร์น ความเสียหายที่ได้รับต่อเทิร์นจะไม่เกิน 20% ของ HP สูงสุดของตัวเอง (ไม่รวมความเสียหายเมื่อจบเทิร์น)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Genius Gunner [3]",
+      "name_th": "อัจฉริยะกันเนอร์ [3]",
+      "description_en": "Passive: ATK +40%, HP +40%, Immunity +35%, True DMG +65%, Damage Reduction +20%",
+      "description_th": "ติดตัว: ATK +40%, HP +40%, ภูมิคุ้มกัน +35%, True DMG +65%, ลดความเสียหาย +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_401.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strategic Vision [3]",
+      "name_th": "วิสัยทัศน์เชิงกลยุทธ์ [3]",
+      "description_en": "Passive: Each time an enemy successfully blocks an allied Basic Attack, gain 25% ATK and 20% Accuracy for 3 round(s), and restore 15 Rage to self.",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูบล็อกการโจมตีปกติพันธมิตรได้สำเร็จ ได้รับ ATK 25% และความแม่นยำ 20% เป็นเวลา 3 เทิร์น และฟื้นฟู Rage 15 ระดับให้ตัวเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_402.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Spinning Attack [3]",
+      "name_th": "การโจมตีแบบหมุนตัว [3]",
+      "description_en": "Passive: When an ally deals critical damage (including Basic Attack or Rage), deal (250% ATK) to 3 random enemies; if the target is in the back line it receives 50% DMG just dealt.",
+      "description_th": "ติดตัว: เมื่อพันธมิตรสร้างความเสียหายแบบคริติคอล (รวมถึงการโจมตีปกติหรือค่า Rage) จะสร้าง (250% ATK) ให้กับศัตรูแบบสุ่ม 3 ตัว หากเป้าหมายอยู่ในแนวหลัง ก็จะได้รับความเสียหาย 50% ที่เพิ่งทำไป",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_403.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Fire Blast Demolition [3]",
+      "description": "Rage: Deals (300% ATK) on 4 random enemies; if the target is in the back line, deal extra Crit DMG equal to 100% DMG just dealt. Then 75% chance that for 1 round(s), damage taken per round does not exceed 20% of own Max HP (excluding end-of-round damage).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Genius Gunner [3]",
+      "description": "Passive: ATK +40%, HP +40%, Immunity +35%, True DMG +65%, Damage Reduction +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_401.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Strategic Vision [3]",
+      "description": "Passive: Each time an enemy successfully blocks an allied Basic Attack, gain 25% ATK and 20% Accuracy for 3 round(s), and restore 15 Rage to self.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_402.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Spinning Attack [3]",
+      "description": "Passive: When an ally deals critical damage (including Basic Attack or Rage), deal (250% ATK) to 3 random enemies; if the target is in the back line it receives 50% DMG just dealt.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_403.png"
+    }
+  ]
+}

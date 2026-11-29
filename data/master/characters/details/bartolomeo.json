@@ -1,0 +1,73 @@
+{
+  "id": "char-017",
+  "slug": "bartolomeo",
+  "name_en": "Bartolomeo",
+  "name_th": "Bartolomeo",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Bartolomeo__187__Kartu.png",
+  "stats": {
+    "ATK": 4328,
+    "HP": 22961,
+    "DEF": 599,
+    "SPD": 656
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Barrier [2]",
+      "name_th": "บาเรีย [2]",
+      "description_en": "Rage: Deals damage (125% ATK) back-line enemies. Assassin enemies take extra damage equal to 50% ATK",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (125% ATK) ศัตรูในแนวหลัง ศัตรูนักฆ่าจะได้รับความเสียหายพิเศษเท่ากับ 50% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_733.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Barrier [2]",
+      "name_th": "บาเรีย [2]",
+      "description_en": "Passive: Self: Skill DMG +75% and HP +30%",
+      "description_th": "ติดตัว: ตนเอง: ทักษะ DMG +75% และ HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_177.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Taunt [2]",
+      "name_th": "ยั่วยุ [2]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, reduce enemy True DMG by 9% for 3 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดดาเมจแท้ (True DMG)ของศัตรูลง 9% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Barrier [2]",
+      "description": "Rage: Deals damage (125% ATK) back-line enemies. Assassin enemies take extra damage equal to 50% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_733.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Barrier [2]",
+      "description": "Passive: Self: Skill DMG +75% and HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_177.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Taunt [2]",
+      "description": "Passive: When taking Rage & Basic Attack damage, reduce enemy True DMG by 9% for 3 round(s)",
+      "icon_url": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-203",
+  "slug": "smoker-s",
+  "name_en": "Smoker - S",
+  "name_th": "Smoker - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Smoker-S__87__Kartu.png",
+  "stats": {
+    "ATK": 14415,
+    "HP": 776811,
+    "DEF": 2606,
+    "SPD": 1142
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sky Breaker [3]",
+      "name_th": "สกายเบรกเกอร์ [3]",
+      "description_en": "Rage: Deals damage (136% ATK) back-line enemies with 30% chance to stun for 2 round(s). Increase own Damage Reduction by 30% for 3 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (136% ATK) ศัตรูในแนวหลัง โดยมีโอกาส 30% ที่จะสตันเป็นเวลา 2 เทิร์น เพิ่มการลดความเสียหายของตัวเอง 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_15.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Logia Type [3]",
+      "name_th": "ประเภทโลเกีย [3]",
+      "description_en": "Passive: Self: Defense +48% and HP +40%",
+      "description_th": "ติดตัว: ตนเอง: การป้องกัน +48% และ HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_188.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [3]",
+      "name_th": "การตอบโต้ [3]",
+      "description_en": "Passive: When taking a critical hit from Rage or Basic Attack, counter with (140% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับการโจมตีคริติคอลจากค่า Rageหรือการโจมตีปกติ ให้ตอบโต้ด้วย (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mist and Smoke [3]",
+      "name_th": "หมอกและควัน [3]",
+      "description_en": "Passive: When HP drops below 50%, the whole team instantly gains 100% Defense for 3 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ทั้งทีมจะได้รับพลังป้องกัน 100% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_749.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sky Breaker [3]",
+      "description": "Rage: Deals damage (136% ATK) back-line enemies with 30% chance to stun for 2 round(s). Increase own Damage Reduction by 30% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_15.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Logia Type [3]",
+      "description": "Passive: Self: Defense +48% and HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_188.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Retaliation [3]",
+      "description": "Passive: When taking a critical hit from Rage or Basic Attack, counter with (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Mist and Smoke [3]",
+      "description": "Passive: When HP drops below 50%, the whole team instantly gains 100% Defense for 3 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_749.png"
+    }
+  ]
+}

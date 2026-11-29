@@ -1,0 +1,90 @@
+{
+  "id": "char-100",
+  "slug": "kaido",
+  "name_en": "Kaido",
+  "name_th": "Kaido",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Kaido__408__Kartu.png",
+  "stats": {
+    "ATK": 62158,
+    "HP": 1484383,
+    "DEF": 2201,
+    "SPD": 1257
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Heat Rage [3]",
+      "name_th": "ความร้อนเดือด [3]",
+      "description_en": "Rage: Deals (250% ATK) plus direct DMG equal to 20% Max HP of self (max 2000% ATK) on 4 random enemies. Each target has a 75% chance to receive 1 extra round(s) of Aftershock with 75% of the damage just dealt. Also apply the effect Divine Power on the target (Divine Power: Nullifies All damage dealt by the target) for 1 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (250% ATK) บวกกับ DMG โดยตรงเท่ากับ 20% HP สูงสุดของตัวเอง (สูงสุด 2000% ATK) กับศัตรู 4 ตัวแบบสุ่ม แต่ละเป้าหมายมีโอกาส 75% ที่จะได้รับอาฟเตอร์ช็อกพิเศษ 1 เทิร์น โดยเป็น 75% ของความเสียหายที่เพิ่งสร้าง นอกจากนี้ยังใช้เอฟเฟกต์ Divine Power กับเป้าหมายด้วย (Divine Power: ลบล้างความเสียหายทั้งหมดที่สร้างโดยเป้าหมาย) เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_404.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Immortal Body [3]",
+      "name_th": "ร่างกายอมตะ [3]",
+      "description_en": "Passive: Increase HP 55%, ATK 30%, Defense Penetration Resist 65%, Immunity 35%, Rage 50.",
+      "description_th": "ติดตัว: เพิ่ม HP 55%, ATK 30%, ต้านทานการเจาะเกราะ 65%, ภูมิคุ้มกัน 35%, ค่า Rage 50",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strongest Creature [3]",
+      "name_th": "สิ่งมีชีวิตที่แข็งแกร่งที่สุด [3]",
+      "description_en": "Passive: At the start of each round, permanently increase own ATK by 25% and True DMG by 55%. Also heal 10% of own Max HP.",
+      "description_th": "ติดตัว: เมื่อเริ่มต้นแต่ละเทิร์น เพิ่ม ATK ของตัวเองอย่างถาวร 25% และ True DMG 55% รักษา 10% ของ HP สูงสุดของตัวเองด้วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_406.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Thunder Eight Trigrams [3]",
+      "name_th": "ธันเดอร์แปด Trigrams [3]",
+      "description_en": "Passive: When self is attacked (including Basic Attacks or Rage), deals (200% ATK), plus direct damage equal to 15% Max HP of self (max 1800% ATK) on the enemy that just attacked. Also 65% chance to create 1 extra round(s) Aftershock with damage equal to 50% DMG just created.",
+      "description_th": "ติดตัว: เมื่อตนเองถูกโจมตี (รวมถึงการโจมตีปกติหรือค่า Rage) จะสร้างความเสียหาย (200% ATK) บวกกับความเสียหายโดยตรงเท่ากับ 15% HP สูงสุดของตัวเอง (สูงสุด 1800% ATK) กับศัตรูที่เพิ่งโจมตี นอกจากนี้ มีโอกาส 65% ที่จะสร้างอาฟเตอร์ช็อกเพิ่มอีก 1 เทิร์นด้วยความเสียหายเท่ากับ 50% DMG ที่เพิ่งสร้าง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_407.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Heat Rage [3]",
+      "description": "Rage: Deals (250% ATK) plus direct DMG equal to 20% Max HP of self (max 2000% ATK) on 4 random enemies. Each target has a 75% chance to receive 1 extra round(s) of Aftershock with 75% of the damage just dealt. Also apply the effect Divine Power on the target (Divine Power: Nullifies All damage dealt by the target) for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_404.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Immortal Body [3]",
+      "description": "Passive: Increase HP 55%, ATK 30%, Defense Penetration Resist 65%, Immunity 35%, Rage 50.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Strongest Creature [3]",
+      "description": "Passive: At the start of each round, permanently increase own ATK by 25% and True DMG by 55%. Also heal 10% of own Max HP.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_406.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Thunder Eight Trigrams [3]",
+      "description": "Passive: When self is attacked (including Basic Attacks or Rage), deals (200% ATK), plus direct damage equal to 15% Max HP of self (max 1800% ATK) on the enemy that just attacked. Also 65% chance to create 1 extra round(s) Aftershock with damage equal to 50% DMG just created.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_407.png"
+    }
+  ]
+}

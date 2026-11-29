@@ -1,0 +1,90 @@
+{
+  "id": "char-199",
+  "slug": "shirahoshi",
+  "name_en": "Shirahoshi",
+  "name_th": "Shirahoshi",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "SSS",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Shirahoshi__501__Kartu.png",
+  "stats": {
+    "ATK": 43526,
+    "HP": 1695716,
+    "DEF": 1735,
+    "SPD": 1528
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Crybaby Princess",
+      "name_th": "[3] เจ้าหญิงขี้แย",
+      "description_en": "Rage: Revives a random ally with 40% Max HP and 50 Rage, then the ally with the highest Rage on our side (excluding self) gains the effect of Mermaid's Blessing. (Mermaid's Blessing: Removes all debuffs and gets to act immediately with priority, and also increases True DMG by 70% for 4 round(s))",
+      "description_th": "ค่า ท่าไม้ตาย: สุ่มชุบชีวิตพันธมิตรด้วย HP สูงสุด 40% และค่า Rage 50 หน่วย จากนั้นพันธมิตรที่มีค่า Rageสูงสุดในฝั่งเรา (ไม่รวมตัวเอง) จะได้รับผลของ Mermaid's Blessing (พรของนางเงือก: ลบดีบัฟทั้งหมดและดำเนินการทันทีโดยให้ความสำคัญ และยังเพิ่ม True DMG 70% เป็นเวลา 4 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_472.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Song of Morale",
+      "name_th": "(3) บทเพลงแห่งกำลังใจ",
+      "description_en": "Passive: Self: HP +70%, Speed +120, Rage +50, Immunity +30%, Damage Reduction +30%, End-of-Round DMG Reduction +80%. Basic Attack grants 20 Rage to the whole team, and gains 40 Rage.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ความเร็ว +120, ค่า Rage +50, ภูมิคุ้มกัน +30%, การลดความเสียหาย +30%, ลดความเสียหายเมื่อจบเทิร์น +80% การโจมตีปกติมอบค่า Rage 20 หน่วยให้กับทั้งทีม และได้รับค่า Rage 40 แต้ม",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_473.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Beautiful Mermaid",
+      "name_th": "[3] นางเงือกแสนสวย",
+      "description_en": "Passive: Each time an allied hero uses a Rage skill, restore 20% Max HP to all allies.",
+      "description_th": "ติดตัว: ทุกครั้งที่ฮีโร่พันธมิตรใช้ทักษะค่า Rage จะฟื้นฟู HP สูงสุด 20% ให้กับพันธมิตรทั้งหมด",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_474.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Mermaid's Wish",
+      "name_th": "[3] ความปรารถนาของนางเงือก",
+      "description_en": "Passive: At the start of the battle, increase own Speed by 200 and gain Immortality for 2 round(s). The whole team's healing effect increases by 40% for 4 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มความเร็วของตัวเอง 200 และได้รับความเป็นอมตะเป็นเวลา 2 เทิร์น ผลการรักษาของทั้งทีมเพิ่มขึ้น 40% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_475.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Crybaby Princess",
+      "description": "Rage: Revives a random ally with 40% Max HP and 50 Rage, then the ally with the highest Rage on our side (excluding self) gains the effect of Mermaid's Blessing. (Mermaid's Blessing: Removes all debuffs and gets to act immediately with priority, and also increases True DMG by 70% for 4 round(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_472.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Song of Morale",
+      "description": "Passive: Self: HP +70%, Speed +120, Rage +50, Immunity +30%, Damage Reduction +30%, End-of-Round DMG Reduction +80%. Basic Attack grants 20 Rage to the whole team, and gains 40 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_473.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Beautiful Mermaid",
+      "description": "Passive: Each time an allied hero uses a Rage skill, restore 20% Max HP to all allies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_474.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Mermaid's Wish",
+      "description": "Passive: At the start of the battle, increase own Speed by 200 and gain Immortality for 2 round(s). The whole team's healing effect increases by 40% for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_475.png"
+    }
+  ]
+}

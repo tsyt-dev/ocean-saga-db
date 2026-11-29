@@ -1,0 +1,90 @@
+{
+  "id": "char-191",
+  "slug": "sanji-s",
+  "name_en": "Sanji - S",
+  "name_th": "Sanji - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sanji-S__68__Kartu.png",
+  "stats": {
+    "ATK": 13960,
+    "HP": 805511,
+    "DEF": 1528,
+    "SPD": 1142
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Black Dragon Kick [3]",
+      "name_th": "ลูกเตะมังกรดำ [3]",
+      "description_en": "Rage: Deals damage (214% ATK) back-line enemies with 38% chance to freeze enemies for 2 round(s), and heal self (600% ATK)",
+      "description_th": "โกรธ: สร้างความเสียหาย (214% ATK) ศัตรูในแนวหลังโดยมีโอกาส 38% ที่จะทำให้ศัตรูแช่แข็งเป็นเวลา 2 เทิร์น และรักษาตัวเอง (600% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_721.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Footwork [3]",
+      "name_th": "ฟุตเวิร์ค [3]",
+      "description_en": "Passive: Self: HP +40% and Accuracy +20%",
+      "description_th": "ติดตัว: ตนเอง: HP +40% และความแม่นยำ +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_745.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recuperation [3]",
+      "name_th": "การพักฟื้น [3]",
+      "description_en": "Passive: When an enemy blocks an attack, immediately self-heal equal to (75% ATK)",
+      "description_th": "ติดตัว: เมื่อศัตรูบล็อกการโจมตี จะรักษาตัวเองทันทีเท่ากับ (75% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Oxygen Kick [3]",
+      "name_th": "ออกซิเจนเตะ [3]",
+      "description_en": "Passive: On attack, self-heal equal to (112% ATK)",
+      "description_th": "ติดตัว: เมื่อโจมตี จะรักษาตัวเองเท่ากับ (112% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_746.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Black Dragon Kick [3]",
+      "description": "Rage: Deals damage (214% ATK) back-line enemies with 38% chance to freeze enemies for 2 round(s), and heal self (600% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_721.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Footwork [3]",
+      "description": "Passive: Self: HP +40% and Accuracy +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_745.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Recuperation [3]",
+      "description": "Passive: When an enemy blocks an attack, immediately self-heal equal to (75% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Oxygen Kick [3]",
+      "description": "Passive: On attack, self-heal equal to (112% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_746.png"
+    }
+  ]
+}

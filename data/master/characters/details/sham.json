@@ -1,0 +1,39 @@
+{
+  "id": "char-196",
+  "slug": "sham",
+  "name_en": "Sham",
+  "name_th": "Sham",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sham__219__Kartu.png",
+  "stats": {
+    "ATK": 313,
+    "HP": 1675,
+    "DEF": 330,
+    "SPD": 291
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Claw Scratch [1]",
+      "name_th": "เล็บข่วน [1]",
+      "description_en": "Rage: Deals damage (90% ATK) enemies and stun for 2 round(s).",
+      "description_th": "โกรธ: สร้างความเสียหาย (90% ATK) ศัตรูและสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Claw Scratch [1]",
+      "description": "Rage: Deals damage (90% ATK) enemies and stun for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ]
+}

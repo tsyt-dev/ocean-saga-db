@@ -1,0 +1,56 @@
+{
+  "id": "char-231",
+  "slug": "zeff",
+  "name_en": "Zeff",
+  "name_th": "Zeff",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Zeff__205__Kartu.png",
+  "stats": {
+    "ATK": 596,
+    "HP": 3642,
+    "DEF": 400,
+    "SPD": 366
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Charge Forward [1]",
+      "name_th": "พุ่งไปข้างหน้า [1]",
+      "description_en": "Rage: Deals damage (150% ATK) enemies and burn them (36% ATK) for 2 rounds",
+      "description_th": "โกรธ: สร้างความเสียหาย (150% ATK) ศัตรูและเผาพวกมัน (36% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_26.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [1]",
+      "name_th": "การตอบโต้ [1]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, 30% chance to counter with (67% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ มีโอกาส 30% ที่จะตอบโต้ด้วย (67% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Charge Forward [1]",
+      "description": "Rage: Deals damage (150% ATK) enemies and burn them (36% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_26.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Retaliation [1]",
+      "description": "Passive: When taking Rage & Basic Attack damage, 30% chance to counter with (67% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ]
+}

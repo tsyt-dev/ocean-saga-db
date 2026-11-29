@@ -1,0 +1,90 @@
+{
+  "id": "char-092",
+  "slug": "ivankov",
+  "name_en": "Ivankov",
+  "name_th": "Ivankov",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Ivankov__106__Kartu.png",
+  "stats": {
+    "ATK": 45527,
+    "HP": 866204,
+    "DEF": 1476,
+    "SPD": 1191
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ballet Dance [3]",
+      "name_th": "เต้นบัลเล่ต์ [3]",
+      "description_en": "Rage: Deals damage (148% ATK) back-line enemies with 35% chance to stun Archer enemies for 2 round(s) and 50% chance to silence Commander enemies for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (148% ATK) ศัตรูในแนวหลัง โดยมีโอกาส 35% ที่จะทำให้ศัตรู Archer มึนงง เป็นเวลา 2 เทิร์น และโอกาส 50% ที่จะทำให้ศัตรูผู้บัญชาการเงียบเสียงเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_12.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Destructive Hormone [3]",
+      "name_th": "ฮอร์โมนทำลายล้าง [3]",
+      "description_en": "Passive: On Basic Attack, reduce enemy Defense Penetration by 25% for 3 round(s)",
+      "description_th": "ติดตัว: ในการโจมตีปกติ ลดการเจาะป้องกันของศัตรูลง 25% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_156.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Enhancing Hormone [3]",
+      "name_th": "เสริมสร้างฮอร์โมน [3]",
+      "description_en": "Passive: Self: Crit +30%, ATK +45% and HP +15%",
+      "description_th": "ติดตัว: ตนเอง: คริติคอล +30%, ATK +45% และ HP +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_180.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Absorb [3]",
+      "name_th": "ดูดซับ [3]",
+      "description_en": "Passive: Each time an enemy dies, self-heal equal to (180% ATK)",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูตาย จะรักษาตัวเองเท่ากับ (180% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ballet Dance [3]",
+      "description": "Rage: Deals damage (148% ATK) back-line enemies with 35% chance to stun Archer enemies for 2 round(s) and 50% chance to silence Commander enemies for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_12.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Destructive Hormone [3]",
+      "description": "Passive: On Basic Attack, reduce enemy Defense Penetration by 25% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_156.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Enhancing Hormone [3]",
+      "description": "Passive: Self: Crit +30%, ATK +45% and HP +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_180.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Absorb [3]",
+      "description": "Passive: Each time an enemy dies, self-heal equal to (180% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    }
+  ]
+}

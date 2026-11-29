@@ -1,0 +1,56 @@
+{
+  "id": "char-165",
+  "slug": "paulie",
+  "name_en": "Paulie",
+  "name_th": "Paulie",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Paulie__210__Kartu.png",
+  "stats": {
+    "ATK": 408,
+    "HP": 5906,
+    "DEF": 386,
+    "SPD": 366
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Red Staff [1]",
+      "name_th": "ไม้เท้าแดง [1]",
+      "description_en": "Rage: Deals damage (120% ATK) enemies. If the enemy's role is, cause bleeding (54% ATK) for 2 rounds",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (120% ATK) ศัตรู หากบทบาทของศัตรูเป็น ทำให้เลือดออก (54% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_30.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Bleed [1]",
+      "name_th": "เลือดออก [1]",
+      "description_en": "Passive: Basic Attack has a 50% chance to cause bleed equal to (24% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะทำให้เลือดออกเท่ากับ (24% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Red Staff [1]",
+      "description": "Rage: Deals damage (120% ATK) enemies. If the enemy's role is, cause bleeding (54% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_30.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Bleed [1]",
+      "description": "Passive: Basic Attack has a 50% chance to cause bleed equal to (24% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    }
+  ]
+}

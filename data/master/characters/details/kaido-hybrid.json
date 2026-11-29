@@ -1,0 +1,90 @@
+{
+  "id": "char-101",
+  "slug": "kaido-hybrid",
+  "name_en": "Kaido Hybrid",
+  "name_th": "Kaido Hybrid",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Kaido-Hybrid__495__Kartu.png",
+  "stats": {
+    "ATK": 91167,
+    "HP": 1398838,
+    "DEF": 2201,
+    "SPD": 1472
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dragon God Slayer [3]",
+      "name_th": "นักฆ่าเทพมังกร [3]",
+      "description_en": "Rage: Increases own Defense Penetration by 70% for 4 round(s), then attacks 2 time(s) in succession; the first attack deals damage 1500% ATK plus 40% of own Max HP to the enemy with the highest DEF; the second attack deals DMG 400% ATK plus 20% of own Max HP to all enemies. Before attacking, remove all Shields from the targets, then deal direct DMG equal to 60% of the Shield removed (max 4000% ATK).",
+      "description_th": "ท่าไม้ตาย: เพิ่มการเจาะเกราะป้องกันของตัวเอง 70% เป็นเวลา 4 เทิร์น จากนั้นโจมตี 2 ครั้งติดต่อกัน การโจมตีครั้งแรกจะสร้างความเสียหาย 1500% ATK บวก 40% ของ HP สูงสุดของตัวเอง ให้กับศัตรูที่มี DEF สูงสุด การโจมตีครั้งที่สองจะสร้างความเสียหาย 400% ATK บวก 20% ของ HP สูงสุดของตัวเอง ให้กับศัตรูทั้งหมด ก่อนโจมตี ให้เอาโล่ทั้งหมดออกจากเป้าหมาย จากนั้นสร้างความเสียหายโดยตรงเท่ากับ 60% ของโล่ที่เอาออก (สูงสุด 4000% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_508.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Invincible Power [3]",
+      "name_th": "พลังอันไม่สิ้นสุด [3]",
+      "description_en": "Passive: Increase self 30% ATK, 30% HP, 120 Speed, 75 Rage, 60% Direct Damage Reduction, 30% Immunity. Basic Attack hits all enemies 2 time(s), dealing damage 400% ATK plus 20% of own Max HP, with 65% chance to apply the effect Divine Power lasts 1 rounds on the target. (Divine Power: Nullifies all damage dealt by the target, excluding damage from Marks and end-of-round DMG)",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%, HP 30%, ความเร็ว 120, 75 Rage, ลดความเสียหายโดยตรง 60%, ภูมิคุ้มกัน 30% การโจมตีปกติโจมตีศัตรูทั้งหมด 2 ครั้ง สร้างความเสียหาย 400% ATK บวก 20% ของ HP สูงสุดของตนเอง โดยมีโอกาส 65% ที่จะใช้เอฟเฟกต์ Divine Power คงอยู่ 1 เทิร์นกับเป้าหมาย (พลังศักดิ์สิทธิ์: ลบล้างความเสียหายทั้งหมดที่สร้างโดยเป้าหมาย ไม่รวมความเสียหายจากเครื่องหมายและ DMG เมื่อจบเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_509.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strongest Beast [3]",
+      "name_th": "สัตว์ร้ายที่แข็งแกร่งที่สุด [3]",
+      "description_en": "Passive: Each time an enemy revives, gain 1 Dragon Seal stack(s) and 15% Max HP for 4 round(s). Upon reaching 3 Dragon Seal stacks, gain a shield that blocks 3 hit(s) of damage, restore 100 Rage, remove all debuffs and enter the state Dragon God lasts 3 rounds. (Dragon God: Reduces Max HP by 50% and increases ATK by 50% of the HP reduced, Speed +9999, attacks ignore damage-sharing effects)",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูฟื้นคืนชีพ ได้รับ 1 สแต็ก Dragon Seal และ 15% HP สูงสุดเป็นเวลา 4 เทิร์น เมื่อสะสม Dragon Seal ครบ 3 แต้ม ได้รับโล่ป้องกันความเสียหาย 3 ครั้ง ฟื้นฟู Rage 100 หน่วย ลบดีบัฟทั้งหมด และเข้าสู่สถานะ Dragon God คงอยู่ 3 เทิร์น (เทพมังกร: ลด HP สูงสุด 50% และเพิ่ม ATK 50% ของ HP ที่ลดลง ความเร็ว +9999 การโจมตีไม่สนใจเอฟเฟกต์การแบ่งความเสียหาย)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_510.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Immortal Constitution [3]",
+      "name_th": "รัฐธรรมนูญอมตะ [3]",
+      "description_en": "Passive: Immune to basic control effects and reduces end-of-round damage taken by 60%. At the start of each round, gains 1 stack(s) Dragon Seal and has 25% chance to receive an extra 1 stacks Dragon Seal.",
+      "description_th": "ติดตัว: ภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐาน และลดความเสียหายที่ได้รับเมื่อจบเทิร์นลง 60% เมื่อเริ่มแต่ละเทิร์น ได้รับ 1 สแต็ค Dragon Seal และมีโอกาส 25% ที่จะได้รับ 1 สแต็ค Dragon Seal",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_511.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dragon God Slayer [3]",
+      "description": "Rage: Increases own Defense Penetration by 70% for 4 round(s), then attacks 2 time(s) in succession; the first attack deals damage 1500% ATK plus 40% of own Max HP to the enemy with the highest DEF; the second attack deals DMG 400% ATK plus 20% of own Max HP to all enemies. Before attacking, remove all Shields from the targets, then deal direct DMG equal to 60% of the Shield removed (max 4000% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_508.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Invincible Power [3]",
+      "description": "Passive: Increase self 30% ATK, 30% HP, 120 Speed, 75 Rage, 60% Direct Damage Reduction, 30% Immunity. Basic Attack hits all enemies 2 time(s), dealing damage 400% ATK plus 20% of own Max HP, with 65% chance to apply the effect Divine Power lasts 1 rounds on the target. (Divine Power: Nullifies all damage dealt by the target, excluding damage from Marks and end-of-round DMG)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_509.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Strongest Beast [3]",
+      "description": "Passive: Each time an enemy revives, gain 1 Dragon Seal stack(s) and 15% Max HP for 4 round(s). Upon reaching 3 Dragon Seal stacks, gain a shield that blocks 3 hit(s) of damage, restore 100 Rage, remove all debuffs and enter the state Dragon God lasts 3 rounds. (Dragon God: Reduces Max HP by 50% and increases ATK by 50% of the HP reduced, Speed +9999, attacks ignore damage-sharing effects)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_510.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Immortal Constitution [3]",
+      "description": "Passive: Immune to basic control effects and reduces end-of-round damage taken by 60%. At the start of each round, gains 1 stack(s) Dragon Seal and has 25% chance to receive an extra 1 stacks Dragon Seal.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_511.png"
+    }
+  ]
+}

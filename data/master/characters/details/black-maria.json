@@ -1,0 +1,90 @@
+{
+  "id": "char-025",
+  "slug": "black-maria",
+  "name_en": "Black Maria",
+  "name_th": "Black Maria",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Black-Maria__603__Kartu.png",
+  "stats": {
+    "ATK": 51281,
+    "HP": 932747,
+    "DEF": 2793,
+    "SPD": 1386
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Spider Web Bind [3]",
+      "name_th": "ใยแมงมุมผูก [3]",
+      "description_en": "Rage: Increases own Max HP by 20% and ATK by 20% for 4 round(s), then attacks all enemies, dealing damage 500% ATK and create a Shield equal to 35% of Max HP for the whole team for 3 round(s), then 70% chance to apply a Mark Spider Web lasts 2 rounds on all enemies (Spider Web: Reduces Speed by 50% and Rage Recovery by 75%, not affected by Immunity, can be removed)",
+      "description_th": "ท่าไม้ตาย: เพิ่ม HP สูงสุดของตนเอง 20% และ ATK 20% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหาย 500% ATK และสร้างโล่เท่ากับ 35% ของ HP สูงสุดสำหรับทั้งทีมเป็นเวลา 3 เทิร์น จากนั้นมีโอกาส 70% ที่จะใช้ Mark Spider Web คงอยู่ 2 เทิร์นกับศัตรูทั้งหมด (Spider Web: ลดความเร็ว 50% และ Rage Recovery 75% ไม่ได้รับผลจาก ภูมิคุ้มกันสามารถลบออกได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ruthless Geisha [3]",
+      "name_th": "เกอิชาผู้โหดเหี้ยม [3]",
+      "description_en": "Passive: Self: HP +30%, Defense +30%, Damage Reduction +30%, Immunity +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK plus reduce the target's Rage by 25",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ป้องกัน +30%, ลดความเสียหาย +30%, ภูมิคุ้มกัน +30%, ค่า Rage +50, ความเร็ว +120, ภูมิคุ้มกันสร้างความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK และลด Rage ของเป้าหมายลง 25",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_625.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Corrosive Poison [3]",
+      "name_th": "พิษกัดกร่อน [3]",
+      "description_en": "Passive: On Basic Attack or Rage, apply the effect Venom on the target for 2 rounds, then self permanently gains 10% Max HP. (Venom: At the end of the round, deals True DMG equal to 50% of Max HP (max 5000% ATK) and reduces the target's current Max HP by 25%, stackable)",
+      "description_th": "ติดตัว: เมื่อโจมตีปกติหรือโกรธ ใช้งานเอฟเฟกต์ Venom บนเป้าหมายเป็นเวลา 2 เทิร์น จากนั้นตัวเองจะได้รับ HP สูงสุด 10% อย่างถาวร (พิษ: เมื่อสิ้นสุดเทิร์น สร้างดาเมจแท้ (True DMG)เท่ากับ 50% ของ Max HP (สูงสุด 5,000% ATK) และลด HP สูงสุดปัจจุบันของเป้าหมายลง 25% ซ้อนกันได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_626.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Illusory Mist [3]",
+      "name_th": "หมอกลวงตา [3]",
+      "description_en": "Passive: At the start of each round, all allies gain the effect Stealth lasts 1 rounds. When hit by a Normal Attack or Rage, reduce damage taken by 70% if the attacker has lower DEF than self, with 65% chance to apply the effect Venom on the attacker for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น พันธมิตรทั้งหมดจะได้รับเอฟเฟกต์การซ่อนตัวเป็นเวลา 1 เทิร์น เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage ลดความเสียหายที่ได้รับ 70% หากผู้โจมตีมี DEF ต่ำกว่าตนเอง โดยมีโอกาส 65% ที่จะติดเอฟเฟกต์ Venom กับผู้โจมตีเป็นเวลา 2 เทิร์น (ล่องหน: ไม่สามารถตกเป็นเป้าหมายได้ยกเว้นโดยความเสียหายต่อเป้าหมายเดียว เอฟเฟกต์นี้จะไร้ผลหากตนเองเป็นเพียงคนเดียวที่ยังมีชีวิตอยู่หรือเพื่อนร่วมทีมทั้งหมดมีสถานะนี้)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Spider Web Bind [3]",
+      "description": "Rage: Increases own Max HP by 20% and ATK by 20% for 4 round(s), then attacks all enemies, dealing damage 500% ATK and create a Shield equal to 35% of Max HP for the whole team for 3 round(s), then 70% chance to apply a Mark Spider Web lasts 2 rounds on all enemies (Spider Web: Reduces Speed by 50% and Rage Recovery by 75%, not affected by Immunity, can be removed)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ruthless Geisha [3]",
+      "description": "Passive: Self: HP +30%, Defense +30%, Damage Reduction +30%, Immunity +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK plus reduce the target's Rage by 25",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_625.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Corrosive Poison [3]",
+      "description": "Passive: On Basic Attack or Rage, apply the effect Venom on the target for 2 rounds, then self permanently gains 10% Max HP. (Venom: At the end of the round, deals True DMG equal to 50% of Max HP (max 5000% ATK) and reduces the target's current Max HP by 25%, stackable)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_626.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Illusory Mist [3]",
+      "description": "Passive: At the start of each round, all allies gain the effect Stealth lasts 1 rounds. When hit by a Normal Attack or Rage, reduce damage taken by 70% if the attacker has lower DEF than self, with 65% chance to apply the effect Venom on the attacker for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status)",
+      "icon_url": ""
+    }
+  ]
+}

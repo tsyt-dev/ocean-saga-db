@@ -1,0 +1,90 @@
+{
+  "id": "char-127",
+  "slug": "luffy-n-w",
+  "name_en": "Luffy N.W",
+  "name_th": "Luffy N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Luffy-N-W__319__Kartu.png",
+  "stats": {
+    "ATK": 68853,
+    "HP": 1129831,
+    "DEF": 1683,
+    "SPD": 1201
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] GEAR 4: KONG GUN",
+      "name_th": "[3] เกียร์ 4: คองกัน",
+      "description_en": "Rage: Deals damage (200% ATK) front-line enemies. Heal self (200% ATK) and increase own ATK by 40% and Crit by 30% for 3 round(s). Each Rage use adds 100% damage against marked enemies Purple Mark.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (200% ATK) ศัตรูแนวหน้า รักษาตัวเอง (200% ATK) และเพิ่ม ATK ของตัวเอง 40% และคริติคอล 30% เป็นเวลา 3 เทิร์น การใช้ Rage แต่ละครั้งจะเพิ่มความเสียหาย 100% ต่อศัตรูที่ถูกทำเครื่องหมายไว้ Purple Mark",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_280.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Armament Colors [3]",
+      "name_th": "สีอาวุธยุทโธปกรณ์ [3]",
+      "description_en": "Passive: At the start of the battle, marks Purple Mark front-line enemies. (Purple Mark: Takes an additional 150% damage from Luffy N.W's attacks).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ทำเครื่องหมายศัตรูแนวหน้าของ Purple Mark (เครื่องหมายสีม่วง: รับความเสียหายเพิ่มเติม 150% จากการโจมตีของลูฟี่ N.W)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_279.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Observation Haki",
+      "name_th": "[3] ฮาคิสังเกตการณ์",
+      "description_en": "Passive: Self: HP +40%, ATK +35% and Immunity +35%",
+      "description_th": "ติดตัว: ตนเอง: HP +40%, ATK +35% และภูมิคุ้มกัน +35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_244.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Conqueror's Haki [3]",
+      "name_th": "ฮาคิของผู้พิชิต [3]",
+      "description_en": "Passive: When taking damage from Basic Attacks and Rage, gain 10% Damage Reduction for 1 round(s), and also counterattack, dealing (200% ATK) on front-line enemies.",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติและค่า Rage จะได้รับการลดความเสียหาย 10% เป็นเวลา 1 เทิร์น และยังโจมตีโต้กลับ สร้าง (200% ATK) กับศัตรูแนวหน้า",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_277.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] GEAR 4: KONG GUN",
+      "description": "Rage: Deals damage (200% ATK) front-line enemies. Heal self (200% ATK) and increase own ATK by 40% and Crit by 30% for 3 round(s). Each Rage use adds 100% damage against marked enemies Purple Mark.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_280.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Armament Colors [3]",
+      "description": "Passive: At the start of the battle, marks Purple Mark front-line enemies. (Purple Mark: Takes an additional 150% damage from Luffy N.W's attacks).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_279.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Observation Haki",
+      "description": "Passive: Self: HP +40%, ATK +35% and Immunity +35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_244.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Conqueror's Haki [3]",
+      "description": "Passive: When taking damage from Basic Attacks and Rage, gain 10% Damage Reduction for 1 round(s), and also counterattack, dealing (200% ATK) on front-line enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_277.png"
+    }
+  ]
+}

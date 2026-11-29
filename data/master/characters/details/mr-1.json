@@ -1,0 +1,73 @@
+{
+  "id": "char-147",
+  "slug": "mr-1",
+  "name_en": "Mr 1",
+  "name_th": "Mr 1",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mr-1__181__Kartu.png",
+  "stats": {
+    "ATK": 2927,
+    "HP": 23432,
+    "DEF": 621,
+    "SPD": 692
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Evil Slash Palm [2]",
+      "name_th": "ฝ่ามือปีศาจ [2]",
+      "description_en": "Rage: Deals damage (125% ATK) back-line enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (125% ATK) ศัตรูในแนวหลัง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_726.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Certain Kill [2]",
+      "name_th": "เซอร์เทนคิลล์ [2]",
+      "description_en": "Passive: Basic Attack has a 50% chance to poison equal to (54% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะสร้างพิษเท่ากับ (54% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Judgment Decision [1]",
+      "name_th": "คำพิพากษาศาลฎีกา [1]",
+      "description_en": "Passive: Basic Attack deals damage (100% ATK) the enemy with the lowest HP",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (100% ATK) ศัตรูที่มี HP ต่ำสุด",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Evil Slash Palm [2]",
+      "description": "Rage: Deals damage (125% ATK) back-line enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_726.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Certain Kill [2]",
+      "description": "Passive: Basic Attack has a 50% chance to poison equal to (54% ATK) for 2 rounds",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Judgment Decision [1]",
+      "description": "Passive: Basic Attack deals damage (100% ATK) the enemy with the lowest HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    }
+  ]
+}

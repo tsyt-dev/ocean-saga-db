@@ -1,0 +1,90 @@
+{
+  "id": "char-232",
+  "slug": "zephyr",
+  "name_en": "Zephyr",
+  "name_th": "Zephyr",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Zephyr__549__Kartu.png",
+  "stats": {
+    "ATK": 63183,
+    "HP": 1783520,
+    "DEF": 2486,
+    "SPD": 1560
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Black Hand Battle Smasher [3]",
+      "name_th": "แบทเทิลสแมชเชอร์มือดำ [3]",
+      "description_en": "Rage: Attack all enemies, dealing DMG 300% ATK plus damage equal to 30% of own Max HP, then remove 3 buffs from the target and give the whole team ATK 40% and DMG Reduction 25% for 4 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด สร้างความเสียหาย 300% ATK บวกความเสียหายเท่ากับ 30% ของ HP สูงสุดของตัวเอง จากนั้นลบบัฟ 3 แต้มออกจากเป้าหมาย และมอบ ATK ทั้งทีม 40% และลดความเสียหาย 25% เป็นเวลา 4 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Self: HP +70%, Defense Penetration Resist +70%, Speed +120, Rage +50, Immunity +30%, Direct DMG Reduction +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK plus damage equal to 15% of own Max HP and reduce the target's DEF by 40% for 2 rounds",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ต้านทานการเจาะเกราะ +70%, ความเร็ว +120, ค่า Rage +50, ภูมิคุ้มกัน +30%, ลดความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมดสร้างความเสียหายเท่ากับ 250% ATK บวกกับความเสียหายเท่ากับ 15% ของ HP สูงสุดของตัวเอง และลด DEF ของเป้าหมายลง 40% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_553.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Superior Constitution [3]",
+      "name_th": "รัฐธรรมนูญที่เหนือกว่า [3]",
+      "description_en": "Passive: At the start of each round, the whole team permanently increases max damage reduction cap by 15% (does not stack) for 1 round(s) and gains a shield blocking 2 instance(s) of damage; self is immune to basic control effects.",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ทั้งทีมจะเพิ่มขีดจำกัดการลดความเสียหายสูงสุดอย่างถาวร 15% (ไม่ซ้อนกัน) เป็นเวลา 1 เทิร์น และได้รับโล่ป้องกันความเสียหาย 2 ครั้ง ตนเองมีภูมิคุ้มกันต่อผลการควบคุมขั้นพื้นฐาน",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_554.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Haki Master [3]",
+      "name_th": "ฮาคิ มาสเตอร์ [3]",
+      "description_en": "Passive: Each time an ally is defeated, remove 2 debuff(s) from the whole team, restore 35% Max HP, gain 15% Damage Reduction for 4 round(s) and a shield that blocks 2 hit(s) of damage",
+      "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรพ่ายแพ้ ลบดีบัฟ 2 อันออกจากทั้งทีม ฟื้นฟู HP สูงสุด 35% ได้รับการลดความเสียหาย 15% เป็นเวลา 4 เทิร์น และโล่ที่บล็อกความเสียหาย 2 ครั้ง",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Black Hand Battle Smasher [3]",
+      "description": "Rage: Attack all enemies, dealing DMG 300% ATK plus damage equal to 30% of own Max HP, then remove 3 buffs from the target and give the whole team ATK 40% and DMG Reduction 25% for 4 rounds.",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Navy Admiral [3]",
+      "description": "Passive: Self: HP +70%, Defense Penetration Resist +70%, Speed +120, Rage +50, Immunity +30%, Direct DMG Reduction +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK plus damage equal to 15% of own Max HP and reduce the target's DEF by 40% for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_553.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Superior Constitution [3]",
+      "description": "Passive: At the start of each round, the whole team permanently increases max damage reduction cap by 15% (does not stack) for 1 round(s) and gains a shield blocking 2 instance(s) of damage; self is immune to basic control effects.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_554.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Haki Master [3]",
+      "description": "Passive: Each time an ally is defeated, remove 2 debuff(s) from the whole team, restore 35% Max HP, gain 15% Damage Reduction for 4 round(s) and a shield that blocks 2 hit(s) of damage",
+      "icon_url": ""
+    }
+  ]
+}

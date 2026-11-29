@@ -1,0 +1,56 @@
+{
+  "id": "char-220",
+  "slug": "valentine",
+  "name_en": "Valentine",
+  "name_th": "Valentine",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Valentine__195__Kartu.png",
+  "stats": {
+    "ATK": 991,
+    "HP": 4935,
+    "DEF": 331,
+    "SPD": 473
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ten Thousand Kilos [1]",
+      "name_th": "หมื่นกิโล [1]",
+      "description_en": "Rage: Deals damage (147% ATK) front-line enemies",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (147% ATK) ศัตรูแนวหน้า",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Silence [1]",
+      "name_th": "ความเงียบ [1]",
+      "description_en": "Passive: Basic Attack has a 30% chance to silence for 1 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 30% ที่จะเงียบเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ten Thousand Kilos [1]",
+      "description": "Rage: Deals damage (147% ATK) front-line enemies",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Silence [1]",
+      "description": "Passive: Basic Attack has a 30% chance to silence for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
+    }
+  ]
+}

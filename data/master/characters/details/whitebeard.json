@@ -1,0 +1,90 @@
+{
+  "id": "char-225",
+  "slug": "whitebeard",
+  "name_en": "Whitebeard",
+  "name_th": "Whitebeard",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Whitebeard__381__Kartu.png",
+  "stats": {
+    "ATK": 59257,
+    "HP": 655997,
+    "DEF": 4144,
+    "SPD": 1155
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Destructive Shockwave [3]",
+      "name_th": "คลื่นกระแทกทำลายล้าง [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage (110% ATK), creates 2 Mark(s) Shock on each target. (Each Mark Shock will store an amount of damage (750% ATK) of Whitebeard and explode at the end of the round). Increase self Defense Penetration 50% for 3 rounds.",
+      "description_th": "โกรธ: โจมตีศัตรูทั้งหมด สร้างความเสียหาย (110% ATK) สร้าง 2 Mark Shock ในแต่ละเป้าหมาย (Mark Shock แต่ละครั้งจะเก็บความเสียหาย (750% ATK) ของหนวดขาวและระเบิดเมื่อสิ้นสุดเทิร์น) เพิ่มการเจาะเกราะป้องกันตนเอง 50% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_308.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Bá Khí Tứ Hoàng",
+      "name_th": "[3] Bá Khí Tứ Hoàng",
+      "description_en": "Passive: Self: HP +20%, ATK +60%, Defense +100%",
+      "description_th": "ติดตัว: ตนเอง: HP +20%, ATK +60%, ป้องกัน +100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_309.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Heaven and Earth Shatter [3]",
+      "name_th": "สวรรค์และโลกแตกสลาย [3]",
+      "description_en": "Passive: Basic Attack hits the enemy front-line dealing damage (105% ATK), creates 4 Mark(s) Shock on the target, and create 2 Marks Shock on the enemy back line. Increase self ATK by 100% for 3 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรูแนวหน้าสร้างความเสียหาย (105% ATK) สร้าง 4 Mark Shock บนเป้าหมาย และสร้าง Mark Shock 2 แต้มที่แนวหลังของศัตรู เพิ่ม ATK ของตัวเอง 100% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_310.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Shock Fruit [3]",
+      "name_th": "ช็อกฟรุ๊ต [3]",
+      "description_en": "Passive: At the end of each round, remove 1 (Mark) detrimental to self. Also create 2 Marks Shock on the enemy front line.",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น ลบ 1 (เครื่องหมาย) ที่สร้างความเสียหายให้กับตนเองออก สร้าง 2 Marks Shock ที่แนวหน้าของศัตรูด้วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_311.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Destructive Shockwave [3]",
+      "description": "Rage: Attack all enemies, dealing damage (110% ATK), creates 2 Mark(s) Shock on each target. (Each Mark Shock will store an amount of damage (750% ATK) of Whitebeard and explode at the end of the round). Increase self Defense Penetration 50% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_308.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Bá Khí Tứ Hoàng",
+      "description": "Passive: Self: HP +20%, ATK +60%, Defense +100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_309.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Heaven and Earth Shatter [3]",
+      "description": "Passive: Basic Attack hits the enemy front-line dealing damage (105% ATK), creates 4 Mark(s) Shock on the target, and create 2 Marks Shock on the enemy back line. Increase self ATK by 100% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_310.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Shock Fruit [3]",
+      "description": "Passive: At the end of each round, remove 1 (Mark) detrimental to self. Also create 2 Marks Shock on the enemy front line.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_311.png"
+    }
+  ]
+}

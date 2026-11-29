@@ -1,0 +1,39 @@
+{
+  "id": "char-009",
+  "slug": "alwida",
+  "name_en": "Alwida",
+  "name_th": "Alwida",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Alwida__228__Kartu.png",
+  "stats": {
+    "ATK": 313,
+    "HP": 2158,
+    "DEF": 318,
+    "SPD": 291
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gold Mace [1]",
+      "name_th": "กระบองทอง [1]",
+      "description_en": "Rage: Deals damage (90% ATK) If the enemy's role is and stun for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (90% ATK) หากบทบาทของศัตรูอยู่และสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gold Mace [1]",
+      "description": "Rage: Deals damage (90% ATK) If the enemy's role is and stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ]
+}

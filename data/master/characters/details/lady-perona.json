@@ -1,0 +1,90 @@
+{
+  "id": "char-119",
+  "slug": "lady-perona",
+  "name_en": "Lady Perona",
+  "name_th": "Lady Perona",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Lady-Perona__564__Kartu.png",
+  "stats": {
+    "ATK": 56162,
+    "HP": 1538723,
+    "DEF": 2331,
+    "SPD": 1408
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Elegant Lady [3]",
+      "name_th": "สุภาพสตรีที่หรูหรา [3]",
+      "description_en": "Rage: Team: Max HP +30% for 2 rounds, then hits all enemies, dealing damage 500% ATK of the ally hero with the highest current ATK, with 85% chance to apply Despair the target for 2 rounds (Despair: Reduces Rage recovery speed by 75% and increases damage taken by 35%, cannot be removed).",
+      "description_th": "ค่า ท่าไม้ตาย: ทีม: HP สูงสุด +30% เป็นเวลา 2 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหาย 500% ATK ของฮีโร่ฝ่ายเดียวกันที่มี ATK ปัจจุบันสูงสุด โดยมีโอกาส 85% ที่จะใช้เป้าหมาย Despair เป็นเวลา 2 เทิร์น (Despair: ลดความเร็วในการฟื้นฟูด้วยค่า Rage 75% และเพิ่มความเสียหายที่ได้รับ 35% ไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_572.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Haunting Soul [3]",
+      "name_th": "วิญญาณหลอน [3]",
+      "description_en": "Passive: Self: HP +30%, Defense Penetration Resist +70%, Immunity +70%, True DMG +30%, Rage +50, Direct DMG Reduction +60%. Basic Attack hits all enemies, dealing damage 250% ATK of the ally hero with the highest current ATK, and reduce the target's Rage by 35.",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ต้านทานการเจาะเกราะ +70%, ภูมิคุ้มกัน +70%, ดาเมจแท้ (True DMG) +30%, ค่า Rage +50, ลดความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK ของฮีโร่ฝ่ายเดียวกันด้วย ATK ปัจจุบันสูงสุด และลด Rage ของเป้าหมายลง 35",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Perfect Couple [3]",
+      "name_th": "คู่รักที่สมบูรณ์แบบ [3]",
+      "description_en": "Passive: At the start of the battle, self and the ally with the highest Speed receive the effect Stealth and reduce End-of-Round DMG by 60% for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองและพันธมิตรที่มีความเร็วสูงสุดจะได้รับเอฟเฟกต์การซ่อนตัวและลดความเสียหายเมื่อจบเทิร์น 60% เป็นเวลา 2 เทิร์น (ล่องหน: ไม่สามารถตกเป็นเป้าหมายได้ ยกเว้นด้วยความเสียหายต่อเป้าหมายเดียว เอฟเฟกต์นี้จะไร้ผลหากตนเองเป็นเพียงคนเดียวที่ยังมีชีวิตอยู่หรือเพื่อนร่วมทีมทุกคนมีสถานะนี้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_574.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Horo Horo Nomi [3]",
+      "name_th": "โฮโร โฮโร โนมิ [3]",
+      "description_en": "Passive: At the start of each round, remove 1 to 2 random Immortality effect(s) from the whole enemy team, then increase the whole team's Crit by 35% and Crit DMG by 70% for 1 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ลบเอฟเฟกต์อมตะแบบสุ่ม 1 ถึง 2 รายการออกจากทีมศัตรูทั้งหมด จากนั้นเพิ่มคริติคอลของทีมทั้งหมด 35% และความเสียหายคริติคอล 70% เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_575.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Elegant Lady [3]",
+      "description": "Rage: Team: Max HP +30% for 2 rounds, then hits all enemies, dealing damage 500% ATK of the ally hero with the highest current ATK, with 85% chance to apply Despair the target for 2 rounds (Despair: Reduces Rage recovery speed by 75% and increases damage taken by 35%, cannot be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_572.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Haunting Soul [3]",
+      "description": "Passive: Self: HP +30%, Defense Penetration Resist +70%, Immunity +70%, True DMG +30%, Rage +50, Direct DMG Reduction +60%. Basic Attack hits all enemies, dealing damage 250% ATK of the ally hero with the highest current ATK, and reduce the target's Rage by 35.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Perfect Couple [3]",
+      "description": "Passive: At the start of the battle, self and the ally with the highest Speed receive the effect Stealth and reduce End-of-Round DMG by 60% for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_574.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Horo Horo Nomi [3]",
+      "description": "Passive: At the start of each round, remove 1 to 2 random Immortality effect(s) from the whole enemy team, then increase the whole team's Crit by 35% and Crit DMG by 70% for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_575.png"
+    }
+  ]
+}

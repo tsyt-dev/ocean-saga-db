@@ -1,0 +1,90 @@
+{
+  "id": "char-047",
+  "slug": "carina",
+  "name_en": "Carina",
+  "name_th": "Carina",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Carina__360__Kartu.png",
+  "stats": {
+    "ATK": 28080,
+    "HP": 979187,
+    "DEF": 1579,
+    "SPD": 1309
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Moving Singing Voice [3]",
+      "name_th": "เสียงร้องที่เคลื่อนไหว [3]",
+      "description_en": "Rage: Attack 2 enemies with the highest Rage, dealing damage (200% ATK), petrifies the target for 1 round(s). Increases the whole team's damage against petrified targets by 100% for 3 round(s)",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรู 2 ตัวด้วยค่า Rageสูงสุด สร้างความเสียหาย (200% ATK) ทำให้เป้าหมายกลายเป็นหินเป็นเวลา 1 เทิร์น เพิ่มความเสียหายให้กับทั้งทีมต่อเป้าหมายที่กลายเป็นหิน 100% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_294.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Charm [3]",
+      "name_th": "เสน่ห์ [3]",
+      "description_en": "Passive: Increase HP 30%, SPD 60, DMG Reduction 15%. Attacks ignore 50% Petrify Resist on targets whose Petrify Resist is below 99%.",
+      "description_th": "ติดตัว: เพิ่ม HP 30%, SPD 60, ลดความเสียหาย 15% การโจมตีจะไม่สนใจค่าต้านทานกลายเป็นหิน 50% กับเป้าหมายที่มีค่าต้านทานกลายเป็นหินต่ำกว่า 99%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_295.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sweetness [3]",
+      "name_th": "ความหวาน [3]",
+      "description_en": "Passive: Basic Attack hits the enemy with the highest Rage, dealing damage (150% ATK), petrifies the target for 1 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรูด้วยค่า Rageสูงสุด สร้างความเสียหาย (150% ATK) ทำให้เป้าหมายกลายเป็นหินเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_686.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lingering Echo [3]",
+      "name_th": "เสียงสะท้อนที่สะท้อนออกมา [3]",
+      "description_en": "Passive: At the end of each round, for each enemy hero that is petrified, self gains 50 Speed for 2 round(s) and recovers 50 Rage.",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น สำหรับฮีโร่ศัตรูแต่ละตัวที่กลายเป็นหิน ตัวเองจะได้รับความเร็ว 50 หน่วยเป็นเวลา 2 เทิร์น และฟื้นฟู 50 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_293.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Moving Singing Voice [3]",
+      "description": "Rage: Attack 2 enemies with the highest Rage, dealing damage (200% ATK), petrifies the target for 1 round(s). Increases the whole team's damage against petrified targets by 100% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_294.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Charm [3]",
+      "description": "Passive: Increase HP 30%, SPD 60, DMG Reduction 15%. Attacks ignore 50% Petrify Resist on targets whose Petrify Resist is below 99%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_295.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Sweetness [3]",
+      "description": "Passive: Basic Attack hits the enemy with the highest Rage, dealing damage (150% ATK), petrifies the target for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_686.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Lingering Echo [3]",
+      "description": "Passive: At the end of each round, for each enemy hero that is petrified, self gains 50 Speed for 2 round(s) and recovers 50 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_293.png"
+    }
+  ]
+}

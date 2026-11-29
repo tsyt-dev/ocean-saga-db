@@ -1,0 +1,73 @@
+{
+  "id": "char-195",
+  "slug": "sentomaru",
+  "name_en": "Sentomaru",
+  "name_th": "Sentomaru",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sentomaru__168__Kartu.png",
+  "stats": {
+    "ATK": 1744,
+    "HP": 20445,
+    "DEF": 1015,
+    "SPD": 606
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Edge Axe [2]",
+      "name_th": "ขวานขอบ [2]",
+      "description_en": "Rage: Deals damage (119% ATK) front-line enemies and increase own Defense by 40% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (119% ATK) ศัตรูในแนวหน้า และเพิ่มพลังป้องกันของตัวเอง 40% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_735.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Boost [2]",
+      "name_th": "บูสต์ป้องกัน [2]",
+      "description_en": "Passive: Self: Defense +48%",
+      "description_th": "ติดตัว: ตนเอง: ป้องกัน +48%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Breakthrough [2]",
+      "name_th": "ความก้าวหน้า [2]",
+      "description_en": "Passive: When HP drops below 50%, instantly gains 96% Defense for 3 round(s) (triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับพลังป้องกัน 96% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Edge Axe [2]",
+      "description": "Rage: Deals damage (119% ATK) front-line enemies and increase own Defense by 40% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_735.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Defense Boost [2]",
+      "description": "Passive: Self: Defense +48%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Breakthrough [2]",
+      "description": "Passive: When HP drops below 50%, instantly gains 96% Defense for 3 round(s) (triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ]
+}

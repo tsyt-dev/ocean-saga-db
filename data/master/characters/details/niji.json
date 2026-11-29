@@ -1,0 +1,90 @@
+{
+  "id": "char-161",
+  "slug": "niji",
+  "name_en": "Niji",
+  "name_th": "Niji",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Niji__369__Kartu.png",
+  "stats": {
+    "ATK": 61665,
+    "HP": 1049128,
+    "DEF": 1942,
+    "SPD": 1239
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Blue Thunder Sword Formation [3]",
+      "name_th": "รูปแบบดาบสายฟ้าสีฟ้า [3]",
+      "description_en": "Rage: Attack the enemy back line, dealing damage (350% ATK). Plus damage (550% ATK) for every 1 debuff(s) on the target (excluding negative Marks). Reduce the target's Skill DMG by 35% for 3 round(s). Increase own True DMG by 50% for 3 round(s).",
+      "description_th": "ค่า Rageแค้น: โจมตีแนวหลังของศัตรู สร้างความเสียหาย (350% ATK) บวกความเสียหาย (550% ATK) ทุกๆ 1 ดีบัฟบนเป้าหมาย (ไม่รวมเครื่องหมายลบ) ลดความเสียหายทักษะของเป้าหมายลง 35% เป็นเวลา 3 เทิร์น เพิ่ม True DMG ของตัวเอง 50% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_344.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Gene Mutation [3]",
+      "name_th": "การกลายพันธุ์ของยีน [3]",
+      "description_en": "Passive: Increase HP 30%, ATK 30%, Rage 50, Lifesteal 30%, reduce End-of-Round DMG by 40% and Crit DMG by 40%.",
+      "description_th": "ติดตัว: เพิ่ม HP 30%, ATK 30%, Rage 50, ดูดเลือด (Lifesteal) 30%, ลด DMG เมื่อจบเทิร์น 40% และ Crit DMG ลง 40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_345.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blue Thunder Swift Kick [3]",
+      "name_th": "บลูธันเดอร์ สวิฟท์คิก [3]",
+      "description_en": "Passive: Basic Attack hits 2 random back-line enemies, dealing damage (200% ATK). Plus damage (350% ATK) ATK for each 1 debuffs the target has, reduce the target's Skill DMG by 20% for 3 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรูแนวหลังแบบสุ่ม 2 ตัว สร้างความเสียหาย (200% ATK) บวกความเสียหาย (350% ATK) ATK ทุกๆ 1 ดีบัฟที่เป้าหมายมี ลด Skill DMG ของเป้าหมายลง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_346.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blue Lightning [3]",
+      "name_th": "สายฟ้าสีฟ้า [3]",
+      "description_en": "Passive: When hit by a Basic Attack or Rage, has a 20% chance to remove debuffs from self.",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage มีโอกาส 20% ที่จะลบดีบัฟออกจากตัวเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_347.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Blue Thunder Sword Formation [3]",
+      "description": "Rage: Attack the enemy back line, dealing damage (350% ATK). Plus damage (550% ATK) for every 1 debuff(s) on the target (excluding negative Marks). Reduce the target's Skill DMG by 35% for 3 round(s). Increase own True DMG by 50% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_344.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Gene Mutation [3]",
+      "description": "Passive: Increase HP 30%, ATK 30%, Rage 50, Lifesteal 30%, reduce End-of-Round DMG by 40% and Crit DMG by 40%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_345.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Blue Thunder Swift Kick [3]",
+      "description": "Passive: Basic Attack hits 2 random back-line enemies, dealing damage (200% ATK). Plus damage (350% ATK) ATK for each 1 debuffs the target has, reduce the target's Skill DMG by 20% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_346.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Blue Lightning [3]",
+      "description": "Passive: When hit by a Basic Attack or Rage, has a 20% chance to remove debuffs from self.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_347.png"
+    }
+  ]
+}

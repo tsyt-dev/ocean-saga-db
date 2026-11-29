@@ -1,0 +1,4025 @@
+[
+  {
+    "id": "iron-pan-1",
+    "slug": "iron-pan-1",
+    "name": "Iron Pan",
+    "rarity": "quality 1",
+    "icon": "/assets/artifacts/artifact-0001.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "trident-skewer-2",
+    "slug": "trident-skewer-2",
+    "name": "Trident Skewer",
+    "rarity": "quality 1",
+    "icon": "/assets/artifacts/artifact-0002.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "boxing-gloves-3",
+    "slug": "boxing-gloves-3",
+    "name": "Boxing Gloves",
+    "rarity": "quality 1",
+    "icon": "/assets/artifacts/artifact-0003.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "hypnosis-bracelet-4",
+    "slug": "hypnosis-bracelet-4",
+    "name": "Hypnosis Bracelet",
+    "rarity": "quality 1",
+    "icon": "/assets/artifacts/artifact-0004.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "camellia-5",
+    "slug": "camellia-5",
+    "name": "Camellia",
+    "rarity": "quality 1",
+    "icon": "/assets/artifacts/artifact-0005.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "silk-scarf-6",
+    "slug": "silk-scarf-6",
+    "name": "Silk Scarf",
+    "rarity": "quality 1",
+    "icon": "/assets/artifacts/artifact-0006.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "dove-7",
+    "slug": "dove-7",
+    "name": "Dove",
+    "rarity": "quality 2",
+    "icon": "/assets/artifacts/artifact-0007.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "striped-horn-8",
+    "slug": "striped-horn-8",
+    "name": "Striped Horn",
+    "rarity": "quality 2",
+    "icon": "/assets/artifacts/artifact-0008.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "stone-pillar-9",
+    "slug": "stone-pillar-9",
+    "name": "Stone Pillar",
+    "rarity": "quality 2",
+    "icon": "/assets/artifacts/artifact-0009.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "holy-book-10",
+    "slug": "holy-book-10",
+    "name": "Holy Book",
+    "rarity": "quality 2",
+    "icon": "/assets/artifacts/artifact-0010.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "wine-glass-11",
+    "slug": "wine-glass-11",
+    "name": "Wine Glass",
+    "rarity": "quality 2",
+    "icon": "/assets/artifacts/artifact-0011.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "rose-12",
+    "slug": "rose-12",
+    "name": "Rose",
+    "rarity": "quality 3",
+    "icon": "/assets/artifacts/artifact-0012.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "nami-s-shirt-13",
+    "slug": "nami-s-shirt-13",
+    "name": "Nami's Shirt (Q3 #13)",
+    "rarity": "quality 3",
+    "icon": "/assets/artifacts/artifact-0013.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "law-s-hat-14",
+    "slug": "law-s-hat-14",
+    "name": "Law's Hat (Q3 #14)",
+    "rarity": "quality 3",
+    "icon": "/assets/artifacts/artifact-0014.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "surgical-knife-15",
+    "slug": "surgical-knife-15",
+    "name": "Surgical Knife",
+    "rarity": "quality 3",
+    "icon": "/assets/artifacts/artifact-0015.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "orange-glasses-16",
+    "slug": "orange-glasses-16",
+    "name": "Orange Glasses",
+    "rarity": "quality 3",
+    "icon": "/assets/artifacts/artifact-0016.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "star-shield-17",
+    "slug": "star-shield-17",
+    "name": "Star Shield",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0017.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "baseball-bat-18",
+    "slug": "baseball-bat-18",
+    "name": "Baseball Bat",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0018.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "sleep-mask-19",
+    "slug": "sleep-mask-19",
+    "name": "Sleep Mask",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0019.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "iron-shoulder-defense-20",
+    "slug": "iron-shoulder-defense-20",
+    "name": "Iron Shoulder Defense",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0020.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "purple-lewd-glasses-21",
+    "slug": "purple-lewd-glasses-21",
+    "name": "Purple Lewd Glasses",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0021.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "backpack-22",
+    "slug": "backpack-22",
+    "name": "Backpack",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0022.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "gomu-gomu-pistol-23",
+    "slug": "gomu-gomu-pistol-23",
+    "name": "Gomu Gomu Pistol",
+    "rarity": "quality 4",
+    "icon": "/assets/artifacts/artifact-0023.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "pearl-bracelet-24",
+    "slug": "pearl-bracelet-24",
+    "name": "Pearl Bracelet",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0024.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "pendulum-clock-25",
+    "slug": "pendulum-clock-25",
+    "name": "Pendulum Clock",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0025.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "silver-ring-26",
+    "slug": "silver-ring-26",
+    "name": "Silver Ring",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0026.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "rattle-box-27",
+    "slug": "rattle-box-27",
+    "name": "Rattle Box",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0027.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "wooden-handle-knife-28",
+    "slug": "wooden-handle-knife-28",
+    "name": "Wooden-Handle Knife",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0028.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "pearl-earring-29",
+    "slug": "pearl-earring-29",
+    "name": "Pearl Earring",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0029.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "gucci-glasses-30",
+    "slug": "gucci-glasses-30",
+    "name": "Gucci Glasses",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0030.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "magic-cards-31",
+    "slug": "magic-cards-31",
+    "name": "Magic Cards",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0031.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "square-goggle-hat-32",
+    "slug": "square-goggle-hat-32",
+    "name": "Square Goggle Hat",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0032.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "purple-goggle-hat-33",
+    "slug": "purple-goggle-hat-33",
+    "name": "Purple Goggle Hat",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0033.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "pink-ribbon-strap-34",
+    "slug": "pink-ribbon-strap-34",
+    "name": "Pink Ribbon Strap",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0034.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "leather-belt-35",
+    "slug": "leather-belt-35",
+    "name": "Leather Belt",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0035.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "purple-jade-bracelet-36",
+    "slug": "purple-jade-bracelet-36",
+    "name": "Purple Jade Bracelet",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0036.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "teardrop-bracelet-37",
+    "slug": "teardrop-bracelet-37",
+    "name": "Teardrop Bracelet",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0037.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "leather-gloves-38",
+    "slug": "leather-gloves-38",
+    "name": "Leather Gloves",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0038.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "chef-s-knife-39",
+    "slug": "chef-s-knife-39",
+    "name": "Chef's Knife",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0039.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "bat-skin-strap-40",
+    "slug": "bat-skin-strap-40",
+    "name": "Bat Skin Strap",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0040.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "japanese-sword-41",
+    "slug": "japanese-sword-41",
+    "name": "Japanese Sword",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0041.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "silver-plated-sword-42",
+    "slug": "silver-plated-sword-42",
+    "name": "Silver-Plated Sword",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0042.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "cross-bracelet-43",
+    "slug": "cross-bracelet-43",
+    "name": "Cross Bracelet",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0043.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "round-chain-ring-44",
+    "slug": "round-chain-ring-44",
+    "name": "Round Chain Ring",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0044.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "headphones-45",
+    "slug": "headphones-45",
+    "name": "Headphones",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0045.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "bamboo-handle-sword-46",
+    "slug": "bamboo-handle-sword-46",
+    "name": "Bamboo-Handle Sword",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0046.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-star-chain-47",
+    "slug": "gold-star-chain-47",
+    "name": "Gold Star Chain",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0047.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "traveler-glasses-48",
+    "slug": "traveler-glasses-48",
+    "name": "Traveler Glasses",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0048.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "red-stone-ring-49",
+    "slug": "red-stone-ring-49",
+    "name": "Red Stone Ring",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0049.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "blue-stone-ring-50",
+    "slug": "blue-stone-ring-50",
+    "name": "Blue Stone Ring",
+    "rarity": "quality 5",
+    "icon": "/assets/artifacts/artifact-0050.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-revolver-51",
+    "slug": "gold-revolver-51",
+    "name": "Gold Revolver",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0051.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "weather-staff-52",
+    "slug": "weather-staff-52",
+    "name": "Weather Staff",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0052.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "durandal-sword-53",
+    "slug": "durandal-sword-53",
+    "name": "Durandal Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0053.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "yoru-black-sword-54",
+    "slug": "yoru-black-sword-54",
+    "name": "Yoru Black Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0054.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "dagger-gauntlets-55",
+    "slug": "dagger-gauntlets-55",
+    "name": "Dagger Gauntlets",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0055.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "blue-handle-sword-56",
+    "slug": "blue-handle-sword-56",
+    "name": "Blue-Handle Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0056.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "edge-chariot-mace-57",
+    "slug": "edge-chariot-mace-57",
+    "name": "Edge Chariot Mace",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0057.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "black-dragon-blade-58",
+    "slug": "black-dragon-blade-58",
+    "name": "Black Dragon Blade",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0058.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "great-wind-mace-59",
+    "slug": "great-wind-mace-59",
+    "name": "Great Wind Mace",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0059.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "nanashaku-smoker-60",
+    "slug": "nanashaku-smoker-60",
+    "name": "Nanashaku - Smoker",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0060.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "captain-s-ship-hook-61",
+    "slug": "captain-s-ship-hook-61",
+    "name": "Captain's Ship Hook",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0061.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "python-earring-62",
+    "slug": "python-earring-62",
+    "name": "Python Earring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0062.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "thunderbolt-bracelet-63",
+    "slug": "thunderbolt-bracelet-63",
+    "name": "Thunderbolt Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0063.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "iron-gloves-64",
+    "slug": "iron-gloves-64",
+    "name": "Iron Gloves",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0064.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "bazooka-65",
+    "slug": "bazooka-65",
+    "name": "Bazooka",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0065.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "royal-sword-66",
+    "slug": "royal-sword-66",
+    "name": "Royal Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0066.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "holy-war-sword-67",
+    "slug": "holy-war-sword-67",
+    "name": "Holy War Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0067.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-68",
+    "slug": "whitebeard-s-bisento-68",
+    "name": "Whitebeard's Bisento",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0068.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "great-dagger-69",
+    "slug": "great-dagger-69",
+    "name": "Great Dagger",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0069.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "holy-exorcist-70",
+    "slug": "holy-exorcist-70",
+    "name": "Holy Exorcist",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0070.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "kikoku-sword-law-71",
+    "slug": "kikoku-sword-law-71",
+    "name": "Kikoku Sword - Law",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0071.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "python-axe-72",
+    "slug": "python-axe-72",
+    "name": "Python Axe",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0072.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-sand-belt-73",
+    "slug": "gold-sand-belt-73",
+    "name": "Gold Sand Belt",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0073.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "guard-sword-74",
+    "slug": "guard-sword-74",
+    "name": "Guard Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0074.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "short-revolver-75",
+    "slug": "short-revolver-75",
+    "name": "Short Revolver",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0075.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "sledgehammer-76",
+    "slug": "sledgehammer-76",
+    "name": "Sledgehammer",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0076.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "cuong-linh-sword-77",
+    "slug": "cuong-linh-sword-77",
+    "name": "Cuong Linh Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0077.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "little-demon-umbrella-78",
+    "slug": "little-demon-umbrella-78",
+    "name": "Little Demon Umbrella",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0078.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "shusui-sword-autumn-water-79",
+    "slug": "shusui-sword-autumn-water-79",
+    "name": "Shusui Sword – Autumn Water",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0079.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "sandai-kitetsu-third-demon-sword-80",
+    "slug": "sandai-kitetsu-third-demon-sword-80",
+    "name": "Sandai Kitetsu - Third Demon Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0080.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "python-bow-81",
+    "slug": "python-bow-81",
+    "name": "Python Bow",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0081.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "hook-sickle-82",
+    "slug": "hook-sickle-82",
+    "name": "Hook Sickle",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0082.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "twin-mace-sword-83",
+    "slug": "twin-mace-sword-83",
+    "name": "Twin Mace Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0083.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "yubashiri-snow-pipe-84",
+    "slug": "yubashiri-snow-pipe-84",
+    "name": "Yubashiri - Snow Pipe",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0084.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "silver-pipe-85",
+    "slug": "silver-pipe-85",
+    "name": "Silver Pipe",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0085.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "machine-gun-86",
+    "slug": "machine-gun-86",
+    "name": "Machine Gun",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0086.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "twin-blade-sickle-87",
+    "slug": "twin-blade-sickle-87",
+    "name": "Twin-Blade Sickle",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0087.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "compass-watch-88",
+    "slug": "compass-watch-88",
+    "name": "Compass Watch",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0088.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "green-gem-ring-89",
+    "slug": "green-gem-ring-89",
+    "name": "Green Gem Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0089.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "fire-trident-90",
+    "slug": "fire-trident-90",
+    "name": "Fire Trident",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0090.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "anti-air-slingshot-91",
+    "slug": "anti-air-slingshot-91",
+    "name": "Anti-Air Slingshot",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0091.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "bronze-revolver-92",
+    "slug": "bronze-revolver-92",
+    "name": "Bronze Revolver",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0092.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "silver-revolver-93",
+    "slug": "silver-revolver-93",
+    "name": "Silver Revolver",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0093.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "star-microphone-94",
+    "slug": "star-microphone-94",
+    "name": "Star Microphone",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0094.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "green-bamboo-flute-95",
+    "slug": "green-bamboo-flute-95",
+    "name": "Green Bamboo Flute",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0095.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "fire-sword-96",
+    "slug": "fire-sword-96",
+    "name": "Fire Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0096.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "glitter-glasses-97",
+    "slug": "glitter-glasses-97",
+    "name": "Glitter Glasses",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0097.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "royal-guard-sword-98",
+    "slug": "royal-guard-sword-98",
+    "name": "Royal Guard Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0098.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "emerald-bracelet-99",
+    "slug": "emerald-bracelet-99",
+    "name": "Emerald Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0099.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "tiger-fang-bracelet-100",
+    "slug": "tiger-fang-bracelet-100",
+    "name": "Tiger Fang Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0100.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "half-moon-bracelet-101",
+    "slug": "half-moon-bracelet-101",
+    "name": "Half-Moon Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0101.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-star-ring-102",
+    "slug": "gold-star-ring-102",
+    "name": "Gold Star Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0102.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-star-bracelet-103",
+    "slug": "gold-star-bracelet-103",
+    "name": "Gold Star Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0103.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "red-ruby-ring-104",
+    "slug": "red-ruby-ring-104",
+    "name": "Red Ruby Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0104.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-sand-earring-105",
+    "slug": "gold-sand-earring-105",
+    "name": "Gold Sand Earring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0105.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "gold-sand-ring-106",
+    "slug": "gold-sand-ring-106",
+    "name": "Gold Sand Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0106.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "skull-bracelet-107",
+    "slug": "skull-bracelet-107",
+    "name": "Skull Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0107.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "stone-water-bracelet-108",
+    "slug": "stone-water-bracelet-108",
+    "name": "Stone Water Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0108.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "round-kim-sa-109",
+    "slug": "round-kim-sa-109",
+    "name": "ROUND KIM SA",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0109.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "blue-ruby-ring-110",
+    "slug": "blue-ruby-ring-110",
+    "name": "Blue Ruby Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0110.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "jadeite-bracelet-111",
+    "slug": "jadeite-bracelet-111",
+    "name": "Jadeite Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0111.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "ace-s-hat-112",
+    "slug": "ace-s-hat-112",
+    "name": "Ace's Hat",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0112.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "mysterious-necklace-113",
+    "slug": "mysterious-necklace-113",
+    "name": "Mysterious Necklace",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0113.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "skull-axe-114",
+    "slug": "skull-axe-114",
+    "name": "Skull Axe",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0114.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "doflamingo-s-cloak-115",
+    "slug": "doflamingo-s-cloak-115",
+    "name": "Doflamingo's Cloak",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0115.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "blue-tree-earring-116",
+    "slug": "blue-tree-earring-116",
+    "name": "Blue Tree Earring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0116.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "precious-jade-bracelet-117",
+    "slug": "precious-jade-bracelet-117",
+    "name": "Precious Jade Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0117.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "white-stone-ring-118",
+    "slug": "white-stone-ring-118",
+    "name": "White Stone Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0118.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "three-swords-119",
+    "slug": "three-swords-119",
+    "name": "Three Swords",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0119.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "star-forest-bracelet-120",
+    "slug": "star-forest-bracelet-120",
+    "name": "Star Forest Bracelet",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0120.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "super-snail-dial-121",
+    "slug": "super-snail-dial-121",
+    "name": "Super Snail Dial",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0121.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "jade-ring-122",
+    "slug": "jade-ring-122",
+    "name": "Jade Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0122.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "flower-ring-123",
+    "slug": "flower-ring-123",
+    "name": "Flower Ring",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0123.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "big-mom-s-hat-124",
+    "slug": "big-mom-s-hat-124",
+    "name": "Big Mom's Hat",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0124.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "shanks-s-hat-125",
+    "slug": "shanks-s-hat-125",
+    "name": "Shanks's Hat",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0125.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "nami-s-shirt-126",
+    "slug": "nami-s-shirt-126",
+    "name": "Nami's Shirt (Q6 #126)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0126.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "law-s-hat-127",
+    "slug": "law-s-hat-127",
+    "name": "Law's Hat (Q6 #127)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0127.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "enma-128",
+    "slug": "enma-128",
+    "name": "Enma",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0128.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "bird-lion-130",
+    "slug": "bird-lion-130",
+    "name": "BIRD-LION (Vitality, Q6 #130)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0130.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "bird-lion-131",
+    "slug": "bird-lion-131",
+    "name": "BIRD-LION (Strength, Q6 #131)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0131.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "bird-lion-132",
+    "slug": "bird-lion-132",
+    "name": "BIRD-LION (Agility, Q6 #132)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0132.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "bird-lion-133",
+    "slug": "bird-lion-133",
+    "name": "BIRD-LION (Dexterity, Q6 #133)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0133.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "bird-lion-134",
+    "slug": "bird-lion-134",
+    "name": "BIRD-LION (Intelligence, Q6 #134)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0134.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "bird-lion-135",
+    "slug": "bird-lion-135",
+    "name": "BIRD-LION (Psycho, Q6 #135)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0135.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "yasopp-s-shirt-136",
+    "slug": "yasopp-s-shirt-136",
+    "name": "Yasopp's Shirt (Vitality, Q6 #136)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0136.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "yasopp-s-shirt-137",
+    "slug": "yasopp-s-shirt-137",
+    "name": "Yasopp's Shirt (Strength, Q6 #137)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0137.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "yasopp-s-shirt-138",
+    "slug": "yasopp-s-shirt-138",
+    "name": "Yasopp's Shirt (Agility, Q6 #138)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0138.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "yasopp-s-shirt-139",
+    "slug": "yasopp-s-shirt-139",
+    "name": "Yasopp's Shirt (Dexterity, Q6 #139)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0139.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "yasopp-s-shirt-140",
+    "slug": "yasopp-s-shirt-140",
+    "name": "Yasopp's Shirt (Intelligence, Q6 #140)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0140.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "yasopp-s-shirt-141",
+    "slug": "yasopp-s-shirt-141",
+    "name": "Yasopp's Shirt (Psycho, Q6 #141)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0141.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-supreme-blade-legendary-142",
+    "slug": "whitebeard-s-supreme-blade-legendary-142",
+    "name": "Whitebeard's Supreme Blade - Legendary (Vitality, Q6 #142)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0142.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-supreme-blade-legendary-143",
+    "slug": "whitebeard-s-supreme-blade-legendary-143",
+    "name": "Whitebeard's Supreme Blade - Legendary (Strength, Q6 #143)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0143.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-supreme-blade-legendary-144",
+    "slug": "whitebeard-s-supreme-blade-legendary-144",
+    "name": "Whitebeard's Supreme Blade - Legendary (Agility, Q6 #144)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0144.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-supreme-blade-legendary-145",
+    "slug": "whitebeard-s-supreme-blade-legendary-145",
+    "name": "Whitebeard's Supreme Blade - Legendary (Dexterity, Q6 #145)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0145.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-supreme-blade-legendary-146",
+    "slug": "whitebeard-s-supreme-blade-legendary-146",
+    "name": "Whitebeard's Supreme Blade - Legendary (Intelligence, Q6 #146)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0146.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-supreme-blade-legendary-147",
+    "slug": "whitebeard-s-supreme-blade-legendary-147",
+    "name": "Whitebeard's Supreme Blade - Legendary (Psycho, Q6 #147)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0147.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-legend-148",
+    "slug": "whitebeard-s-bisento-legend-148",
+    "name": "WHITEBEARD'S BISENTO-LEGEND (Psycho, Q6 #148)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0148.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-legend-149",
+    "slug": "whitebeard-s-bisento-legend-149",
+    "name": "WHITEBEARD'S BISENTO-LEGEND (Intelligence, Q6 #149)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0149.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-legend-150",
+    "slug": "whitebeard-s-bisento-legend-150",
+    "name": "WHITEBEARD'S BISENTO-LEGEND (Dexterity, Q6 #150)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0150.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-legend-151",
+    "slug": "whitebeard-s-bisento-legend-151",
+    "name": "WHITEBEARD'S BISENTO-LEGEND (Agility, Q6 #151)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0151.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-legend-152",
+    "slug": "whitebeard-s-bisento-legend-152",
+    "name": "WHITEBEARD'S BISENTO-LEGEND (Strength, Q6 #152)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0152.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-bisento-legend-153",
+    "slug": "whitebeard-s-bisento-legend-153",
+    "name": "WHITEBEARD'S BISENTO-LEGEND (Vitality, Q6 #153)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0153.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "mogura-154",
+    "slug": "mogura-154",
+    "name": "Mogura (Vitality, Q6 #154)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0154.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "mogura-155",
+    "slug": "mogura-155",
+    "name": "Mogura (Strength, Q6 #155)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0155.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "mogura-156",
+    "slug": "mogura-156",
+    "name": "Mogura (Agility, Q6 #156)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0156.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "mogura-157",
+    "slug": "mogura-157",
+    "name": "Mogura (Dexterity, Q6 #157)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0157.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "mogura-158",
+    "slug": "mogura-158",
+    "name": "Mogura (Intelligence, Q6 #158)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0158.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "mogura-159",
+    "slug": "mogura-159",
+    "name": "Mogura (Psycho, Q6 #159)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0159.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "chopper-s-hat-160",
+    "slug": "chopper-s-hat-160",
+    "name": "Chopper's Hat (Vitality, Q6 #160)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0160.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "chopper-s-hat-161",
+    "slug": "chopper-s-hat-161",
+    "name": "Chopper's Hat (Strength, Q6 #161)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0161.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "chopper-s-hat-162",
+    "slug": "chopper-s-hat-162",
+    "name": "Chopper's Hat (Agility, Q6 #162)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0162.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "chopper-s-hat-163",
+    "slug": "chopper-s-hat-163",
+    "name": "Chopper's Hat (Dexterity, Q6 #163)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0163.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "chopper-s-hat-164",
+    "slug": "chopper-s-hat-164",
+    "name": "Chopper's Hat (Intelligence, Q6 #164)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0164.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "chopper-s-hat-165",
+    "slug": "chopper-s-hat-165",
+    "name": "Chopper's Hat (Psycho, Q6 #165)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0165.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "mihawk-s-hat-166",
+    "slug": "mihawk-s-hat-166",
+    "name": "Mihawk's Hat (Vitality, Slasher, Q6 #166)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0166.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "mihawk-s-hat-167",
+    "slug": "mihawk-s-hat-167",
+    "name": "Mihawk's Hat (Strength, Slasher, Q6 #167)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0167.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "mihawk-s-hat-168",
+    "slug": "mihawk-s-hat-168",
+    "name": "Mihawk's Hat (Agility, Slasher, Q6 #168)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0168.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "mihawk-s-hat-169",
+    "slug": "mihawk-s-hat-169",
+    "name": "Mihawk's Hat (Dexterity, Slasher, Q6 #169)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0169.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "mihawk-s-hat-170",
+    "slug": "mihawk-s-hat-170",
+    "name": "Mihawk's Hat (Intelligence, Slasher, Q6 #170)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0170.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "mihawk-s-hat-171",
+    "slug": "mihawk-s-hat-171",
+    "name": "Mihawk's Hat (Psycho, Slasher, Q6 #171)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0171.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "mihawk-s-hat-172",
+    "slug": "mihawk-s-hat-172",
+    "name": "Mihawk's Hat (Vitality, Shooter, Q6 #172)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0172.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "mihawk-s-hat-173",
+    "slug": "mihawk-s-hat-173",
+    "name": "Mihawk's Hat (Strength, Shooter, Q6 #173)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0173.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "mihawk-s-hat-174",
+    "slug": "mihawk-s-hat-174",
+    "name": "Mihawk's Hat (Agility, Shooter, Q6 #174)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0174.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "mihawk-s-hat-175",
+    "slug": "mihawk-s-hat-175",
+    "name": "Mihawk's Hat (Dexterity, Shooter, Q6 #175)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0175.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "mihawk-s-hat-176",
+    "slug": "mihawk-s-hat-176",
+    "name": "Mihawk's Hat (Intelligence, Shooter, Q6 #176)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0176.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "mihawk-s-hat-177",
+    "slug": "mihawk-s-hat-177",
+    "name": "Mihawk's Hat (Psycho, Shooter, Q6 #177)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0177.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "mihawk-s-hat-178",
+    "slug": "mihawk-s-hat-178",
+    "name": "Mihawk's Hat (Vitality, Support, Q6 #178)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0178.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "mihawk-s-hat-179",
+    "slug": "mihawk-s-hat-179",
+    "name": "Mihawk's Hat (Strength, Support, Q6 #179)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0179.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "mihawk-s-hat-180",
+    "slug": "mihawk-s-hat-180",
+    "name": "Mihawk's Hat (Agility, Support, Q6 #180)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0180.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "mihawk-s-hat-181",
+    "slug": "mihawk-s-hat-181",
+    "name": "Mihawk's Hat (Dexterity, Support, Q6 #181)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0181.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "mihawk-s-hat-182",
+    "slug": "mihawk-s-hat-182",
+    "name": "Mihawk's Hat (Intelligence, Support, Q6 #182)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0182.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "mihawk-s-hat-183",
+    "slug": "mihawk-s-hat-183",
+    "name": "Mihawk's Hat (Psycho, Support, Q6 #183)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0183.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "mihawk-s-hat-184",
+    "slug": "mihawk-s-hat-184",
+    "name": "Mihawk's Hat (Vitality, Fighter, Q6 #184)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0184.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "mihawk-s-hat-185",
+    "slug": "mihawk-s-hat-185",
+    "name": "Mihawk's Hat (Strength, Fighter, Q6 #185)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0185.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "mihawk-s-hat-186",
+    "slug": "mihawk-s-hat-186",
+    "name": "Mihawk's Hat (Agility, Fighter, Q6 #186)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0186.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "mihawk-s-hat-187",
+    "slug": "mihawk-s-hat-187",
+    "name": "Mihawk's Hat (Dexterity, Fighter, Q6 #187)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0187.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "mihawk-s-hat-188",
+    "slug": "mihawk-s-hat-188",
+    "name": "Mihawk's Hat (Intelligence, Fighter, Q6 #188)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0188.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "mihawk-s-hat-189",
+    "slug": "mihawk-s-hat-189",
+    "name": "Mihawk's Hat (Psycho, Fighter, Q6 #189)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0189.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "mihawk-s-hat-190",
+    "slug": "mihawk-s-hat-190",
+    "name": "Mihawk's Hat (Vitality, Captain, Q6 #190)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0190.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "mihawk-s-hat-191",
+    "slug": "mihawk-s-hat-191",
+    "name": "Mihawk's Hat (Strength, Captain, Q6 #191)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0191.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "mihawk-s-hat-192",
+    "slug": "mihawk-s-hat-192",
+    "name": "Mihawk's Hat (Agility, Captain, Q6 #192)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0192.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "mihawk-s-hat-193",
+    "slug": "mihawk-s-hat-193",
+    "name": "Mihawk's Hat (Dexterity, Captain, Q6 #193)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0193.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "mihawk-s-hat-194",
+    "slug": "mihawk-s-hat-194",
+    "name": "Mihawk's Hat (Intelligence, Captain, Q6 #194)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0194.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "mihawk-s-hat-195",
+    "slug": "mihawk-s-hat-195",
+    "name": "Mihawk's Hat (Psycho, Captain, Q6 #195)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0195.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-196",
+    "slug": "pirate-ring-196",
+    "name": "Pirate Ring (Vitality, Captain, Q6 #196)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0196.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-197",
+    "slug": "pirate-ring-197",
+    "name": "Pirate Ring (Vitality, Fighter, Q6 #197)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0197.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-ring-198",
+    "slug": "pirate-ring-198",
+    "name": "Pirate Ring (Vitality, Support, Q6 #198)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0198.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-ring-199",
+    "slug": "pirate-ring-199",
+    "name": "Pirate Ring (Vitality, Shooter, Q6 #199)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0199.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-ring-200",
+    "slug": "pirate-ring-200",
+    "name": "Pirate Ring (Vitality, Slasher, Q6 #200)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0200.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-ring-201",
+    "slug": "pirate-ring-201",
+    "name": "Pirate Ring (Strength, Captain, Q6 #201)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0201.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-202",
+    "slug": "pirate-ring-202",
+    "name": "Pirate Ring (Strength, Fighter, Q6 #202)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0202.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-ring-203",
+    "slug": "pirate-ring-203",
+    "name": "Pirate Ring (Strength, Support, Q6 #203)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0203.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-ring-204",
+    "slug": "pirate-ring-204",
+    "name": "Pirate Ring (Strength, Shooter, Q6 #204)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0204.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-ring-205",
+    "slug": "pirate-ring-205",
+    "name": "Pirate Ring (Strength, Slasher, Q6 #205)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0205.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-ring-206",
+    "slug": "pirate-ring-206",
+    "name": "Pirate Ring (Agility, Captain, Q6 #206)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0206.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-207",
+    "slug": "pirate-ring-207",
+    "name": "Pirate Ring (Agility, Fighter, Q6 #207)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0207.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-ring-208",
+    "slug": "pirate-ring-208",
+    "name": "Pirate Ring (Agility, Support, Q6 #208)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0208.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-ring-209",
+    "slug": "pirate-ring-209",
+    "name": "Pirate Ring (Agility, Shooter, Q6 #209)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0209.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-ring-210",
+    "slug": "pirate-ring-210",
+    "name": "Pirate Ring (Agility, Slasher, Q6 #210)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0210.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-ring-211",
+    "slug": "pirate-ring-211",
+    "name": "Pirate Ring (Dexterity, Captain, Q6 #211)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0211.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-212",
+    "slug": "pirate-ring-212",
+    "name": "Pirate Ring (Dexterity, Fighter, Q6 #212)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0212.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-ring-213",
+    "slug": "pirate-ring-213",
+    "name": "Pirate Ring (Dexterity, Support, Q6 #213)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0213.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-ring-214",
+    "slug": "pirate-ring-214",
+    "name": "Pirate Ring (Dexterity, Shooter, Q6 #214)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0214.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-ring-215",
+    "slug": "pirate-ring-215",
+    "name": "Pirate Ring (Dexterity, Slasher, Q6 #215)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0215.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-ring-216",
+    "slug": "pirate-ring-216",
+    "name": "Pirate Ring (Intelligence, Captain, Q6 #216)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0216.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-217",
+    "slug": "pirate-ring-217",
+    "name": "Pirate Ring (Intelligence, Fighter, Q6 #217)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0217.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-ring-218",
+    "slug": "pirate-ring-218",
+    "name": "Pirate Ring (Intelligence, Support, Q6 #218)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0218.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-ring-219",
+    "slug": "pirate-ring-219",
+    "name": "Pirate Ring (Intelligence, Shooter, Q6 #219)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0219.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-ring-220",
+    "slug": "pirate-ring-220",
+    "name": "Pirate Ring (Intelligence, Slasher, Q6 #220)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0220.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-ring-221",
+    "slug": "pirate-ring-221",
+    "name": "Pirate Ring (Psycho, Captain, Q6 #221)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0221.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-ring-222",
+    "slug": "pirate-ring-222",
+    "name": "Pirate Ring (Psycho, Fighter, Q6 #222)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0222.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-ring-223",
+    "slug": "pirate-ring-223",
+    "name": "Pirate Ring (Psycho, Support, Q6 #223)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0223.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-ring-224",
+    "slug": "pirate-ring-224",
+    "name": "Pirate Ring (Psycho, Shooter, Q6 #224)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0224.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-ring-225",
+    "slug": "pirate-ring-225",
+    "name": "Pirate Ring (Psycho, Slasher, Q6 #225)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0225.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-whip-226",
+    "slug": "pirate-whip-226",
+    "name": "Pirate Whip (Captain, Q6 #226)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0226.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "pirate-whip-227",
+    "slug": "pirate-whip-227",
+    "name": "Pirate Whip (Fighter, Q6 #227)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0227.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "pirate-whip-228",
+    "slug": "pirate-whip-228",
+    "name": "Pirate Whip (Support, Q6 #228)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0228.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "pirate-whip-229",
+    "slug": "pirate-whip-229",
+    "name": "Pirate Whip (Shooter, Q6 #229)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0229.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "pirate-whip-230",
+    "slug": "pirate-whip-230",
+    "name": "Pirate Whip (Slasher, Q6 #230)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0230.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "pirate-compass-231",
+    "slug": "pirate-compass-231",
+    "name": "Pirate Compass",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0231.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "perfume-yuda-ship-232",
+    "slug": "perfume-yuda-ship-232",
+    "name": "Perfume Yuda Ship",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0232.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "yamato-s-mask-234",
+    "slug": "yamato-s-mask-234",
+    "name": "Yamato's Mask (Vitality, Captain, Q6 #234)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0234.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yamato-s-mask-235",
+    "slug": "yamato-s-mask-235",
+    "name": "Yamato's Mask (Vitality, Fighter, Q6 #235)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0235.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yamato-s-mask-236",
+    "slug": "yamato-s-mask-236",
+    "name": "Yamato's Mask (Vitality, Support, Q6 #236)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0236.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yamato-s-mask-237",
+    "slug": "yamato-s-mask-237",
+    "name": "Yamato's Mask (Vitality, Shooter, Q6 #237)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0237.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yamato-s-mask-238",
+    "slug": "yamato-s-mask-238",
+    "name": "Yamato's Mask (Vitality, Slasher, Q6 #238)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0238.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "yamato-s-mask-239",
+    "slug": "yamato-s-mask-239",
+    "name": "Yamato's Mask (Strength, Captain, Q6 #239)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0239.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yamato-s-mask-240",
+    "slug": "yamato-s-mask-240",
+    "name": "Yamato's Mask (Strength, Fighter, Q6 #240)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0240.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yamato-s-mask-241",
+    "slug": "yamato-s-mask-241",
+    "name": "Yamato's Mask (Strength, Support, Q6 #241)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0241.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yamato-s-mask-242",
+    "slug": "yamato-s-mask-242",
+    "name": "Yamato's Mask (Strength, Shooter, Q6 #242)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0242.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yamato-s-mask-243",
+    "slug": "yamato-s-mask-243",
+    "name": "Yamato's Mask (Strength, Slasher, Q6 #243)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0243.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "yamato-s-mask-244",
+    "slug": "yamato-s-mask-244",
+    "name": "Yamato's Mask (Agility, Captain, Q6 #244)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0244.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yamato-s-mask-245",
+    "slug": "yamato-s-mask-245",
+    "name": "Yamato's Mask (Agility, Fighter, Q6 #245)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0245.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yamato-s-mask-246",
+    "slug": "yamato-s-mask-246",
+    "name": "Yamato's Mask (Agility, Support, Q6 #246)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0246.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yamato-s-mask-247",
+    "slug": "yamato-s-mask-247",
+    "name": "Yamato's Mask (Agility, Shooter, Q6 #247)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0247.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yamato-s-mask-248",
+    "slug": "yamato-s-mask-248",
+    "name": "Yamato's Mask (Agility, Slasher, Q6 #248)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0248.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "yamato-s-mask-249",
+    "slug": "yamato-s-mask-249",
+    "name": "Yamato's Mask (Dexterity, Captain, Q6 #249)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0249.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yamato-s-mask-250",
+    "slug": "yamato-s-mask-250",
+    "name": "Yamato's Mask (Dexterity, Fighter, Q6 #250)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0250.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yamato-s-mask-251",
+    "slug": "yamato-s-mask-251",
+    "name": "Yamato's Mask (Dexterity, Support, Q6 #251)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0251.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yamato-s-mask-252",
+    "slug": "yamato-s-mask-252",
+    "name": "Yamato's Mask (Dexterity, Shooter, Q6 #252)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0252.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yamato-s-mask-253",
+    "slug": "yamato-s-mask-253",
+    "name": "Yamato's Mask (Dexterity, Slasher, Q6 #253)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0253.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "yamato-s-mask-254",
+    "slug": "yamato-s-mask-254",
+    "name": "Yamato's Mask (Intelligence, Captain, Q6 #254)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0254.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yamato-s-mask-255",
+    "slug": "yamato-s-mask-255",
+    "name": "Yamato's Mask (Intelligence, Fighter, Q6 #255)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0255.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yamato-s-mask-256",
+    "slug": "yamato-s-mask-256",
+    "name": "Yamato's Mask (Intelligence, Support, Q6 #256)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0256.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yamato-s-mask-257",
+    "slug": "yamato-s-mask-257",
+    "name": "Yamato's Mask (Intelligence, Shooter, Q6 #257)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0257.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yamato-s-mask-258",
+    "slug": "yamato-s-mask-258",
+    "name": "Yamato's Mask (Intelligence, Slasher, Q6 #258)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0258.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "yamato-s-mask-259",
+    "slug": "yamato-s-mask-259",
+    "name": "Yamato's Mask (Psycho, Captain, Q6 #259)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0259.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yamato-s-mask-260",
+    "slug": "yamato-s-mask-260",
+    "name": "Yamato's Mask (Psycho, Fighter, Q6 #260)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0260.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yamato-s-mask-261",
+    "slug": "yamato-s-mask-261",
+    "name": "Yamato's Mask (Psycho, Support, Q6 #261)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0261.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yamato-s-mask-262",
+    "slug": "yamato-s-mask-262",
+    "name": "Yamato's Mask (Psycho, Shooter, Q6 #262)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0262.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yamato-s-mask-263",
+    "slug": "yamato-s-mask-263",
+    "name": "Yamato's Mask (Psycho, Slasher, Q6 #263)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0263.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "zeus-electric-cloud-264",
+    "slug": "zeus-electric-cloud-264",
+    "name": "Zeus Electric Cloud (Captain, Q6 #264)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0264.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "zeus-electric-cloud-265",
+    "slug": "zeus-electric-cloud-265",
+    "name": "Zeus Electric Cloud (Fighter, Q6 #265)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0265.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "zeus-electric-cloud-266",
+    "slug": "zeus-electric-cloud-266",
+    "name": "Zeus Electric Cloud (Support, Q6 #266)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0266.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "zeus-electric-cloud-267",
+    "slug": "zeus-electric-cloud-267",
+    "name": "Zeus Electric Cloud (Shooter, Q6 #267)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0267.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "zeus-electric-cloud-268",
+    "slug": "zeus-electric-cloud-268",
+    "name": "Zeus Electric Cloud (Slasher, Q6 #268)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0268.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "uta-s-headphones-269",
+    "slug": "uta-s-headphones-269",
+    "name": "Uta's Headphones",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0269.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "hidden-black-fire-kick-270",
+    "slug": "hidden-black-fire-kick-270",
+    "name": "Hidden Black Fire Kick (Vitality, Captain, Q6 #270)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0270.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "hidden-black-fire-kick-271",
+    "slug": "hidden-black-fire-kick-271",
+    "name": "Hidden Black Fire Kick (Strength, Captain, Q6 #271)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0271.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "hidden-black-fire-kick-272",
+    "slug": "hidden-black-fire-kick-272",
+    "name": "Hidden Black Fire Kick (Agility, Captain, Q6 #272)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0272.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "hidden-black-fire-kick-273",
+    "slug": "hidden-black-fire-kick-273",
+    "name": "Hidden Black Fire Kick (Dexterity, Captain, Q6 #273)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0273.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "hidden-black-fire-kick-274",
+    "slug": "hidden-black-fire-kick-274",
+    "name": "Hidden Black Fire Kick (Intelligence, Captain, Q6 #274)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0274.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "hidden-black-fire-kick-275",
+    "slug": "hidden-black-fire-kick-275",
+    "name": "Hidden Black Fire Kick (Psycho, Captain, Q6 #275)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0275.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "hidden-black-fire-kick-276",
+    "slug": "hidden-black-fire-kick-276",
+    "name": "Hidden Black Fire Kick (Vitality, Fighter, Q6 #276)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0276.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "hidden-black-fire-kick-277",
+    "slug": "hidden-black-fire-kick-277",
+    "name": "Hidden Black Fire Kick (Strength, Fighter, Q6 #277)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0277.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "hidden-black-fire-kick-278",
+    "slug": "hidden-black-fire-kick-278",
+    "name": "Hidden Black Fire Kick (Agility, Fighter, Q6 #278)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0278.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "hidden-black-fire-kick-279",
+    "slug": "hidden-black-fire-kick-279",
+    "name": "Hidden Black Fire Kick (Dexterity, Fighter, Q6 #279)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0279.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "hidden-black-fire-kick-280",
+    "slug": "hidden-black-fire-kick-280",
+    "name": "Hidden Black Fire Kick (Intelligence, Fighter, Q6 #280)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0280.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "hidden-black-fire-kick-281",
+    "slug": "hidden-black-fire-kick-281",
+    "name": "Hidden Black Fire Kick (Psycho, Fighter, Q6 #281)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0281.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "hidden-black-fire-kick-282",
+    "slug": "hidden-black-fire-kick-282",
+    "name": "Hidden Black Fire Kick (Vitality, Support, Q6 #282)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0282.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "hidden-black-fire-kick-283",
+    "slug": "hidden-black-fire-kick-283",
+    "name": "Hidden Black Fire Kick (Strength, Support, Q6 #283)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0283.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "hidden-black-fire-kick-284",
+    "slug": "hidden-black-fire-kick-284",
+    "name": "Hidden Black Fire Kick (Agility, Support, Q6 #284)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0284.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "hidden-black-fire-kick-285",
+    "slug": "hidden-black-fire-kick-285",
+    "name": "Hidden Black Fire Kick (Dexterity, Support, Q6 #285)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0285.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "hidden-black-fire-kick-286",
+    "slug": "hidden-black-fire-kick-286",
+    "name": "Hidden Black Fire Kick (Intelligence, Support, Q6 #286)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0286.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "hidden-black-fire-kick-287",
+    "slug": "hidden-black-fire-kick-287",
+    "name": "Hidden Black Fire Kick (Psycho, Support, Q6 #287)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0287.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "hidden-black-fire-kick-288",
+    "slug": "hidden-black-fire-kick-288",
+    "name": "Hidden Black Fire Kick (Vitality, Shooter, Q6 #288)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0288.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "hidden-black-fire-kick-289",
+    "slug": "hidden-black-fire-kick-289",
+    "name": "Hidden Black Fire Kick (Strength, Shooter, Q6 #289)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0289.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "hidden-black-fire-kick-290",
+    "slug": "hidden-black-fire-kick-290",
+    "name": "Hidden Black Fire Kick (Agility, Shooter, Q6 #290)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0290.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "hidden-black-fire-kick-291",
+    "slug": "hidden-black-fire-kick-291",
+    "name": "Hidden Black Fire Kick (Dexterity, Shooter, Q6 #291)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0291.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "hidden-black-fire-kick-292",
+    "slug": "hidden-black-fire-kick-292",
+    "name": "Hidden Black Fire Kick (Intelligence, Shooter, Q6 #292)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0292.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "hidden-black-fire-kick-293",
+    "slug": "hidden-black-fire-kick-293",
+    "name": "Hidden Black Fire Kick (Psycho, Shooter, Q6 #293)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0293.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "hidden-black-fire-kick-294",
+    "slug": "hidden-black-fire-kick-294",
+    "name": "Hidden Black Fire Kick (Vitality, Slasher, Q6 #294)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0294.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "hidden-black-fire-kick-295",
+    "slug": "hidden-black-fire-kick-295",
+    "name": "Hidden Black Fire Kick (Strength, Slasher, Q6 #295)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0295.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "hidden-black-fire-kick-296",
+    "slug": "hidden-black-fire-kick-296",
+    "name": "Hidden Black Fire Kick (Agility, Slasher, Q6 #296)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0296.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "hidden-black-fire-kick-297",
+    "slug": "hidden-black-fire-kick-297",
+    "name": "Hidden Black Fire Kick (Dexterity, Slasher, Q6 #297)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0297.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "hidden-black-fire-kick-298",
+    "slug": "hidden-black-fire-kick-298",
+    "name": "Hidden Black Fire Kick (Intelligence, Slasher, Q6 #298)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0298.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "hidden-black-fire-kick-299",
+    "slug": "hidden-black-fire-kick-299",
+    "name": "Hidden Black Fire Kick (Psycho, Slasher, Q6 #299)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0299.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "clown-king-hat-300",
+    "slug": "clown-king-hat-300",
+    "name": "Clown King Hat (Vitality, Q6 #300)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0300.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "clown-king-hat-301",
+    "slug": "clown-king-hat-301",
+    "name": "Clown King Hat (Strength, Q6 #301)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0301.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "clown-king-hat-302",
+    "slug": "clown-king-hat-302",
+    "name": "Clown King Hat (Agility, Q6 #302)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0302.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "clown-king-hat-303",
+    "slug": "clown-king-hat-303",
+    "name": "Clown King Hat (Dexterity, Q6 #303)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0303.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "clown-king-hat-304",
+    "slug": "clown-king-hat-304",
+    "name": "Clown King Hat (Intelligence, Q6 #304)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0304.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "clown-king-hat-305",
+    "slug": "clown-king-hat-305",
+    "name": "Clown King Hat (Psycho, Q6 #305)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0305.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "snake-king-mask-306",
+    "slug": "snake-king-mask-306",
+    "name": "Snake King Mask (Captain, Q6 #306)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0306.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "snake-king-mask-307",
+    "slug": "snake-king-mask-307",
+    "name": "Snake King Mask (Fighter, Q6 #307)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0307.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "snake-king-mask-308",
+    "slug": "snake-king-mask-308",
+    "name": "Snake King Mask (Support, Q6 #308)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0308.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "snake-king-mask-309",
+    "slug": "snake-king-mask-309",
+    "name": "Snake King Mask (Shooter, Q6 #309)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0309.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "snake-king-mask-310",
+    "slug": "snake-king-mask-310",
+    "name": "Snake King Mask (Slasher, Q6 #310)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0310.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "buraikan-311",
+    "slug": "buraikan-311",
+    "name": "Buraikan",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0311.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "napoleon-sword-312",
+    "slug": "napoleon-sword-312",
+    "name": "Napoleon Sword",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0312.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "nika-steam-belt-313",
+    "slug": "nika-steam-belt-313",
+    "name": "Nika Steam Belt",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0313.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "kuzan-s-hat-314",
+    "slug": "kuzan-s-hat-314",
+    "name": "Kuzan's Hat",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0314.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "akainu-s-dai-funka-315",
+    "slug": "akainu-s-dai-funka-315",
+    "name": "Akainu's Dai Funka",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0315.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "marco-s-glasses-316",
+    "slug": "marco-s-glasses-316",
+    "name": "Marco's Glasses",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0316.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "meito-raiu-317",
+    "slug": "meito-raiu-317",
+    "name": "Meito Raiu",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0317.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "kuma-s-hat-318",
+    "slug": "kuma-s-hat-318",
+    "name": "Kuma's Hat",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0318.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "blackbeard-s-hat-319",
+    "slug": "blackbeard-s-hat-319",
+    "name": "Blackbeard's Hat (Strength, Captain, Q6 #319)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0319.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "blackbeard-s-hat-320",
+    "slug": "blackbeard-s-hat-320",
+    "name": "Blackbeard's Hat (Strength, Fighter, Q6 #320)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0320.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "blackbeard-s-hat-321",
+    "slug": "blackbeard-s-hat-321",
+    "name": "Blackbeard's Hat (Strength, Support, Q6 #321)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0321.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "blackbeard-s-hat-322",
+    "slug": "blackbeard-s-hat-322",
+    "name": "Blackbeard's Hat (Strength, Shooter, Q6 #322)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0322.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "blackbeard-s-hat-323",
+    "slug": "blackbeard-s-hat-323",
+    "name": "Blackbeard's Hat (Strength, Slasher, Q6 #323)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0323.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "blackbeard-s-hat-324",
+    "slug": "blackbeard-s-hat-324",
+    "name": "Blackbeard's Hat (Dexterity, Captain, Q6 #324)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0324.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "blackbeard-s-hat-325",
+    "slug": "blackbeard-s-hat-325",
+    "name": "Blackbeard's Hat (Dexterity, Fighter, Q6 #325)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0325.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "blackbeard-s-hat-326",
+    "slug": "blackbeard-s-hat-326",
+    "name": "Blackbeard's Hat (Dexterity, Support, Q6 #326)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0326.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "blackbeard-s-hat-327",
+    "slug": "blackbeard-s-hat-327",
+    "name": "Blackbeard's Hat (Dexterity, Shooter, Q6 #327)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0327.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "blackbeard-s-hat-328",
+    "slug": "blackbeard-s-hat-328",
+    "name": "Blackbeard's Hat (Dexterity, Slasher, Q6 #328)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0328.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "blackbeard-s-hat-329",
+    "slug": "blackbeard-s-hat-329",
+    "name": "Blackbeard's Hat (Agility, Captain, Q6 #329)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0329.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "blackbeard-s-hat-330",
+    "slug": "blackbeard-s-hat-330",
+    "name": "Blackbeard's Hat (Agility, Fighter, Q6 #330)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0330.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "blackbeard-s-hat-331",
+    "slug": "blackbeard-s-hat-331",
+    "name": "Blackbeard's Hat (Agility, Support, Q6 #331)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0331.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "blackbeard-s-hat-332",
+    "slug": "blackbeard-s-hat-332",
+    "name": "Blackbeard's Hat (Agility, Shooter, Q6 #332)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0332.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "blackbeard-s-hat-333",
+    "slug": "blackbeard-s-hat-333",
+    "name": "Blackbeard's Hat (Agility, Slasher, Q6 #333)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0333.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "blackbeard-s-hat-334",
+    "slug": "blackbeard-s-hat-334",
+    "name": "Blackbeard's Hat (Vitality, Captain, Q6 #334)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0334.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "blackbeard-s-hat-335",
+    "slug": "blackbeard-s-hat-335",
+    "name": "Blackbeard's Hat (Vitality, Fighter, Q6 #335)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0335.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "blackbeard-s-hat-336",
+    "slug": "blackbeard-s-hat-336",
+    "name": "Blackbeard's Hat (Vitality, Support, Q6 #336)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0336.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "blackbeard-s-hat-337",
+    "slug": "blackbeard-s-hat-337",
+    "name": "Blackbeard's Hat (Vitality, Shooter, Q6 #337)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0337.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "blackbeard-s-hat-338",
+    "slug": "blackbeard-s-hat-338",
+    "name": "Blackbeard's Hat (Vitality, Slasher, Q6 #338)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0338.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "blackbeard-s-hat-339",
+    "slug": "blackbeard-s-hat-339",
+    "name": "Blackbeard's Hat (Psycho, Captain, Q6 #339)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0339.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "blackbeard-s-hat-340",
+    "slug": "blackbeard-s-hat-340",
+    "name": "Blackbeard's Hat (Psycho, Fighter, Q6 #340)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0340.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "blackbeard-s-hat-341",
+    "slug": "blackbeard-s-hat-341",
+    "name": "Blackbeard's Hat (Psycho, Support, Q6 #341)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0341.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "blackbeard-s-hat-342",
+    "slug": "blackbeard-s-hat-342",
+    "name": "Blackbeard's Hat (Psycho, Shooter, Q6 #342)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0342.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "blackbeard-s-hat-343",
+    "slug": "blackbeard-s-hat-343",
+    "name": "Blackbeard's Hat (Psycho, Slasher, Q6 #343)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0343.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "blackbeard-s-hat-344",
+    "slug": "blackbeard-s-hat-344",
+    "name": "Blackbeard's Hat (Intelligence, Captain, Q6 #344)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0344.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "blackbeard-s-hat-345",
+    "slug": "blackbeard-s-hat-345",
+    "name": "Blackbeard's Hat (Intelligence, Fighter, Q6 #345)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0345.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "blackbeard-s-hat-346",
+    "slug": "blackbeard-s-hat-346",
+    "name": "Blackbeard's Hat (Intelligence, Support, Q6 #346)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0346.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "blackbeard-s-hat-347",
+    "slug": "blackbeard-s-hat-347",
+    "name": "Blackbeard's Hat (Intelligence, Shooter, Q6 #347)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0347.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "blackbeard-s-hat-348",
+    "slug": "blackbeard-s-hat-348",
+    "name": "Blackbeard's Hat (Intelligence, Slasher, Q6 #348)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0348.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "sabo-s-hat-349",
+    "slug": "sabo-s-hat-349",
+    "name": "Sabo's Hat (Captain, Q6 #349)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0349.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "sabo-s-hat-350",
+    "slug": "sabo-s-hat-350",
+    "name": "Sabo's Hat (Fighter, Q6 #350)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0350.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "sabo-s-hat-351",
+    "slug": "sabo-s-hat-351",
+    "name": "Sabo's Hat (Support, Q6 #351)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0351.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "sabo-s-hat-352",
+    "slug": "sabo-s-hat-352",
+    "name": "Sabo's Hat (Shooter, Q6 #352)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0352.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "sabo-s-hat-353",
+    "slug": "sabo-s-hat-353",
+    "name": "Sabo's Hat (Slasher, Q6 #353)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0353.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "oto-and-kogarashi-354",
+    "slug": "oto-and-kogarashi-354",
+    "name": "Oto and Kogarashi (Strength, Q6 #354)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0354.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "oto-and-kogarashi-355",
+    "slug": "oto-and-kogarashi-355",
+    "name": "Oto and Kogarashi (Dexterity, Q6 #355)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0355.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "oto-and-kogarashi-356",
+    "slug": "oto-and-kogarashi-356",
+    "name": "Oto and Kogarashi (Agility, Q6 #356)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0356.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "oto-and-kogarashi-357",
+    "slug": "oto-and-kogarashi-357",
+    "name": "Oto and Kogarashi (Vitality, Q6 #357)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0357.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "oto-and-kogarashi-358",
+    "slug": "oto-and-kogarashi-358",
+    "name": "Oto and Kogarashi (Psycho, Q6 #358)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0358.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "oto-and-kogarashi-359",
+    "slug": "oto-and-kogarashi-359",
+    "name": "Oto and Kogarashi (Intelligence, Q6 #359)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0359.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "battle-smasher-360",
+    "slug": "battle-smasher-360",
+    "name": "Battle Smasher (Strength, Q6 #360)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0360.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "battle-smasher-361",
+    "slug": "battle-smasher-361",
+    "name": "Battle Smasher (Dexterity, Q6 #361)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0361.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "battle-smasher-362",
+    "slug": "battle-smasher-362",
+    "name": "Battle Smasher (Agility, Q6 #362)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0362.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "battle-smasher-363",
+    "slug": "battle-smasher-363",
+    "name": "Battle Smasher (Vitality, Q6 #363)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0363.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "battle-smasher-364",
+    "slug": "battle-smasher-364",
+    "name": "Battle Smasher (Psycho, Q6 #364)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0364.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "battle-smasher-365",
+    "slug": "battle-smasher-365",
+    "name": "Battle Smasher (Intelligence, Q6 #365)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0365.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "sunny-ship-366",
+    "slug": "sunny-ship-366",
+    "name": "Sunny Ship",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0366.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "franky-s-cola-367",
+    "slug": "franky-s-cola-367",
+    "name": "Franky's Cola",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0367.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "hattori-368",
+    "slug": "hattori-368",
+    "name": "Hattori",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0368.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "robin-s-hana-369",
+    "slug": "robin-s-hana-369",
+    "name": "Robin's Hana (Strength, Q6 #369)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0369.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "robin-s-hana-370",
+    "slug": "robin-s-hana-370",
+    "name": "Robin's Hana (Dexterity, Q6 #370)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0370.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "robin-s-hana-371",
+    "slug": "robin-s-hana-371",
+    "name": "Robin's Hana (Agility, Q6 #371)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0371.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "robin-s-hana-372",
+    "slug": "robin-s-hana-372",
+    "name": "Robin's Hana (Vitality, Q6 #372)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0372.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "robin-s-hana-373",
+    "slug": "robin-s-hana-373",
+    "name": "Robin's Hana (Psycho, Q6 #373)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0373.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "robin-s-hana-374",
+    "slug": "robin-s-hana-374",
+    "name": "Robin's Hana (Intelligence, Q6 #374)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0374.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "carrot-s-eleclaw-375",
+    "slug": "carrot-s-eleclaw-375",
+    "name": "Carrot's Eleclaw (Strength, Q6 #375)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0375.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "carrot-s-eleclaw-376",
+    "slug": "carrot-s-eleclaw-376",
+    "name": "Carrot's Eleclaw (Dexterity, Q6 #376)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0376.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "carrot-s-eleclaw-377",
+    "slug": "carrot-s-eleclaw-377",
+    "name": "Carrot's Eleclaw (Agility, Q6 #377)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0377.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "carrot-s-eleclaw-378",
+    "slug": "carrot-s-eleclaw-378",
+    "name": "Carrot's Eleclaw (Vitality, Q6 #378)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0378.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "carrot-s-eleclaw-379",
+    "slug": "carrot-s-eleclaw-379",
+    "name": "Carrot's Eleclaw (Psycho, Q6 #379)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0379.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "carrot-s-eleclaw-380",
+    "slug": "carrot-s-eleclaw-380",
+    "name": "Carrot's Eleclaw (Intelligence, Q6 #380)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0380.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "kumashi-381",
+    "slug": "kumashi-381",
+    "name": "Kumashi (Strength, Q6 #381)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0381.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": null
+  },
+  {
+    "id": "kumashi-382",
+    "slug": "kumashi-382",
+    "name": "Kumashi (Dexterity, Q6 #382)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0382.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": null
+  },
+  {
+    "id": "kumashi-383",
+    "slug": "kumashi-383",
+    "name": "Kumashi (Agility, Q6 #383)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0383.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": null
+  },
+  {
+    "id": "kumashi-384",
+    "slug": "kumashi-384",
+    "name": "Kumashi (Vitality, Q6 #384)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0384.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": null
+  },
+  {
+    "id": "kumashi-385",
+    "slug": "kumashi-385",
+    "name": "Kumashi (Psycho, Q6 #385)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0385.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": null
+  },
+  {
+    "id": "kumashi-386",
+    "slug": "kumashi-386",
+    "name": "Kumashi (Intelligence, Q6 #386)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0386.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": null
+  },
+  {
+    "id": "whitebeard-s-cloak-387",
+    "slug": "whitebeard-s-cloak-387",
+    "name": "Whitebeard's Cloak (Strength, Captain, Q6 #387)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0387.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "whitebeard-s-cloak-388",
+    "slug": "whitebeard-s-cloak-388",
+    "name": "Whitebeard's Cloak (Dexterity, Captain, Q6 #388)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0388.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "whitebeard-s-cloak-389",
+    "slug": "whitebeard-s-cloak-389",
+    "name": "Whitebeard's Cloak (Agility, Captain, Q6 #389)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0389.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "whitebeard-s-cloak-390",
+    "slug": "whitebeard-s-cloak-390",
+    "name": "Whitebeard's Cloak (Vitality, Captain, Q6 #390)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0390.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "whitebeard-s-cloak-391",
+    "slug": "whitebeard-s-cloak-391",
+    "name": "Whitebeard's Cloak (Psycho, Captain, Q6 #391)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0391.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "whitebeard-s-cloak-392",
+    "slug": "whitebeard-s-cloak-392",
+    "name": "Whitebeard's Cloak (Intelligence, Captain, Q6 #392)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0392.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "whitebeard-s-cloak-393",
+    "slug": "whitebeard-s-cloak-393",
+    "name": "Whitebeard's Cloak (Strength, Fighter, Q6 #393)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0393.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "whitebeard-s-cloak-394",
+    "slug": "whitebeard-s-cloak-394",
+    "name": "Whitebeard's Cloak (Dexterity, Fighter, Q6 #394)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0394.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "whitebeard-s-cloak-395",
+    "slug": "whitebeard-s-cloak-395",
+    "name": "Whitebeard's Cloak (Agility, Fighter, Q6 #395)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0395.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "whitebeard-s-cloak-396",
+    "slug": "whitebeard-s-cloak-396",
+    "name": "Whitebeard's Cloak (Vitality, Fighter, Q6 #396)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0396.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "whitebeard-s-cloak-397",
+    "slug": "whitebeard-s-cloak-397",
+    "name": "Whitebeard's Cloak (Psycho, Fighter, Q6 #397)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0397.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "whitebeard-s-cloak-398",
+    "slug": "whitebeard-s-cloak-398",
+    "name": "Whitebeard's Cloak (Intelligence, Fighter, Q6 #398)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0398.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "whitebeard-s-cloak-399",
+    "slug": "whitebeard-s-cloak-399",
+    "name": "Whitebeard's Cloak (Strength, Support, Q6 #399)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0399.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "whitebeard-s-cloak-400",
+    "slug": "whitebeard-s-cloak-400",
+    "name": "Whitebeard's Cloak (Dexterity, Support, Q6 #400)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0400.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "whitebeard-s-cloak-401",
+    "slug": "whitebeard-s-cloak-401",
+    "name": "Whitebeard's Cloak (Agility, Support, Q6 #401)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0401.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "whitebeard-s-cloak-402",
+    "slug": "whitebeard-s-cloak-402",
+    "name": "Whitebeard's Cloak (Vitality, Support, Q6 #402)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0402.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "whitebeard-s-cloak-403",
+    "slug": "whitebeard-s-cloak-403",
+    "name": "Whitebeard's Cloak (Psycho, Support, Q6 #403)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0403.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "whitebeard-s-cloak-404",
+    "slug": "whitebeard-s-cloak-404",
+    "name": "Whitebeard's Cloak (Intelligence, Support, Q6 #404)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0404.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "whitebeard-s-cloak-405",
+    "slug": "whitebeard-s-cloak-405",
+    "name": "Whitebeard's Cloak (Strength, Shooter, Q6 #405)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0405.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "whitebeard-s-cloak-406",
+    "slug": "whitebeard-s-cloak-406",
+    "name": "Whitebeard's Cloak (Dexterity, Shooter, Q6 #406)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0406.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "whitebeard-s-cloak-407",
+    "slug": "whitebeard-s-cloak-407",
+    "name": "Whitebeard's Cloak (Agility, Shooter, Q6 #407)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0407.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "whitebeard-s-cloak-408",
+    "slug": "whitebeard-s-cloak-408",
+    "name": "Whitebeard's Cloak (Vitality, Shooter, Q6 #408)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0408.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "whitebeard-s-cloak-409",
+    "slug": "whitebeard-s-cloak-409",
+    "name": "Whitebeard's Cloak (Psycho, Shooter, Q6 #409)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0409.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "whitebeard-s-cloak-410",
+    "slug": "whitebeard-s-cloak-410",
+    "name": "Whitebeard's Cloak (Intelligence, Shooter, Q6 #410)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0410.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "whitebeard-s-cloak-411",
+    "slug": "whitebeard-s-cloak-411",
+    "name": "Whitebeard's Cloak (Strength, Slasher, Q6 #411)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0411.png",
+    "faction_bonus": "Strength",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "whitebeard-s-cloak-412",
+    "slug": "whitebeard-s-cloak-412",
+    "name": "Whitebeard's Cloak (Dexterity, Slasher, Q6 #412)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0412.png",
+    "faction_bonus": "Dexterity",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "whitebeard-s-cloak-413",
+    "slug": "whitebeard-s-cloak-413",
+    "name": "Whitebeard's Cloak (Agility, Slasher, Q6 #413)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0413.png",
+    "faction_bonus": "Agility",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "whitebeard-s-cloak-414",
+    "slug": "whitebeard-s-cloak-414",
+    "name": "Whitebeard's Cloak (Vitality, Slasher, Q6 #414)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0414.png",
+    "faction_bonus": "Vitality",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "whitebeard-s-cloak-415",
+    "slug": "whitebeard-s-cloak-415",
+    "name": "Whitebeard's Cloak (Psycho, Slasher, Q6 #415)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0415.png",
+    "faction_bonus": "Psycho",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "whitebeard-s-cloak-416",
+    "slug": "whitebeard-s-cloak-416",
+    "name": "Whitebeard's Cloak (Intelligence, Slasher, Q6 #416)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0416.png",
+    "faction_bonus": "Intelligence",
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "kaido-s-sake-gourd-417",
+    "slug": "kaido-s-sake-gourd-417",
+    "name": "Kaido's Sake Gourd (Captain, Q6 #417)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0417.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "kaido-s-sake-gourd-418",
+    "slug": "kaido-s-sake-gourd-418",
+    "name": "Kaido's Sake Gourd (Fighter, Q6 #418)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0418.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "kaido-s-sake-gourd-419",
+    "slug": "kaido-s-sake-gourd-419",
+    "name": "Kaido's Sake Gourd (Support, Q6 #419)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0419.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "kaido-s-sake-gourd-420",
+    "slug": "kaido-s-sake-gourd-420",
+    "name": "Kaido's Sake Gourd (Shooter, Q6 #420)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0420.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "kaido-s-sake-gourd-421",
+    "slug": "kaido-s-sake-gourd-421",
+    "name": "Kaido's Sake Gourd (Slasher, Q6 #421)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0421.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "black-cloud-haki-422",
+    "slug": "black-cloud-haki-422",
+    "name": "Black Cloud Haki (Captain, Q6 #422)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0422.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "black-cloud-haki-423",
+    "slug": "black-cloud-haki-423",
+    "name": "Black Cloud Haki (Fighter, Q6 #423)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0423.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "black-cloud-haki-424",
+    "slug": "black-cloud-haki-424",
+    "name": "Black Cloud Haki (Support, Q6 #424)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0424.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "black-cloud-haki-425",
+    "slug": "black-cloud-haki-425",
+    "name": "Black Cloud Haki (Shooter, Q6 #425)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0425.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "black-cloud-haki-426",
+    "slug": "black-cloud-haki-426",
+    "name": "Black Cloud Haki (Slasher, Q6 #426)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0426.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "yakuza-kasen-427",
+    "slug": "yakuza-kasen-427",
+    "name": "Yakuza Kasen (Captain, Q6 #427)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0427.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "yakuza-kasen-428",
+    "slug": "yakuza-kasen-428",
+    "name": "Yakuza Kasen (Fighter, Q6 #428)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0428.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "yakuza-kasen-429",
+    "slug": "yakuza-kasen-429",
+    "name": "Yakuza Kasen (Support, Q6 #429)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0429.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "yakuza-kasen-430",
+    "slug": "yakuza-kasen-430",
+    "name": "Yakuza Kasen (Shooter, Q6 #430)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0430.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "yakuza-kasen-431",
+    "slug": "yakuza-kasen-431",
+    "name": "Yakuza Kasen (Slasher, Q6 #431)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0431.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "bonney-s-tech-shirt-432",
+    "slug": "bonney-s-tech-shirt-432",
+    "name": "Bonney's Tech Shirt (Captain, Q6 #432)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0432.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "bonney-s-tech-shirt-433",
+    "slug": "bonney-s-tech-shirt-433",
+    "name": "Bonney's Tech Shirt (Fighter, Q6 #433)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0433.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "bonney-s-tech-shirt-434",
+    "slug": "bonney-s-tech-shirt-434",
+    "name": "Bonney's Tech Shirt (Support, Q6 #434)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0434.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "bonney-s-tech-shirt-435",
+    "slug": "bonney-s-tech-shirt-435",
+    "name": "Bonney's Tech Shirt (Shooter, Q6 #435)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0435.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "bonney-s-tech-shirt-436",
+    "slug": "bonney-s-tech-shirt-436",
+    "name": "Bonney's Tech Shirt (Slasher, Q6 #436)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0436.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "dom-s-tech-shoes-437",
+    "slug": "dom-s-tech-shoes-437",
+    "name": "Dom's Tech Shoes (Captain, Q6 #437)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0437.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "dom-s-tech-shoes-438",
+    "slug": "dom-s-tech-shoes-438",
+    "name": "Dom's Tech Shoes (Fighter, Q6 #438)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0438.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "dom-s-tech-shoes-439",
+    "slug": "dom-s-tech-shoes-439",
+    "name": "Dom's Tech Shoes (Support, Q6 #439)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0439.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "dom-s-tech-shoes-440",
+    "slug": "dom-s-tech-shoes-440",
+    "name": "Dom's Tech Shoes (Shooter, Q6 #440)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0440.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "dom-s-tech-shoes-441",
+    "slug": "dom-s-tech-shoes-441",
+    "name": "Dom's Tech Shoes (Slasher, Q6 #441)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0441.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "bullet-badge-442",
+    "slug": "bullet-badge-442",
+    "name": "Bullet Badge (Captain, Q6 #442)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0442.png",
+    "faction_bonus": null,
+    "profession_bonus": "Captain"
+  },
+  {
+    "id": "bullet-badge-443",
+    "slug": "bullet-badge-443",
+    "name": "Bullet Badge (Fighter, Q6 #443)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0443.png",
+    "faction_bonus": null,
+    "profession_bonus": "Fighter"
+  },
+  {
+    "id": "bullet-badge-444",
+    "slug": "bullet-badge-444",
+    "name": "Bullet Badge (Support, Q6 #444)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0444.png",
+    "faction_bonus": null,
+    "profession_bonus": "Support"
+  },
+  {
+    "id": "bullet-badge-445",
+    "slug": "bullet-badge-445",
+    "name": "Bullet Badge (Shooter, Q6 #445)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0445.png",
+    "faction_bonus": null,
+    "profession_bonus": "Shooter"
+  },
+  {
+    "id": "bullet-badge-446",
+    "slug": "bullet-badge-446",
+    "name": "Bullet Badge (Slasher, Q6 #446)",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0446.png",
+    "faction_bonus": null,
+    "profession_bonus": "Slasher"
+  },
+  {
+    "id": "golden-glasses-447",
+    "slug": "golden-glasses-447",
+    "name": "Golden Glasses",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0447.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "wano-hat-448",
+    "slug": "wano-hat-448",
+    "name": "Wano Hat",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0448.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  },
+  {
+    "id": "franky-s-drill-449",
+    "slug": "franky-s-drill-449",
+    "name": "Franky's Drill",
+    "rarity": "quality 6",
+    "icon": "/assets/artifacts/artifact-0449.png",
+    "faction_bonus": null,
+    "profession_bonus": null
+  }
+]

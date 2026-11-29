@@ -1,0 +1,73 @@
+{
+  "id": "char-029",
+  "slug": "blueno",
+  "name_en": "Blueno",
+  "name_th": "Blueno",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Blueno__183__Kartu.png",
+  "stats": {
+    "ATK": 1896,
+    "HP": 18006,
+    "DEF": 654,
+    "SPD": 600
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Bull Blast [1]",
+      "name_th": "บูล บลาส [1]",
+      "description_en": "Rage: Deals damage (215% ATK) to 1 enemies and self gains 15% Crit for 2 rounds",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (215% ATK) ต่อศัตรู 1 ตัว และตัวเองได้รับคริติคอล 15% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_724.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [2]",
+      "name_th": "บูสต์การโจมตี [2]",
+      "description_en": "Passive: When in the back line, increases Crit by 40% but reduces HP by 15%",
+      "description_th": "ติดตัว: เมื่ออยู่ในแนวหลัง เพิ่มคริติคอล 40% แต่ลด HP ลง 15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Stun",
+      "name_th": "สตัน",
+      "description_en": "Passive: When landing a Crit, has a 40% chance to stun that target for 1 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับคริติคอล มีโอกาส 40% ที่จะทำให้เป้าหมายนั้นมึนงง 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Bull Blast [1]",
+      "description": "Rage: Deals damage (215% ATK) to 1 enemies and self gains 15% Crit for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_724.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [2]",
+      "description": "Passive: When in the back line, increases Crit by 40% but reduces HP by 15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Stun",
+      "description": "Passive: When landing a Crit, has a 40% chance to stun that target for 1 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
+    }
+  ]
+}

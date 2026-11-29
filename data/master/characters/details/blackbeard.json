@@ -1,0 +1,90 @@
+{
+  "id": "char-026",
+  "slug": "blackbeard",
+  "name_en": "Blackbeard",
+  "name_th": "Blackbeard",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Blackbeard__384__Kartu.png",
+  "stats": {
+    "ATK": 83674,
+    "HP": 1275093,
+    "DEF": 1605,
+    "SPD": 1185
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Heaven-Stealing Sun Swap [3]",
+      "name_th": "สลับตะวันขโมยสวรรค์ [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage (1200% ATK) split evenly among surviving enemy heroes. Each target has 65% chance to have 1 buffs removed. Self has 50% chance to recover 50 Rage.",
+      "description_th": "ค่า Rageเกรี้ยว: โจมตีศัตรูทั้งหมด สร้างความเสียหาย (1200% ATK) แบ่งเท่า ๆ กันระหว่างฮีโร่ศัตรูที่รอดชีวิต แต่ละเป้าหมายมีโอกาส 65% ที่จะลบบัฟ 1 อัน ตนเองมีโอกาส 50% ที่จะฟื้นฟู 50 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_312.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dark Gravity [3]",
+      "name_th": "แรงโน้มถ่วงแห่งความมืด [3]",
+      "description_en": "Passive: Self: HP +50%, ATK +50%, Immunity +20%. Basic Attack deals damage (400% ATK) split evenly among the enemy back line, each target has 50% chance to have 1 buffs removed, and self has 50% chance to recover 50 Rage.",
+      "description_th": "ติดตัว: ตนเอง: HP +50%, ATK +50%, ภูมิคุ้มกัน +20% การโจมตีปกติสร้างความเสียหาย (400% ATK) แบ่งเท่าๆ กันระหว่างแนวหลังของศัตรู แต่ละเป้าหมายมีโอกาส 50% ที่จะลบบัฟ 1 บัฟ และตัวเองมีโอกาส 50% ที่จะฟื้นฟู 50 ค่า Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_313.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Path of Darkness [3]",
+      "name_th": "เส้นทางแห่งความมืด [3]",
+      "description_en": "Passive: During the first 3 round(s) of battle, damage taken cannot exceed 20% of Max HP (except Burn, Poison and Bleed damage).",
+      "description_th": "ติดตัว: ในระหว่าง 3 เทิร์นแรกของการต่อสู้ ความเสียหายที่ได้รับจะต้องไม่เกิน 20% ของ HP สูงสุด (ยกเว้นความเสียหายจากการเผาไหม้ พิษ และเลือดออก)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_314.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dark Orb [3]",
+      "name_th": "ดาร์กออร์บ [3]",
+      "description_en": "Passive: When HP is below 50%, restore 300 Rage and 50% Max HP and gain 300% Skill DMG for 3 round(s) (triggers only 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 50% ฟื้นฟู 300 Rage และ 50% HP สูงสุด และได้รับความเสียหายทักษะ 300% เป็นเวลา 3 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_315.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Heaven-Stealing Sun Swap [3]",
+      "description": "Rage: Attack all enemies, dealing damage (1200% ATK) split evenly among surviving enemy heroes. Each target has 65% chance to have 1 buffs removed. Self has 50% chance to recover 50 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_312.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Dark Gravity [3]",
+      "description": "Passive: Self: HP +50%, ATK +50%, Immunity +20%. Basic Attack deals damage (400% ATK) split evenly among the enemy back line, each target has 50% chance to have 1 buffs removed, and self has 50% chance to recover 50 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_313.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Path of Darkness [3]",
+      "description": "Passive: During the first 3 round(s) of battle, damage taken cannot exceed 20% of Max HP (except Burn, Poison and Bleed damage).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_314.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Dark Orb [3]",
+      "description": "Passive: When HP is below 50%, restore 300 Rage and 50% Max HP and gain 300% Skill DMG for 3 round(s) (triggers only 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_315.png"
+    }
+  ]
+}

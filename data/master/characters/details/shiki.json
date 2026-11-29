@@ -1,0 +1,90 @@
+{
+  "id": "char-198",
+  "slug": "shiki",
+  "name_en": "Shiki",
+  "name_th": "Shiki",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Shiki__531__Kartu.png",
+  "stats": {
+    "ATK": 73998,
+    "HP": 1300920,
+    "DEF": 2382,
+    "SPD": 1496
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Shishi Odoshi: Chimaki [3]",
+      "name_th": "ชิชิ โอโดชิ: ชิมากิ [3]",
+      "description_en": "Rage: Increases own Crit DMG by 50% for 4 round(s), and attacks 3 random enemies 3 time(s), each dealing damage 250% ATK, then deals extra damage equal to 400% of the Max HP difference (higher or lower) between self and the target (max 4000% ATK).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่มความเสียหายคริติคอลของตัวเอง 50% เป็นเวลา 4 เทิร์น และโจมตีศัตรูแบบสุ่ม 3 ตัว 3 ครั้ง โดยแต่ละตัวสร้างความเสียหาย 250% ATK จากนั้นสร้างความเสียหายเพิ่มเติมเท่ากับ 400% ของความแตกต่าง HP สูงสุด (สูงหรือต่ำ) ระหว่างตนเองและเป้าหมาย (สูงสุด 4000% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Legendary Pirate [3]",
+      "name_th": "โจรสลัดในตำนาน [3]",
+      "description_en": "Passive: Increase self 30% ATK, 30% HP, 120 Speed, 50 Rage, 30% Crit, 60% Direct Damage Reduction, 35% Lifesteal. Basic Attack hits 2 random enemies, dealing damage equal to 750% ATK plus DMG equal to 150% of the Max HP difference (higher or lower) between self and the target (max 2000% ATK).",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%, HP 30%, ความเร็ว 120, 50 Rage, 30% Crit, ลดความเสียหายโดยตรง 60%, ดูดเลือด (Lifesteal) 35% การโจมตีปกติโจมตีศัตรู 2 ตัวแบบสุ่ม สร้างความเสียหายเท่ากับ 750% ATK บวก DMG เท่ากับ 150% ของความแตกต่าง HP สูงสุด (สูงหรือต่ำกว่า) ระหว่างตนเองและเป้าหมาย (สูงสุด 2000% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_529.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Gliding Ability [3]",
+      "name_th": "ความสามารถในการร่อน [3]",
+      "description_en": "Passive: During the first 4 round(s) of battle, each hit of damage taken cannot exceed 25% of own Max HP (excluding direct and end-of-round damage), and each time an enemy is finished off, permanently gain 70% ATK and restore 75 Rage.",
+      "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ การโจมตีแต่ละครั้งที่ได้รับจะต้องไม่เกิน 25% ของ HP สูงสุดของตัวเอง (ไม่รวมความเสียหายโดยตรงและความเสียหายเมื่อจบเทิร์น) และทุกครั้งที่ศัตรูโจมตีได้สำเร็จ จะได้รับ ATK 70% อย่างถาวร และฟื้นฟู 75 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_530.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Shishi: Senjindani [3]",
+      "name_th": "ชิชิ: เซนจินดานิ [3]",
+      "description_en": "Passive: Each time a hero uses Rage, 50% chance to remove all debuffs from self and act immediately, then 50% chance to apply a mark Lion of Rage on 1 random enemies. (Lion of Rage: enemies with this Mark take 150% extra DMG and cannot be revived when finished off by the Mark's creator).",
+      "description_th": "ติดตัว: ทุกครั้งที่ฮีโร่ใช้ค่า Rage มีโอกาส 50% ที่จะลบดีบัฟทั้งหมดออกจากตัวเองและออกฤทธิ์ทันที จากนั้น มีโอกาส 50% ที่จะติดเครื่องหมาย Lion of Rage กับศัตรูแบบสุ่ม 1 ตัว (Lion of ท่าไม้ตาย: ศัตรูที่มีเครื่องหมายนี้จะได้รับความเสียหายเพิ่มเติม 150% และไม่สามารถฟื้นคืนชีพได้เมื่อผู้สร้าง Mark เสร็จสิ้น)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Shishi Odoshi: Chimaki [3]",
+      "description": "Rage: Increases own Crit DMG by 50% for 4 round(s), and attacks 3 random enemies 3 time(s), each dealing damage 250% ATK, then deals extra damage equal to 400% of the Max HP difference (higher or lower) between self and the target (max 4000% ATK).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Legendary Pirate [3]",
+      "description": "Passive: Increase self 30% ATK, 30% HP, 120 Speed, 50 Rage, 30% Crit, 60% Direct Damage Reduction, 35% Lifesteal. Basic Attack hits 2 random enemies, dealing damage equal to 750% ATK plus DMG equal to 150% of the Max HP difference (higher or lower) between self and the target (max 2000% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_529.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Gliding Ability [3]",
+      "description": "Passive: During the first 4 round(s) of battle, each hit of damage taken cannot exceed 25% of own Max HP (excluding direct and end-of-round damage), and each time an enemy is finished off, permanently gain 70% ATK and restore 75 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_530.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Shishi: Senjindani [3]",
+      "description": "Passive: Each time a hero uses Rage, 50% chance to remove all debuffs from self and act immediately, then 50% chance to apply a mark Lion of Rage on 1 random enemies. (Lion of Rage: enemies with this Mark take 150% extra DMG and cannot be revived when finished off by the Mark's creator).",
+      "icon_url": ""
+    }
+  ]
+}

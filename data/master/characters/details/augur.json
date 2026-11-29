@@ -1,0 +1,90 @@
+{
+  "id": "char-014",
+  "slug": "augur",
+  "name_en": "Augur",
+  "name_th": "Augur",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Augur__70__Kartu.png",
+  "stats": {
+    "ATK": 46857,
+    "HP": 988602,
+    "DEF": 1605,
+    "SPD": 1209
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Marksman [3]",
+      "name_th": "นักแม่นปืน [3]",
+      "description_en": "Rage: Deals damage (159% ATK) 4 random enemies. Swordsman enemies will be stunned for 2 round(s) and poisoned for (65% ATK) 3 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (159% ATK) ศัตรู 4 ตัวแบบสุ่ม ศัตรูนักดาบจะถูกสตันเป็นเวลา 2 เทิร์น และวางพิษ (65% ATK) 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_691.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Shock Bullet [3]",
+      "name_th": "โช๊คบุลเล็ต [3]",
+      "description_en": "Passive: Basic Attack has a 75% chance to stun for 2 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 75% ที่จะสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Observation Haki [3]",
+      "name_th": "ฮาคิสังเกตการณ์ [3]",
+      "description_en": "Passive: Stunned enemies take increased damage (160% ATK)",
+      "description_th": "ติดตัว: ศัตรูที่มึนงงได้รับความเสียหายเพิ่มขึ้น (160% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_173.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Haki Vũ Trang",
+      "name_th": "[3] ฮากี วู ตรัง",
+      "description_en": "Passive: Increase Defense Penetration 40%, ATK 40% and HP 25%",
+      "description_th": "ติดตัว: เพิ่มการเจาะเกราะ 40%, ATK 40% และ HP 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Marksman [3]",
+      "description": "Rage: Deals damage (159% ATK) 4 random enemies. Swordsman enemies will be stunned for 2 round(s) and poisoned for (65% ATK) 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_691.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Shock Bullet [3]",
+      "description": "Passive: Basic Attack has a 75% chance to stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Observation Haki [3]",
+      "description": "Passive: Stunned enemies take increased damage (160% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_173.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Haki Vũ Trang",
+      "description": "Passive: Increase Defense Penetration 40%, ATK 40% and HP 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
+    }
+  ]
+}

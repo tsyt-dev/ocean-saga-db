@@ -1,0 +1,90 @@
+{
+  "id": "char-181",
+  "slug": "robin-s",
+  "name_en": "Robin - S",
+  "name_th": "Robin - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Robin-S__90__Kartu.png",
+  "stats": {
+    "ATK": 37207,
+    "HP": 742298,
+    "DEF": 1605,
+    "SPD": 1255
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Eight-Petal Flower [1]",
+      "name_th": "ดอกไม้แปดกลีบ [1]",
+      "description_en": "Rage: Deals damage (116% ATK) the enemy team with 45% chance to stun for 2 round(s)",
+      "description_th": "โกรธ: สร้างความเสียหาย (116% ATK) ทีมศัตรู โดยมีโอกาส 45% ที่จะสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_1.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Scholar of Ohara [3]",
+      "name_th": "นักวิชาการแห่งโอฮาระ [3]",
+      "description_en": "Passive: Increase self 25% ATK and 35% HP",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 25% และ HP 35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_187.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Child of the Devil [3]",
+      "name_th": "ลูกปีศาจ [3]",
+      "description_en": "Passive: When dying, has a 45% chance to stun the farthest enemy for 2 round(s)",
+      "description_th": "ติดตัว: เมื่อตาย มีโอกาส 45% ที่จะทำให้ศัตรูที่อยู่ไกลที่สุดมึนงงเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Surprise Strike [3]",
+      "name_th": "เซอร์ไพรส์สไตรค์ [3]",
+      "description_en": "Passive: Basic Attack has a 65% chance to stun for 2 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 65% ที่จะสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Eight-Petal Flower [1]",
+      "description": "Rage: Deals damage (116% ATK) the enemy team with 45% chance to stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_1.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Scholar of Ohara [3]",
+      "description": "Passive: Increase self 25% ATK and 35% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_187.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Child of the Devil [3]",
+      "description": "Passive: When dying, has a 45% chance to stun the farthest enemy for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Surprise Strike [3]",
+      "description": "Passive: Basic Attack has a 65% chance to stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
+    }
+  ]
+}

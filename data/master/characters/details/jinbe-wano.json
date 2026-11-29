@@ -1,0 +1,90 @@
+{
+  "id": "char-098",
+  "slug": "jinbe-wano",
+  "name_en": "Jinbe Wano",
+  "name_th": "Jinbe Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Jinbe-Wano__480__Kartu.png",
+  "stats": {
+    "ATK": 37036,
+    "HP": 638914,
+    "DEF": 6216,
+    "SPD": 1314
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Fish-Man Karate",
+      "name_th": "[3] ฟิชแมนคาราเต้",
+      "description_en": "Rage: Attack 2 random enemies one after another, dealing damage equal to Defense*800, the higher the target's Rage, the more damage dealt, with a 65% chance to inflict Silence on the enemy for 2 round(s). (Silence: the affected enemy cannot use Rage skills and cannot receive beneficial effects and Marks; can be dispelled).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูแบบสุ่ม 2 ตัวทีละตัว สร้างความเสียหายเท่ากับพลังป้องกัน*800 ยิ่งค่า Rageของเป้าหมายสูงเท่าไร ความเสียหายก็จะยิ่งสร้างมากขึ้น โดยมีโอกาส 65% ที่จะสร้างความเงียบใส่ศัตรูเป็นเวลา 2 เทิร์น (ความเงียบ: ศัตรูที่ได้รับผลกระทบไม่สามารถใช้ทักษะค่า Rageและไม่สามารถรับผลประโยชน์และเครื่องหมายได้ สามารถลบล้างได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_480.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Seven Warlords",
+      "name_th": "[3] ขุนศึกทั้งเจ็ด",
+      "description_en": "Passive: Self: Defense +100%, Defense Penetration Resist +80%, Speed +80, Rage +50, Immunity +30%, Pierce Immunity +30%. Basic Attack hits all enemies, dealing damage equal to Defense x 400, the higher the target's Rage, the more damage dealt and has 25% chance to inflict Silence on enemies for 1 rounds.",
+      "description_th": "ติดตัว: ตนเอง: พลังป้องกัน +100%, ต้านทานการเจาะเกราะ +80%, ความเร็ว +80, ค่า Rage +50, ภูมิคุ้มกัน +30%, ภูมิคุ้มกันเจาะทะลุ +30% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ Defense x 400 ยิ่ง Rage ของเป้าหมายสูงเท่าไร ความเสียหายก็จะยิ่งสร้างได้มากขึ้น และมีโอกาส 25% ที่จะสร้างสถานะใบ้ให้กับศัตรูเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_481.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Knight of the Sea",
+      "name_th": "[3] อัศวินแห่งท้องทะเล",
+      "description_en": "Passive: At the start of the battle, create a Protection Mark on the whole team for 4 round(s), and in the first round, except for self, all allies have a 70% chance of not being targeted by attacks (except single-target attacks). (Protection: each time damage is taken, direct damage received is reduced by Defense*500 of the Mark creator and does not stack)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้างเครื่องหมายป้องกันให้กับทั้งทีมเป็นเวลา 4 เทิร์น และในเทิร์นแรก ยกเว้นตัวเอง พันธมิตรทั้งหมดมีโอกาส 70% ที่จะไม่ถูกโจมตีเป็นเป้าหมาย (ยกเว้นการโจมตีเป้าหมายเดียว) (การป้องกัน: ทุกครั้งที่ได้รับความเสียหาย ความเสียหายโดยตรงที่ได้รับจะลดลงตามพลังป้องกัน*500 ของผู้สร้างเครื่องหมาย และไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_482.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Fish-Man Power",
+      "name_th": "[3] พลังมนุษย์ปลา",
+      "description_en": "Passive: Each time hit by a Basic Attack, Rage or Passive skill damage, permanently gain 40% Defense and 15% Crit Resistance.",
+      "description_th": "ติดตัว: แต่ละครั้งที่ถูกโจมตีด้วยการโจมตีปกติ ค่า Rage หรือทักษะติดตัว จะได้รับพลังป้องกัน 40% และความต้านทานคริติคอล 15% อย่างถาวร",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_483.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Fish-Man Karate",
+      "description": "Rage: Attack 2 random enemies one after another, dealing damage equal to Defense*800, the higher the target's Rage, the more damage dealt, with a 65% chance to inflict Silence on the enemy for 2 round(s). (Silence: the affected enemy cannot use Rage skills and cannot receive beneficial effects and Marks; can be dispelled).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_480.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Seven Warlords",
+      "description": "Passive: Self: Defense +100%, Defense Penetration Resist +80%, Speed +80, Rage +50, Immunity +30%, Pierce Immunity +30%. Basic Attack hits all enemies, dealing damage equal to Defense x 400, the higher the target's Rage, the more damage dealt and has 25% chance to inflict Silence on enemies for 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_481.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Knight of the Sea",
+      "description": "Passive: At the start of the battle, create a Protection Mark on the whole team for 4 round(s), and in the first round, except for self, all allies have a 70% chance of not being targeted by attacks (except single-target attacks). (Protection: each time damage is taken, direct damage received is reduced by Defense*500 of the Mark creator and does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_482.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Fish-Man Power",
+      "description": "Passive: Each time hit by a Basic Attack, Rage or Passive skill damage, permanently gain 40% Defense and 15% Crit Resistance.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_483.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-217",
+  "slug": "usopp-n-w",
+  "name_en": "Usopp N.W",
+  "name_th": "Usopp N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T3",
+  "portrait": "",
+  "stats": {
+    "ATK": 45902,
+    "HP": 1007164,
+    "DEF": 1631,
+    "SPD": 1185
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Weakening Star [3]",
+      "name_th": "ดาวอ่อนแรง [3]",
+      "description_en": "Rage: Deals damage (150% ATK) 4 random enemies, poisoning them (250% ATK) for 3 rounds. Also cause the target to be Weakness for 3 rounds. (Weakness: take an additional 200% damage from Burn, Poison and Bleed effects. Does not stack)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (150% ATK) ศัตรูแบบสุ่ม 4 ตัว พิษพวกมัน (250% ATK) เป็นเวลา 3 เทิร์น ยังทำให้เป้าหมายอ่อนแอ 3 เทิร์น (จุดอ่อน: รับความเสียหายเพิ่มเติม 200% จากเอฟเฟกต์ Burn, Poison และ Bleed ไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Usopp Strategy [3]",
+      "name_th": "กลยุทธ์อุซป [3]",
+      "description_en": "Passive: Increase self 20% ATK, 30% Crit, 20% HP and 20% Immunity.",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20%, คริติคอล 30%, HP 20% และภูมิคุ้มกัน 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Perfect Shot [3]",
+      "name_th": "เพอร์เฟคช็อต [3]",
+      "description_en": "Passive: When a Basic Attack or Rage deals a critical hit, heal the 2 lowest-HP allies for 10% of their Max HP. Also poison all enemies (295% ATK) for 5 rounds. (Multiple crits count as only 1 time)",
+      "description_th": "ติดตัว: เมื่อการโจมตีปกติหรือค่า Rageสร้างความเสียหายแบบคริติคอล รักษาพันธมิตรที่มี HP ต่ำสุด 2 ตัวเป็นเงิน 10% ของ HP สูงสุด ทำให้ศัตรูทั้งหมดติดพิษ (295% ATK) เป็นเวลา 5 เทิร์น (คริติคอลหลาย ๆ ครั้งนับเป็น 1 ครั้งเท่านั้น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Resilient [3]",
+      "name_th": "ยืดหยุ่นได้ [3]",
+      "description_en": "Passive: When HP drops below 80%, instantly reduces all enemies' Rage by 50 and deals Weakness to them for 3 rounds. (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% จะลด Rage ของศัตรูทั้งหมดลง 50 ทันที และสร้างจุดอ่อนให้กับพวกเขาเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_265.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Weakening Star [3]",
+      "description": "Rage: Deals damage (150% ATK) 4 random enemies, poisoning them (250% ATK) for 3 rounds. Also cause the target to be Weakness for 3 rounds. (Weakness: take an additional 200% damage from Burn, Poison and Bleed effects. Does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Usopp Strategy [3]",
+      "description": "Passive: Increase self 20% ATK, 30% Crit, 20% HP and 20% Immunity.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Perfect Shot [3]",
+      "description": "Passive: When a Basic Attack or Rage deals a critical hit, heal the 2 lowest-HP allies for 10% of their Max HP. Also poison all enemies (295% ATK) for 5 rounds. (Multiple crits count as only 1 time)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Resilient [3]",
+      "description": "Passive: When HP drops below 80%, instantly reduces all enemies' Rage by 50 and deals Weakness to them for 3 rounds. (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_265.png"
+    }
+  ]
+}

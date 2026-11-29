@@ -1,0 +1,73 @@
+{
+  "id": "char-069",
+  "slug": "franky",
+  "name_en": "Franky",
+  "name_th": "Franky",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Franky__166__Kartu.png",
+  "stats": {
+    "ATK": 3961,
+    "HP": 23327,
+    "DEF": 654,
+    "SPD": 706
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Franky Gun [2]",
+      "name_th": "แฟรงกี้ กัน [2]",
+      "description_en": "Rage: Deals damage (152% ATK) 2 random enemies and inflict burn (30% ATK) for 2 rounds",
+      "description_th": "โกรธ: สร้างความเสียหาย (152% ATK) ศัตรู 2 ตัวแบบสุ่ม และเผาไหม้ (30% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_690.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Explosive Bullet [2]",
+      "name_th": "กระสุนระเบิด [2]",
+      "description_en": "Passive: Basic Attack reduces enemy ATK by 9% for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติจะลด ATK ของศัตรูลง 9% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Robotization [2]",
+      "name_th": "หุ่นยนต์ [2]",
+      "description_en": "Passive: Increase self 15% Block, 15% ATK and 30 Speed",
+      "description_th": "ติดตัว: เพิ่มบล็อกตัวเอง 15%, ATK 15% และความเร็ว 30",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_189.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Franky Gun [2]",
+      "description": "Rage: Deals damage (152% ATK) 2 random enemies and inflict burn (30% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_690.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Explosive Bullet [2]",
+      "description": "Passive: Basic Attack reduces enemy ATK by 9% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Robotization [2]",
+      "description": "Passive: Increase self 15% Block, 15% ATK and 30 Speed",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_189.png"
+    }
+  ]
+}

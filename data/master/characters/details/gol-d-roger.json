@@ -1,0 +1,90 @@
+{
+  "id": "char-077",
+  "slug": "gol-d-roger",
+  "name_en": "Gol D.Roger",
+  "name_th": "Gol D.Roger",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Gol-D-Roger__606__Kartu.png",
+  "stats": {
+    "ATK": 112895,
+    "HP": 1398838,
+    "DEF": 2331,
+    "SPD": 1533
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Peak Swordsmanship [3]",
+      "name_th": "วิชาดาบสูงสุด [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies, dealing damage equal to 500% ATK the enemy with the highest HP takes 3 times extra damage and 2 buffs are stolen from each enemy, then has 80% chance to convert all enemy buffs into corresponding debuffs.",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 500% ATK ศัตรูที่มี HP สูงสุดจะได้รับความเสียหายเพิ่มเติม 3 เท่า และบัฟ 2 อันจะถูกขโมยจากศัตรูแต่ละตัว จากนั้นมีโอกาส 80% ที่จะเปลี่ยนบัฟศัตรูทั้งหมดเป็นดีบัฟที่สอดคล้องกัน",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_628.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pirate King [3]",
+      "name_th": "ราชาโจรสลัด [3]",
+      "description_en": "Passive: Self: ATK +70%, HP +30%, True DMG +30%, Immunity +70%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage has 50% chance to ignore all Dodge and the target's Immortality. Basic Attack hits all enemies, dealing damage 300% ATK and has 80%/60%/40%/20% chance to deal 2/3/5/10 times the damage; the enemy with the highest HP takes an extra 3 times the damage.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, HP +30%, True DMG +30%, ภูมิคุ้มกัน +70%, Rage +50, ความเร็ว +150, ภูมิคุ้มกัน DMG โดยตรง +60% ความเสียหายของคุณมีโอกาส 50% ที่จะเพิกเฉยต่อ Dodge ทั้งหมดและความเป็นอมตะของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 300% ATK และมีโอกาส 80%/60%/40%/20% ที่จะสร้างความเสียหาย 2/3/5/10 เท่า; ศัตรูที่มี HP สูงสุดจะได้รับความเสียหายเพิ่ม 3 เท่า",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_629.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Supreme Haki [3]",
+      "name_th": "ฮาคิขั้นสูง [3]",
+      "description_en": "Passive: After using Rage, gain 50% True DMG for 4 round(s), then gain an extra action, with 80% chance for a second extra action, 50% chance for a third extra action and 30% chance for a fourth extra action. (Extra actions from this do not increase Rage for self or enemies when attacking).",
+      "description_th": "ติดตัว: หลังจากใช้ Rage ได้รับดาเมจแท้ (True DMG) 50% เป็นเวลา 4 เทิร์น จากนั้นได้รับการกระทำพิเศษ โดยมีโอกาส 80% สำหรับการกระทำพิเศษครั้งที่สอง โอกาส 50% สำหรับการกระทำพิเศษครั้งที่สาม และโอกาส 30% สำหรับการกระทำพิเศษครั้งที่สี่ (การกระทำเพิ่มเติมจากนี้จะไม่เพิ่ม Rage ให้กับตนเองหรือศัตรูเมื่อทำการโจมตี)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pirate Era [3]",
+      "name_th": "ยุคโจรสลัด [3]",
+      "description_en": "Passive: Immune to effects that disable passives. When attacking, for each stat-boosting effect owned, damage dealt increases by 15%. When attacked, if more than 3 allies besides self are alive, self cannot be defeated.",
+      "description_th": "ติดตัว: ภูมิคุ้มกันต่อเอฟเฟกต์ที่ปิดการใช้งานติดตัว เมื่อโจมตี สำหรับแต่ละเอฟเฟกต์เพิ่มสถานะที่ได้รับ ความเสียหายที่สร้างจะเพิ่มขึ้น 15% เมื่อถูกโจมตี หากมีพันธมิตรมากกว่า 3 ตัวที่ยังมีชีวิตอยู่ จะไม่สามารถเอาชนะตนเองได้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_631.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Peak Swordsmanship [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s), then attacks all enemies, dealing damage equal to 500% ATK the enemy with the highest HP takes 3 times extra damage and 2 buffs are stolen from each enemy, then has 80% chance to convert all enemy buffs into corresponding debuffs.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_628.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Pirate King [3]",
+      "description": "Passive: Self: ATK +70%, HP +30%, True DMG +30%, Immunity +70%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage has 50% chance to ignore all Dodge and the target's Immortality. Basic Attack hits all enemies, dealing damage 300% ATK and has 80%/60%/40%/20% chance to deal 2/3/5/10 times the damage; the enemy with the highest HP takes an extra 3 times the damage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_629.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Supreme Haki [3]",
+      "description": "Passive: After using Rage, gain 50% True DMG for 4 round(s), then gain an extra action, with 80% chance for a second extra action, 50% chance for a third extra action and 30% chance for a fourth extra action. (Extra actions from this do not increase Rage for self or enemies when attacking).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Pirate Era [3]",
+      "description": "Passive: Immune to effects that disable passives. When attacking, for each stat-boosting effect owned, damage dealt increases by 15%. When attacked, if more than 3 allies besides self are alive, self cannot be defeated.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_631.png"
+    }
+  ]
+}

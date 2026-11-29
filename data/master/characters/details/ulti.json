@@ -1,0 +1,90 @@
+{
+  "id": "char-213",
+  "slug": "ulti",
+  "name_en": "Ulti",
+  "name_th": "Ulti",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Ulti__591__Kartu.png",
+  "stats": {
+    "ATK": 51281,
+    "HP": 683330,
+    "DEF": 6797,
+    "SPD": 1402
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ulti Headbutt [4]",
+      "name_th": "อัลติ เฮดบัตต์ [4]",
+      "description_en": "Rage: Remove 3 Immortality and Indestructible effects from enemies. Then attack all enemies, dealing damage equal to Defense x 3500, for every point of Rage above 100, damage increases by 8%. Then self gains 70% Defense for 4 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: ลบ 3 เอฟเฟกต์อมตะและทำลายไม่ได้ออกจากศัตรู จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ Defense x 3500 สำหรับทุก ๆ แต้มของ Rage ที่สูงกว่า 100 ความเสียหายจะเพิ่มขึ้น 8% จากนั้นตัวเองจะได้รับพลังป้องกัน 70% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_608.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pachycephalosaurus [4]",
+      "name_th": "พาคีเซฟาโลซอรัส [4]",
+      "description_en": "Passive: Self: Defense +150%, Immunity +30%, Pierce Immunity +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage equal to Defense x 2000, for each Rage point above 100, damage increases by an extra 4%, with 25% chance to Stun the target for 2 rounds",
+      "description_th": "ติดตัว: ตนเอง: การป้องกัน +150%, ภูมิคุ้มกัน +30%, ภูมิคุ้มกันเจาะทะลุ +30%, ค่า Rage +50, ความเร็ว +120, ภูมิคุ้มกันความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ Defense x 2000 สำหรับแต่ละ Rage ที่สูงกว่า 100 ความเสียหายจะเพิ่มขึ้นอีก 4% โดยมีโอกาส 25% ที่จะทำให้เป้าหมายมึนงงเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_609.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ancient Talent [4]",
+      "name_th": "พรสวรรค์โบราณ [4]",
+      "description_en": "Passive: At the start of each round, for each different class among allied heroes, gain 20 Rage, and for every 100 Rage owned, gain 80% Defense Penetration and 0.8% Direct DMG Immunity.",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สำหรับแต่ละคลาสที่แตกต่างกันในหมู่ฮีโร่พันธมิตร จะได้รับ 20 Rage และทุกๆ 100 Rage ที่เป็นเจ้าของ จะได้รับ 80% Defense Penetration และ 0.8% Direct DMG Immunity",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_610.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Superior Constitution [4]",
+      "name_th": "รัฐธรรมนูญที่เหนือกว่า [4]",
+      "description_en": "Passive: At the start of the battle, self receives the effect Ancient Energy lasts 4 rounds (Ancient Energy: Whenever damage is taken, the Direct DMG received is negated by Defense x 800 of the Mark creator and does not stack)",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับเอฟเฟกต์พลังงานโบราณคงอยู่ 4 เทิร์น (พลังงานโบราณ: เมื่อใดก็ตามที่ได้รับความเสียหาย Direct DMG ที่ได้รับจะถูกลบล้างโดย Defense x 800 ของผู้สร้าง Mark และไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_611.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ulti Headbutt [4]",
+      "description": "Rage: Remove 3 Immortality and Indestructible effects from enemies. Then attack all enemies, dealing damage equal to Defense x 3500, for every point of Rage above 100, damage increases by 8%. Then self gains 70% Defense for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_608.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Pachycephalosaurus [4]",
+      "description": "Passive: Self: Defense +150%, Immunity +30%, Pierce Immunity +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage equal to Defense x 2000, for each Rage point above 100, damage increases by an extra 4%, with 25% chance to Stun the target for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_609.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Ancient Talent [4]",
+      "description": "Passive: At the start of each round, for each different class among allied heroes, gain 20 Rage, and for every 100 Rage owned, gain 80% Defense Penetration and 0.8% Direct DMG Immunity.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_610.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Superior Constitution [4]",
+      "description": "Passive: At the start of the battle, self receives the effect Ancient Energy lasts 4 rounds (Ancient Energy: Whenever damage is taken, the Direct DMG received is negated by Defense x 800 of the Mark creator and does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_611.png"
+    }
+  ]
+}

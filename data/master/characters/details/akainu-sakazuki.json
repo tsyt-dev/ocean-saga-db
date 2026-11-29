@@ -1,0 +1,90 @@
+{
+  "id": "char-008",
+  "slug": "akainu-sakazuki",
+  "name_en": "Akainu Sakazuki",
+  "name_th": "Akainu Sakazuki",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Akainu-Sakazuki__528__Kartu.png",
+  "stats": {
+    "ATK": 45583,
+    "HP": 1184896,
+    "DEF": 2201,
+    "SPD": 1410
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lava Blast [3]",
+      "name_th": "ลาวาระเบิด [3]",
+      "description_en": "Rage: Attack all enemies 2 times, each time dealing DMG equal to 300% ATK plus 15% of own Max HP and apply Enfeeble the target for 4 rounds, then create the effect Magma Armor on the whole team for 2 rounds (Magma Armor: Reflects 75% of damage taken back to the attacker, with reflected damage per instance not exceeding 40% of own HP, does not stack). (Enfeeble: Takes 50% more damage from all sources, does not stack).",
+      "description_th": "ท่าไม้ตาย: โจมตีศัตรูทั้งหมด 2 ครั้ง แต่ละครั้งสร้างความเสียหายเท่ากับ 300% ATK บวก 15% ของ HP สูงสุดของตัวเอง และใช้ Enfeeble เป้าหมายเป็นเวลา 4 เทิร์น จากนั้นสร้างเอฟเฟกต์เกราะแม็กม่าให้กับทั้งทีมเป็นเวลา 2 เทิร์น (เกราะแม็กม่า: สะท้อน 75% ของความเสียหายที่ได้รับกลับไปหาผู้โจมตี พร้อมความเสียหายสะท้อนต่ออินสแตนซ์ที่ไม่เกิน 40% ของ HP ของตัวเอง ไม่สามารถซ้อนทับได้) (Enfeeble: รับความเสียหายเพิ่มขึ้น 50% จากทุกแหล่ง ไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_524.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fleet Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Self: HP +70%, Speed +120, Rage +50, Immunity +30%, Pierce Immunity +30%, Direct DMG Reduction +60%, Single-Target DMG Immunity +40%. Basic Attack hits 3 random enemies with damage equal to 25% of your Max HP and has 70% chance to Taunt the target for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ความเร็ว +120, ค่า Rage +50, ภูมิคุ้มกัน +30%, ภูมิคุ้มกันเจาะทะลุ +30%, ลดความเสียหายโดยตรง +60%, ภูมิคุ้มกันความเสียหายเป้าหมายเดี่ยว +40% การโจมตีปกติโจมตีศัตรู 3 ตัวแบบสุ่มด้วยความเสียหายเท่ากับ 25% ของ HP สูงสุดของคุณ และมีโอกาส 70% ที่จะยั่วยุเป้าหมายเป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Power of Justice [3]",
+      "name_th": "พลังแห่งความยุติธรรม [3]",
+      "description_en": "Passive: When hit by a Basic Attack or Rage, self gains 15% Defense Penetration and 7% Max HP for 2 round(s), then counterattacks 3 random enemies, dealing damage 150% ATK plus 15% of own Max HP and reduce the target's healing ability by 99% for 2 rounds",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage ตัวเองจะได้รับค่าเจาะเกราะ 15% และ HP สูงสุด 7% เป็นเวลา 2 เทิร์น จากนั้นโจมตีศัตรูแบบสุ่ม 3 ตัว สร้างความเสียหาย 150% ATK บวก 15% ของ HP สูงสุดของตัวเอง และลดความสามารถในการรักษาของเป้าหมายลง 99% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_526.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Devil Fruit Awakening [3]",
+      "name_th": "ผลปีศาจปลุกพลัง [3]",
+      "description_en": "Passive: At the start of the battle, grant the whole team 30% Defense Penetration Resist and 30% Crit Resist for 4 round(s), and for the first 3 round(s) of the battle, when taking lethal damage, self is not defeated and instead restores 75% HP (up to 1 times per round).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ให้ทั้งทีมต้านทานการเจาะเกราะ 30% และต้านทานคริติคอล 30% เป็นเวลา 4 เทิร์น และสำหรับ 3 เทิร์นแรกของการต่อสู้ เมื่อได้รับความเสียหายร้ายแรง ตนเองจะไม่พ่ายแพ้และฟื้นฟู HP 75% แทน (สูงสุด 1 ครั้งต่อเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_527.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lava Blast [3]",
+      "description": "Rage: Attack all enemies 2 times, each time dealing DMG equal to 300% ATK plus 15% of own Max HP and apply Enfeeble the target for 4 rounds, then create the effect Magma Armor on the whole team for 2 rounds (Magma Armor: Reflects 75% of damage taken back to the attacker, with reflected damage per instance not exceeding 40% of own HP, does not stack). (Enfeeble: Takes 50% more damage from all sources, does not stack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_524.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fleet Admiral [3]",
+      "description": "Passive: Self: HP +70%, Speed +120, Rage +50, Immunity +30%, Pierce Immunity +30%, Direct DMG Reduction +60%, Single-Target DMG Immunity +40%. Basic Attack hits 3 random enemies with damage equal to 25% of your Max HP and has 70% chance to Taunt the target for 2 rounds.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Power of Justice [3]",
+      "description": "Passive: When hit by a Basic Attack or Rage, self gains 15% Defense Penetration and 7% Max HP for 2 round(s), then counterattacks 3 random enemies, dealing damage 150% ATK plus 15% of own Max HP and reduce the target's healing ability by 99% for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_526.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Devil Fruit Awakening [3]",
+      "description": "Passive: At the start of the battle, grant the whole team 30% Defense Penetration Resist and 30% Crit Resist for 4 round(s), and for the first 3 round(s) of the battle, when taking lethal damage, self is not defeated and instead restores 75% HP (up to 1 times per round).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_527.png"
+    }
+  ]
+}

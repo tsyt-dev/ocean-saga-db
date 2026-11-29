@@ -1,0 +1,90 @@
+{
+  "id": "char-104",
+  "slug": "katakuri",
+  "name_en": "Katakuri",
+  "name_th": "Katakuri",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Katakuri__414__Kartu.png",
+  "stats": {
+    "ATK": 51850,
+    "HP": 675129,
+    "DEF": 1813,
+    "SPD": 1296
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Mochi Awakening [3]",
+      "name_th": "โมจิปลุกพลัง [3]",
+      "description_en": "Rage: Attack 3 targets with the highest ATK, dealing damage (500% ATK) self, plus (500% ATK) of the target (max (5000% ATK) self). If the target has over 100 Rage, 50% chance to Silence; if the target has under 100 Rage, 50% chance to apply Crippled 2 round(s). (Ignores the target's Immunity)",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตี 3 เป้าหมายที่มี ATK สูงสุด สร้างความเสียหาย (500% ATK) ให้กับตนเอง บวก (500% ATK) ของเป้าหมาย (สูงสุด (5000% ATK) ตนเอง) หากเป้าหมายมี Rage มากกว่า 100 มีโอกาส 50% ที่จะเงียบ; หากเป้าหมายมี Rage ต่ำกว่า 100 มีโอกาส 50% ที่จะใช้ Crippled 2 เทิร์น (ไม่สนใจภูมิคุ้มกันของเป้าหมาย)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_332.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Commander of Sweets [3]",
+      "name_th": "ผู้บัญชาการขนมหวาน [3]",
+      "description_en": "Passive: Increase HP 30%, ATK 30%, SPD 100, Defense Penetration 100%, Crit DMG 100%.",
+      "description_th": "ติดตัว: เพิ่ม HP 30%, ATK 30%, SPD 100, การเจาะป้องกัน 100%, Crit DMG 100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_333.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "King of Cake Island [3]",
+      "name_th": "เกาะราชาแห่งเค้ก [3]",
+      "description_en": "Passive: Basic Attack hits 2 targets with the highest ATK, dealing damage (250% ATK) self, plus (250% ATK) of the target (max (2500% ATK) self). If the target has over 100 Rage, 40% chance to Silence; if the target has under 100 Rage, 40% chance to apply Crippled 1 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีเป้าหมาย 2 เป้าหมายด้วย ATK สูงสุด สร้างความเสียหาย (250% ATK) ให้กับตนเอง บวก (250% ATK) ของเป้าหมาย (สูงสุด (2500% ATK) ตนเอง) หากเป้าหมายมี Rage มากกว่า 100 มีโอกาส 40% ที่จะเงียบ; หากเป้าหมายมี Rage ต่ำกว่า 100 มีโอกาส 40% ที่จะใช้งาน Crippled 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_334.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Future Sight [3]",
+      "name_th": "ฟิวเจอร์ไซท์ [3]",
+      "description_en": "Passive: Has a 40% chance to negate damage taken (except end-of-round DMG)",
+      "description_th": "ติดตัว: มีโอกาส 40% ที่จะลบล้างความเสียหายที่ได้รับ (ยกเว้น DMG เมื่อจบเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_335.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Mochi Awakening [3]",
+      "description": "Rage: Attack 3 targets with the highest ATK, dealing damage (500% ATK) self, plus (500% ATK) of the target (max (5000% ATK) self). If the target has over 100 Rage, 50% chance to Silence; if the target has under 100 Rage, 50% chance to apply Crippled 2 round(s). (Ignores the target's Immunity)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_332.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Commander of Sweets [3]",
+      "description": "Passive: Increase HP 30%, ATK 30%, SPD 100, Defense Penetration 100%, Crit DMG 100%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_333.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "King of Cake Island [3]",
+      "description": "Passive: Basic Attack hits 2 targets with the highest ATK, dealing damage (250% ATK) self, plus (250% ATK) of the target (max (2500% ATK) self). If the target has over 100 Rage, 40% chance to Silence; if the target has under 100 Rage, 40% chance to apply Crippled 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_334.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Future Sight [3]",
+      "description": "Passive: Has a 40% chance to negate damage taken (except end-of-round DMG)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_335.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-122",
+  "slug": "law-wano",
+  "name_en": "Law Wano",
+  "name_th": "Law Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Law-Wano__459__Kartu.png",
+  "stats": {
+    "ATK": 55498,
+    "HP": 1400991,
+    "DEF": 2072,
+    "SPD": 1383
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Dao Gamma",
+      "name_th": "[3] ดาวกัมมา",
+      "description_en": "Rage: Deals 300% ATK plus 100% DMG just dealt to the entire enemy team, and reduce the target's healing received by 99% for 3 round(s), with 55% chance to apply the effect Immortal on allies on our side for 1 rounds.(Immortal: If lethal damage would be taken, does not die and keeps at least 1 HP).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้าง ATK 300% บวก 100% DMG เพียงแค่ทำกับทีมศัตรูทั้งหมด และลดการรักษาของเป้าหมายที่ได้รับลง 99% เป็นเวลา 3 เทิร์น โดยมีโอกาส 55% ที่จะใช้เอฟเฟกต์ Immortal กับพันธมิตรในฝั่งของเราเป็นเวลา 1 เทิร์น (อมตะ: หากได้รับความเสียหายถึงตาย จะไม่ตายและคงไว้อย่างน้อย 1 HP)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_436.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Doctor of Death [3]",
+      "name_th": "หมอแห่งความตาย [3]",
+      "description_en": "Passive: Increase HP 40%, ATK 35%, Defense Penetration 50%, SPD 85, Silence Resist 75%, Rage 50.",
+      "description_th": "ติดตัว: เพิ่ม HP 40%, ATK 35%, การเจาะป้องกัน 50%, SPD 85, ต้านทานความเงียบ 75%, ค่า Rage 50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_437.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Operating Room [3]",
+      "name_th": "ห้องผ่าตัด [3]",
+      "description_en": "Passive: At the start of each round, increase own True DMG by 50% for 4 round(s) and also apply the effect Electric Shock on the enemy side. (Electric Shock: 45% Random Silence or Stun lasts 1 rounds).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่ม True DMG ของตัวเอง 50% เป็นเวลา 4 เทิร์น และยังได้รับเอฟเฟกต์ไฟฟ้าช็อตที่ฝั่งศัตรูด้วย (ไฟฟ้าช็อต: สุ่มความเงียบหรือมึนงง 45% นาน 1 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_438.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sword Sweep [3]",
+      "name_th": "ดาบกวาด [3]",
+      "description_en": "Passive: Basic Attack hits the enemy back-line, dealing 300% ATK Plus 70% DMG just created, reduce the target's healing received by 99% for 2 round(s). Also increase own True DMG by 50% for 3 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรูแนวหลัง สร้าง 300% ATK บวก 70% DMG ที่เพิ่งสร้าง ลดการรักษาของเป้าหมายที่ได้รับ 99% เป็นเวลา 2 เทิร์น เพิ่ม True DMG ของตัวเอง 50% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_439.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Dao Gamma",
+      "description": "Rage: Deals 300% ATK plus 100% DMG just dealt to the entire enemy team, and reduce the target's healing received by 99% for 3 round(s), with 55% chance to apply the effect Immortal on allies on our side for 1 rounds.(Immortal: If lethal damage would be taken, does not die and keeps at least 1 HP).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_436.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Doctor of Death [3]",
+      "description": "Passive: Increase HP 40%, ATK 35%, Defense Penetration 50%, SPD 85, Silence Resist 75%, Rage 50.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_437.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Operating Room [3]",
+      "description": "Passive: At the start of each round, increase own True DMG by 50% for 4 round(s) and also apply the effect Electric Shock on the enemy side. (Electric Shock: 45% Random Silence or Stun lasts 1 rounds).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_438.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sword Sweep [3]",
+      "description": "Passive: Basic Attack hits the enemy back-line, dealing 300% ATK Plus 70% DMG just created, reduce the target's healing received by 99% for 2 round(s). Also increase own True DMG by 50% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_439.png"
+    }
+  ]
+}

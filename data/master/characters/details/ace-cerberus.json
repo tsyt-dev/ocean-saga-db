@@ -1,0 +1,90 @@
+{
+  "id": "char-006",
+  "slug": "ace-cerberus",
+  "name_en": "Ace Cerberus",
+  "name_th": "Ace Cerberus",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Ace-Cerberus__561__Kartu.png",
+  "stats": {
+    "ATK": 135474,
+    "HP": 1022228,
+    "DEF": 2331,
+    "SPD": 1518
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Purgatory Divine Flame [3]",
+      "name_th": "เปลวไฟศักดิ์สิทธิ์แห่งนรก [3]",
+      "description_en": "Rage: 50% chance to remove 1 random Immortality effect(s) from the target, attack all enemies, dealing damage 500% ATK and immediately trigger the damage of all effects Blazing Flame existing on the target, then inflict 2 stack(s) of Blazing Flame on the target for 2 rounds (Blazing Flame: At the end of the round, each stack deals direct damage equal to 500% ATK, permanently reduces the target's current Max HP by 5% (Max 80%), cannot be dispelled).",
+      "description_th": "ท่าไม้ตาย: มีโอกาส 50% ที่จะลบเอฟเฟกต์ Immortality แบบสุ่ม 1 อันออกจากเป้าหมาย โจมตีศัตรูทั้งหมด สร้างความเสียหาย 500% ATK และกระตุ้นความเสียหายของเอฟเฟกต์ทั้งหมด Blazing Flame ที่อยู่บนเป้าหมายทันที จากนั้นสร้าง Blazing Flame 2 สแต็คบนเป้าหมายเป็นเวลา 2 เทิร์น (Blazing Flame: เมื่อสิ้นสุดเทิร์น แต่ละสแต็กจะสร้างความเสียหายโดยตรงเท่ากับ 500% ATK และจะลด HP สูงสุดปัจจุบันของเป้าหมายอย่างถาวร 5% (สูงสุด 80%) ไม่สามารถลบล้างได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_568.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ability Awakening [3]",
+      "name_th": "การปลุกพลังความสามารถ [3]",
+      "description_en": "Passive: Self: ATK +70%, True DMG +30%, Immunity +30%, Speed +150, Rage +50, Direct DMG Reduction +60%. Basic Attack hits an enemy, dealing damage 250% ATK plus 1 to 2 stacks Blazing Flame on the target for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, True DMG +30%, ภูมิคุ้มกัน +30%, ความเร็ว +150, Rage +50, ลด DMG โดยตรง +60% การโจมตีปกติโจมตีศัตรู สร้างความเสียหาย 250% ATK บวก 1 ถึง 2 สแตค Blazing Flame บนเป้าหมายเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_569.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Hell Guardian [3]",
+      "name_th": "ผู้พิทักษ์นรก [3]",
+      "description_en": "Passive: Each time an enemy revives, remove 2 debuff(s) from self, gain 30% ATK for 2 round(s) and restore 100 Rage, then inflict 1 to 2 stack(s) Blazing Flame on all enemies for 2 rounds, with 75% chance to act immediately.",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูฟื้นคืนชีพ ลบดีบัฟ 2 อันออกจากตัวเอง เพิ่ม ATK 30% เป็นเวลา 2 เทิร์น และฟื้นฟู Rage 100 หน่วย จากนั้นสร้าง Blazing Flame 1 ถึง 2 สแต็คกับศัตรูทั้งหมดเป็นเวลา 2 เทิร์น โดยมีโอกาส 75% ที่จะโจมตีทันที",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Flame of Immortality [3]",
+      "name_th": "เปลวไฟแห่งความอมตะ [3]",
+      "description_en": "Passive: (Priority) At the start of battle, creates the effect Fire Seed on all enemies for 4 rounds. When self takes fatal damage it will not be defeated but will recover 50% Max HP, then dispel all basic control effects on self. (Max 4 activations per battle). (Fire Seed: Whenever an enemy acts, 75% chance to gain 1 stack(s) Blazing Flame lasts 2 rounds). (Priority: When triggered at the start of battle, skips the Speed comparison mechanic)",
+      "description_th": "ติดตัว: (ลำดับความสำคัญ) เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Fire Seed ให้กับศัตรูทั้งหมดเป็นเวลา 4 เทิร์น เมื่อตนเองได้รับความเสียหายร้ายแรง จะไม่พ่ายแพ้ แต่จะฟื้นฟู HP สูงสุด 50% จากนั้นลบล้างผลการควบคุมพื้นฐานทั้งหมดที่มีต่อตนเอง (การเปิดใช้งานสูงสุด 4 ครั้งต่อการรบ) (เมล็ดไฟ: เมื่อใดก็ตามที่ศัตรูกระทำการ มีโอกาส 75% ที่จะได้รับ 1 สแต็ก Blazing Flame จะอยู่ได้ 2 เทิร์น) (ลำดับความสำคัญ: เมื่อเริ่มทำงานเมื่อเริ่มการต่อสู้ ข้ามกลไกการเปรียบเทียบความเร็ว)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_571.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Purgatory Divine Flame [3]",
+      "description": "Rage: 50% chance to remove 1 random Immortality effect(s) from the target, attack all enemies, dealing damage 500% ATK and immediately trigger the damage of all effects Blazing Flame existing on the target, then inflict 2 stack(s) of Blazing Flame on the target for 2 rounds (Blazing Flame: At the end of the round, each stack deals direct damage equal to 500% ATK, permanently reduces the target's current Max HP by 5% (Max 80%), cannot be dispelled).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_568.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ability Awakening [3]",
+      "description": "Passive: Self: ATK +70%, True DMG +30%, Immunity +30%, Speed +150, Rage +50, Direct DMG Reduction +60%. Basic Attack hits an enemy, dealing damage 250% ATK plus 1 to 2 stacks Blazing Flame on the target for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_569.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Hell Guardian [3]",
+      "description": "Passive: Each time an enemy revives, remove 2 debuff(s) from self, gain 30% ATK for 2 round(s) and restore 100 Rage, then inflict 1 to 2 stack(s) Blazing Flame on all enemies for 2 rounds, with 75% chance to act immediately.",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Flame of Immortality [3]",
+      "description": "Passive: (Priority) At the start of battle, creates the effect Fire Seed on all enemies for 4 rounds. When self takes fatal damage it will not be defeated but will recover 50% Max HP, then dispel all basic control effects on self. (Max 4 activations per battle). (Fire Seed: Whenever an enemy acts, 75% chance to gain 1 stack(s) Blazing Flame lasts 2 rounds). (Priority: When triggered at the start of battle, skips the Speed comparison mechanic)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_571.png"
+    }
+  ]
+}

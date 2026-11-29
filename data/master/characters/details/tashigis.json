@@ -1,0 +1,73 @@
+{
+  "id": "char-211",
+  "slug": "tashigis",
+  "name_en": "Tashigis",
+  "name_th": "Tashigis",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Tashigis__170__Kartu.png",
+  "stats": {
+    "ATK": 4992,
+    "HP": 16114,
+    "DEF": 599,
+    "SPD": 703
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sword Dance [2]",
+      "name_th": "ระบำดาบ [2]",
+      "description_en": "Rage: Deals damage (100% ATK) 3 random enemies, each hero has 35% chance to be stunned for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) ศัตรู 3 ตัวแบบสุ่ม ฮีโร่แต่ละตัวมีโอกาส 35% ที่จะสตัน 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_3.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [2]",
+      "name_th": "บูสต์การโจมตี [2]",
+      "description_en": "Passive: Increase self 30% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Burn [2]",
+      "name_th": "เบิร์น [2]",
+      "description_en": "Passive: Basic Attack has a 50% chance to burn equal to (48% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะเผาไหม้เท่ากับ (48% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sword Dance [2]",
+      "description": "Rage: Deals damage (100% ATK) 3 random enemies, each hero has 35% chance to be stunned for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_3.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [2]",
+      "description": "Passive: Increase self 30% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Burn [2]",
+      "description": "Passive: Basic Attack has a 50% chance to burn equal to (48% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    }
+  ]
+}

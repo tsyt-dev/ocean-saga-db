@@ -1,0 +1,90 @@
+{
+  "id": "char-005",
+  "slug": "ace-sabo",
+  "name_en": "Ace & Sabo",
+  "name_th": "Ace & Sabo",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "SSS",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Ace-Sabo__504__Kartu.png",
+  "stats": {
+    "ATK": 162569,
+    "HP": 1670537,
+    "DEF": 3885,
+    "SPD": 1543
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Twin Dragon Fire Fist",
+      "name_th": "[3] หมัดเพลิงมังกรคู่",
+      "description_en": "Rage: Attack all enemies 3 times, each time dealing DMG equal to 250% ATK plus 80% of the damage just dealt, with 85% chance to apply the effect Soul Burn on enemies for 4 rounds. (Soul Burn: Before an enemy acts, reduces 35 Rage and deals damage equal to 5% of Max HP (max 500% ATK). Each time a Rage skill is triggered, permanently increases the damage of the next Rage skill trigger by 40% (up to 400%).",
+      "description_th": "ท่าไม้ตาย: โจมตีศัตรูทั้งหมด 3 ครั้ง แต่ละครั้งสร้างความเสียหายเท่ากับ 250% ATK บวก 80% ของความเสียหายที่เพิ่งสร้าง โดยมีโอกาส 85% ที่จะใช้เอฟเฟกต์ Soul Burn กับศัตรูเป็นเวลา 4 เทิร์น (Soul Burn: ก่อนที่ศัตรูจะลงมือ ลด Rage 35 หน่วย และสร้างความเสียหายเท่ากับ 5% ของ HP สูงสุด (สูงสุด 500% ATK) แต่ละครั้งที่มีการเปิดใช้งานทักษะ Rage จะเพิ่มความเสียหายของทักษะ Rage ถัดไปอย่างถาวร 40% (สูงสุด 400%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_476.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Famous Pirate",
+      "name_th": "[3] โจรสลัดชื่อดัง",
+      "description_en": "Passive: Increase self 70% ATK, 35% HP, 120 Speed, 75 Rage, 50% Immunity, 35% True DMG, 30% Lifesteal, and immunity to healing-reduction effects. Basic Attack has a 60% chance to gain 1 extra action(s).",
+      "description_th": "ติดตัว: เพิ่ม ATK 70% ของตัวเอง, HP 35%, ความเร็ว 120, 75 Rage, ภูมิคุ้มกัน 50%, DMG จริง 35%, ดูดเลือด (Lifesteal) 30% และต้านทานผลการลดการรักษา การโจมตีปกติมีโอกาส 60% ที่จะได้รับการกระทำพิเศษ 1 ครั้ง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_477.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Mera Mera No Mi",
+      "name_th": "[3] เมระ เมระ โนะ มิ",
+      "description_en": "Passive: During the first 4 round(s) of battle, self is immune to all basic control effects, and each hit of damage taken cannot exceed 10% of own Max HP. Whenever an enemy has the effect Soul Burn action, self gains 1 stacks of Divine Fire; upon reaching 4 stacks of Divine Fire, recover 40% Max HP, remove all basic debuffs and act immediately.",
+      "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ ตนเองจะต้านทานต่อเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด และความเสียหายที่ได้รับแต่ละครั้งจะต้องไม่เกิน 10% ของ HP สูงสุดของตนเอง เมื่อใดก็ตามที่ศัตรูมีเอฟเฟกต์การกระทำ Soul Burn ตัวเองจะได้รับ Divine Fire 1 สแต็ค เมื่อสะสม Divine Fire ถึง 4 แต้ม จะฟื้นฟู HP สูงสุด 40% ลบดีบัฟพื้นฐานทั้งหมดและดำเนินการทันที",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_478.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Undying Rage Flame",
+      "name_th": "[3] เปลวไฟค่า Rageอมตะ",
+      "description_en": "Passive: Before acting, 50% chance to gain 100 Rage, 20% chance to gain 200 Rage, 6% chance to gain 300 Rage.",
+      "description_th": "ติดตัว: ก่อนลงมือ มีโอกาส 50% ที่จะได้รับ 100 Rage, โอกาส 20% ที่จะได้รับ 200 Rage, โอกาส 6% ที่จะได้รับ 300 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_479.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Twin Dragon Fire Fist",
+      "description": "Rage: Attack all enemies 3 times, each time dealing DMG equal to 250% ATK plus 80% of the damage just dealt, with 85% chance to apply the effect Soul Burn on enemies for 4 rounds. (Soul Burn: Before an enemy acts, reduces 35 Rage and deals damage equal to 5% of Max HP (max 500% ATK). Each time a Rage skill is triggered, permanently increases the damage of the next Rage skill trigger by 40% (up to 400%).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_476.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Famous Pirate",
+      "description": "Passive: Increase self 70% ATK, 35% HP, 120 Speed, 75 Rage, 50% Immunity, 35% True DMG, 30% Lifesteal, and immunity to healing-reduction effects. Basic Attack has a 60% chance to gain 1 extra action(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_477.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Mera Mera No Mi",
+      "description": "Passive: During the first 4 round(s) of battle, self is immune to all basic control effects, and each hit of damage taken cannot exceed 10% of own Max HP. Whenever an enemy has the effect Soul Burn action, self gains 1 stacks of Divine Fire; upon reaching 4 stacks of Divine Fire, recover 40% Max HP, remove all basic debuffs and act immediately.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_478.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Undying Rage Flame",
+      "description": "Passive: Before acting, 50% chance to gain 100 Rage, 20% chance to gain 200 Rage, 6% chance to gain 300 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_479.png"
+    }
+  ]
+}

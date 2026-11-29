@@ -1,0 +1,90 @@
+{
+  "id": "char-192",
+  "slug": "sanji-n-w",
+  "name_en": "Sanji N.W",
+  "name_th": "Sanji N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Sanji-N-W__328__Kartu.png",
+  "stats": {
+    "ATK": 34187,
+    "HP": 746197,
+    "DEF": 1554,
+    "SPD": 1121
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Demon Leg [3]",
+      "name_th": "ขาปีศาจ [3]",
+      "description_en": "Rage: Deals damage (200% ATK) to 4 random enemies and burn them (150% ATK) for 5 rounds. Also those targets have 50% chance to be Fear for 2 rounds (chance is calculated per 1 targets). Fear: At the end of the round, reduce 50 Rage (does not stack).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (200% ATK) ต่อศัตรูแบบสุ่ม 4 ตัว และเผาพวกมัน (150% ATK) เป็นเวลา 5 เทิร์น นอกจากนี้เป้าหมายเหล่านั้นยังมีโอกาส 50% ที่จะเกิดความกลัวเป็นเวลา 2 เทิร์น (โอกาสคำนวณต่อ 1 เป้าหมาย) ความกลัว: เมื่อจบเทิร์น ลด 50 Rage (ไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_281.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Multi-Talented [3]",
+      "name_th": "ผู้มีความสามารถหลากหลาย [3]",
+      "description_en": "Passive: HP +40%, ATK 25%, 30% Immunity.",
+      "description_th": "ติดตัว: HP +40%, ATK 25%, ภูมิคุ้มกัน 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_284.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Chef Skills [3]",
+      "name_th": "ทักษะเชฟ [3]",
+      "description_en": "Passive: At the start of the battle, has a 50% chance to deal Fear to 3 random enemies for 2 rounds.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ มีโอกาส 50% ที่จะสร้างความกลัวให้กับศัตรูแบบสุ่ม 3 ตัวเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_283.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Karmic Flame [3]",
+      "name_th": "คาร์มิคเฟลม [3]",
+      "description_en": "Passive: At the end of each round, inflicts Burn (100% ATK) to all enemies until the end of battle. For each burning enemy, Sanji N.W gains (5% ATK) and 4% Skill DMG for 5 round(s) (Enemies with multiple Burn effects count as 1)",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น จะทำให้ศัตรูทั้งหมดติดสถานะเผาไหม้ (100% ATK) จนกระทั่งสิ้นสุดการต่อสู้ สำหรับศัตรูที่ลุกไหม้แต่ละตัว Sanji N.W จะได้รับ (5% ATK) และ 4% Skill DMG เป็นเวลา 5 เทิร์น (ศัตรูที่มีเอฟเฟกต์การเผาหลายรายการนับเป็น 1)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_282.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Demon Leg [3]",
+      "description": "Rage: Deals damage (200% ATK) to 4 random enemies and burn them (150% ATK) for 5 rounds. Also those targets have 50% chance to be Fear for 2 rounds (chance is calculated per 1 targets). Fear: At the end of the round, reduce 50 Rage (does not stack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_281.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Multi-Talented [3]",
+      "description": "Passive: HP +40%, ATK 25%, 30% Immunity.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_284.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Chef Skills [3]",
+      "description": "Passive: At the start of the battle, has a 50% chance to deal Fear to 3 random enemies for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_283.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Karmic Flame [3]",
+      "description": "Passive: At the end of each round, inflicts Burn (100% ATK) to all enemies until the end of battle. For each burning enemy, Sanji N.W gains (5% ATK) and 4% Skill DMG for 5 round(s) (Enemies with multiple Burn effects count as 1)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_282.png"
+    }
+  ]
+}

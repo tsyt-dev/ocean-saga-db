@@ -1,0 +1,39 @@
+{
+  "id": "char-136",
+  "slug": "marine",
+  "name_en": "Marine",
+  "name_th": "Marine",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Marine__232__Kartu.png",
+  "stats": {
+    "ATK": 182,
+    "HP": 1120,
+    "DEF": 264,
+    "SPD": 225
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Love Punch [1]",
+      "name_th": "เลิฟพันช์ [1]",
+      "description_en": "Rage: Deals damage (180% ATK) enemy",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Love Punch [1]",
+      "description": "Rage: Deals damage (180% ATK) enemy",
+      "icon_url": ""
+    }
+  ]
+}

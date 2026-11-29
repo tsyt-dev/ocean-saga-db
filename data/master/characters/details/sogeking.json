@@ -1,0 +1,90 @@
+{
+  "id": "char-204",
+  "slug": "sogeking",
+  "name_en": "Sogeking",
+  "name_th": "Sogeking",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sogeking__93__Kartu.png",
+  "stats": {
+    "ATK": 41439,
+    "HP": 928075,
+    "DEF": 1605,
+    "SPD": 1232
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Anti-Air Cannon [3]",
+      "name_th": "ปืนต่อต้านอากาศ [3]",
+      "description_en": "Rage: Deals damage (210% ATK) 4 random enemies. Also inflict bleed (45% ATK) and poison (45% ATK) for 3 rounds. Self gains (40% ATK) for 3 rounds",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (210% ATK) ศัตรู 4 ตัวแบบสุ่ม ทำให้เลือดออก (45% ATK) และพิษ (45% ATK) เป็นเวลา 3 เทิร์น ได้รับตัวเอง (40% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_719.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Super Long Range [3]",
+      "name_th": "ซุปเปอร์พิสัยไกล [3]",
+      "description_en": "Passive: Increase self 45% Block, 60 Speed and 15% HP",
+      "description_th": "ติดตัว: เพิ่มบล็อกตัวเอง 45% ความเร็ว 60 และ HP 15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_185.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Focus [3]",
+      "name_th": "โฟกัส [3]",
+      "description_en": "Passive: Basic Attack increases 6% Block and (16% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มบล็อค 6% และ (16% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_124.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Execute [3]",
+      "name_th": "ดำเนินการ [3]",
+      "description_en": "Passive: Basic Attack deals damage to front-line enemies equal to (95% ATK) and reduce Accuracy by 20% for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหายให้กับศัตรูแนวหน้าเท่ากับ (95% ATK) และลดความแม่นยำลง 20% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_165.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Anti-Air Cannon [3]",
+      "description": "Rage: Deals damage (210% ATK) 4 random enemies. Also inflict bleed (45% ATK) and poison (45% ATK) for 3 rounds. Self gains (40% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_719.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Super Long Range [3]",
+      "description": "Passive: Increase self 45% Block, 60 Speed and 15% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_185.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Focus [3]",
+      "description": "Passive: Basic Attack increases 6% Block and (16% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_124.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Execute [3]",
+      "description": "Passive: Basic Attack deals damage to front-line enemies equal to (95% ATK) and reduce Accuracy by 20% for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_165.png"
+    }
+  ]
+}

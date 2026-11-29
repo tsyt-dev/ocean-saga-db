@@ -1,0 +1,73 @@
+{
+  "id": "char-163",
+  "slug": "onigumo",
+  "name_en": "Onigumo",
+  "name_th": "Onigumo",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Onigumo__158__Kartu.png",
+  "stats": {
+    "ATK": 2005,
+    "HP": 22875,
+    "DEF": 621,
+    "SPD": 587
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Spider Sword [2]",
+      "name_th": "ดาบแมงมุม [2]",
+      "description_en": "Rage: Deals damage (125% ATK) back-line enemies",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (125% ATK) ศัตรูในแนวหลัง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_705.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wave Breaker [2]",
+      "name_th": "เวฟเบรกเกอร์ [2]",
+      "description_en": "Passive: Basic Attack increases 14% Defense Penetration",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มการเจาะเกราะป้องกัน 14%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_127.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Precision [2]",
+      "name_th": "พรีซิชั่น [2]",
+      "description_en": "Passive: Self: HP +25% and Accuracy +20%",
+      "description_th": "ติดตัว: ตนเอง: HP +25% และความแม่นยำ +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Spider Sword [2]",
+      "description": "Rage: Deals damage (125% ATK) back-line enemies",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_705.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Wave Breaker [2]",
+      "description": "Passive: Basic Attack increases 14% Defense Penetration",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_127.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Precision [2]",
+      "description": "Passive: Self: HP +25% and Accuracy +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
+    }
+  ]
+}

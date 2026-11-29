@@ -1,0 +1,90 @@
+{
+  "id": "char-137",
+  "slug": "mecha-franky",
+  "name_en": "Mecha Franky",
+  "name_th": "Mecha Franky",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Mecha-Franky__492__Kartu.png",
+  "stats": {
+    "ATK": 45583,
+    "HP": 848354,
+    "DEF": 2590,
+    "SPD": 1242
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Annihilation Blade [3]",
+      "name_th": "ใบมีดทำลายล้าง [3]",
+      "description_en": "Rage: Triggers when reaching 1000 Rage, attacks all enemies 3 time(s) dealing total damage of 12000% ATK split evenly among surviving targets. After Rage, self enters a Suppression lasts 3 rounds (Suppression: cannot act, cannot recover Rage)",
+      "description_th": "ค่า ท่าไม้ตาย: เกิดขึ้นเมื่อมีค่า Rageถึง 1,000 โจมตีศัตรูทั้งหมด 3 ครั้ง สร้างความเสียหายรวม 12,000% ATK แบ่งเท่า ๆ กันระหว่างเป้าหมายที่รอดชีวิต หลังจาก Rage ตัวเองเข้าสู่การปราบปรามเป็นเวลา 3 เทิร์น (การปราบปราม: ไม่สามารถกระทำได้ ไม่สามารถฟื้นฟูค่า Rageได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_504.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Vegapunk Technology [3]",
+      "name_th": "เทคโนโลยีเวก้าพังค์ [3]",
+      "description_en": "Passive: Self: HP +30%, Immunity +75%, End-of-Round DMG Reduction +30%, Basic Attack DMG Reduction +30%. Attacks have a 50% chance to ignore damage-resist effects (Immunity, Immortality,...) of the target. Basic Attack hits all enemies dealing damage equal to 200% ATK has 40% chance to Taunt the target and reduce its ATK by 40% for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ภูมิคุ้มกัน +75%, ลด DMG เมื่อจบเทิร์น +30%, ลด DMG การโจมตีปกติ +30% การโจมตีมีโอกาส 50% ที่จะเพิกเฉยต่อเอฟเฟกต์ต้านทานความเสียหาย (ภูมิคุ้มกัน, ความเป็นอมตะ,...) ของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมดที่สร้างความเสียหายเท่ากับ 200% ATK มีโอกาส 40% ที่จะยั่วยุเป้าหมาย และลด ATK ลง 40% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_505.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Metal Shield [3]",
+      "name_th": "ชิลด์โลหะ [3]",
+      "description_en": "Passive: Each time an enemy uses a Rage skill, gain 40 Rage and create a Barrier Shield equal to 40% of own Max HP for 2 round(s), then 60% chance to Taunt that enemy for 2 round(s).",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูใช้ทักษะค่า Rage ได้รับค่า Rage 40 หน่วยและสร้างเกราะป้องกันเท่ากับ 40% ของ HP สูงสุดของตนเองเป็นเวลา 2 เทิร์น จากนั้นมีโอกาส 60% ที่จะยั่วยุศัตรูนั้นเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_506.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "General Franky [3]",
+      "name_th": "นายพลแฟรงกี้ [3]",
+      "description_en": "Passive: At the start of the battle, for each different class among allied heroes, gain 80 Rage, and for every 100 Rage owned, gain 80% Defense Penetration and 6% Direct DMG Reduction.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สำหรับแต่ละคลาสที่แตกต่างกันในหมู่ฮีโร่พันธมิตร จะได้รับ 80 Rage และทุกๆ 100 Rage ที่เป็นเจ้าของ จะได้รับ 80% Defense Penetration และลด 6% Direct DMG",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Annihilation Blade [3]",
+      "description": "Rage: Triggers when reaching 1000 Rage, attacks all enemies 3 time(s) dealing total damage of 12000% ATK split evenly among surviving targets. After Rage, self enters a Suppression lasts 3 rounds (Suppression: cannot act, cannot recover Rage)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_504.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Vegapunk Technology [3]",
+      "description": "Passive: Self: HP +30%, Immunity +75%, End-of-Round DMG Reduction +30%, Basic Attack DMG Reduction +30%. Attacks have a 50% chance to ignore damage-resist effects (Immunity, Immortality,...) of the target. Basic Attack hits all enemies dealing damage equal to 200% ATK has 40% chance to Taunt the target and reduce its ATK by 40% for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_505.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Metal Shield [3]",
+      "description": "Passive: Each time an enemy uses a Rage skill, gain 40 Rage and create a Barrier Shield equal to 40% of own Max HP for 2 round(s), then 60% chance to Taunt that enemy for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_506.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "General Franky [3]",
+      "description": "Passive: At the start of the battle, for each different class among allied heroes, gain 80 Rage, and for every 100 Rage owned, gain 80% Defense Penetration and 6% Direct DMG Reduction.",
+      "icon_url": ""
+    }
+  ]
+}

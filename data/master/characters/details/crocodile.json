@@ -1,0 +1,90 @@
+{
+  "id": "char-058",
+  "slug": "crocodile",
+  "name_en": "Crocodile",
+  "name_th": "Crocodile",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Crocodile__142__Kartu.png",
+  "stats": {
+    "ATK": 50604,
+    "HP": 952286,
+    "DEF": 1657,
+    "SPD": 1228
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sandstorm [3]",
+      "name_th": "พายุทราย [3]",
+      "description_en": "Rage: Deals damage (124% ATK) the enemy team and create Death Mark. Increases own DMG Reduction by 15% for 3 round(s). Death Mark: Deals damage (280% ATK) after 1 rounds. If lucky, has 45% chance to deal 1 extra instances of damage (210% ATK) from the Death Mark.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (124% ATK) ทีมศัตรู และสร้างสัญลักษณ์แห่งความตาย เพิ่มการลดความเสียหายของตัวเอง 15% เป็นเวลา 3 เทิร์น Death Mark: สร้างความเสียหาย (280% ATK) หลังจาก 1 เทิร์น หากโชคดี มีโอกาส 45% ที่จะสร้างความเสียหายพิเศษ 1 ครั้ง (210% ATK) จาก Death Mark",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_225.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Water Absorb [3]",
+      "name_th": "ดูดซับน้ำ [3]",
+      "description_en": "Passive: Basic Attack creates Death Mark and has 45% chance to petrify for 1 rounds. Death Mark: will explode, dealing damage (190% ATK) after 1 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้าง Death Mark และมีโอกาส 45% ที่จะทำให้กลายเป็นหินเป็นเวลา 1 เทิร์น Death Mark: จะระเบิดสร้างความเสียหาย (190% ATK) หลังจากผ่านไป 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_228.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sand Transformation [3]",
+      "name_th": "การแปลงสภาพทราย [3]",
+      "description_en": "Passive: When taking damage from Rage or Basic Attacks, creates Death Mark and has 30% chance to heal self for (10% ATK). Death Mark: will explode, dealing damage (185% ATK) after 1 rounds.",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageหรือการโจมตีปกติ จะสร้าง Death Mark และมีโอกาส 30% ที่จะรักษาตัวเอง (10% ATK) Death Mark: จะระเบิดสร้างความเสียหาย (185% ATK) หลังจากผ่านไป 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sand Gathering [3]",
+      "name_th": "การรวบรวมทราย [3]",
+      "description_en": "Passive: When dying, instantly revives with 100% HP (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อตาย จะฟื้นคืนชีพทันทีด้วย HP 100% (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_168.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sandstorm [3]",
+      "description": "Rage: Deals damage (124% ATK) the enemy team and create Death Mark. Increases own DMG Reduction by 15% for 3 round(s). Death Mark: Deals damage (280% ATK) after 1 rounds. If lucky, has 45% chance to deal 1 extra instances of damage (210% ATK) from the Death Mark.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_225.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Water Absorb [3]",
+      "description": "Passive: Basic Attack creates Death Mark and has 45% chance to petrify for 1 rounds. Death Mark: will explode, dealing damage (190% ATK) after 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_228.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Sand Transformation [3]",
+      "description": "Passive: When taking damage from Rage or Basic Attacks, creates Death Mark and has 30% chance to heal self for (10% ATK). Death Mark: will explode, dealing damage (185% ATK) after 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sand Gathering [3]",
+      "description": "Passive: When dying, instantly revives with 100% HP (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_168.png"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "char-141",
+  "slug": "mohji",
+  "name_en": "Mohji",
+  "name_th": "Mohji",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mohji__226__Kartu.png",
+  "stats": {
+    "ATK": 439,
+    "HP": 2438,
+    "DEF": 312,
+    "SPD": 380
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Tear Apart [1]",
+      "name_th": "ฉีกออกจากกัน [1]",
+      "description_en": "Rage: Deals damage (100% ATK) enemies and inflict bleed (54% ATK) for 2 rounds.",
+      "description_th": "โกรธ: สร้างความเสียหาย (100% ATK) ศัตรูและทำให้เลือดออก (54% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_694.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fear [1]",
+      "name_th": "ความกลัว [1]",
+      "description_en": "Passive: Basic Attack has a 25% chance to reduce Accuracy by 14% for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 25% ที่จะลดความแม่นยำลง 14% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Tear Apart [1]",
+      "description": "Rage: Deals damage (100% ATK) enemies and inflict bleed (54% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_694.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fear [1]",
+      "description": "Passive: Basic Attack has a 25% chance to reduce Accuracy by 14% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-201",
+  "slug": "shiryu",
+  "name_en": "Shiryu",
+  "name_th": "Shiryu",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Shiryu__67__Kartu.png",
+  "stats": {
+    "ATK": 42690,
+    "HP": 968426,
+    "DEF": 1579,
+    "SPD": 1238
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cruel Blade [3]",
+      "name_th": "ดาบอันโหดร้าย [3]",
+      "description_en": "Rage: Deals damage (190% ATK) 2 random back-line enemies and copy (30% ATK) for 2 rounds. Also heal self (35% ATK) for 2 rounds, and self gains 40% Crit DMG for 3 rounds..",
+      "description_th": "โกรธ: สร้างความเสียหาย (190% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง และคัดลอก (30% ATK) เป็นเวลา 2 เทิร์น รักษาตัวเองด้วย (35% ATK) เป็นเวลา 2 เทิร์น และได้รับความเสียหายคริติคอล 40% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_47.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Darkness [3]",
+      "name_th": "ความมืด [3]",
+      "description_en": "Passive: ATK +35%, Crit +30% and HP +20%",
+      "description_th": "ติดตัว: ATK +35%, คริติคอล +30% และ HP +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_181.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Undefeated [3]",
+      "name_th": "ไม่แพ้ใคร [3]",
+      "description_en": "Passive: Each time an enemy dies, increase self (30% ATK).",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูตาย เพิ่มตัวเอง (30% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_123.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Bully the Weak [3]",
+      "name_th": "กลั่นแกล้งผู้อ่อนแอ [3]",
+      "description_en": "Passive: On Basic Attack, deal damage (150% ATK) the enemy with the lowest HP and heal self by (200% ATK)",
+      "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (150% ATK) ศัตรูที่มี HP ต่ำสุด และรักษาตัวเองด้วย (200% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_748.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cruel Blade [3]",
+      "description": "Rage: Deals damage (190% ATK) 2 random back-line enemies and copy (30% ATK) for 2 rounds. Also heal self (35% ATK) for 2 rounds, and self gains 40% Crit DMG for 3 rounds..",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_47.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Darkness [3]",
+      "description": "Passive: ATK +35%, Crit +30% and HP +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_181.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Undefeated [3]",
+      "description": "Passive: Each time an enemy dies, increase self (30% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_123.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Bully the Weak [3]",
+      "description": "Passive: On Basic Attack, deal damage (150% ATK) the enemy with the lowest HP and heal self by (200% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_748.png"
+    }
+  ]
+}

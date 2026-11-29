@@ -1,0 +1,56 @@
+{
+  "id": "char-020",
+  "slug": "bellamy",
+  "name_en": "Bellamy",
+  "name_th": "Bellamy",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Bellamy__192__Kartu.png",
+  "stats": {
+    "ATK": 540,
+    "HP": 4243,
+    "DEF": 365,
+    "SPD": 366
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Hyena [1]",
+      "name_th": "ไฮยีน่า [1]",
+      "description_en": "Rage: Deals damage (77% ATK) front-line enemies with 35% chance to stun for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (77% ATK) ศัตรูในแนวหน้า โดยมีโอกาส 35% ที่จะสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_688.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Retaliation [1]",
+      "name_th": "การตอบโต้ [1]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, 30% chance to counter, dealing (67% ATK)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ มีโอกาส 30% ที่จะตอบโต้ สร้างความเสียหาย (67% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Hyena [1]",
+      "description": "Rage: Deals damage (77% ATK) front-line enemies with 35% chance to stun for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_688.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Retaliation [1]",
+      "description": "Passive: When taking Rage & Basic Attack damage, 30% chance to counter, dealing (67% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
+    }
+  ]
+}

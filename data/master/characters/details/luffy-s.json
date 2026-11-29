@@ -1,0 +1,90 @@
+{
+  "id": "char-124",
+  "slug": "luffy-s",
+  "name_en": "Luffy - S",
+  "name_th": "Luffy - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Luffy-S__109__Kartu.png",
+  "stats": {
+    "ATK": 24225,
+    "HP": 1167490,
+    "DEF": 2210,
+    "SPD": 1220
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Roi Cao Su",
+      "name_th": "[3] ร้อยเกาซู",
+      "description_en": "Rage: Deals damage (320% ATK) enemies and heal the ally with the lowest HP (560% ATK). Increases self (60% ATK) for 2 rounds",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (320% ATK) ศัตรู และรักษาพันธมิตรที่มี HP ต่ำสุด (560% ATK) เพิ่มตนเอง (60% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_685.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sharpening [3]",
+      "name_th": "เครื่องลับคม [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, reduce Crit by 18% for 3 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดคริติคอลลง 18% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Haki Vũ Trang",
+      "name_th": "[3] ฮากี วู ตรัง",
+      "description_en": "Passive: Defense +40% and HP +40%",
+      "description_th": "ติดตัว: พลังป้องกัน +40% และ HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Desperate Situation [3]",
+      "name_th": "สถานการณ์สิ้นหวัง [3]",
+      "description_en": "Passive: When HP drops below 30%, self instantly gains 120% Defense for 3 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% ตัวเองจะได้รับพลังป้องกัน 120% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_160.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Roi Cao Su",
+      "description": "Rage: Deals damage (320% ATK) enemies and heal the ally with the lowest HP (560% ATK). Increases self (60% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_685.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Sharpening [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, reduce Crit by 18% for 3 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Haki Vũ Trang",
+      "description": "Passive: Defense +40% and HP +40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Desperate Situation [3]",
+      "description": "Passive: When HP drops below 30%, self instantly gains 120% Defense for 3 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_160.png"
+    }
+  ]
+}

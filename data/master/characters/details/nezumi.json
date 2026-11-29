@@ -1,0 +1,39 @@
+{
+  "id": "char-160",
+  "slug": "nezumi",
+  "name_en": "Nezumi",
+  "name_th": "Nezumi",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Nezumi__233__Kartu.png",
+  "stats": {
+    "ATK": 205,
+    "HP": 1000,
+    "DEF": 289,
+    "SPD": 225
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Throwing Shot [1]",
+      "name_th": "ขว้างลูกชู้ต [1]",
+      "description_en": "Rage: Deals damage (90% ATK) back-line enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (90% ATK) ศัตรูในแนวหลัง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Throwing Shot [1]",
+      "description": "Rage: Deals damage (90% ATK) back-line enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    }
+  ]
+}

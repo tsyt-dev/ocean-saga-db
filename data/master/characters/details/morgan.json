@@ -1,0 +1,39 @@
+{
+  "id": "char-145",
+  "slug": "morgan",
+  "name_en": "Morgan",
+  "name_th": "Morgan",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Morgan__230__Kartu.png",
+  "stats": {
+    "ATK": 377,
+    "HP": 1431,
+    "DEF": 230,
+    "SPD": 283
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Chop Firewood [1]",
+      "name_th": "สับฟืน [1]",
+      "description_en": "Rage: Deals damage (126% ATK) front-line enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (126% ATK) ศัตรูแนวหน้า",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Chop Firewood [1]",
+      "description": "Rage: Deals damage (126% ATK) front-line enemies.",
+      "icon_url": ""
+    }
+  ]
+}

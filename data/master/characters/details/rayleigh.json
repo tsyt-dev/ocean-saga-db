@@ -1,0 +1,90 @@
+{
+  "id": "char-175",
+  "slug": "rayleigh",
+  "name_en": "Rayleigh",
+  "name_th": "Rayleigh",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Rayleigh__113__Kartu.png",
+  "stats": {
+    "ATK": 30257,
+    "HP": 1133059,
+    "DEF": 1605,
+    "SPD": 1369
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Heavenly Sword Rain [3]",
+      "name_th": "ฝนดาบสวรรค์ [3]",
+      "description_en": "Rage: Deals damage (150% ATK) 4 random enemies, making Enfeeble the target for 3 rounds. Also give 1 random allies 100 Rage. (Enfeeble: Increases damage taken by 50%, does not stack and does not apply to end-of-round DMG)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (150% ATK) ศัตรูแบบสุ่ม 4 ตัว ทำให้เป้าหมาย Enfeeble เป็นเวลา 3 เทิร์น มอบ 100 Rage ให้กับพันธมิตร 1 คนด้วย (Enfeeble: เพิ่มความเสียหายที่ได้รับ 50% ไม่ซ้อนทับ และไม่ส่งผลต่อ DMG เมื่อจบเทิร์น)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Shadow King [3]",
+      "name_th": "ชาโดว์คิง [3]",
+      "description_en": "Passive: Increases own HP by 30%, Speed by 60, and Damage Reduction by 20%",
+      "description_th": "ติดตัว: เพิ่ม HP ของตัวเอง 30% ความเร็ว 60 และลดความเสียหาย 20%",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Master [3]",
+      "name_th": "อาจารย์ [3]",
+      "description_en": "Passive: Basic Attack deals damage (90% ATK) back-line enemies and reduce their Defense by 20% for 3 round(s). Also heal 2 random allies for 15% of the ally's Max HP.",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (90% ATK) ศัตรูในแนวหลัง และลดพลังป้องกันลง 20% เป็นเวลา 3 เทิร์น สุ่มรักษาพันธมิตร 2 คนด้วย 15% ของ HP สูงสุดของพันธมิตร",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sword King [3]",
+      "name_th": "ราชาดาบ [3]",
+      "description_en": "Passive: When HP drops below 50%, each enemy has a 75% chance to be petrified for 2 round(s) (triggers only 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ศัตรูแต่ละตัวจะมีโอกาส 75% ที่จะกลายเป็นหินเป็นเวลา 2 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Heavenly Sword Rain [3]",
+      "description": "Rage: Deals damage (150% ATK) 4 random enemies, making Enfeeble the target for 3 rounds. Also give 1 random allies 100 Rage. (Enfeeble: Increases damage taken by 50%, does not stack and does not apply to end-of-round DMG)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Shadow King [3]",
+      "description": "Passive: Increases own HP by 30%, Speed by 60, and Damage Reduction by 20%",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Master [3]",
+      "description": "Passive: Basic Attack deals damage (90% ATK) back-line enemies and reduce their Defense by 20% for 3 round(s). Also heal 2 random allies for 15% of the ally's Max HP.",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sword King [3]",
+      "description": "Passive: When HP drops below 50%, each enemy has a 75% chance to be petrified for 2 round(s) (triggers only 1 time(s))",
+      "icon_url": ""
+    }
+  ]
+}

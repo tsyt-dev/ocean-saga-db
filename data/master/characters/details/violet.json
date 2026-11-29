@@ -1,0 +1,73 @@
+{
+  "id": "char-222",
+  "slug": "violet",
+  "name_en": "Violet",
+  "name_th": "Violet",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Violet__206__Kartu.png",
+  "stats": {
+    "ATK": 1206,
+    "HP": 5326,
+    "DEF": 365,
+    "SPD": 434
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gaze [1]",
+      "name_th": "จ้องมอง [1]",
+      "description_en": "Rage: Deals damage (77% ATK) front-line enemies and burn them (42% ATK) for 2 rounds.",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (77% ATK) ศัตรูในแนวหน้า และเผาพวกมัน (42% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_40.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [1]",
+      "name_th": "บูสต์การโจมตี [1]",
+      "description_en": "Passive: Increase self 15% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Burst into Flames [1]",
+      "name_th": "ลุกเป็นไฟ [1]",
+      "description_en": "Passive: When taking damage, 30% chance to burn them equal to (20% ATK) for 2 rounds",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหาย มีโอกาส 30% ที่จะเผาพวกมันเท่ากับ (20% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gaze [1]",
+      "description": "Rage: Deals damage (77% ATK) front-line enemies and burn them (42% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_40.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [1]",
+      "description": "Passive: Increase self 15% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Burst into Flames [1]",
+      "description": "Passive: When taking damage, 30% chance to burn them equal to (20% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
+    }
+  ]
+}

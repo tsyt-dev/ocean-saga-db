@@ -1,0 +1,90 @@
+{
+  "id": "char-048",
+  "slug": "carrot",
+  "name_en": "Carrot",
+  "name_th": "Carrot",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T5",
+  "portrait": "/assets/characters/Carrot__375__Kartu.png",
+  "stats": {
+    "ATK": 33696,
+    "HP": 903865,
+    "DEF": 1554,
+    "SPD": 1299
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Electric Shockwave [3]",
+      "name_th": "คลื่นกระแทกไฟฟ้า [3]",
+      "description_en": "Rage: Deals damage (160% ATK) 3 random enemies. Increase allies' (20% ATK) and (50% Defense) for 3 rounds",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (160% ATK) ศัตรู 3 ตัวแบบสุ่ม เพิ่มพันธมิตร (20% ATK) และ (50% Defense) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_296.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Moonlight Protection [3]",
+      "name_th": "คุ้มครองแสงจันทร์ [3]",
+      "description_en": "Passive: Self: ATK +20%, HP +20%, Speed +50 and Damage Reduction +20%",
+      "description_th": "ติดตัว: ตนเอง: ATK +20%, HP +20%, ความเร็ว +50 และลดความเสียหาย +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_298.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Electric Shock Therapy [3]",
+      "name_th": "เครื่องบำบัดด้วยไฟฟ้าช็อต (3)",
+      "description_en": "Passive: Basic Attack increases the whole team's Defense by 20% and heals the lowest-HP ally equal to (250% ATK) for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติจะเพิ่มพลังป้องกันของทั้งทีม 20% และรักษาพันธมิตรที่มี HP ต่ำสุดเท่ากับ (250% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_299.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sulong Power [3]",
+      "name_th": "ซูหลง พาวเวอร์ [3]",
+      "description_en": "Passive: When HP drops below 80%, the whole team gains 50 Rage (Triggers 1 time(s)).",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% ทั้งทีมจะได้รับ 50 Rage (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Electric Shockwave [3]",
+      "description": "Rage: Deals damage (160% ATK) 3 random enemies. Increase allies' (20% ATK) and (50% Defense) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_296.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Moonlight Protection [3]",
+      "description": "Passive: Self: ATK +20%, HP +20%, Speed +50 and Damage Reduction +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_298.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Electric Shock Therapy [3]",
+      "description": "Passive: Basic Attack increases the whole team's Defense by 20% and heals the lowest-HP ally equal to (250% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_299.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sulong Power [3]",
+      "description": "Passive: When HP drops below 80%, the whole team gains 50 Rage (Triggers 1 time(s)).",
+      "icon_url": ""
+    }
+  ]
+}

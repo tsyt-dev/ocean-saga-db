@@ -1,0 +1,39 @@
+{
+  "id": "char-178",
+  "slug": "rich-kid",
+  "name_en": "Rich Kid",
+  "name_th": "Rich Kid",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Rich-Kid__234__Kartu.png",
+  "stats": {
+    "ATK": 303,
+    "HP": 1631,
+    "DEF": 264,
+    "SPD": 292
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Water Gun [1]",
+      "name_th": "ปืนฉีดน้ำ [1]",
+      "description_en": "Rage: Deals damage (180% ATK) enemy",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Water Gun [1]",
+      "description": "Rage: Deals damage (180% ATK) enemy",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ]
+}

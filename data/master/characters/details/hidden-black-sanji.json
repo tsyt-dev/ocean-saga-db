@@ -1,0 +1,90 @@
+{
+  "id": "char-085",
+  "slug": "hidden-black-sanji",
+  "name_en": "Hidden Black Sanji",
+  "name_th": "Hidden Black Sanji",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Hidden-Black-Sanji__474__Kartu.png",
+  "stats": {
+    "ATK": 101605,
+    "HP": 881270,
+    "DEF": 2331,
+    "SPD": 1430
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Black Fire Kick [3]",
+      "name_th": "แบล็คไฟร์คิก [3]",
+      "description_en": "Rage: Attack all enemies 2 times, each time dealing damage equal to 100% ATK to each target and has 55% chance to create 1 stacks of Black Flame to the target for 3 rounds. (Black Flame: Reduces healing received by 50%. At the end of the round, deals direct damage equal to 300% ATK, cannot be removed by normal effects).",
+      "description_th": "ท่าไม้ตาย: โจมตีศัตรูทั้งหมด 2 ครั้ง แต่ละครั้งสร้างความเสียหายเท่ากับ 100% ATK ให้กับแต่ละเป้าหมาย และมีโอกาส 55% ที่จะสร้าง Black Flame 1 สแต็คให้กับเป้าหมายเป็นเวลา 3 เทิร์น (เปลวไฟสีดำ: ลดการรักษาที่ได้รับลง 50% เมื่อสิ้นสุดเทิร์น จะสร้างความเสียหายโดยตรงเท่ากับ 300% ATK และไม่สามารถลบล้างได้ด้วยเอฟเฟกต์ปกติ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_464.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Assault Suit [3]",
+      "name_th": "ชุดจู่โจม [3]",
+      "description_en": "Passive: Increase self 50% ATK, 100 Speed, 50 Rage, 50% Defense Penetration Resist, 45% Immunity, 50% End-of-Round Damage Reduction. Basic Attack hits the front target 2 time(s), each dealing 50% ATK damage with a 45% chance to apply 1 stack(s) Black Flame to the target for 3 rounds.",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 50%, ความเร็ว 100, ค่า Rage 50, ต้านทานการเจาะเกราะ 50%, ภูมิคุ้มกัน 45%, การลดความเสียหายเมื่อจบเทิร์น 50% การโจมตีปกติโจมตีเป้าหมายด้านหน้า 2 ครั้ง โดยแต่ละครั้งสร้างความเสียหาย 50% ATK โดยมีโอกาส 45% ที่จะสร้างเปลวไฟสีดำ 1 สแต็คให้กับเป้าหมายเป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_465.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Extreme Speed [3]",
+      "name_th": "ความเร็วสูงสุด [3]",
+      "description_en": "Passive: During the first 2 round(s) of battle, self cannot be targeted by enemy attacks (except single-target attacks). This effect is voided if self is the only surviving ally on the battlefield or all allies have this state.",
+      "description_th": "ติดตัว: ในระหว่าง 2 เทิร์นแรกของการต่อสู้ ตัวเองไม่สามารถถูกโจมตีโดยศัตรูได้ (ยกเว้นการโจมตีเป้าหมายเดียว) เอฟเฟกต์นี้จะถือเป็นโมฆะหากตนเองเป็นพันธมิตรเพียงคนเดียวที่รอดชีวิตในสนามรบหรือพันธมิตรทั้งหมดมีสถานะนี้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_466.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Protective Cloak [3]",
+      "name_th": "เสื้อคลุมป้องกัน [3]",
+      "description_en": "Passive: At the start of each round, receive 1 Shield equal to 500% ATK for 3 rounds. Each time an enemy is attacked by our side (Normal, Rage, Passive), it has 50% chance to receive an extra 1 stacks Black Flame 3 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น รับ 1 โล่เท่ากับ 500% ATK เป็นเวลา 3 เทิร์น ทุกครั้งที่ศัตรูถูกโจมตีจากฝั่งเรา (Normal, Rage, Passive) มีโอกาส 50% ที่จะได้รับ Black Flame พิเศษ 1 สแต็ค 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_467.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Black Fire Kick [3]",
+      "description": "Rage: Attack all enemies 2 times, each time dealing damage equal to 100% ATK to each target and has 55% chance to create 1 stacks of Black Flame to the target for 3 rounds. (Black Flame: Reduces healing received by 50%. At the end of the round, deals direct damage equal to 300% ATK, cannot be removed by normal effects).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_464.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Assault Suit [3]",
+      "description": "Passive: Increase self 50% ATK, 100 Speed, 50 Rage, 50% Defense Penetration Resist, 45% Immunity, 50% End-of-Round Damage Reduction. Basic Attack hits the front target 2 time(s), each dealing 50% ATK damage with a 45% chance to apply 1 stack(s) Black Flame to the target for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_465.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Extreme Speed [3]",
+      "description": "Passive: During the first 2 round(s) of battle, self cannot be targeted by enemy attacks (except single-target attacks). This effect is voided if self is the only surviving ally on the battlefield or all allies have this state.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_466.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Protective Cloak [3]",
+      "description": "Passive: At the start of each round, receive 1 Shield equal to 500% ATK for 3 rounds. Each time an enemy is attacked by our side (Normal, Rage, Passive), it has 50% chance to receive an extra 1 stacks Black Flame 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_467.png"
+    }
+  ]
+}

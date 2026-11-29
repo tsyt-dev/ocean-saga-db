@@ -1,0 +1,90 @@
+{
+  "id": "char-078",
+  "slug": "golden-tesoro",
+  "name_en": "Golden Tesoro",
+  "name_th": "Golden Tesoro",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Golden-Tesoro__567__Kartu.png",
+  "stats": {
+    "ATK": 48432,
+    "HP": 1277829,
+    "DEF": 2693,
+    "SPD": 1298
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Golden Heavy Fist [3]",
+      "name_th": "หมัดหนักทองคำ [3]",
+      "description_en": "Rage: Create a Shield equal to 40% of Max HP for the whole team for 4 rounds, then attack the enemy back line, dealing damage equal to 150% of own Max HP, with 65% chance to apply a Mark Turn to Gold on the target for 2 rounds. (Turn to Gold: Cannot buff self with beneficial effects and Marks, and cannot act, including counterattacks and assist attacks, cannot be removed)",
+      "description_th": "ท่าไม้ตาย: สร้างโล่เท่ากับ 40% ของ HP สูงสุดสำหรับทั้งทีมเป็นเวลา 4 เทิร์น จากนั้นโจมตีแนวหลังของศัตรู สร้างความเสียหายเท่ากับ 150% ของ HP สูงสุดของตัวเอง โดยมีโอกาส 65% ที่จะใช้งาน Mark Turn to Gold กับเป้าหมายเป็นเวลา 2 เทิร์น (เปลี่ยนเป็นทอง: ไม่สามารถบัฟตัวเองด้วยเอฟเฟกต์ที่เป็นประโยชน์และเครื่องหมาย และไม่สามารถดำเนินการได้ รวมถึงการตอบโต้และช่วยเหลือการโจมตี ไม่สามารถลบออกได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Golden Emperor [3]",
+      "name_th": "จักรพรรดิทอง [3]",
+      "description_en": "Passive: Self: HP +70%, Pierce Immunity +30%, Damage Reduction +30%, Immunity +30%, Rage +50, Direct DMG Reduction +60%. Basic Attack hits all enemies, dealing damage equal to 70% of your Max HP, with 60% chance to Taunt the target for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ภูมิคุ้มกันทะลุทะลวง +30%, การลดความเสียหาย +30%, ภูมิคุ้มกัน +30%, ค่า Rage +50, ลดความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 70% ของ HP สูงสุดของคุณ โดยมีโอกาส 60% ที่จะยั่วยุเป้าหมายเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_577.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Alchemy [3]",
+      "name_th": "การเล่นแร่แปรธาตุ [3]",
+      "description_en": "Passive: While self is in battle, at the start of each round, reduce 4% Max HP and deal True Damage equal to 7% Max HP (max 1500% ATK) of own to the entire enemy side. (this damage ignores damage immunity, dodge and immortality).",
+      "description_th": "ติดตัว: ขณะที่ตัวเองอยู่ในการต่อสู้ เมื่อเริ่มต้นแต่ละเทิร์น ลด HP สูงสุด 4% และสร้างดาเมจแท้ (True DMG)เท่ากับ 7% HP สูงสุด (สูงสุด 1500% ATK) ของตัวเองไปยังฝั่งศัตรูทั้งหมด (ความเสียหายนี้ไม่สนใจภูมิคุ้มกันความเสียหาย การหลบหลีก และความเป็นอมตะ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_578.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Super Protective Defense [3]",
+      "name_th": "ซุปเปอร์โพรเทคทีฟ ดีเฟนซ์ [3]",
+      "description_en": "Passive: Each time hit by a Basic Attack or Rage, gain 1 stack(s) Golden Armor, then deals True DMG equal to 7% of Max HP (max 1500% ATK) of own to all enemies. (Golden Armor: Each stack reduces all% HP-based damage dealt by 10%, stacking up to 6 stack(s), cannot be removed).",
+      "description_th": "ติดตัว: แต่ละครั้งที่ถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะได้รับเกราะทองคำ 1 สแต็ก จากนั้นสร้างดาเมจแท้ (True DMG)เท่ากับ 7% ของ HP สูงสุด (สูงสุด 1500% ATK) ของตัวเองต่อศัตรูทั้งหมด (เกราะสีทอง: แต่ละสแต็กจะลด% ความเสียหายตาม HP ทั้งหมดที่สร้างได้ 10% โดยสามารถซ้อนได้สูงสุด 6 สแต็ก และไม่สามารถลบออกได้)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Golden Heavy Fist [3]",
+      "description": "Rage: Create a Shield equal to 40% of Max HP for the whole team for 4 rounds, then attack the enemy back line, dealing damage equal to 150% of own Max HP, with 65% chance to apply a Mark Turn to Gold on the target for 2 rounds. (Turn to Gold: Cannot buff self with beneficial effects and Marks, and cannot act, including counterattacks and assist attacks, cannot be removed)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Golden Emperor [3]",
+      "description": "Passive: Self: HP +70%, Pierce Immunity +30%, Damage Reduction +30%, Immunity +30%, Rage +50, Direct DMG Reduction +60%. Basic Attack hits all enemies, dealing damage equal to 70% of your Max HP, with 60% chance to Taunt the target for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_577.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Alchemy [3]",
+      "description": "Passive: While self is in battle, at the start of each round, reduce 4% Max HP and deal True Damage equal to 7% Max HP (max 1500% ATK) of own to the entire enemy side. (this damage ignores damage immunity, dodge and immortality).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_578.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Super Protective Defense [3]",
+      "description": "Passive: Each time hit by a Basic Attack or Rage, gain 1 stack(s) Golden Armor, then deals True DMG equal to 7% of Max HP (max 1500% ATK) of own to all enemies. (Golden Armor: Each stack reduces all% HP-based damage dealt by 10%, stacking up to 6 stack(s), cannot be removed).",
+      "icon_url": ""
+    }
+  ]
+}

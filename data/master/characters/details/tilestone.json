@@ -1,0 +1,73 @@
+{
+  "id": "char-212",
+  "slug": "tilestone",
+  "name_en": "Tilestone",
+  "name_th": "Tilestone",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Tilestone__207__Kartu.png",
+  "stats": {
+    "ATK": 833,
+    "HP": 6181,
+    "DEF": 365,
+    "SPD": 434
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Scatter Blast [1]",
+      "name_th": "กระจายระเบิด [1]",
+      "description_en": "Rage: Deals damage (70% ATK) If the enemy is in the front line, inflict poison (46% ATK) 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (70% ATK) หากศัตรูอยู่ในแนวหน้า จะสร้างพิษ (46% ATK) 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Crit [1]",
+      "name_th": "คริติคอล [1]",
+      "description_en": "Passive: Self: Crit +20%",
+      "description_th": "ติดตัว: ตนเอง: คริติคอล +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poison [1]",
+      "name_th": "ยาพิษ [1]",
+      "description_en": "Passive: A critical Basic Attack poisons equal to (18% ATK) for 2 rounds",
+      "description_th": "ติดตัว: พิษจากการโจมตีปกติคริติคอลเท่ากับ (18% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Scatter Blast [1]",
+      "description": "Rage: Deals damage (70% ATK) If the enemy is in the front line, inflict poison (46% ATK) 2 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Crit [1]",
+      "description": "Passive: Self: Crit +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Poison [1]",
+      "description": "Passive: A critical Basic Attack poisons equal to (18% ATK) for 2 rounds",
+      "icon_url": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-052",
+  "slug": "chopper",
+  "name_en": "Chopper",
+  "name_th": "Chopper",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Chopper__176__Kartu.png",
+  "stats": {
+    "ATK": 10759,
+    "HP": 83295,
+    "DEF": 879,
+    "SPD": 891
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Chopper's Fury [3]",
+      "name_th": "ค่า Rageเกรี้ยวของชอปเปอร์ [3]",
+      "description_en": "Rage: Deals damage (171% ATK) the enemy with the lowest HP and heal the ally with the lowest HP (400% ATK)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (171% ATK) ศัตรูที่มี HP ต่ำสุด และรักษาพันธมิตรที่มี HP ต่ำสุด (400% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_8.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Absorb [3]",
+      "name_th": "ดูดซับ [3]",
+      "description_en": "Passive: Basic Attack has a 50% chance to heal the lowest-HP ally equal to (110% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะรักษาพันธมิตรที่มี HP ต่ำสุดเท่ากับ (110% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [3]",
+      "name_th": "ฟื้นฟู [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (50% ATK).",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ จะรักษาตัวเองเท่ากับ (50% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Empower [2]",
+      "name_th": "เพิ่มพลัง [2]",
+      "description_en": "Passive: Increase self 20% ATK and 15% HP",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20% และ HP 15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Chopper's Fury [3]",
+      "description": "Rage: Deals damage (171% ATK) the enemy with the lowest HP and heal the ally with the lowest HP (400% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_8.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Absorb [3]",
+      "description": "Passive: Basic Attack has a 50% chance to heal the lowest-HP ally equal to (110% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Recovery [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (50% ATK).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Empower [2]",
+      "description": "Passive: Increase self 20% ATK and 15% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    }
+  ]
+}

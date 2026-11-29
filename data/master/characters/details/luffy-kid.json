@@ -1,0 +1,73 @@
+{
+  "id": "char-126",
+  "slug": "luffy-kid",
+  "name_en": "Luffy Kid",
+  "name_th": "Luffy Kid",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Luffy-Kid__190__Kartu.png",
+  "stats": {
+    "ATK": 2323,
+    "HP": 19037,
+    "DEF": 664,
+    "SPD": 606
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gomu Gomu Pistol [2]",
+      "name_th": "โกมุ โกมุ ปืนพก [2]",
+      "description_en": "Rage: Deals damage (100% ATK) 3 random enemies with 35% chance to stun heroes for 2 round(s), dealing extra damage (50% ATK) against Warrior heroes",
+      "description_th": "โกรธ: สร้างความเสียหาย (100% ATK) ศัตรู 3 ตัวแบบสุ่ม โดยมีโอกาส 35% ที่จะทำให้ฮีโร่มึนงงเป็นเวลา 2 เทิร์น สร้างความเสียหายเพิ่มเติม (50% ATK) ต่อฮีโร่นักรบ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_14.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Passion [2]",
+      "name_th": "ความหลงใหล [2]",
+      "description_en": "Passive: Self: True DMG +36% and ATK +30%",
+      "description_th": "ติดตัว: ตนเอง: สร้างดาเมจแท้ (True DMG) +36% และ ATK +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fighting Spirit [2]",
+      "name_th": "จิตวิญญาณนักสู้ [2]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, reduce enemy Skill DMG by 18,8% for 3 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดความเสียหายทักษะของศัตรูลง 18,8% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gomu Gomu Pistol [2]",
+      "description": "Rage: Deals damage (100% ATK) 3 random enemies with 35% chance to stun heroes for 2 round(s), dealing extra damage (50% ATK) against Warrior heroes",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_14.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Passion [2]",
+      "description": "Passive: Self: True DMG +36% and ATK +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fighting Spirit [2]",
+      "description": "Passive: When taking Rage & Basic Attack damage, reduce enemy Skill DMG by 18,8% for 3 round(s)",
+      "icon_url": ""
+    }
+  ]
+}

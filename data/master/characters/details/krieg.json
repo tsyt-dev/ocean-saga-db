@@ -1,0 +1,73 @@
+{
+  "id": "char-113",
+  "slug": "krieg",
+  "name_en": "Krieg",
+  "name_th": "Krieg",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Krieg__212__Kartu.png",
+  "stats": {
+    "ATK": 1125,
+    "HP": 5245,
+    "DEF": 365,
+    "SPD": 421
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Pan Sear [1]",
+      "name_th": "แพนเซียร์ [1]",
+      "description_en": "Rage: Deals damage (110% ATK) 1 random enemies and petrify them for 2 round(s).",
+      "description_th": "โกรธ: สร้างความเสียหาย (110% ATK) ศัตรูแบบสุ่ม 1 ตัว และทำให้พวกมันกลายเป็นหินเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_45.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Darkness [1]",
+      "name_th": "ความมืด [1]",
+      "description_en": "Passive: Self: Skill DMG +37,5% and HP +15%",
+      "description_th": "ติดตัว: ตนเอง: ทักษะ DMG +37,5% และ HP +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_177.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Awakening [1]",
+      "name_th": "การตื่นขึ้น [1]",
+      "description_en": "Passive: On Basic Attack, 25% chance to reduce enemy Defense by 20% and increase own Defense by 20% for 3 round(s).",
+      "description_th": "ติดตัว: สำหรับการโจมตีปกติ มีโอกาส 25% ที่จะลดพลังป้องกันของศัตรูลง 20% และเพิ่มพลังป้องกันของตัวเอง 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_201.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Pan Sear [1]",
+      "description": "Rage: Deals damage (110% ATK) 1 random enemies and petrify them for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_45.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Darkness [1]",
+      "description": "Passive: Self: Skill DMG +37,5% and HP +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_177.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Awakening [1]",
+      "description": "Passive: On Basic Attack, 25% chance to reduce enemy Defense by 20% and increase own Defense by 20% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_201.png"
+    }
+  ]
+}

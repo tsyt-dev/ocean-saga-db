@@ -1,0 +1,73 @@
+{
+  "id": "char-216",
+  "slug": "usopp",
+  "name_en": "Usopp",
+  "name_th": "Usopp",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Usopp__178__Kartu.png",
+  "stats": {
+    "ATK": 3170,
+    "HP": 21145,
+    "DEF": 643,
+    "SPD": 689
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Explosive Bullet [2]",
+      "name_th": "กระสุนระเบิด [2]",
+      "description_en": "Rage: Deals damage (75% ATK) the enemy team with 80% chance to stun Assassin enemies for 2 round(s).",
+      "description_th": "โกรธ: สร้างความเสียหาย (75% ATK) ทีมศัตรู โดยมีโอกาส 80% ที่จะทำให้ศัตรูของนักฆ่ามึนงงเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_715.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Demolition [2]",
+      "name_th": "งานรื้อถอน [2]",
+      "description_en": "Passive: Self: Crit +30%",
+      "description_th": "ติดตัว: ตนเอง: คริติคอล +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Word Spirit [2]",
+      "name_th": "เวิร์ดสปิริต [2]",
+      "description_en": "Passive: Self: Crit DMG +60%",
+      "description_th": "ติดตัว: ตนเอง: ความเสียหายคริติคอล +60%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_103.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Explosive Bullet [2]",
+      "description": "Rage: Deals damage (75% ATK) the enemy team with 80% chance to stun Assassin enemies for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_715.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Demolition [2]",
+      "description": "Passive: Self: Crit +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Word Spirit [2]",
+      "description": "Passive: Self: Crit DMG +60%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_103.png"
+    }
+  ]
+}

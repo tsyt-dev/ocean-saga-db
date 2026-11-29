@@ -1,0 +1,90 @@
+{
+  "id": "char-037",
+  "slug": "brook-wano",
+  "name_en": "Brook Wano",
+  "name_th": "Brook Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T0",
+  "portrait": "/assets/characters/Brook-Wano__498__Kartu.png",
+  "stats": {
+    "ATK": 91391,
+    "HP": 860823,
+    "DEF": 2331,
+    "SPD": 1488
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Icy Flash Sword",
+      "name_th": "ดาบแฟลชน้ำแข็ง",
+      "description_en": "Brook permanently gains 1 Soul stack and gets 40% more Crit DMG for 4 rounds. He strikes the enemy back line 3 times for 300% ATK per target, with damage rising as his HP falls. There is a 65% chance to apply Enhanced Ice Seal to 2 random back-line enemies for 2 rounds. This freezes them and disables 2 passive skills; normal removal effects cannot dispel it.",
+      "description_th": "Brook ได้รับ 1 Soul Stack อย่างถาวร และได้รับความเสียหายคริติคอลเพิ่มขึ้น 40% เป็นเวลา 4 เทิร์น เขาโจมตีแนวหลังของศัตรู 3 ครั้งด้วยพลังโจมตี 300% ต่อเป้าหมาย โดยความเสียหายจะเพิ่มขึ้นเมื่อ HP ของเขาลดลง มีโอกาส 65% ที่จะใช้ Enhanced Ice Seal กับศัตรูแนวหลังแบบสุ่ม 2 ตัวเป็นเวลา 2 เทิร์น สิ่งนี้จะหยุดพวกมันและปิดการใช้งานทักษะติดตัว 2 ทักษะ; ผลการกำจัดตามปกติไม่สามารถขจัดออกไปได้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_496.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Soul King",
+      "name_th": "ราชาแห่งวิญญาณ",
+      "description_en": "Brook gains 70% ATK, 30% Defense Penetration, 30% True DMG, 120 Speed, 50 Rage and 30% Immunity. His attacks always crit. His basic attack hits 1 random back-line enemy for 350% ATK, scaling upward as his HP drops. It has a 60% chance to apply Enhanced Ice Seal for 1 round, then restores 25 Rage to the team.",
+      "description_th": "บรูคได้รับพลังโจมตี 70%, เจาะเกราะ 30%, สร้างดาเมจแท้ (True DMG) 30%, ความเร็ว 120 ระดับ, ค่า Rage 50 ระดับ และภูมิคุ้มกัน 30% การโจมตีของเขาติดคริติคอลเสมอ การโจมตีปกติของเขาโจมตีศัตรูแนวหลังแบบสุ่ม 1 ตัวด้วยพลังโจมตี 350% โดยจะขยายเพิ่มขึ้นเมื่อ HP ของเขาลดลง มีโอกาส 60% ที่จะใช้ Enhanced Ice Seal เป็นเวลา 1 เทิร์น จากนั้นจะฟื้นฟู Rage 25 ให้กับทีม",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_497.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Immortal Soul",
+      "name_th": "วิญญาณอมตะ",
+      "description_en": "At the start of even rounds, clear 1 debuff from the team. Brook gains 35 Rage and has an 80% chance to permanently add 1 Soul stack. At 3 stacks, revive defeated allies at 5% of their Max HP and give them Immortal for 1 round; allies still standing also receive Immortal. The revival can trigger up to 3 times.",
+      "description_th": "เมื่อเริ่มเทิร์นคู่ ล้างดีบัฟ 1 ครั้งจากทีม Brook ได้รับค่า Rageเพิ่มขึ้น 35 และมีโอกาส 80% ที่จะเพิ่ม 1 Soul Stack อย่างถาวร เมื่อครบ 3 สแต็ค ชุบชีวิตพันธมิตรที่พ่ายแพ้ด้วย 5% ของ HP สูงสุด และมอบสถานะอมตะให้กับพวกเขา 1 เทิร์น พันธมิตรที่ยังคงยืนอยู่ก็จะได้รับอมตะเช่นกัน การฟื้นฟูสามารถกระตุ้นได้สูงสุด 3 ครั้ง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_498.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Talented Musician",
+      "name_th": "นักดนตรีที่มีพรสวรรค์",
+      "description_en": "At the start of odd rounds, Brook gets 40% more True DMG for 4 rounds. For 1 round, each instance of damage he takes is capped at 30% of his Max HP, excluding end-of-round damage.",
+      "description_th": "เมื่อเริ่มเทิร์นคี่ บรู๊คได้รับดาเมจแท้ (True DMG)เพิ่มขึ้น 40% เป็นเวลา 4 เทิร์น สำหรับ 1 เทิร์น แต่ละความเสียหายที่เขาได้รับจะถูกจำกัดไว้ที่ 30% ของ HP สูงสุด ไม่รวมความเสียหายเมื่อจบเทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_499.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Icy Flash Sword",
+      "description": "Brook permanently gains 1 Soul stack and gets 40% more Crit DMG for 4 rounds. He strikes the enemy back line 3 times for 300% ATK per target, with damage rising as his HP falls. There is a 65% chance to apply Enhanced Ice Seal to 2 random back-line enemies for 2 rounds. This freezes them and disables 2 passive skills; normal removal effects cannot dispel it.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_496.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Soul King",
+      "description": "Brook gains 70% ATK, 30% Defense Penetration, 30% True DMG, 120 Speed, 50 Rage and 30% Immunity. His attacks always crit. His basic attack hits 1 random back-line enemy for 350% ATK, scaling upward as his HP drops. It has a 60% chance to apply Enhanced Ice Seal for 1 round, then restores 25 Rage to the team.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_497.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Immortal Soul",
+      "description": "At the start of even rounds, clear 1 debuff from the team. Brook gains 35 Rage and has an 80% chance to permanently add 1 Soul stack. At 3 stacks, revive defeated allies at 5% of their Max HP and give them Immortal for 1 round; allies still standing also receive Immortal. The revival can trigger up to 3 times.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_498.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Talented Musician",
+      "description": "At the start of odd rounds, Brook gets 40% more True DMG for 4 rounds. For 1 round, each instance of damage he takes is capped at 30% of his Max HP, excluding end-of-round damage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_499.png"
+    }
+  ]
+}

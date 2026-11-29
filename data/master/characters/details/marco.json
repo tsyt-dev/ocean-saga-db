@@ -1,0 +1,90 @@
+{
+  "id": "char-134",
+  "slug": "marco",
+  "name_en": "Marco",
+  "name_th": "Marco",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Marco__122__Kartu.png",
+  "stats": {
+    "ATK": 45925,
+    "HP": 546664,
+    "DEF": 1528,
+    "SPD": 1161
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Blue Phoenix [3]",
+      "name_th": "บลูฟีนิกซ์ [3]",
+      "description_en": "Rage: Deals damage (145% ATK) the enemy team with 75% chance to silence enemies for 2 round(s). Increase own Immunity by 100% and Damage Reduction by 40% for 2 round(s),",
+      "description_th": "ค่า Rageแค้น: สร้างความเสียหาย (145% ATK) ทีมศัตรู โดยมีโอกาส 75% ที่จะทำให้ศัตรูใบ้เป็นเวลา 2 เทิร์น เพิ่มภูมิคุ้มกันของตัวเอง 100% และลดความเสียหาย 40% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_11.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Phoenix [3]",
+      "name_th": "ไฟฟีนิกซ์ [3]",
+      "description_en": "Passive: Increase self 30% Crit, 30% Crit Damage and 30% ATK",
+      "description_th": "ติดตัว: เพิ่มคริติคอลให้ตัวเอง 30%, ความเสียหายคริติคอล 30% และ ATK 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_737.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Phoenix Transformation [3]",
+      "name_th": "การแปลงร่างฟีนิกซ์ [3]",
+      "description_en": "Passive: Each time an enemy dies, increase (20% Crit DMG) and (15% ATK)",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูตาย เพิ่มขึ้น (20% Crit DMG) และ (15% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blue Flame [3]",
+      "name_th": "เปลวไฟสีฟ้า [3]",
+      "description_en": "Passive: Basic Attack has a 75% chance to poison enemies equal to (80% ATK) and has 75% chance to Silence enemies for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 75% ที่จะทำให้ศัตรูติดพิษเท่ากับ (80% ATK) และมีโอกาส 75% ที่จะทำให้ศัตรูเป็นใบ้เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_159.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Blue Phoenix [3]",
+      "description": "Rage: Deals damage (145% ATK) the enemy team with 75% chance to silence enemies for 2 round(s). Increase own Immunity by 100% and Damage Reduction by 40% for 2 round(s),",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_11.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fire Phoenix [3]",
+      "description": "Passive: Increase self 30% Crit, 30% Crit Damage and 30% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_737.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Phoenix Transformation [3]",
+      "description": "Passive: Each time an enemy dies, increase (20% Crit DMG) and (15% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Blue Flame [3]",
+      "description": "Passive: Basic Attack has a 75% chance to poison enemies equal to (80% ATK) and has 75% chance to Silence enemies for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_159.png"
+    }
+  ]
+}

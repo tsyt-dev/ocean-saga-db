@@ -1,0 +1,90 @@
+{
+  "id": "char-144",
+  "slug": "monkey-d-garp",
+  "name_en": "Monkey D. Garp",
+  "name_th": "Monkey D. Garp",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Monkey-D-Garp__642__Kartu.png",
+  "stats": {
+    "ATK": 74072,
+    "HP": 1277829,
+    "DEF": 2097,
+    "SPD": 1448
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Galaxy Impact Combo [3]",
+      "name_th": "กาแล็กซี อิมแพ็ค คอมโบ [3]",
+      "description_en": "Rage: Increases own Max HP by 40% for 3 round(s). Then attacks all enemies, dealing damage 350% ATK plus direct DMG equal to 70% of own Max HP (max 7000% ATK) and 15% of the target's lost HP (max 1500% of own ATK). If this skill is used multiple times within 1 rounds, each subsequent hit deals double the previous damage.",
+      "description_th": "ท่าไม้ตาย: เพิ่ม Max HP ของตัวเอง 40% เป็นเวลา 3 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหาย 350% ATK บวก DMG โดยตรงเท่ากับ 70% ของ HP สูงสุดของตัวเอง (สูงสุด 7000% ATK) และ 15% ของ HP ที่สูญเสียของเป้าหมาย (สูงสุด 1500% ของ ATK ของตัวเอง) หากใช้ทักษะนี้หลายครั้งภายใน 1 เทิร์น การโจมตีครั้งต่อไปแต่ละครั้งจะสร้างความเสียหายเป็นสองเท่าของความเสียหายก่อนหน้า",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Hero [3]",
+      "name_th": "วีรชนกองทัพเรือ [3]",
+      "description_en": "Passive: Self: ATK +30%, HP +70%, Rage DMG +25%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's DMG Cap effect. Basic Attack hits all enemies, dealing damage 250% ATK plus direct DMG equal to 20% of own Max HP (max 2000% ATK), then self recovers 35 Rage.",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, HP +70%, DMG โกรธ +25%, Rage +50, ความเร็ว +150, ป้องกันความเสียหายโดยตรง +60% ความเสียหายของคุณมีโอกาส 50% ที่จะเพิกเฉยต่อเอฟเฟกต์ขีดจำกัดความเสียหายของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK บวก DMG โดยตรงเท่ากับ 20% ของ HP สูงสุดของตัวเอง (สูงสุด 2000% ATK) จากนั้นฟื้นฟูตัวเอง 35 Rage",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Will [3]",
+      "name_th": "กองทัพเรือวิล [3]",
+      "description_en": "Passive: While self is alive, no one except self can act more than 3 time(s) in 1 round(s). Whenever anyone is defeated, self permanently gains 1 stack(s) of Navy Will (up to 4 stacks maximum). (Navy Will: When using a Rage skill, triggers the Rage skill multiple times equal to the number of stacks owned).",
+      "description_th": "ติดตัว: ในขณะที่ตัวเองยังมีชีวิตอยู่ ไม่มีใครนอกจากตัวเองที่สามารถทำการกระทำได้มากกว่า 3 ครั้งใน 1 เทิร์น เมื่อใดก็ตามที่ใครก็ตามพ่ายแพ้ ตนเองจะได้รับ 1 สแต็คของ Navy Will อย่างถาวร (สูงสุด 4 สแต็ค) (Navy Will: เมื่อใช้ทักษะ Rage จะใช้งานทักษะ Rage หลายครั้งเท่ากับจำนวนสแต็คที่เป็นเจ้าของ)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Legend of the Old Era [3]",
+      "name_th": "ตำนานยุคเก่า [3]",
+      "description_en": "Passive: Immune to effects that cause loss of self-control. At the start of battle, inflicts the effect Oppression on 2 enemies with the highest HP for 4 rounds (Oppression: Randomly disables 1 trigger-type passive skill(s), and while the effect exists, the one who applied it cannot lose HP).",
+      "description_th": "ติดตัว: ภูมิคุ้มกันต่อผลกระทบที่ทำให้สูญเสียการควบคุมตนเอง เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Oppression กับศัตรู 2 ตัวที่มี HP สูงสุดเป็นเวลา 4 เทิร์น (การกดขี่: สุ่มปิดการใช้งานทักษะติดตัวประเภททริกเกอร์ 1 อัน และในขณะที่มีเอฟเฟกต์อยู่ ผู้ที่ใช้จะไม่สูญเสีย HP)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Galaxy Impact Combo [3]",
+      "description": "Rage: Increases own Max HP by 40% for 3 round(s). Then attacks all enemies, dealing damage 350% ATK plus direct DMG equal to 70% of own Max HP (max 7000% ATK) and 15% of the target's lost HP (max 1500% of own ATK). If this skill is used multiple times within 1 rounds, each subsequent hit deals double the previous damage.",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Navy Hero [3]",
+      "description": "Passive: Self: ATK +30%, HP +70%, Rage DMG +25%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's DMG Cap effect. Basic Attack hits all enemies, dealing damage 250% ATK plus direct DMG equal to 20% of own Max HP (max 2000% ATK), then self recovers 35 Rage.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Navy Will [3]",
+      "description": "Passive: While self is alive, no one except self can act more than 3 time(s) in 1 round(s). Whenever anyone is defeated, self permanently gains 1 stack(s) of Navy Will (up to 4 stacks maximum). (Navy Will: When using a Rage skill, triggers the Rage skill multiple times equal to the number of stacks owned).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Legend of the Old Era [3]",
+      "description": "Passive: Immune to effects that cause loss of self-control. At the start of battle, inflicts the effect Oppression on 2 enemies with the highest HP for 4 rounds (Oppression: Randomly disables 1 trigger-type passive skill(s), and while the effect exists, the one who applied it cannot lose HP).",
+      "icon_url": ""
+    }
+  ]
+}

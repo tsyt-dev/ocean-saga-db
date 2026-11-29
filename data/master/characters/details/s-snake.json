@@ -1,0 +1,90 @@
+{
+  "id": "char-188",
+  "slug": "s-snake",
+  "name_en": "S-Snake",
+  "name_th": "S-Snake",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/S-Snake__579__Kartu.png",
+  "stats": {
+    "ATK": 82138,
+    "HP": 1398838,
+    "DEF": 2123,
+    "SPD": 1590
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Mero Mero Seraphim [3]",
+      "name_th": "เมโร เมโร เซราฟิม [3]",
+      "description_en": "Rage: ATK +20% and 20% True DMG for the whole team for 4 rounds. Then hits all enemies, dealing damage equal to 500% ATK plus 100% of your HP, then has 85% chance to inflicts the effect Charm on 3 random enemies for 2 rounds. (Charm: Loses control of own skills and attacks 1 random allies; nullified if there is no target to attack)",
+      "description_th": "ค่า ท่าไม้ตาย: ATK +20% และ 20% True DMG สำหรับทั้งทีมเป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 500% ATK บวก 100% ของ HP ของคุณ จากนั้นมีโอกาส 85% ที่จะสร้างเอฟเฟกต์ Charm กับศัตรูแบบสุ่ม 3 ตัวเป็นเวลา 2 เทิร์น (เสน่ห์: สูญเสียการควบคุมทักษะของตัวเองและโจมตีพันธมิตรแบบสุ่ม 1 คน; จะไร้ผลหากไม่มีเป้าหมายที่จะโจมตี)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_592.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Queen Gene [3]",
+      "name_th": "ควีนยีน [3]",
+      "description_en": "Passive: Self: HP +30%, ATK +30%, Defense Penetration +70%, Pierce Immunity +70%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack restores 25% of Max HP to the whole team, and you also restore 50 extra Rage.",
+      "description_th": "ติดตัว: ตนเอง: HP +30%, ATK +30%, เจาะเกราะ +70%, ต้านทานการเจาะทะลุ +70%, ค่า Rage +50, ความเร็ว +150, ภูมิคุ้มกันสร้างความเสียหายโดยตรง +60% การโจมตีปกติจะฟื้นฟู 25% ของ HP สูงสุดให้กับทั้งทีม และคุณยังฟื้นฟู Rage เพิ่มเติมอีก 50 หน่วยอีกด้วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_593.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Advanced Experiment [3]",
+      "name_th": "การทดลองขั้นสูง [3]",
+      "description_en": "Passive: At the start of the battle, create the effect Link between self and 2 random allies for 4 rounds. (Link: while the effect exists, the HP ratio among linked heroes cannot differ by more than 70% of Max HP (including HP increases or decreases). When a linked hero is defeated, the link disappears, then surviving heroes recover 100% of Max HP and inherit all base stats ATK/Defense/HP/Speed of the defeated hero, does not stack).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ เชื่อมโยงระหว่างตนเองและพันธมิตร 2 ตัวแบบสุ่มเป็นเวลา 4 เทิร์น (ลิงก์: ในขณะที่มีเอฟเฟกต์อยู่ อัตราส่วน HP ของฮีโร่ที่เชื่อมโยงจะไม่แตกต่างกันเกินกว่า 70% ของ HP สูงสุด (รวมถึง HP ที่เพิ่มขึ้นหรือลดลง) เมื่อฮีโร่ที่ถูกเชื่อมโยงถูกทำลาย ลิงก์จะหายไป จากนั้นฮีโร่ที่รอดชีวิตจะฟื้น 100% ของ HP สูงสุด และรับค่าสถานะพื้นฐานทั้งหมด ATK/การป้องกัน/HP/ความเร็วของฮีโร่ที่พ่ายแพ้ จะไม่ทับซ้อนกัน)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "New Generation [3]",
+      "name_th": "คนรุ่นใหม่ [3]",
+      "description_en": "Passive: Each time an ally is hit by a Basic Attack or Rage, permanently increase the whole team's ATK by 4% and Defense Penetration by 4%, and 50% chance for self to gain the effect Stealth lasts 1 rounds, with 50% chance to Charm the attacker for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status)",
+      "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage เพิ่ม ATK ของทั้งทีมอย่างถาวร 4% และการเจาะเกราะป้องกัน 4% และโอกาส 50% สำหรับตัวเองที่จะได้รับเอฟเฟกต์การซ่อนตัวคงอยู่ 1 เทิร์น โดยมีโอกาส 50% ที่จะสร้างเสน่ห์ผู้โจมตีเป็นเวลา 2 เทิร์น (ล่องหน: ไม่สามารถตกเป็นเป้าหมายได้ยกเว้นโดยความเสียหายต่อเป้าหมายเดียว เอฟเฟกต์นี้จะไร้ผลหากตนเองเป็นเพียงคนเดียวที่ยังมีชีวิตอยู่หรือเพื่อนร่วมทีมทั้งหมดมีสถานะนี้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_595.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Mero Mero Seraphim [3]",
+      "description": "Rage: ATK +20% and 20% True DMG for the whole team for 4 rounds. Then hits all enemies, dealing damage equal to 500% ATK plus 100% of your HP, then has 85% chance to inflicts the effect Charm on 3 random enemies for 2 rounds. (Charm: Loses control of own skills and attacks 1 random allies; nullified if there is no target to attack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_592.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Queen Gene [3]",
+      "description": "Passive: Self: HP +30%, ATK +30%, Defense Penetration +70%, Pierce Immunity +70%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack restores 25% of Max HP to the whole team, and you also restore 50 extra Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_593.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Advanced Experiment [3]",
+      "description": "Passive: At the start of the battle, create the effect Link between self and 2 random allies for 4 rounds. (Link: while the effect exists, the HP ratio among linked heroes cannot differ by more than 70% of Max HP (including HP increases or decreases). When a linked hero is defeated, the link disappears, then surviving heroes recover 100% of Max HP and inherit all base stats ATK/Defense/HP/Speed of the defeated hero, does not stack).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "New Generation [3]",
+      "description": "Passive: Each time an ally is hit by a Basic Attack or Rage, permanently increase the whole team's ATK by 4% and Defense Penetration by 4%, and 50% chance for self to gain the effect Stealth lasts 1 rounds, with 50% chance to Charm the attacker for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_595.png"
+    }
+  ]
+}

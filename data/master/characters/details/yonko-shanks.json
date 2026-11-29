@@ -1,0 +1,90 @@
+{
+  "id": "char-229",
+  "slug": "yonko-shanks",
+  "name_en": "Yonko Shanks",
+  "name_th": "Yonko Shanks",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Yonko-Shanks__555__Kartu.png",
+  "stats": {
+    "ATK": 79754,
+    "HP": 968427,
+    "DEF": 2149,
+    "SPD": 1480
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Certain Kill: Divine Serpent [3]",
+      "name_th": "สังหารแน่นอน: งูศักดิ์สิทธิ์ [3]",
+      "description_en": "Rage: Increases own True DMG by 40% for 4 round(s), then attacks all enemies 3 time(s), each dealing 200% ATK plus damage equal to 10% of the target's lost HP (max 1000% ATK), and reduces enemies' DMG Reduction by 15% for 4 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม True DMG ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด 3 ครั้ง โดยแต่ละครั้งสร้าง 200% ATK บวกกับความเสียหายเท่ากับ 10% ของ HP ที่สูญเสียของเป้าหมาย (สูงสุด 1,000% ATK) และลดการลด DMG ของศัตรูลง 15% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_560.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ice Red-Hair [3]",
+      "name_th": "ไอซ์เรดแฮร์ [3]",
+      "description_en": "Passive: Self: ATK +30%, Defense Penetration +70%, Speed +120, Rage +75, Direct DMG Reduction +60%, Rage DMG +70%, Attacks have a 30% chance to ignore damage-resist effects (Immunity, Immortality,..) of the target. Each time you use a Rage skill, you only consume the minimum required Rage and can trigger Rage skills multiple times within 1 rounds (counts as 1 attacks).",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, เจาะเกราะ +70%, ความเร็ว +120, ค่า Rage +75, ลดความเสียหายโดยตรง +60%, ความเสียหายจากค่า Rage +70%, การโจมตีมีโอกาส 30% ที่จะเพิกเฉยต่อเอฟเฟกต์ต้านทานความเสียหาย (ภูมิคุ้มกัน, ความเป็นอมตะ,..) ของเป้าหมาย แต่ละครั้งที่คุณใช้ทักษะค่า Rage คุณจะใช้ค่า Rageขั้นต่ำที่จำเป็นเท่านั้นและสามารถเรียกใช้ทักษะค่า Rageได้หลายครั้งภายใน 1 เทิร์น (นับเป็นการโจมตี 1 ครั้ง)",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "New World Emperor [3]",
+      "name_th": "จักรพรรดิ์โลกใหม่ [3]",
+      "description_en": "Passive: When using Rage, self gains 50% ATK for 1 round(s), then permanently increases the damage dealt by the Rage skill by 20% on the next trigger (stacks without limit) and permanently reduces the Rage required to use the Rage skill next time by 10 (up to 40 Rage reduction), and also creates a Shield equal to 500% ATK for the whole team for 2 round(s).",
+      "description_th": "ติดตัว: เมื่อใช้ Rage ตัวเองจะได้รับ ATK 50% เป็นเวลา 1 เทิร์น จากนั้นจะเพิ่มความเสียหายที่สร้างโดยทักษะ Rage อย่างถาวร 20% ในทริกเกอร์ครั้งถัดไป (ซ้อนกันได้ไม่จำกัด) และลด Rage ที่จำเป็นต้องใช้ทักษะ Rage ในครั้งถัดไปอย่างถาวร 10 (ลด Rage สูงสุด 40) และยังสร้างโล่เท่ากับ 500% ATK สำหรับทั้งทีมเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_562.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Materialization Haki [3]",
+      "name_th": "ฮาคิที่เป็นรูปธรรม [3]",
+      "description_en": "Passive: At the start of each round, restore 35 Rage and apply the effect Overawe on the enemy with the highest ATK and the enemy with the highest SPD for 1 rounds. Self is immune to all basic control effects. (Overawe: The Rage required to use a Rage skill increases to 150 instead of the original 100, does not stack).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ฟื้นฟู Rage 35 หน่วย และใช้เอฟเฟกต์ Overawe กับศัตรูที่มี ATK สูงสุดและศัตรูที่มี SPD สูงสุดเป็นเวลา 1 เทิร์น ตนเองมีภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด (Overawe: Rage ที่จำเป็นในการใช้ทักษะ Rage เพิ่มขึ้นเป็น 150 แทนที่จะเป็น 100 ดั้งเดิม และจะไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_563.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Certain Kill: Divine Serpent [3]",
+      "description": "Rage: Increases own True DMG by 40% for 4 round(s), then attacks all enemies 3 time(s), each dealing 200% ATK plus damage equal to 10% of the target's lost HP (max 1000% ATK), and reduces enemies' DMG Reduction by 15% for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_560.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ice Red-Hair [3]",
+      "description": "Passive: Self: ATK +30%, Defense Penetration +70%, Speed +120, Rage +75, Direct DMG Reduction +60%, Rage DMG +70%, Attacks have a 30% chance to ignore damage-resist effects (Immunity, Immortality,..) of the target. Each time you use a Rage skill, you only consume the minimum required Rage and can trigger Rage skills multiple times within 1 rounds (counts as 1 attacks).",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "New World Emperor [3]",
+      "description": "Passive: When using Rage, self gains 50% ATK for 1 round(s), then permanently increases the damage dealt by the Rage skill by 20% on the next trigger (stacks without limit) and permanently reduces the Rage required to use the Rage skill next time by 10 (up to 40 Rage reduction), and also creates a Shield equal to 500% ATK for the whole team for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_562.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Materialization Haki [3]",
+      "description": "Passive: At the start of each round, restore 35 Rage and apply the effect Overawe on the enemy with the highest ATK and the enemy with the highest SPD for 1 rounds. Self is immune to all basic control effects. (Overawe: The Rage required to use a Rage skill increases to 150 instead of the original 100, does not stack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_563.png"
+    }
+  ]
+}

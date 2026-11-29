@@ -1,0 +1,90 @@
+{
+  "id": "char-207",
+  "slug": "sugar-the-water-sprite",
+  "name_en": "Sugar the Water Sprite",
+  "name_th": "Sugar the Water Sprite",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sugar-the-Water-Sprite__588__Kartu.png",
+  "stats": {
+    "ATK": 142248,
+    "HP": 1032989,
+    "DEF": 2356,
+    "SPD": 1526
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lively Party [3]",
+      "name_th": "ปาร์ตี้สุดคึกคัก [3]",
+      "description_en": "Rage: The whole team gains 40% ATK for 4 round(s), then attacks all enemies, dealing True DMG equal to 500% ATK plus True DMG equal to 400% of the target's Max HP (up to 2000% of own ATK). Targets hit will also receive a mark Ice Cream lasts 4 rounds; damage dealt cannot crit. (Ice Cream: When acting, including normal attacks, Rage and passives, permanently reduces current Max HP by 15%, up to a maximum reduction of 80% Max HP).",
+      "description_th": "เดือดดาล: ทั้งทีมได้รับ ATK 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้าง True DMG เท่ากับ 500% ATK บวก True DMG เท่ากับ 400% ของ HP สูงสุดของเป้าหมาย (สูงสุด 2000% ของ ATK ของตัวเอง) เป้าหมายที่โดนจะได้รับเครื่องหมาย Ice Cream คงอยู่ 4 เทิร์น; ความเสียหายที่เกิดขึ้นไม่สามารถติดคริติคอลได้ (ไอศกรีม: เมื่อแสดง รวมถึงการโจมตีปกติ ค่า Rage และพาสซีฟ จะลด HP สูงสุดในปัจจุบันลงอย่างถาวร 15% สูงสุดถึงการลด HP สูงสุดสูงสุด 80%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_604.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lovely Young Lady [3]",
+      "name_th": "หญิงสาวผู้น่ารัก [3]",
+      "description_en": "Passive: Increase self 70% ATK, 30% Immunity, 50 Rage, 150 Speed, 60% Direct Damage Immunity, 35% chance to ignore damage and effects taken. Basic Attack hits all enemies, dealing True DMG equal to 250% ATK plus True DMG equal to 200% of the target's Max HP (up to 1000% of own ATK); damage dealt cannot crit.",
+      "description_th": "ติดตัว: เพิ่ม ATK 70% ของตัวเอง, ภูมิคุ้มกัน 30%, ค่า Rage 50, ความเร็ว 150, ภูมิคุ้มกันความเสียหายโดยตรง 60%, โอกาส 35% ที่จะเพิกเฉยต่อความเสียหายและเอฟเฟกต์ที่ได้รับ การโจมตีปกติโจมตีศัตรูทั้งหมด สร้าง True DMG เท่ากับ 250% ATK บวก True DMG เท่ากับ 200% ของ HP สูงสุดของเป้าหมาย (สูงสุด 1,000% ของ ATK ของตัวเอง) ความเสียหายที่เกิดขึ้นไม่สามารถติดคริติคอลได้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_605.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Tropical Fruit [3]",
+      "name_th": "ผลไม้เมืองร้อน [3]",
+      "description_en": "Passive: At the start of the battle, inflict the effect Refreshment on all enemies for 4 rounds. (Refreshment: If the target deals damage multiple times in the same round (normal attack, Rage or passive), each subsequent instance of damage is reduced by 40% compared with the previous one. This effect refreshes at the start of the next round).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Refreshment ให้กับศัตรูทั้งหมดเป็นเวลา 4 เทิร์น (รีเฟรช: หากเป้าหมายสร้างความเสียหายหลายครั้งในเทิร์นเดียวกัน (การโจมตีปกติ ค่า Rageหรือติดตัว) ความเสียหายที่เกิดขึ้นตามมาแต่ละครั้งจะลดลง 40% เมื่อเทียบกับครั้งก่อนหน้า เอฟเฟกต์นี้จะรีเฟรชเมื่อเริ่มเทิร์นถัดไป)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cool Fresh Ice Cream [3]",
+      "name_th": "ไอศกรีมคูลเฟรช [3]",
+      "description_en": "Passive: Each time an ally is hit by a Basic Attack or Rage, heal equal to 150% ATK. Self gains 40% ATK for 2 round(s), then 35% chance to apply the effect Refreshment to the attacker for 2 rounds.",
+      "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะรักษาเท่ากับ 150% ATK ตนเองได้รับพลังโจมตี 40% เป็นเวลา 2 เทิร์น จากนั้นมีโอกาส 35% ที่จะใช้เอฟเฟกต์รีเฟรชกับผู้โจมตีเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_607.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lively Party [3]",
+      "description": "Rage: The whole team gains 40% ATK for 4 round(s), then attacks all enemies, dealing True DMG equal to 500% ATK plus True DMG equal to 400% of the target's Max HP (up to 2000% of own ATK). Targets hit will also receive a mark Ice Cream lasts 4 rounds; damage dealt cannot crit. (Ice Cream: When acting, including normal attacks, Rage and passives, permanently reduces current Max HP by 15%, up to a maximum reduction of 80% Max HP).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_604.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Lovely Young Lady [3]",
+      "description": "Passive: Increase self 70% ATK, 30% Immunity, 50 Rage, 150 Speed, 60% Direct Damage Immunity, 35% chance to ignore damage and effects taken. Basic Attack hits all enemies, dealing True DMG equal to 250% ATK plus True DMG equal to 200% of the target's Max HP (up to 1000% of own ATK); damage dealt cannot crit.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_605.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Tropical Fruit [3]",
+      "description": "Passive: At the start of the battle, inflict the effect Refreshment on all enemies for 4 rounds. (Refreshment: If the target deals damage multiple times in the same round (normal attack, Rage or passive), each subsequent instance of damage is reduced by 40% compared with the previous one. This effect refreshes at the start of the next round).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Cool Fresh Ice Cream [3]",
+      "description": "Passive: Each time an ally is hit by a Basic Attack or Rage, heal equal to 150% ATK. Self gains 40% ATK for 2 round(s), then 35% chance to apply the effect Refreshment to the attacker for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_607.png"
+    }
+  ]
+}

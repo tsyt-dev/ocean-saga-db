@@ -1,0 +1,90 @@
+{
+  "id": "char-031",
+  "slug": "bonney",
+  "name_en": "Bonney",
+  "name_th": "Bonney",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Bonney__127__Kartu.png",
+  "stats": {
+    "ATK": 28783,
+    "HP": 957666,
+    "DEF": 2319,
+    "SPD": 1284
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Aging Kick [3]",
+      "name_th": "เอจจิ้งคิก [3]",
+      "description_en": "Rage: Deals damage (146% ATK) the enemy team. Also increase own Damage Reduction by 12% and (15% ATK). If the enemy is a Warrior, adds damage equal to (140% ATK)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (146% ATK) ให้กับทีมศัตรู เพิ่มการลดความเสียหายของตัวเอง 12% และ (15% ATK) หากศัตรูเป็นนักรบ เพิ่มความเสียหายเท่ากับ (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_16.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Thunder Illusion [3]",
+      "name_th": "ภาพลวงตาสายฟ้า [3]",
+      "description_en": "Passive: Self: Defense +64% and ATK +20%, HP +25% and Immunity +20%",
+      "description_th": "ติดตัว: ตนเอง: ป้องกัน +64% และ ATK +20%, HP +25% และภูมิคุ้มกัน +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_213.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Thunder Strike [3]",
+      "name_th": "ธันเดอร์สไตรค์ [3]",
+      "description_en": "Passive: Fighter-type enemies take extra damage equal to (50% ATK)",
+      "description_th": "ติดตัว: ศัตรูประเภทนักสู้จะได้รับความเสียหายพิเศษเท่ากับ (50% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [3]",
+      "name_th": "ฟื้นฟู [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (75% ATK) and reduce the enemy's Defense Break by 25% for 2 rounds",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจาก Rage และการโจมตีปกติ จะรักษาตัวเองเท่ากับ (75% ATK) และลด Defense Break ของศัตรูลง 25% เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Aging Kick [3]",
+      "description": "Rage: Deals damage (146% ATK) the enemy team. Also increase own Damage Reduction by 12% and (15% ATK). If the enemy is a Warrior, adds damage equal to (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_16.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Thunder Illusion [3]",
+      "description": "Passive: Self: Defense +64% and ATK +20%, HP +25% and Immunity +20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_213.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Thunder Strike [3]",
+      "description": "Passive: Fighter-type enemies take extra damage equal to (50% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Recovery [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (75% ATK) and reduce the enemy's Defense Break by 25% for 2 rounds",
+      "icon_url": ""
+    }
+  ]
+}

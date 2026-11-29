@@ -1,0 +1,73 @@
+{
+  "id": "char-102",
+  "slug": "kaku",
+  "name_en": "Kaku",
+  "name_th": "Kaku",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Kaku__172__Kartu.png",
+  "stats": {
+    "ATK": 1831,
+    "HP": 25668,
+    "DEF": 819,
+    "SPD": 600
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Stag Charge [2]",
+      "name_th": "จู่โจมกวาง [2]",
+      "description_en": "Rage: Deals damage (180% ATK) on the enemy with the lowest HP and heal self (75% ATK).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ต่อศัตรูที่มี HP ต่ำสุด และรักษาตัวเอง (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_722.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Empower [2]",
+      "name_th": "เพิ่มพลัง [2]",
+      "description_en": "Passive: Self: Defense +32% and HP +25%",
+      "description_th": "ติดตัว: ตนเอง: การป้องกัน +32% และ HP +25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Jinling",
+      "name_th": "จินหลิง",
+      "description_en": "Passive: When taking a critical hit, self-heal equal to 50% of the enemy's ATK",
+      "description_th": "ติดตัว: เมื่อได้รับการโจมตีคริติคอล จะรักษาตัวเองเท่ากับ 50% ของ ATK ของศัตรู",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Stag Charge [2]",
+      "description": "Rage: Deals damage (180% ATK) on the enemy with the lowest HP and heal self (75% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_722.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Empower [2]",
+      "description": "Passive: Self: Defense +32% and HP +25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Jinling",
+      "description": "Passive: When taking a critical hit, self-heal equal to 50% of the enemy's ATK",
+      "icon_url": ""
+    }
+  ]
+}

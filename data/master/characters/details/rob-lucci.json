@@ -1,0 +1,90 @@
+{
+  "id": "char-179",
+  "slug": "rob-lucci",
+  "name_en": "Rob Lucci",
+  "name_th": "Rob Lucci",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Rob-Lucci__558__Kartu.png",
+  "stats": {
+    "ATK": 65346,
+    "HP": 1920715,
+    "DEF": 2382,
+    "SPD": 1541
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sai Dai Rin: Rokuogan [3]",
+      "name_th": "ไซ ได ริน: โรคุโอกัน [3]",
+      "description_en": "Rage: Increase the whole team's Defense Penetration by 40% for 4 rounds, then attack the enemy with the highest ATK, remove 3 buffs and deal 500% ATK damage plus 70% of own Max HP, if the target has a Mark Predator this attack ignores damage-sharing effects and Damage Resistance, Immortality, Immunity, etc., then inflict Silence on the target for 2 rounds. (Silence: Cannot use Rage skills and cannot receive beneficial effects and Marks, can be removed).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่มการเจาะป้องกันของทั้งทีม 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูด้วย ATK สูงสุด ลบบัฟ 3 หน่วย และสร้างความเสียหาย 500% ของ ATK บวก 70% ของ HP สูงสุดของตัวเอง หากเป้าหมายมี Mark Predator การโจมตีนี้จะเพิกเฉยต่อเอฟเฟกต์การแบ่งความเสียหายและความต้านทานความเสียหาย ความเป็นอมตะ ภูมิคุ้มกัน ฯลฯ จากนั้นสร้างความเงียบให้กับเป้าหมายเป็นเวลา 2 เทิร์น (ความเงียบ: ไม่สามารถใช้ทักษะค่า Rageและไม่สามารถรับผลประโยชน์และเครื่องหมายได้ สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_564.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strongest of CP9 [3]",
+      "name_th": "แข็งแกร่งที่สุดของ CP9 [3]",
+      "description_en": "Passive: Self: HP +70%, Immunity +70%, Speed +150, Rage +50, True DMG Immunity +60%, Dodge +60%. Basic Attack hits the highest-ATK enemy, dealing damage equal to 250% ATK plus 35% of your Max HP, then has 60% chance to inflict the effect Silence the target for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ภูมิคุ้มกัน +70%, ความเร็ว +150, ค่า Rage +50, ภูมิคุ้มกันสร้างดาเมจแท้ (True DMG) +60%, หลบหลีก +60% การโจมตีปกติโจมตีศัตรูที่มี ATK สูงสุด สร้างความเสียหายเท่ากับ 250% ATK บวก 35% ของ HP สูงสุดของคุณ จากนั้นมีโอกาส 60% ที่จะสร้างเอฟเฟกต์ ทำให้เป้าหมายเป็นใบ้เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_565.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Predator Instinct [3]",
+      "name_th": "สัญชาตญาณนักล่า [3]",
+      "description_en": "Passive: Each time an ally is defeated, permanently gain 7% Max HP and apply a mark Predator on all enemies for 2 rounds. (Predator: Takes 75% extra damage dealt by the Mark's creator, stacking up to 4 stack(s), cannot be removed).",
+      "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรพ่ายแพ้ จะได้รับ HP สูงสุด 7% อย่างถาวร และติดเครื่องหมาย Predator กับศัตรูทั้งหมดเป็นเวลา 2 เทิร์น (นักล่า: รับความเสียหายเพิ่มเติม 75% ที่สร้างโดยผู้สร้างของ Mark โดยสามารถซ้อนได้สูงสุด 4 สแต็ก และไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_566.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Devil Fruit Awakening [3]",
+      "name_th": "ผลปีศาจปลุกพลัง [3]",
+      "description_en": "Passive: Each time an attack is dodged, gain 15% Immunity for 2 round(s) and apply a mark Predator on the enemy with the highest ATK for 2 rounds, then receive 1 stacks Hunting Leopard, when 4 stacks are accumulated Hunting Leopard self removes all stacks Hunting Leopard and immediately trigger the Rage skill.",
+      "description_th": "ติดตัว: ทุกครั้งที่หลบการโจมตี ได้รับภูมิคุ้มกัน 15% เป็นเวลา 2 เทิร์น และใช้เครื่องหมาย Predator กับศัตรูที่มี ATK สูงสุดเป็นเวลา 2 เทิร์น จากนั้นจะได้รับ 1 Stacks Hunting Leopard เมื่อสะสมครบ 4 สแต็ค Hunting Leopard ตัวเองจะลบ Stacks Hunting Leopard ทั้งหมดและเรียกใช้ทักษะ Rage ทันที",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sai Dai Rin: Rokuogan [3]",
+      "description": "Rage: Increase the whole team's Defense Penetration by 40% for 4 rounds, then attack the enemy with the highest ATK, remove 3 buffs and deal 500% ATK damage plus 70% of own Max HP, if the target has a Mark Predator this attack ignores damage-sharing effects and Damage Resistance, Immortality, Immunity, etc., then inflict Silence on the target for 2 rounds. (Silence: Cannot use Rage skills and cannot receive beneficial effects and Marks, can be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_564.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Strongest of CP9 [3]",
+      "description": "Passive: Self: HP +70%, Immunity +70%, Speed +150, Rage +50, True DMG Immunity +60%, Dodge +60%. Basic Attack hits the highest-ATK enemy, dealing damage equal to 250% ATK plus 35% of your Max HP, then has 60% chance to inflict the effect Silence the target for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_565.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Predator Instinct [3]",
+      "description": "Passive: Each time an ally is defeated, permanently gain 7% Max HP and apply a mark Predator on all enemies for 2 rounds. (Predator: Takes 75% extra damage dealt by the Mark's creator, stacking up to 4 stack(s), cannot be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_566.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Devil Fruit Awakening [3]",
+      "description": "Passive: Each time an attack is dodged, gain 15% Immunity for 2 round(s) and apply a mark Predator on the enemy with the highest ATK for 2 rounds, then receive 1 stacks Hunting Leopard, when 4 stacks are accumulated Hunting Leopard self removes all stacks Hunting Leopard and immediately trigger the Rage skill.",
+      "icon_url": ""
+    }
+  ]
+}

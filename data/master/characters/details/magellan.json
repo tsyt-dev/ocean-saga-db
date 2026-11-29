@@ -1,0 +1,90 @@
+{
+  "id": "char-133",
+  "slug": "magellan",
+  "name_en": "Magellan",
+  "name_th": "Magellan",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Magellan__73__Kartu.png",
+  "stats": {
+    "ATK": 49230,
+    "HP": 667102,
+    "DEF": 1833,
+    "SPD": 1152
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lone Fighter [3]",
+      "name_th": "นักสู้ผู้โดดเดี่ยว [3]",
+      "description_en": "Rage: Deals damage (210% ATK) back-line enemies with 40% chance to petrify enemies for 2 round(s). Also reduce their Defense by 30% for 3 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (210% ATK) ศัตรูในแนวหลัง โดยมีโอกาส 40% ที่จะทำให้ศัตรูกลายเป็นหินเป็นเวลา 2 เทิร์น ลดการป้องกันลง 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_130.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Jinling [3]",
+      "name_th": "จินหลิง [3]",
+      "description_en": "Passive: Self gains 35% ATK, 25% HP and 20% Defense. Self is immune to petrify.",
+      "description_th": "ติดตัว: ตนเองได้รับ ATK 35%, HP 25% และการป้องกัน 20% ตนเองมีภูมิคุ้มกันต่อการกลายเป็นหิน",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_254.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poison Shot [3]",
+      "name_th": "ยิงพิษ [3]",
+      "description_en": "Passive: Basic Attack deals damage (160% ATK) enemy back-line. Also 30% chance to petrify for 2 round(s). Petrified enemies take extra damage afterward (95% ATK).",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (160% ATK) ศัตรูในแนวหลัง มีโอกาส 30% ที่จะทำให้กลายเป็นหินเป็นเวลา 2 เทิร์น ศัตรูที่กลายเป็นหินจะได้รับความเสียหายเพิ่มเติมหลังจากนั้น (95% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_255.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Impel Down Warden [3]",
+      "name_th": "พัศดีอิมเพลดาวน์ [3]",
+      "description_en": "Passive: When HP falls below 50%, immediately gain 50% Damage Reduction for 3 round(s) (triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับการลดความเสียหายทันที 50% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_256.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lone Fighter [3]",
+      "description": "Rage: Deals damage (210% ATK) back-line enemies with 40% chance to petrify enemies for 2 round(s). Also reduce their Defense by 30% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_130.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Jinling [3]",
+      "description": "Passive: Self gains 35% ATK, 25% HP and 20% Defense. Self is immune to petrify.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_254.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Poison Shot [3]",
+      "description": "Passive: Basic Attack deals damage (160% ATK) enemy back-line. Also 30% chance to petrify for 2 round(s). Petrified enemies take extra damage afterward (95% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_255.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Impel Down Warden [3]",
+      "description": "Passive: When HP falls below 50%, immediately gain 50% Damage Reduction for 3 round(s) (triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_256.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-153",
+  "slug": "nami",
+  "name_en": "Nami",
+  "name_th": "Nami",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Nami__161__Kartu.png",
+  "stats": {
+    "ATK": 7673,
+    "HP": 71426,
+    "DEF": 804,
+    "SPD": 898
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Rumbling Thunder [1]",
+      "name_th": "ฟ้าร้องดังกึกก้อง [1]",
+      "description_en": "Rage: Deals damage (100% ATK) 4 random enemies and inflict burn (30% ATK) every round until death.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) ศัตรู 4 ตัวแบบสุ่ม และเผาไหม้ (30% ATK) ทุกเทิร์นจนกว่าจะตาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_734.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Drought [3]",
+      "name_th": "ภัยแล้ง [3]",
+      "description_en": "Passive: Basic Attack burns equal to (20% ATK) until death.",
+      "description_th": "ติดตัว: การโจมตีปกติจะเผาไหม้เท่ากับ (20% ATK) จนกว่าจะตาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Peak Crush [3]",
+      "name_th": "พีคครัช [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, burn equal to (16% ATK) until death",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ เผาผลาญเท่ากับ (16% ATK) จนกว่าจะตาย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_211.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Final Calamity [2]",
+      "name_th": "ภัยพิบัติครั้งสุดท้าย [2]",
+      "description_en": "Passive: After death, immediately burn the enemy team equal to (27% ATK) until the end of the round.",
+      "description_th": "ติดตัว: หลังจากตาย เผาทีมศัตรูทันทีเท่ากับ (27% ATK) จนจบเทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Rumbling Thunder [1]",
+      "description": "Rage: Deals damage (100% ATK) 4 random enemies and inflict burn (30% ATK) every round until death.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_734.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Drought [3]",
+      "description": "Passive: Basic Attack burns equal to (20% ATK) until death.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Peak Crush [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, burn equal to (16% ATK) until death",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_211.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Final Calamity [2]",
+      "description": "Passive: After death, immediately burn the enemy team equal to (27% ATK) until the end of the round.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
+    }
+  ]
+}

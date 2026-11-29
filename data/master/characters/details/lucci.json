@@ -1,0 +1,90 @@
+{
+  "id": "char-123",
+  "slug": "lucci",
+  "name_en": "Lucci",
+  "name_th": "Lucci",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Lucci__128__Kartu.png",
+  "stats": {
+    "ATK": 23702,
+    "HP": 743462,
+    "DEF": 1657,
+    "SPD": 1142
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Shockwave [3]",
+      "name_th": "ช็อคเวฟ [3]",
+      "description_en": "Rage: Deals damage (158% ATK) 3 random enemies and heal self (360% ATK). Own Crit increases by 30% and Crit DMG by 30% for 3 round(s)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (158% ATK) ศัตรู 3 ตัวแบบสุ่ม และรักษาตัวเอง (360% ATK) คริติคอลของตัวเองเพิ่มขึ้น 30% และคริติคอล DMG 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Observation Haki [3]",
+      "name_th": "ฮาคิสังเกตการณ์ [3]",
+      "description_en": "Passive: Basic Attack increases 30% Crit Damage and 15 Speed. Also self-heals equal to (70% ATK).",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มความเสียหายคริติคอล 30% และความเร็ว 15 นอกจากนี้ยังรักษาตัวเองเท่ากับ (70% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_132.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "CP9 Captain [3]",
+      "name_th": "กัปตันซีพี 9 [3]",
+      "description_en": "Passive: Increase self 30% Crit, 35% ATK, 60% HP and 30% Accuracy",
+      "description_th": "ติดตัว: เพิ่มคริติคอลให้ตัวเอง 30%, ATK 35%, HP 60% และความแม่นยำ 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_232.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Panther Man [3]",
+      "name_th": "เสือดำ [3]",
+      "description_en": "Passive: When HP drops below 50%, self instantly gains 28% ATK and 30% Crit for 3 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ตัวเองจะได้รับ ATK 28% และคริติคอล 30% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Shockwave [3]",
+      "description": "Rage: Deals damage (158% ATK) 3 random enemies and heal self (360% ATK). Own Crit increases by 30% and Crit DMG by 30% for 3 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Observation Haki [3]",
+      "description": "Passive: Basic Attack increases 30% Crit Damage and 15 Speed. Also self-heals equal to (70% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_132.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "CP9 Captain [3]",
+      "description": "Passive: Increase self 30% Crit, 35% ATK, 60% HP and 30% Accuracy",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_232.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Panther Man [3]",
+      "description": "Passive: When HP drops below 50%, self instantly gains 28% ATK and 30% Crit for 3 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ]
+}

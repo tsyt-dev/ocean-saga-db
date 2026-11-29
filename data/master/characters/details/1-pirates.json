@@ -1,0 +1,39 @@
+{
+  "id": "char-001",
+  "slug": "1-pirates",
+  "name_en": "1 Pirates",
+  "name_th": "1 Pirates",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hai-tac-1__235__Kartu.png",
+  "stats": {
+    "ATK": 199,
+    "HP": 1000,
+    "DEF": 264,
+    "SPD": 225
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Hook Kick [1]",
+      "name_th": "ฮุกคิก [1]",
+      "description_en": "Rage: Deals damage (100% ATK) enemy, inflicting burn (48% ATK) 2 round(s)",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (100% ATK) ศัตรู ทำให้เกิดการเผาไหม้ (48% ATK) 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Hook Kick [1]",
+      "description": "Rage: Deals damage (100% ATK) enemy, inflicting burn (48% ATK) 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-219",
+  "slug": "uta-last-wish",
+  "name_en": "Uta Last Wish",
+  "name_th": "Uta Last Wish",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Uta-Last-Wish__645__Kartu.png",
+  "stats": {
+    "ATK": 63183,
+    "HP": 2103639,
+    "DEF": 2382,
+    "SPD": 1629
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Wish for Peace [3]",
+      "name_th": "ขอสันติสุข [3]",
+      "description_en": "Rage: Team: Speed +150, True DMG +20% for 4 rounds. Removes 3 debuff(s), then restores the whole team for 40% of your Max HP, 150% of healing that exceeds Max HP is converted into a damage Shield for 3 rounds, While the Shield lasts, the whole team gains an extra 60% Direct DMG Immunity.",
+      "description_th": "ท่าไม้ตาย: ทีม: ความเร็ว +150, True DMG +20% เป็นเวลา 4 เทิร์น ลบดีบัฟ 3 รายการ จากนั้นฟื้นฟูทั้งทีมเป็น 40% ของ HP สูงสุดของคุณ, 150% ของการรักษาที่เกิน HP สูงสุดจะถูกแปลงเป็นโล่สร้างความเสียหายเป็นเวลา 3 เทิร์น ในขณะที่โล่คงอยู่ ทั้งทีมจะได้รับภูมิคุ้มกันความเสียหายโดยตรงพิเศษ 60%",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Famous Singer [3]",
+      "name_th": "นักร้องชื่อดัง [3]",
+      "description_en": "Passive: Self: HP +70%, Immunity +70%, Crit DMG Reduction +60%, Rage +50, Speed +150, Direct DMG Immunity +60%, 35% chance to ignore damage and effects received. Basic Attack hits all enemies, dealing damage 250% ATK, plus removes 2 debuff(s) from the whole team.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ภูมิคุ้มกัน +70%, ลดความเสียหายคริติคอล +60%, ค่า Rage +50, ความเร็ว +150, ภูมิคุ้มกันความเสียหายโดยตรง +60%, โอกาส 35% ที่จะเพิกเฉยต่อความเสียหายและเอฟเฟกต์ที่ได้รับ การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK พร้อมลบดีบัฟ 2 รายการออกจากทั้งทีม",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Uta's World [3]",
+      "name_th": "โลกของอุตะ [3]",
+      "description_en": "Passive: At the start of each round, if the enemy acts first, reduce the whole enemy team's Rage by 75 and all allies gain the effect Defensive Melody. If our side acts first, gains 75 Rage and creates the effect Offensive Melody to all allies on our side. (Defensive Melody: When taking damage, negates damage equal to 400% of own Max HP, disappears after taking damage 3 time(s), does not stack). (Offensive Melody: When dealing damage, deals extra damage equal to 20% of Max HP and 150% of own ATK. The damage is deducted straight from HP, ignores all defensive mechanics, disappears after successfully dealing damage, does not stack).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น หากศัตรูลงมือก่อน ลดค่า Rageของทีมศัตรูทั้งหมดลง 75 และพันธมิตรทั้งหมดจะได้รับเอฟเฟกต์ Defensive Melody หากฝ่ายของเราลงมือก่อน จะได้รับ Rage 75 หน่วย และสร้างเอฟเฟกต์ Offensive Melody ให้กับพันธมิตรทุกฝ่ายในฝั่งของเรา (ทำนองป้องกัน: เมื่อได้รับความเสียหาย จะลบล้างความเสียหายเท่ากับ 400% ของ HP สูงสุดของตัวเอง และหายไปหลังจากได้รับความเสียหาย 3 ครั้ง และไม่สามารถซ้อนทับได้) (ทำนองการโจมตี: เมื่อสร้างความเสียหาย สร้างความเสียหายเพิ่มเติมเท่ากับ 20% ของ HP สูงสุด และ 150% ของ ATK ของตัวเอง ความเสียหายจะถูกหักออกจาก HP โดยตรง โดยไม่สนใจกลไกการป้องกันทั้งหมด จะหายไปหลังจากสร้างความเสียหายได้สำเร็จ และจะไม่ซ้อนทับกัน)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Climax Moment [3]",
+      "name_th": "ช่วงเวลาไคลแม็กซ์ [3]",
+      "description_en": "Passive: Immune to effects that disable passives. Whenever anyone uses Rage, the whole team receives 40% healing effect for 4 round(s), plus Encourage lasts until the end of the next action round. (Encourage: Each stack increases Max HP by 40% and ATK by 40%, stacking up to 5 stack(s)).",
+      "description_th": "ติดตัว: ภูมิคุ้มกันต่อเอฟเฟกต์ที่ปิดการใช้งานติดตัว เมื่อใดก็ตามที่ใครก็ตามใช้ Rage ทั้งทีมจะได้รับผลการรักษา 40% เป็นเวลา 4 เทิร์น และ Encourage จะคงอยู่ไปจนกว่าจะสิ้นสุดเทิร์นแอ็คชั่นถัดไป (ส่งเสริม: แต่ละสแต็คจะเพิ่ม HP สูงสุด 40% และ ATK 40% ซ้อนได้สูงสุด 5 สแต็ก)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Wish for Peace [3]",
+      "description": "Rage: Team: Speed +150, True DMG +20% for 4 rounds. Removes 3 debuff(s), then restores the whole team for 40% of your Max HP, 150% of healing that exceeds Max HP is converted into a damage Shield for 3 rounds, While the Shield lasts, the whole team gains an extra 60% Direct DMG Immunity.",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Famous Singer [3]",
+      "description": "Passive: Self: HP +70%, Immunity +70%, Crit DMG Reduction +60%, Rage +50, Speed +150, Direct DMG Immunity +60%, 35% chance to ignore damage and effects received. Basic Attack hits all enemies, dealing damage 250% ATK, plus removes 2 debuff(s) from the whole team.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Uta's World [3]",
+      "description": "Passive: At the start of each round, if the enemy acts first, reduce the whole enemy team's Rage by 75 and all allies gain the effect Defensive Melody. If our side acts first, gains 75 Rage and creates the effect Offensive Melody to all allies on our side. (Defensive Melody: When taking damage, negates damage equal to 400% of own Max HP, disappears after taking damage 3 time(s), does not stack). (Offensive Melody: When dealing damage, deals extra damage equal to 20% of Max HP and 150% of own ATK. The damage is deducted straight from HP, ignores all defensive mechanics, disappears after successfully dealing damage, does not stack).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Climax Moment [3]",
+      "description": "Passive: Immune to effects that disable passives. Whenever anyone uses Rage, the whole team receives 40% healing effect for 4 round(s), plus Encourage lasts until the end of the next action round. (Encourage: Each stack increases Max HP by 40% and ATK by 40%, stacking up to 5 stack(s)).",
+      "icon_url": ""
+    }
+  ]
+}

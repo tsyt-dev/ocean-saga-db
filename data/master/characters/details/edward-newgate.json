@@ -1,0 +1,90 @@
+{
+  "id": "char-067",
+  "slug": "edward-newgate",
+  "name_en": "Edward Newgate",
+  "name_th": "Edward Newgate",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Edward-Newgate__582__Kartu.png",
+  "stats": {
+    "ATK": 60739,
+    "HP": 1248787,
+    "DEF": 2227,
+    "SPD": 1402
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Naginata Rasetsu [3]",
+      "name_th": "นางินาตะ ราเซ็ตสึ [3]",
+      "description_en": "Rage: Increases own Skill DMG by 40% for 4 round(s), then attacks all enemies, dealing damage equal to 500% ATK plus damage equal to 750% of own lost HP (not exceeding 3500% ATK). Targets hit also receive 2 stack(s) of Marks Aftershock, then self and 1 allies with the highest ATK gain immunity to basic control effects for 3 round(s). (Aftershock: at the end of the round, takes an extra 50% of the total damage received that round; this damage ignores immortality, immunity, etc....)",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่มความเสียหายทักษะของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 500% ATK บวกกับความเสียหายเท่ากับ 750% ของ HP ที่สูญเสียไป (ไม่เกิน 3500% ATK) เป้าหมายที่โดนจะได้รับ Marks Aftershock 2 แต้ม จากนั้นตนเองและพันธมิตร 1 คนที่มีพลังโจมตีสูงสุดจะได้รับภูมิคุ้มกันจากเอฟเฟกต์ควบคุมพื้นฐานเป็นเวลา 3 เทิร์น (อาฟเตอร์ช็อก: เมื่อสิ้นสุดเทิร์น รับความเสียหายเพิ่มเติม 50% ของความเสียหายทั้งหมดที่ได้รับในเทิร์นนั้น ความเสียหายนี้ไม่สนใจความเป็นอมตะ ภูมิคุ้มกัน ฯลฯ....)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_596.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Great Pirate [3]",
+      "name_th": "โจรสลัดผู้ยิ่งใหญ่ [3]",
+      "description_en": "Passive: Self: HP +70%, ATK +30%, Immunity +70%, Rage DMG Reduction +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK plus damage equal to 350% of your missing HP (max 1500% of your ATK), and also applies 1 Mark stack(s) Aftershock on the target.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ATK +30%, ภูมิคุ้มกัน +70%, ลดความเสียหายจากค่า Rage +30%, ค่า Rage +50, ความเร็ว +120, ภูมิคุ้มกันความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมดสร้างความเสียหายเท่ากับ 250% ATK บวกกับความเสียหายเท่ากับ 350% ของ HP ที่หายไป (สูงสุด 1500% ของ ATK ของคุณ) และยังทำให้ได้รับผล Aftershock 1 แต้มกับเป้าหมายอีกด้วย",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Apocalypse Experience [3]",
+      "name_th": "ประสบการณ์วันสิ้นโลก [3]",
+      "description_en": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), immediately remove 1 debuff(s), gain 30% Defense Penetration for 2 round(s) and attack all enemies with a Basic Attack.",
+      "description_th": "ติดตัว: ทุกครั้งที่ตนเองได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage (รวมถึงทักษะติดตัว) ลบดีบัฟ 1 อันทันที ได้รับการเจาะเกราะป้องกัน 30% เป็นเวลา 2 เทิร์น และโจมตีศัตรูทั้งหมดด้วยการโจมตีปกติ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_598.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Leading Generation [3]",
+      "name_th": "ผู้นำรุ่น [3]",
+      "description_en": "Passive: At the start of each round, create Barrier Shield equal to 35% of Max HP for 2 rounds on the 2 allies with the lowest HP (except self), then remove all effects Stealth of all enemy heroes; the enemies who had effects removed Stealth will also Stun for 1 rounds.",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง Barrier Shield เท่ากับ 35% ของ HP สูงสุดเป็นเวลา 2 เทิร์นกับ 2 พันธมิตรที่มี HP ต่ำที่สุด (ยกเว้นตัวเอง) จากนั้นลบเอฟเฟกต์ทั้งหมดจากการซ่อนตัวของฮีโร่ศัตรูทั้งหมด ศัตรูที่ลบเอฟเฟกต์การซ่อนตัวออกจะสตัน 1 เทิร์นด้วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_599.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Naginata Rasetsu [3]",
+      "description": "Rage: Increases own Skill DMG by 40% for 4 round(s), then attacks all enemies, dealing damage equal to 500% ATK plus damage equal to 750% of own lost HP (not exceeding 3500% ATK). Targets hit also receive 2 stack(s) of Marks Aftershock, then self and 1 allies with the highest ATK gain immunity to basic control effects for 3 round(s). (Aftershock: at the end of the round, takes an extra 50% of the total damage received that round; this damage ignores immortality, immunity, etc....)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_596.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Great Pirate [3]",
+      "description": "Passive: Self: HP +70%, ATK +30%, Immunity +70%, Rage DMG Reduction +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK plus damage equal to 350% of your missing HP (max 1500% of your ATK), and also applies 1 Mark stack(s) Aftershock on the target.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Apocalypse Experience [3]",
+      "description": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), immediately remove 1 debuff(s), gain 30% Defense Penetration for 2 round(s) and attack all enemies with a Basic Attack.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_598.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Leading Generation [3]",
+      "description": "Passive: At the start of each round, create Barrier Shield equal to 35% of Max HP for 2 rounds on the 2 allies with the lowest HP (except self), then remove all effects Stealth of all enemy heroes; the enemies who had effects removed Stealth will also Stun for 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_599.png"
+    }
+  ]
+}

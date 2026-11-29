@@ -1,0 +1,90 @@
+{
+  "id": "char-236",
+  "slug": "zoro-n-w",
+  "name_en": "Zoro N.W",
+  "name_th": "Zoro N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Zoro-N-W__331__Kartu.png",
+  "stats": {
+    "ATK": 58439,
+    "HP": 1000170,
+    "DEF": 2123,
+    "SPD": 1222
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "3000 World [3]",
+      "name_th": "3000 โลก [3]",
+      "description_en": "Rage: Deals damage (300% ATK) randomly 2 back-line enemies. Also has 75% chance to apply Crippled: to the target for 2 rounds. Self gains (20% ATK) permanently. (Crippled: Cannot Basic Attack).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (300% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง ยังมีโอกาส 75% ที่จะใช้งาน Crippled: ไปยังเป้าหมายเป็นเวลา 2 เทิร์น ได้รับตัวเอง (20% ATK) อย่างถาวร (พิการ: ไม่สามารถโจมตีปกติได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_285.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Greatest Swordsman [3]",
+      "name_th": "นักดาบที่ยิ่งใหญ่ที่สุด [3]",
+      "description_en": "Passive: Self: ATK +40%, HP +30%, Crit +30%",
+      "description_th": "ติดตัว: ตนเอง: ATK +40%, HP +30%, คริติคอล +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_286.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Asura Demon Aura [3]",
+      "name_th": "ออร่าอสูรอสูร [3]",
+      "description_en": "Passive: Basic Attack deals damage (150% ATK) randomly 2 back-line enemies and has 40% chance to apply Crippled to the target for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (150% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง และมีโอกาส 40% ที่จะใช้งาน Crippled กับเป้าหมายเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_288.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Three-Sword Style [3]",
+      "name_th": "แบบดาบสามเล่ม [3]",
+      "description_en": "Passive: At the start of the battle, self gains 50% Immunity for 5 round(s). For the first 5 round(s) of battle, at the end of each round, self permanently gains 25% ATK and 25% Defense Penetration, and heals for 25% of Max HP.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับภูมิคุ้มกัน 50% เป็นเวลา 5 เทิร์น สำหรับ 5 เทิร์นแรกของการต่อสู้ เมื่อสิ้นสุดแต่ละเทิร์น ตนเองจะได้รับ ATK 25% และการเจาะเกราะ 25% อย่างถาวร และรักษา 25% ของ HP สูงสุด",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_287.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "3000 World [3]",
+      "description": "Rage: Deals damage (300% ATK) randomly 2 back-line enemies. Also has 75% chance to apply Crippled: to the target for 2 rounds. Self gains (20% ATK) permanently. (Crippled: Cannot Basic Attack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_285.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Greatest Swordsman [3]",
+      "description": "Passive: Self: ATK +40%, HP +30%, Crit +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_286.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Asura Demon Aura [3]",
+      "description": "Passive: Basic Attack deals damage (150% ATK) randomly 2 back-line enemies and has 40% chance to apply Crippled to the target for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_288.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Three-Sword Style [3]",
+      "description": "Passive: At the start of the battle, self gains 50% Immunity for 5 round(s). For the first 5 round(s) of battle, at the end of each round, self permanently gains 25% ATK and 25% Defense Penetration, and heals for 25% of Max HP.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_287.png"
+    }
+  ]
+}

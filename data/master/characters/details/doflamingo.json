@@ -1,0 +1,90 @@
+{
+  "id": "char-064",
+  "slug": "doflamingo",
+  "name_en": "Doflamingo",
+  "name_th": "Doflamingo",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Doflamingo__131__Kartu.png",
+  "stats": {
+    "ATK": 36323,
+    "HP": 692897,
+    "DEF": 1579,
+    "SPD": 1204
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Holy Bullet [3]",
+      "name_th": "กระสุนศักดิ์สิทธิ์ [3]",
+      "description_en": "Rage: Attack 4 random enemies, dealing random damage (165%, 215%, 295%, 375% ATK) also (100%, 85%, 65%, 45%) chance to Stun the target for 2 rounds (Stun chance: enemies hit take low damage, the stun chance is high, and vice versa). Each time Rage, permanently increases own damage against stunned targets by 100%.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูแบบสุ่ม 4 ตัว สร้างความเสียหายแบบสุ่ม (165%, 215%, 295%, 375% ATK) และมีโอกาส (100%, 85%, 65%, 45%) ที่จะทำให้เป้าหมายมึนงง 2 เทิร์น (โอกาสมึนงง: ศัตรูที่โดนโจมตีจะได้รับความเสียหายต่ำ มีโอกาสทำให้มึนงงสูงและในทางกลับกัน) แต่ละครั้งที่ Rage จะเพิ่มความเสียหายของตัวเองต่อเป้าหมายที่มึนงงอย่างถาวร 100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_731.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Parasitic Thread [3]",
+      "name_th": "ด้ายปรสิต [3]",
+      "description_en": "Passive: When an ally uses Rage, Doflamingo gains 20% Defense Penetration for 3 round(s), restores 10 Rage and attacks 1 random enemy targets, dealing damage (265% ATK), also has a 35% chance to stun the target for 2 round(s).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรใช้ค่า Rage โดฟลามิงโก้จะได้รับการเจาะเกราะ 20% เป็นเวลา 3 เทิร์น ฟื้นฟูค่า Rage 10 ครั้ง และโจมตีเป้าหมายศัตรูแบบสุ่ม 1 เป้าหมาย สร้างความเสียหาย (265% ATK) และมีโอกาส 35% ที่จะทำให้เป้าหมายมึนงงเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Donquixote Haki [3]",
+      "name_th": "ดองกี้โฮเต้ ฮากิ [3]",
+      "description_en": "Passive: Self: ATK +25%, HP +30%, Crit +20%, Speed +40 and Stun Immunity +100% Parasitic Thread has 35% chance to deal 5 times the damage.",
+      "description_th": "ติดตัว: ตนเอง: ATK +25%, HP +30%, Crit +20%, ความเร็ว +40 และภูมิคุ้มกันสตัน +100% Parasitic Thread มีโอกาส 35% ที่จะสร้างความเสียหาย 5 เท่า",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_182.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Awakened Thread [3]",
+      "name_th": "ด้ายปลุกพลัง [3]",
+      "description_en": "Passive: When HP drops below 80%, self gains 50% Damage Reduction and 100% ATK for 5 round(s) (triggers only 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% ตัวเองจะได้รับการลดความเสียหาย 50% และ ATK 100% เป็นเวลา 5 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Holy Bullet [3]",
+      "description": "Rage: Attack 4 random enemies, dealing random damage (165%, 215%, 295%, 375% ATK) also (100%, 85%, 65%, 45%) chance to Stun the target for 2 rounds (Stun chance: enemies hit take low damage, the stun chance is high, and vice versa). Each time Rage, permanently increases own damage against stunned targets by 100%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_731.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Parasitic Thread [3]",
+      "description": "Passive: When an ally uses Rage, Doflamingo gains 20% Defense Penetration for 3 round(s), restores 10 Rage and attacks 1 random enemy targets, dealing damage (265% ATK), also has a 35% chance to stun the target for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Donquixote Haki [3]",
+      "description": "Passive: Self: ATK +25%, HP +30%, Crit +20%, Speed +40 and Stun Immunity +100% Parasitic Thread has 35% chance to deal 5 times the damage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_182.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Awakened Thread [3]",
+      "description": "Passive: When HP drops below 80%, self gains 50% Damage Reduction and 100% ATK for 5 round(s) (triggers only 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    }
+  ]
+}

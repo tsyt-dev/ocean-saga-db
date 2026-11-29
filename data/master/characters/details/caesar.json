@@ -1,0 +1,90 @@
+{
+  "id": "char-043",
+  "slug": "caesar",
+  "name_en": "Caesar",
+  "name_th": "Caesar",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Caesar__123__Kartu.png",
+  "stats": {
+    "ATK": 21356,
+    "HP": 1299758,
+    "DEF": 2402,
+    "SPD": 1220
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Boom Gas",
+      "name_th": "[3] บูมแก๊ส",
+      "description_en": "Rage: Deals damage (117% ATK) the enemy team and inflict poison (40% ATK) for 3 rounds. Also self gains (20% ATK) and 20% Crit for 3 round(s)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (117% ATK) ทีมศัตรู และสร้างพิษ (40% ATK) เป็นเวลา 3 เทิร์น นอกจากนี้ยังได้รับตัวเอง (20% ATK) และคริติคอล 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_710.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "HP Boost [3]",
+      "name_th": "บูสต์ HP [3]",
+      "description_en": "Passive: Self: HP +40% and Defense +45%",
+      "description_th": "ติดตัว: ตนเอง: HP +40% และพลังป้องกัน +45%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Goose Absorb [3]",
+      "name_th": "ห่านดูดซับ [3]",
+      "description_en": "Passive: When an ally lands a Crit, self heals for (90% ATK)",
+      "description_th": "ติดตัว: เมื่อพันธมิตรติดคริติคอล จะรักษาตัวเอง (90% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Magic Talisman [3]",
+      "name_th": "ยันต์เวทย์มนตร์ [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, reduce Defense Penetration by 15% and poison that enemy equal to (50% ATK) for 6 rounds",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดการเจาะป้องกันลง 15% และทำให้ศัตรูติดพิษเท่ากับ (50% ATK) เป็นเวลา 6 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Boom Gas",
+      "description": "Rage: Deals damage (117% ATK) the enemy team and inflict poison (40% ATK) for 3 rounds. Also self gains (20% ATK) and 20% Crit for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_710.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "HP Boost [3]",
+      "description": "Passive: Self: HP +40% and Defense +45%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Goose Absorb [3]",
+      "description": "Passive: When an ally lands a Crit, self heals for (90% ATK)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Magic Talisman [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, reduce Defense Penetration by 15% and poison that enemy equal to (50% ATK) for 6 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
+    }
+  ]
+}

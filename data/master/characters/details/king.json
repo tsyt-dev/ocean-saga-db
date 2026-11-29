@@ -1,0 +1,90 @@
+{
+  "id": "char-109",
+  "slug": "king",
+  "name_en": "King",
+  "name_th": "King",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/King__441__Kartu.png",
+  "stats": {
+    "ATK": 44443,
+    "HP": 900287,
+    "DEF": 5439,
+    "SPD": 1123
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Aerial Raid [3]",
+      "name_th": "การโจมตีทางอากาศ [3]",
+      "description_en": "Rage: Deals damage equal to (100% ATK), plus 1 stack(s) of Burn equal to 35% of the target's Max HP on the entire enemy side for 5 round(s) (max (1400% ATK) per Burn stack). Also grant the whole team 50% DMG on a burning target for 3 rounds. (Does not include End-of-Round DMG)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหายเท่ากับ (100% ATK) บวก 1 สแต็คของการเผาเท่ากับ 35% ของ HP สูงสุดของเป้าหมายบนฝั่งศัตรูทั้งหมดเป็นเวลา 5 เทิร์น (สูงสุด (1400% ATK) ต่อสแต็คการเผา) และมอบ DMG 50% ให้ทั้งทีมบนเป้าหมายที่กำลังลุกไหม้เป็นเวลา 3 เทิร์น (ไม่รวม DMG เมื่อจบเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_388.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ancient Body [3]",
+      "name_th": "ร่างโบราณ [3]",
+      "description_en": "Passive: Increase HP 55%, ATK 20%, DEF 40%, Defense Penetration Resist 35%.",
+      "description_th": "ติดตัว: เพิ่ม HP 55%, ATK 20%, DEF 40%, ต้านทานการเจาะเกราะ 35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_389.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Wings [3]",
+      "name_th": "ดีเฟนซ์ วิงส์ [3]",
+      "description_en": "Passive: Whenever any hero uses Rage, gain 8% Damage Reduction and 10% Defense for 2 round(s), and create a shield that blocks 1 hit(s) of damage for self and 60% for the allies with the lowest HP for 1 round(s).",
+      "description_th": "ติดตัว: เมื่อใดก็ตามที่ฮีโร่ใช้ Rage จะได้รับการลดความเสียหาย 8% และการป้องกัน 10% เป็นเวลา 2 เทิร์น และสร้างโล่ที่ป้องกันการโจมตี 1 ครั้งสำหรับตนเอง และ 60% สำหรับพันธมิตรที่มี HP ต่ำสุดเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_390.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Dragon King [3]",
+      "name_th": "ราชามังกรไฟ [3]",
+      "description_en": "Passive: When self is attacked (including Basic Attacks and Rage), deals (100% ATK) plus 1 stacks of Burn equal to 25% of the enemy's Max HP (max (1000% ATK) per Burn stack) for 3 round(s) on 3 random enemies, and heal 5% of own Max HP.",
+      "description_th": "ติดตัว: เมื่อตนเองถูกโจมตี (รวมถึงการโจมตีปกติและค่า Rage) จะสร้างความเสียหาย (100% ATK) บวก 1 สแต็คของการเผาไหม้เท่ากับ 25% ของ HP สูงสุดของศัตรู (สูงสุด (1000% ATK) ต่อสแต็คการเผาไหม้) เป็นเวลา 3 เทิร์นกับศัตรูแบบสุ่ม 3 ตัว และรักษา 5% ของ HP สูงสุดของตัวเอง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_391.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Aerial Raid [3]",
+      "description": "Rage: Deals damage equal to (100% ATK), plus 1 stack(s) of Burn equal to 35% of the target's Max HP on the entire enemy side for 5 round(s) (max (1400% ATK) per Burn stack). Also grant the whole team 50% DMG on a burning target for 3 rounds. (Does not include End-of-Round DMG)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_388.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ancient Body [3]",
+      "description": "Passive: Increase HP 55%, ATK 20%, DEF 40%, Defense Penetration Resist 35%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_389.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Defense Wings [3]",
+      "description": "Passive: Whenever any hero uses Rage, gain 8% Damage Reduction and 10% Defense for 2 round(s), and create a shield that blocks 1 hit(s) of damage for self and 60% for the allies with the lowest HP for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_390.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Fire Dragon King [3]",
+      "description": "Passive: When self is attacked (including Basic Attacks and Rage), deals (100% ATK) plus 1 stacks of Burn equal to 25% of the enemy's Max HP (max (1000% ATK) per Burn stack) for 3 round(s) on 3 random enemies, and heal 5% of own Max HP.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_391.png"
+    }
+  ]
+}

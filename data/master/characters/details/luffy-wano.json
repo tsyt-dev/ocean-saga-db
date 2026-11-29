@@ -1,0 +1,90 @@
+{
+  "id": "char-131",
+  "slug": "luffy-wano",
+  "name_en": "Luffy Wano",
+  "name_th": "Luffy Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "S",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Luffy-Wano__468__Kartu.png",
+  "stats": {
+    "ATK": 62159,
+    "HP": 1509132,
+    "DEF": 2331,
+    "SPD": 1304
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Giant Rubber Rocket [3]",
+      "name_th": "จรวดยางยักษ์ [3]",
+      "description_en": "Rage: Deals damage 2 time(s) 105% ATK, applying 1-2 stacks each time Flame to the attacked target for 3 rounds. (Flame: at the end of the round, deals direct damage equal to 5% of Max HP, max 1500% ATK self, cannot be dispelled by normal effects). Allies have 75% chance to receive Rage Fire 2 round(s).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย 2 ครั้ง 105% ATK โดยสร้าง 1-2 สแต็คในแต่ละครั้งที่ Flame ไปยังเป้าหมายที่ถูกโจมตีเป็นเวลา 3 เทิร์น (เปลวไฟ: เมื่อสิ้นสุดเทิร์น สร้างความเสียหายโดยตรงเท่ากับ 5% ของ HP สูงสุด, สูงสุด 1500% ATK ด้วยตนเอง, ไม่สามารถลบล้างด้วยเอฟเฟกต์ปกติ) พันธมิตรมีโอกาส 75% ที่จะได้รับ Rage Fire 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_448.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Flow of Power",
+      "name_th": "การไหลของพลัง",
+      "description_en": "Passive: Self: HP +50%, Immunity +25%, Rage +50, Defense Penetration Resist +50%",
+      "description_th": "ติดตัว: ตนเอง: HP +50%, ภูมิคุ้มกัน +25%, ค่า Rage +50, ต้านทานการเจาะเกราะ +50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_449.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Gomu Awakening [3]",
+      "name_th": "โกมุตื่นขึ้น [3]",
+      "description_en": "Passive: At the start of each round, 75% chance to create Rage Fire to the 2 allies with the highest ATK for 1 rounds. (Rage Fire: while it exists, whenever damage is taken (including normal attacks, Rage and damaging passives, excluding DOT DMG), reduces the enemy team's True DMG by 5% and creates 1 stack(s) Flame for them for 3 rounds, with max damage based on the ATK of the Mark owner, Rage Fire does not stack). Self has 75% chance to be immune to damage for 2 enemy action rounds.",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น มีโอกาส 75% ที่จะสร้าง Rage Fire ให้กับพันธมิตร 2 รายที่มี ATK สูงสุดเป็นเวลา 1 เทิร์น (Rage Fire: ในขณะที่มีอยู่ เมื่อใดก็ตามที่ได้รับความเสียหาย (รวมถึงการโจมตีปกติ Rage และพาสซีฟที่สร้างความเสียหาย ไม่รวม DOT DMG) จะลด DMG จริงของทีมศัตรูลง 5% และสร้าง 1 สแต็กเปลวไฟให้พวกเขาเป็นเวลา 3 เทิร์น โดยสร้างความเสียหายสูงสุดตาม ATK ของเจ้าของเครื่องหมาย Rage Fire จะไม่สแต็ก) ตนเองมีโอกาส 75% ที่จะต้านทานความเสียหายเป็นเวลา 2 เทิร์นการกระทำของศัตรู",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Conqueror's Spirit [3]",
+      "name_th": "วิญญาณผู้พิชิต [3]",
+      "description_en": "Passive: When HP drops below 30%, self removes all debuff effects, recovers 300 Rage and becomes immune to damage for 5 of the enemy's action turn(s). (Triggers 1 time(s) per battle)",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% ตัวเองจะลบเอฟเฟกต์ดีบัฟทั้งหมด ฟื้นฟู 300 Rage และได้รับภูมิคุ้มกันต่อความเสียหายเป็นเวลา 5 เทิร์นการกระทำของศัตรู (ทริกเกอร์ 1 ครั้งต่อการต่อสู้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_451.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Giant Rubber Rocket [3]",
+      "description": "Rage: Deals damage 2 time(s) 105% ATK, applying 1-2 stacks each time Flame to the attacked target for 3 rounds. (Flame: at the end of the round, deals direct damage equal to 5% of Max HP, max 1500% ATK self, cannot be dispelled by normal effects). Allies have 75% chance to receive Rage Fire 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_448.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Flow of Power",
+      "description": "Passive: Self: HP +50%, Immunity +25%, Rage +50, Defense Penetration Resist +50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_449.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Gomu Awakening [3]",
+      "description": "Passive: At the start of each round, 75% chance to create Rage Fire to the 2 allies with the highest ATK for 1 rounds. (Rage Fire: while it exists, whenever damage is taken (including normal attacks, Rage and damaging passives, excluding DOT DMG), reduces the enemy team's True DMG by 5% and creates 1 stack(s) Flame for them for 3 rounds, with max damage based on the ATK of the Mark owner, Rage Fire does not stack). Self has 75% chance to be immune to damage for 2 enemy action rounds.",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Conqueror's Spirit [3]",
+      "description": "Passive: When HP drops below 30%, self removes all debuff effects, recovers 300 Rage and becomes immune to damage for 5 of the enemy's action turn(s). (Triggers 1 time(s) per battle)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_451.png"
+    }
+  ]
+}

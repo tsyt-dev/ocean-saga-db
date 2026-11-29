@@ -1,0 +1,90 @@
+{
+  "id": "char-086",
+  "slug": "hina",
+  "name_en": "Hina",
+  "name_th": "Hina",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hina__165__Kartu.png",
+  "stats": {
+    "ATK": 12098,
+    "HP": 84599,
+    "DEF": 923,
+    "SPD": 839
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Spike Pit [3]",
+      "name_th": "สไปค์พิท [3]",
+      "description_en": "Rage: Deals damage (69% ATK) the enemy team with 20% chance to freeze enemies for 2 round(s)",
+      "description_th": "โกรธ: สร้างความเสียหาย (69% ATK) ทีมศัตรู โดยมีโอกาส 20% ที่จะทำให้ศัตรูแช่แข็งเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_48.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[2] Quang Uy",
+      "name_th": "[2] กวาง อุย",
+      "description_en": "Passive: Increase self 30% ATK and 30% HP",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30% และ HP 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_191.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Freeze [2]",
+      "name_th": "แช่แข็ง [2]",
+      "description_en": "Passive: On Basic Attack, 25% chance to freeze the enemy for 1 round(s)",
+      "description_th": "ติดตัว: ในการโจมตีปกติ มีโอกาส 25% ที่จะแช่แข็งศัตรูเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dungeon [2]",
+      "name_th": "ดันเจี้ยน [2]",
+      "description_en": "Passive: After death, each enemy has a 10% chance to be frozen for 2 round(s)",
+      "description_th": "ติดตัว: หลังจากตาย ศัตรูแต่ละคนมีโอกาส 10% ที่จะถูกแช่แข็งเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Spike Pit [3]",
+      "description": "Rage: Deals damage (69% ATK) the enemy team with 20% chance to freeze enemies for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_48.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[2] Quang Uy",
+      "description": "Passive: Increase self 30% ATK and 30% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_191.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Freeze [2]",
+      "description": "Passive: On Basic Attack, 25% chance to freeze the enemy for 1 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Dungeon [2]",
+      "description": "Passive: After death, each enemy has a 10% chance to be frozen for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
+    }
+  ]
+}

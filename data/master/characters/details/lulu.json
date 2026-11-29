@@ -1,0 +1,56 @@
+{
+  "id": "char-132",
+  "slug": "lulu",
+  "name_en": "Lulu",
+  "name_th": "Lulu",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Lulu__198__Kartu.png",
+  "stats": {
+    "ATK": 649,
+    "HP": 5381,
+    "DEF": 400,
+    "SPD": 457
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Chaos Sword [1]",
+      "name_th": "ดาบแห่งความโกลาหล [1]",
+      "description_en": "Rage: Deals damage (180% ATK) 1 random back-line enemies and increase own Block by 15% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) สุ่มศัตรู 1 ตัวในแนวหลัง และเพิ่ม Block ของตัวเอง 15% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_37.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fury [1]",
+      "name_th": "โกรธ [1]",
+      "description_en": "Passive: When below 30% HP, instantly gains 64% Defense Penetration for 3 round(s) (triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 30% จะได้รับการเจาะเกราะป้องกัน 64% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Chaos Sword [1]",
+      "description": "Rage: Deals damage (180% ATK) 1 random back-line enemies and increase own Block by 15% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_37.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Fury [1]",
+      "description": "Passive: When below 30% HP, instantly gains 64% Defense Penetration for 3 round(s) (triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
+    }
+  ]
+}

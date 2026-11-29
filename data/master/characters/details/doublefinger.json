@@ -1,0 +1,56 @@
+{
+  "id": "char-065",
+  "slug": "doublefinger",
+  "name_en": "Doublefinger",
+  "name_th": "Doublefinger",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Doublefinger__211__Kartu.png",
+  "stats": {
+    "ATK": 895,
+    "HP": 5826,
+    "DEF": 365,
+    "SPD": 434
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cat Claw [1]",
+      "name_th": "เล็บแมว [1]",
+      "description_en": "Rage: Deals damage (100% ATK) If the enemy is in the front line, reduce Defense by 21% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) หากศัตรูอยู่ในแนวหน้า ลดพลังป้องกัน 21% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_693.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Silence [1]",
+      "name_th": "ความเงียบ [1]",
+      "description_en": "Passive: Basic Attack has a 20% chance to silence for 1 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 20% ที่จะเงียบเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cat Claw [1]",
+      "description": "Rage: Deals damage (100% ATK) If the enemy is in the front line, reduce Defense by 21% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_693.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Silence [1]",
+      "description": "Passive: Basic Attack has a 20% chance to silence for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
+    }
+  ]
+}

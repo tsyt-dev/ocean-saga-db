@@ -1,0 +1,39 @@
+{
+  "id": "char-060",
+  "slug": "dalton",
+  "name_en": "Dalton",
+  "name_th": "Dalton",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Dalton__214__Kartu.png",
+  "stats": {
+    "ATK": 646,
+    "HP": 2679,
+    "DEF": 271,
+    "SPD": 348
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dive Bomb [1]",
+      "name_th": "ไดฟ์บอมบ์ [1]",
+      "description_en": "Rage: Deals damage (90% ATK) 1 random enemies and freeze for 2 round(s).",
+      "description_th": "โกรธ: สร้างความเสียหาย (90% ATK) ศัตรู 1 ตัวแบบสุ่ม และแช่แข็งเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_27.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dive Bomb [1]",
+      "description": "Rage: Deals damage (90% ATK) 1 random enemies and freeze for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_27.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-028",
+  "slug": "blamenco",
+  "name_en": "Blamenco",
+  "name_th": "Blamenco",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Blamenco__157__Kartu.png",
+  "stats": {
+    "ATK": 8359,
+    "HP": 110943,
+    "DEF": 864,
+    "SPD": 891
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sledgehammer [3]",
+      "name_th": "ค้อนขนาดใหญ่ [3]",
+      "description_en": "Rage: Deals damage (147% ATK) front-line enemies with 40% chance to freeze each enemy for 2 round(s). Also heal 3 random allies (180% ATK)",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (147% ATK) ศัตรูในแนวหน้า โดยมีโอกาส 40% ที่จะทำให้ศัตรูแต่ละตัวแข็งตัวเป็นเวลา 2 เทิร์น รักษาพันธมิตรแบบสุ่ม 3 คนด้วย (180% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_29.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Jinling [2]",
+      "name_th": "จินหลิง [2]",
+      "description_en": "Passive: Self: HP +30% and Accuracy +30%",
+      "description_th": "ติดตัว: ตนเอง: HP +30% และความแม่นยำ +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Joyful Dance [3]",
+      "name_th": "เต้นรำอย่างสนุกสนาน [3]",
+      "description_en": "Passive: When HP is below 30%, increases (85% ATK) for 3 rounds (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 30% จะเพิ่ม (85% ATK) เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [2]",
+      "name_th": "การฟื้นตัว [2]",
+      "description_en": "Passive: Basic Attack heals 1 random allies equal to (90% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติจะรักษาพันธมิตร 1 คนแบบสุ่มเท่ากับ (90% ATK)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sledgehammer [3]",
+      "description": "Rage: Deals damage (147% ATK) front-line enemies with 40% chance to freeze each enemy for 2 round(s). Also heal 3 random allies (180% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_29.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Jinling [2]",
+      "description": "Passive: Self: HP +30% and Accuracy +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Joyful Dance [3]",
+      "description": "Passive: When HP is below 30%, increases (85% ATK) for 3 rounds (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Recovery [2]",
+      "description": "Passive: Basic Attack heals 1 random allies equal to (90% ATK)",
+      "icon_url": ""
+    }
+  ]
+}

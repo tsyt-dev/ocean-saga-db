@@ -1,0 +1,90 @@
+{
+  "id": "char-234",
+  "slug": "zoro-s",
+  "name_en": "Zoro - S",
+  "name_th": "Zoro - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Zoro-S__69__Kartu.png",
+  "stats": {
+    "ATK": 30991,
+    "HP": 722661,
+    "DEF": 1502,
+    "SPD": 1234
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dragon Tornado [3]",
+      "name_th": "ดราก้อนทอร์นาโด [3]",
+      "description_en": "Rage: Deals damage (140% ATK) 4 random enemies. Commander enemies will be stunned for 2 round(s) and bleed for (180% ATK) for 1 rounds.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (140% ATK) ศัตรู 4 ตัวแบบสุ่ม ศัตรูผู้บัญชาการจะถูกสตัน 2 เทิร์น และเลือดออก (180% ATK) เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_10.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Madness [3]",
+      "name_th": "ความบ้าคลั่ง [3]",
+      "description_en": "Passive: Self: Defense Penetration +40%, ATK +25% and HP +15%",
+      "description_th": "ติดตัว: ตัวเอง: เจาะเกราะ +40%, ATK +25% และ HP +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sure Kill [3]",
+      "name_th": "ชัวร์คิล [3]",
+      "description_en": "Passive: Basic Attack deals damage (130% ATK) the enemy with the lowest HP and reduce Defense by 20% for 3 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (130% ATK) ศัตรูที่มี HP ต่ำสุด และลดพลังป้องกัน 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Draw Sword [3]",
+      "name_th": "ชักดาบ [3]",
+      "description_en": "Passive: When HP drops below 80%, gains 40% Defense Penetration and 20% Crit. Also heals for (400% ATK) for 5 rounds (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% จะได้รับค่าเจาะเกราะ 40% และคริติคอล 20% ยังรักษา (400% ATK) เป็นเวลา 5 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_743.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dragon Tornado [3]",
+      "description": "Rage: Deals damage (140% ATK) 4 random enemies. Commander enemies will be stunned for 2 round(s) and bleed for (180% ATK) for 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_10.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Madness [3]",
+      "description": "Passive: Self: Defense Penetration +40%, ATK +25% and HP +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Sure Kill [3]",
+      "description": "Passive: Basic Attack deals damage (130% ATK) the enemy with the lowest HP and reduce Defense by 20% for 3 round(s).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Draw Sword [3]",
+      "description": "Passive: When HP drops below 80%, gains 40% Defense Penetration and 20% Crit. Also heals for (400% ATK) for 5 rounds (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_743.png"
+    }
+  ]
+}

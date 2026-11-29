@@ -1,0 +1,90 @@
+{
+  "id": "char-115",
+  "slug": "kumadori",
+  "name_en": "Kumadori",
+  "name_th": "Kumadori",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Kumadori__188__Kartu.png",
+  "stats": {
+    "ATK": 10952,
+    "HP": 79890,
+    "DEF": 879,
+    "SPD": 906
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Demon Hair [1]",
+      "name_th": "ผมปีศาจ [1]",
+      "description_en": "Rage: Deals damage (105% ATK) 4 random enemies and reduce their Rage by 35.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (105% ATK) ศัตรูแบบสุ่ม 4 ตัว และลดค่า Rageลง 35",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [2]",
+      "name_th": "บูสต์การโจมตี [2]",
+      "description_en": "Passive: Increase self 20% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Reflection [2]",
+      "name_th": "เงาสะท้อน [2]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, gain 6% Skill DMG for 3 round(s) and 30 Rage",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ จะได้รับความเสียหายทักษะ 6% เป็นเวลา 3 เทิร์น และค่า Rage 30 หน่วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_144.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lion Strike [3]",
+      "name_th": "สิงโตสไตรค์ [3]",
+      "description_en": "Passive: Basic Attack grants self 30 Rage and 7% Skill DMG for 3 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติทำให้ตนเองได้รับ Rage 30 หน่วย และ DMG ทักษะ 7% เป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Demon Hair [1]",
+      "description": "Rage: Deals damage (105% ATK) 4 random enemies and reduce their Rage by 35.",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [2]",
+      "description": "Passive: Increase self 20% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Reflection [2]",
+      "description": "Passive: When taking Rage & Basic Attack damage, gain 6% Skill DMG for 3 round(s) and 30 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_144.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Lion Strike [3]",
+      "description": "Passive: Basic Attack grants self 30 Rage and 7% Skill DMG for 3 round(s).",
+      "icon_url": ""
+    }
+  ]
+}

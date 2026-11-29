@@ -1,0 +1,56 @@
+{
+  "id": "char-149",
+  "slug": "mr-4",
+  "name_en": "Mr 4",
+  "name_th": "Mr 4",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Mr-4__201__Kartu.png",
+  "stats": {
+    "ATK": 818,
+    "HP": 5736,
+    "DEF": 400,
+    "SPD": 434
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Edge Mace [1]",
+      "name_th": "คทาขอบ [1]",
+      "description_en": "Rage: Deals damage (140% ATK) 3 random enemies. Assassin enemies have 40% chance to be petrified for 2 round(s).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (140% ATK) ศัตรู 3 ตัวแบบสุ่ม ศัตรูนักฆ่ามีโอกาส 40% ที่จะทำให้กลายเป็นหินเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_707.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Petrify [1]",
+      "name_th": "กลายเป็นหิน [1]",
+      "description_en": "Passive: Basic Attack has a 10% chance to petrify the enemy for 1 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 10% ที่จะทำให้ศัตรูกลายเป็นหินเป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Edge Mace [1]",
+      "description": "Rage: Deals damage (140% ATK) 3 random enemies. Assassin enemies have 40% chance to be petrified for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_707.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Petrify [1]",
+      "description": "Passive: Basic Attack has a 10% chance to petrify the enemy for 1 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
+    }
+  ]
+}

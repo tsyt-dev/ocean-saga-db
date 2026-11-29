@@ -1,0 +1,90 @@
+{
+  "id": "char-187",
+  "slug": "s-hawk",
+  "name_en": "S-Hawk",
+  "name_th": "S-Hawk",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/S-Hawk__621__Kartu.png",
+  "stats": {
+    "ATK": 80577,
+    "HP": 1468782,
+    "DEF": 2097,
+    "SPD": 1533
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ultimate Slash [3]",
+      "name_th": "อัลติเมท สแลช [3]",
+      "description_en": "Rage: Before attacking, 75% chance to remove the state Stealth of all enemies, then attack all enemies, dealing damage 500% ATK plus direct Ignore-Immortality DMG equal to 500% of the ATK difference between self and the target. Self gains Skill DMG 40% for 4 rounds and recovers 50 Rage.",
+      "description_th": "ค่า Rageเกรี้ยว: ก่อนโจมตี มีโอกาส 75% ที่จะลบสถานะการซ่อนตัวของศัตรูทั้งหมด จากนั้นโจมตีศัตรูทั้งหมด สร้างความเสียหาย 500% ATK บวก DMG เพิกเฉย-อมตะโดยตรง เท่ากับ 500% ของ ATK ความแตกต่างระหว่างตนเองและเป้าหมาย ตนเองได้รับทักษะ DMG 40% เป็นเวลา 4 เทิร์น และฟื้นฟู 50 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_648.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Artificial Fighter [3]",
+      "name_th": "เครื่องบินรบเทียม [3]",
+      "description_en": "Passive: Self: ATK +30%, HP +30%, True DMG +70%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage ignores the target's DMG Cap effect. Basic Attack hits all enemies, dealing damage 250% ATK plus direct Ignore-Immortality DMG equal to 150% of the ATK difference between self and the target, then self gains Defense Penetration 25% for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, HP +30%, True DMG +70%, Rage +50, ความเร็ว +150, ภูมิคุ้มกัน DMG โดยตรง +60% ความเสียหายของคุณจะไม่สนใจเอฟเฟกต์ Cap DMG ของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK บวก DMG เพิกเฉย-อมตะโดยตรง เท่ากับ 150% ของความแตกต่าง ATK ระหว่างตนเองและเป้าหมาย จากนั้นตนเองได้รับการเจาะป้องกัน 25% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_649.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strongest Swordsman [3]",
+      "name_th": "นักดาบที่แข็งแกร่งที่สุด [3]",
+      "description_en": "Passive: At the start of each round, increase ATK by 35% of current Max HP for 1 round(s); the extra ATK cannot be removed or stolen, if self is in Link permanently increase Max HP 70% and True DMG 70%. When self uses Rage, has 40% chance to trigger the Rage skill an extra 1 times; if the Rage skill defeats the target, the trigger chance rises to 80%. (Max 1 triggers per round)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่ม ATK 35% ของ HP สูงสุดปัจจุบันเป็นเวลา 1 เทิร์น พลังโจมตีพิเศษไม่สามารถลบออกหรือขโมยได้ หากตนเองอยู่ในลิงก์ จะเพิ่ม Max HP 70% และ True DMG 70% อย่างถาวร เมื่อตนเองใช้ Rage มีโอกาส 40% ที่จะเรียกใช้ทักษะ Rage เพิ่มเติม 1 ครั้ง หากทักษะ Rage เอาชนะเป้าหมายได้ โอกาสทริกเกอร์จะเพิ่มขึ้นเป็น 80% (สูงสุด 1 ทริกเกอร์ต่อเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_650.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Seraphim Technology [3]",
+      "name_th": "เทคโนโลยีเซราฟิม [3]",
+      "description_en": "Passive: At the start of the battle, self gains a shield that nullifies 7 hit(s) of damage. If in the state of Link, cannot be defeated, is immune to all basic control effects and loses self-control, and increases damage dealt by 100%.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับโล่ที่จะลบล้างความเสียหาย 7 ครั้ง หากอยู่ในสถานะลิงก์ ไม่สามารถเอาชนะได้ มีภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด และสูญเสียการควบคุมตนเอง และเพิ่มความเสียหายที่ทำได้ 100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_651.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ultimate Slash [3]",
+      "description": "Rage: Before attacking, 75% chance to remove the state Stealth of all enemies, then attack all enemies, dealing damage 500% ATK plus direct Ignore-Immortality DMG equal to 500% of the ATK difference between self and the target. Self gains Skill DMG 40% for 4 rounds and recovers 50 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_648.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Artificial Fighter [3]",
+      "description": "Passive: Self: ATK +30%, HP +30%, True DMG +70%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage ignores the target's DMG Cap effect. Basic Attack hits all enemies, dealing damage 250% ATK plus direct Ignore-Immortality DMG equal to 150% of the ATK difference between self and the target, then self gains Defense Penetration 25% for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_649.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Strongest Swordsman [3]",
+      "description": "Passive: At the start of each round, increase ATK by 35% of current Max HP for 1 round(s); the extra ATK cannot be removed or stolen, if self is in Link permanently increase Max HP 70% and True DMG 70%. When self uses Rage, has 40% chance to trigger the Rage skill an extra 1 times; if the Rage skill defeats the target, the trigger chance rises to 80%. (Max 1 triggers per round)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_650.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Seraphim Technology [3]",
+      "description": "Passive: At the start of the battle, self gains a shield that nullifies 7 hit(s) of damage. If in the state of Link, cannot be defeated, is immune to all basic control effects and loses self-control, and increases damage dealt by 100%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_651.png"
+    }
+  ]
+}

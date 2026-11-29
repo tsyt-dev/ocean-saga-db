@@ -1,0 +1,90 @@
+{
+  "id": "char-010",
+  "slug": "aokiji",
+  "name_en": "Aokiji",
+  "name_th": "Aokiji",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Aokiji__140__Kartu.png",
+  "stats": {
+    "ATK": 50923,
+    "HP": 1241611,
+    "DEF": 1528,
+    "SPD": 1233
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ice Ribbon Sword [3]",
+      "name_th": "ดาบริบบิ้นน้ำแข็ง [3]",
+      "description_en": "Rage: Deals damage (198% ATK) 4 random enemies with 60% chance to freeze enemies for 2 round(s), and heal the ally with the lowest HP (1000% ATK) and increase allies' Crit by 20% for 3 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (198% ATK) ศัตรู 4 ตัวแบบสุ่มโดยมีโอกาส 60% ที่จะทำให้ศัตรูแช่แข็งเป็นเวลา 2 เทิร์น และรักษาพันธมิตรที่มี HP ต่ำสุด (1000% ATK) และเพิ่มคริติคอลของพันธมิตร 20% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_236.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ice Slash [3]",
+      "name_th": "ไอซ์ สแลช [3]",
+      "description_en": "Passive: Self: True DMG +60%, ATK +30% and Speed +40",
+      "description_th": "ติดตัว: ตนเอง: สร้างดาเมจแท้ (True DMG) +60%, ATK +30% และความเร็ว +40",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Reappearance [3]",
+      "name_th": "การกลับมาอีกครั้ง [3]",
+      "description_en": "Passive: When dying, instantly revives with 100% HP (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อตาย จะฟื้นคืนชีพทันทีด้วย HP 100% (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_175.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ice Emperor [3]",
+      "name_th": "จักรพรรดิน้ำแข็ง [3]",
+      "description_en": "Passive: Self: Immunity +100%",
+      "description_th": "ติดตัว: ตนเอง: ภูมิคุ้มกัน +100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_235.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ice Ribbon Sword [3]",
+      "description": "Rage: Deals damage (198% ATK) 4 random enemies with 60% chance to freeze enemies for 2 round(s), and heal the ally with the lowest HP (1000% ATK) and increase allies' Crit by 20% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_236.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ice Slash [3]",
+      "description": "Passive: Self: True DMG +60%, ATK +30% and Speed +40",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Reappearance [3]",
+      "description": "Passive: When dying, instantly revives with 100% HP (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_175.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Ice Emperor [3]",
+      "description": "Passive: Self: Immunity +100%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_235.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-140",
+  "slug": "miss-law",
+  "name_en": "Miss Law",
+  "name_th": "Miss Law",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Miss-Law__597__Kartu.png",
+  "stats": {
+    "ATK": 64587,
+    "HP": 1737788,
+    "DEF": 2460,
+    "SPD": 1605
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Perfect Dissection [3]",
+      "name_th": "การผ่าที่สมบูรณ์แบบ [3]",
+      "description_en": "Rage: Converts 75% of the team's current Shield into Max HP for 4 round(s), then deals damage equal to 500% ATK plus 100% of own Max HP to all enemies. After attacking, increase the whole team's True DMG by 40% for 4 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: แปลง 75% ของโล่ปัจจุบันของทีมเป็น Max HP เป็นเวลา 4 เทิร์น จากนั้นสร้างความเสียหายเท่ากับ 500% ATK บวก 100% ของ HP สูงสุดของตัวเอง ให้กับศัตรูทั้งหมด หลังจากโจมตี เพิ่ม True DMG ของทั้งทีม 40% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_616.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pirate Doctor [3]",
+      "name_th": "หมอโจรสลัด [3]",
+      "description_en": "Passive: Self: HP +70%, True DMG +30%, Immunity +30%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK plus 35% of own Max HP, then create a Shield equal to 25% of own Max HP for the whole team for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ดาเมจแท้ (True DMG) +30%, ภูมิคุ้มกัน +30%, ค่า Rage +50, ความเร็ว +150, ภูมิคุ้มกันความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK บวก 35% ของ HP สูงสุดของตัวเอง จากนั้นสร้างโล่เท่ากับ 25% ของ HP สูงสุดของตัวเองสำหรับทั้งทีมเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_617.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sudden Turn [3]",
+      "name_th": "เลี้ยวกะทันหัน [3]",
+      "description_en": "Passive: At the start of each round, create a Shield for the whole team equal to 300% of that ally's ATK for 1 round(s), and inflict the effect Isolation on 1 random enemies for 2 rounds. (Isolation: Cannot create or receive support from allies, including buff effects and Marks and including revives; however, heroes with the same effect Isolation can still support each other, cannot be removed, and do not disappear when defeated).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้างโล่สำหรับทั้งทีมเท่ากับ 300% ของ ATK ของพันธมิตรนั้นเป็นเวลา 1 เทิร์น และสร้างเอฟเฟกต์แยกเดี่ยวกับศัตรู 1 ตัวแบบสุ่มเป็นเวลา 2 เทิร์น (การแยกตัว: ไม่สามารถสร้างหรือรับการสนับสนุนจากพันธมิตรได้ รวมถึงเอฟเฟกต์บัฟ และเครื่องหมาย และรวมถึงการชุบชีวิต อย่างไรก็ตาม ฮีโร่ที่มีเอฟเฟกต์เดียวกัน การแยกตัวยังคงสามารถสนับสนุนซึ่งกันและกัน ไม่สามารถลบออก และไม่หายไปเมื่อพ่ายแพ้)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Room Enhancement [3]",
+      "name_th": "การปรับปรุงห้อง [3]",
+      "description_en": "Passive: While self is alive, the whole team gains the effect of Assist (Assist: Reduces direct damage taken by 25%; this effect is doubled when a Shield is active).",
+      "description_th": "ติดตัว: ขณะที่ตัวเองยังมีชีวิตอยู่ ทั้งทีมจะได้รับเอฟเฟกต์ของ Assist (Assist: ลดความเสียหายโดยตรงที่ได้รับ 25%; เอฟเฟกต์นี้จะเพิ่มเป็นสองเท่าเมื่อโล่ทำงาน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_619.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Perfect Dissection [3]",
+      "description": "Rage: Converts 75% of the team's current Shield into Max HP for 4 round(s), then deals damage equal to 500% ATK plus 100% of own Max HP to all enemies. After attacking, increase the whole team's True DMG by 40% for 4 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_616.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Pirate Doctor [3]",
+      "description": "Passive: Self: HP +70%, True DMG +30%, Immunity +30%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK plus 35% of own Max HP, then create a Shield equal to 25% of own Max HP for the whole team for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_617.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Sudden Turn [3]",
+      "description": "Passive: At the start of each round, create a Shield for the whole team equal to 300% of that ally's ATK for 1 round(s), and inflict the effect Isolation on 1 random enemies for 2 rounds. (Isolation: Cannot create or receive support from allies, including buff effects and Marks and including revives; however, heroes with the same effect Isolation can still support each other, cannot be removed, and do not disappear when defeated).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Room Enhancement [3]",
+      "description": "Passive: While self is alive, the whole team gains the effect of Assist (Assist: Reduces direct damage taken by 25%; this effect is doubled when a Shield is active).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_619.png"
+    }
+  ]
+}

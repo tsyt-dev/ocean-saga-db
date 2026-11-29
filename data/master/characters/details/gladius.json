@@ -1,0 +1,90 @@
+{
+  "id": "char-076",
+  "slug": "gladius",
+  "name_en": "Gladius",
+  "name_th": "Gladius",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Gladius__171__Kartu.png",
+  "stats": {
+    "ATK": 13643,
+    "HP": 67933,
+    "DEF": 879,
+    "SPD": 842
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Blast Barrier [3]",
+      "name_th": "บาเรียระเบิด [3]",
+      "description_en": "Rage: Deals damage (84% ATK) the enemy team",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (84% ATK) ให้กับทีมศัตรู",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_704.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Strong Force [2]",
+      "name_th": "พลังอันแข็งแกร่ง [2]",
+      "description_en": "Passive: Increase self 20% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_124.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Explosive Bullet [2]",
+      "name_th": "กระสุนระเบิด [2]",
+      "description_en": "Passive: Burning enemies take extra damage (35% ATK)",
+      "description_th": "ติดตัว: ศัตรูที่ถูกเผาไหม้จะได้รับความเสียหายเพิ่มเติม (35% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Call Out [2]",
+      "name_th": "โทรออก [2]",
+      "description_en": "Passive: After death, increase (27% ATK) the whole team for 3 rounds",
+      "description_th": "ติดตัว: หลังจากตาย เพิ่ม (27% ATK) ทั้งทีมเป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Blast Barrier [3]",
+      "description": "Rage: Deals damage (84% ATK) the enemy team",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_704.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Strong Force [2]",
+      "description": "Passive: Increase self 20% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_124.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Explosive Bullet [2]",
+      "description": "Passive: Burning enemies take extra damage (35% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Call Out [2]",
+      "description": "Passive: After death, increase (27% ATK) the whole team for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
+    }
+  ]
+}

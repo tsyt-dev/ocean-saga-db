@@ -1,0 +1,90 @@
+{
+  "id": "char-182",
+  "slug": "robin-egghead",
+  "name_en": "Robin Egghead",
+  "name_th": "Robin Egghead",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Robin-Egghead__630__Kartu.png",
+  "stats": {
+    "ATK": 63183,
+    "HP": 1874982,
+    "DEF": 2201,
+    "SPD": 1653
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Giant Hand [3]",
+      "name_th": "มือยักษ์ [3]",
+      "description_en": "Rage: Team: Speed +200 for 4 rounds, you gain 40% Immunity for 4 rounds, then hits all enemies dealing damage equal to 500% ATK, reduces Rage by 35 and inflicts an effect Lock-On the target for 2 rounds. (Lock-On: Before an enemy acts, 45% chance to be bound and unable to act that round, increasing to 90% if the enemy has less than 100 Rage, can be removed).",
+      "description_th": "ท่าไม้ตาย: ทีม: ความเร็ว +200 เป็นเวลา 4 เทิร์น คุณจะได้รับภูมิคุ้มกัน 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมดที่สร้างความเสียหายเท่ากับ 500% ATK ลดค่า Rageลง 35 และสร้างเอฟเฟกต์ล็อคเป้าหมายเป็นเวลา 2 เทิร์น (ล็อคออน: ก่อนที่ศัตรูจะลงมือ มีโอกาส 45% ที่จะถูกมัดและไม่สามารถทำเทิร์นนั้นได้ เพิ่มเป็น 90% หากศัตรูมี Rage น้อยกว่า 100 สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_660.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Treasure of Knowledge [3]",
+      "name_th": "สมบัติแห่งความรู้ [3]",
+      "description_en": "Passive: Self: HP +70%, Immunity +70%, Damage Reduction +30%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK, reduces the target's Rage by 30 with a 40% chance to Stun for 2 round(s).",
+      "description_th": "ติดตัว: ตนเอง: HP +70%, ภูมิคุ้มกัน +70%, ลดความเสียหาย +30%, ค่า Rage +50, ความเร็ว +150, ภูมิคุ้มกันสร้างความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหาย 250% ATK ลดค่า Rageของเป้าหมายลง 30 โดยมีโอกาส 40% ที่จะทำให้ Stun เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_661.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Smart Scholar [3]",
+      "name_th": "นักวิชาการอัจฉริยะ [3]",
+      "description_en": "Passive: At the start of the battle, create a Mark Believer lasts 3 rounds on all enemies; this skill re-triggers after self uses Rage 4 times.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สร้าง Mark Believer เป็นเวลา 3 เทิร์นกับศัตรูทั้งหมด ทักษะนี้จะเริ่มทำงานอีกครั้งหลังจากใช้ Rage ตัวเอง 4 ครั้ง",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_662.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Awakened Ability [3]",
+      "name_th": "ความสามารถปลุกพลัง [3]",
+      "description_en": "Passive: At the start of each round, absorb 25% of the current Rage of Marked enemies Believer, then reduces their Immunity by 40%, Speed by 15% and damage dealt by 25% for 2 round(s). (Believer: When an enemy with this Mark deals damage to the Mark's creator, all damage dealt is converted into healing. If the target's Immunity is higher than own, this effect is nullified).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ดูดซับ 25% ของ Rage of Marked ศัตรู Believer ในปัจจุบัน จากนั้นลดภูมิคุ้มกันลง 40% ความเร็ว 15% และความเสียหายที่สร้าง 25% เป็นเวลา 2 เทิร์น (ผู้ศรัทธา: เมื่อศัตรูที่มีเครื่องหมายนี้สร้างความเสียหายให้กับผู้สร้างเครื่องหมาย ความเสียหายที่สร้างทั้งหมดจะถูกแปลงเป็นการรักษา หากภูมิคุ้มกันของเป้าหมายสูงกว่าตนเอง เอฟเฟกต์นี้จะไร้ผล)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_663.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Giant Hand [3]",
+      "description": "Rage: Team: Speed +200 for 4 rounds, you gain 40% Immunity for 4 rounds, then hits all enemies dealing damage equal to 500% ATK, reduces Rage by 35 and inflicts an effect Lock-On the target for 2 rounds. (Lock-On: Before an enemy acts, 45% chance to be bound and unable to act that round, increasing to 90% if the enemy has less than 100 Rage, can be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_660.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Treasure of Knowledge [3]",
+      "description": "Passive: Self: HP +70%, Immunity +70%, Damage Reduction +30%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack hits all enemies, dealing damage 250% ATK, reduces the target's Rage by 30 with a 40% chance to Stun for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_661.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Smart Scholar [3]",
+      "description": "Passive: At the start of the battle, create a Mark Believer lasts 3 rounds on all enemies; this skill re-triggers after self uses Rage 4 times.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_662.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Awakened Ability [3]",
+      "description": "Passive: At the start of each round, absorb 25% of the current Rage of Marked enemies Believer, then reduces their Immunity by 40%, Speed by 15% and damage dealt by 25% for 2 round(s). (Believer: When an enemy with this Mark deals damage to the Mark's creator, all damage dealt is converted into healing. If the target's Immunity is higher than own, this effect is nullified).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_663.png"
+    }
+  ]
+}

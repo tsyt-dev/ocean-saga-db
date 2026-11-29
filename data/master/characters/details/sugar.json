@@ -1,0 +1,90 @@
+{
+  "id": "char-206",
+  "slug": "sugar",
+  "name_en": "Sugar",
+  "name_th": "Sugar",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sugar__540__Kartu.png",
+  "stats": {
+    "ATK": 124637,
+    "HP": 1022228,
+    "DEF": 1968,
+    "SPD": 1501
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Toy Army [3]",
+      "name_th": "อาร์มี่ของเล่น [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s), then attacks the enemy back line 3 time(s), each dealing damage equal to 200% ATK and has 80%/50%/30%/15% chance to deal 2/3/5/10 times the damage, then has 65% chance to apply the effect Seal the target for 2 rounds (Seal: reduces damage dealt by 40% and disables 1 trigger-type passive skill(s), excluding stat-boosting passives).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูแนวหลัง 3 ครั้ง โดยแต่ละครั้งสร้างความเสียหายเท่ากับ 200% ATK และมีโอกาส 80%/50%/30%/15% ที่จะสร้างความเสียหาย 2/3/5/10 เท่าของความเสียหาย จากนั้นมีโอกาส 65% ที่จะใช้เอฟเฟกต์ ปิดผนึกเป้าหมายเป็นเวลา 2 เทิร์น (ปิดผนึก: ลดความเสียหายที่สร้าง 40% และปิดการใช้งาน 1 ครั้ง) ทักษะติดตัวประเภททริกเกอร์ ไม่รวมความสามารถติดตัวที่เพิ่มค่าสถานะ)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_540.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Donquixote Commander [3]",
+      "name_th": "ผู้บัญชาการดองกี้โฮเต้ [3]",
+      "description_en": "Passive: Self: ATK +70%, True DMG +30%, Defense Penetration +70%, Speed +125, Rage +50, Immunity +30%, Pierce Immunity +70%. Basic Attack hits the back-line enemy, dealing damage equal to 200% ATK and has 70%/50%/30%/15% chance to deal 2/3/5/10 times the damage, plus 60% chance to Silence the target for 2 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, ดาเมจแท้ (True DMG) +30%, เจาะเกราะ +70%, ความเร็ว +125, ค่า Rage +50, ภูมิคุ้มกัน +30%, ภูมิคุ้มกันเจาะทะลุ +70% การโจมตีปกติโจมตีศัตรูในแนวหลัง สร้างความเสียหายเท่ากับ 200% ATK และมีโอกาส 70%/50%/30%/15% ที่จะสร้างความเสียหาย 2/3/5/10 เท่าของความเสียหาย บวกโอกาส 60% ที่จะทำให้เป้าหมายเป็นใบ้เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_541.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Erase Existence [3]",
+      "name_th": "ลบล้างการดำรงอยู่ [3]",
+      "description_en": "Passive: At the start of the battle, places the mark of Control on 2 random back-line enemies, lasting permanently (Control: Cannot create beneficial effects and Marks for allies (including revives) except for self, cannot be removed).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ วางเครื่องหมายควบคุมบนศัตรูแนวหลังแบบสุ่ม 2 ตัว ซึ่งจะคงอยู่ถาวร (การควบคุม: ไม่สามารถสร้างผลประโยชน์และเครื่องหมายสำหรับพันธมิตร (รวมถึงการฟื้นคืนชีพ) ยกเว้นตนเอง ไม่สามารถลบออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_542.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Surprise Gift [3]",
+      "name_th": "ของขวัญเซอร์ไพรส์ [3]",
+      "description_en": "Passive: When taking fatal damage, self gains the effect of Immortal lasts 2 rounds, removes all debuffs and permanently increases Defense Penetration 100% and True DMG 100%.",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายร้ายแรง ตนเองจะได้รับผลของ Immortal เป็นเวลา 2 เทิร์น ลบดีบัฟทั้งหมด และเพิ่มการเจาะเกราะป้องกัน 100% และเพิ่มดาเมจแท้ (True DMG) 100% อย่างถาวร",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Toy Army [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s), then attacks the enemy back line 3 time(s), each dealing damage equal to 200% ATK and has 80%/50%/30%/15% chance to deal 2/3/5/10 times the damage, then has 65% chance to apply the effect Seal the target for 2 rounds (Seal: reduces damage dealt by 40% and disables 1 trigger-type passive skill(s), excluding stat-boosting passives).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_540.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Donquixote Commander [3]",
+      "description": "Passive: Self: ATK +70%, True DMG +30%, Defense Penetration +70%, Speed +125, Rage +50, Immunity +30%, Pierce Immunity +70%. Basic Attack hits the back-line enemy, dealing damage equal to 200% ATK and has 70%/50%/30%/15% chance to deal 2/3/5/10 times the damage, plus 60% chance to Silence the target for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_541.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Erase Existence [3]",
+      "description": "Passive: At the start of the battle, places the mark of Control on 2 random back-line enemies, lasting permanently (Control: Cannot create beneficial effects and Marks for allies (including revives) except for self, cannot be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_542.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Surprise Gift [3]",
+      "description": "Passive: When taking fatal damage, self gains the effect of Immortal lasts 2 rounds, removes all debuffs and permanently increases Defense Penetration 100% and True DMG 100%.",
+      "icon_url": ""
+    }
+  ]
+}

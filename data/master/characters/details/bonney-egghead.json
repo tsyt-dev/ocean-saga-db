@@ -1,0 +1,90 @@
+{
+  "id": "char-032",
+  "slug": "bonney-egghead",
+  "name_en": "Bonney Egghead",
+  "name_th": "Bonney Egghead",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Bonney-Egghead__615__Kartu.png",
+  "stats": {
+    "ATK": 110993,
+    "HP": 1398838,
+    "DEF": 2331,
+    "SPD": 1597
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Happy Memories [3]",
+      "name_th": "ความทรงจำแห่งความสุข [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage 350% ATK plus damage equal to 700% of the Max HP of the enemy with the highest HP (max 3500% of own ATK), then inspire all allies, healing 25% Max HP, gaining 35 Rage and increasing ATK 25% and DEF 25% for 4 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรูทั้งหมด สร้างความเสียหาย 350% ATK บวกความเสียหายเท่ากับ 700% ของ HP สูงสุดของศัตรูที่มี HP สูงสุด (สูงสุด 3500% ของ ATK ของตัวเอง) จากนั้นสร้างแรงบันดาลใจให้พันธมิตรทั้งหมด รักษา HP สูงสุด 25% ได้รับ Rage 35 และเพิ่ม ATK 25% และ DEF 25% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_640.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Worst Generation [3]",
+      "name_th": "รุ่นที่แย่ที่สุด [3]",
+      "description_en": "Passive: Self: ATK +70%, HP +30%, Pierce Immunity +30%, Damage Reduction +30%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's Immortality. Basic Attack hits all enemies dealing damage 150% ATK and reduce the target's Rage by 25.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, HP +30%, ภูมิคุ้มกันเจาะทะลุ +30%, การลดความเสียหาย +30%, ค่า Rage +50, ความเร็ว +150, ภูมิคุ้มกันความเสียหายโดยตรง +60% ความเสียหายของคุณมีโอกาส 50% ที่จะเพิกเฉยต่อความเป็นอมตะของเป้าหมาย การโจมตีปกติโจมตีศัตรูทั้งหมดสร้างความเสียหาย 150% ATK และลด Rage ของเป้าหมายลง 25",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_641.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Toshi Toshi no Mi [3]",
+      "name_th": "โทชิ โทชิ โนะ มิ [3]",
+      "description_en": "Passive: When self uses Rage, all allies gain the effect of Rejuvenate lasts 2 rounds, then apply Aging on the enemy with the highest HP permanently. (Rejuvenate: Reduces damage from DOT effects by 50% and the effect of Max HP reduction effects by 80%). (Aging: Each round, takes direct damage equal to 10% of Max HP, with damage doubling after each round. Cannot be removed, disappears when any enemy is successfully defeated, does not stack, affected by Immunity).",
+      "description_th": "ติดตัว: เมื่อตนเองใช้ Rage พันธมิตรทั้งหมดจะได้รับผลของ Rejuvenate เป็นเวลา 2 เทิร์น จากนั้นใช้งาน Aging กับศัตรูที่มี HP สูงสุดอย่างถาวร (ฟื้นฟู: ลดความเสียหายจากเอฟเฟกต์ DOT ลง 50% และเอฟเฟกต์ลด HP สูงสุดลง 80%) (อายุ: แต่ละเทิร์นจะได้รับความเสียหายโดยตรงเท่ากับ 10% ของ HP สูงสุด โดยความเสียหายจะเพิ่มขึ้นเป็นสองเท่าในแต่ละเทิร์น ไม่สามารถลบออกได้ จะหายไปเมื่อศัตรูถูกกำจัดได้สำเร็จ ไม่ซ้อนทับกัน ได้รับผลกระทบจากภูมิคุ้มกัน)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Copy Ability [3]",
+      "name_th": "ความสามารถในการคัดลอก [3]",
+      "description_en": "Passive: At the start of each round, increase own ATK by 50% for 2 round(s) and 65% chance to gain a random effect Indestructible lasts 1 rounds or Sun God Simulation lasts 2 rounds or receive all of 2. (Sun God Simulation: Reflects all debuffs aimed at self). (Indestructible: Completely immune to damage from all sources)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่ม ATK ของตัวเอง 50% เป็นเวลา 2 เทิร์น และมีโอกาส 65% ที่จะได้รับเอฟเฟกต์แบบสุ่ม ทำลายไม่ได้ เป็นเวลา 1 เทิร์น หรือ Sun God Simulation คงอยู่ 2 เทิร์น หรือรับทั้งหมด 2 เทิร์น (Sun God Simulation: สะท้อนดีบัฟทั้งหมดที่มุ่งเป้าไปที่ตนเอง) (ทำลายไม่ได้: ต้านทานความเสียหายจากทุกแหล่งโดยสมบูรณ์)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_643.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Happy Memories [3]",
+      "description": "Rage: Attack all enemies, dealing damage 350% ATK plus damage equal to 700% of the Max HP of the enemy with the highest HP (max 3500% of own ATK), then inspire all allies, healing 25% Max HP, gaining 35 Rage and increasing ATK 25% and DEF 25% for 4 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_640.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Worst Generation [3]",
+      "description": "Passive: Self: ATK +70%, HP +30%, Pierce Immunity +30%, Damage Reduction +30%, Rage +50, Speed +150, Direct DMG Immunity +60%, your damage has 50% chance to ignore the target's Immortality. Basic Attack hits all enemies dealing damage 150% ATK and reduce the target's Rage by 25.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_641.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Toshi Toshi no Mi [3]",
+      "description": "Passive: When self uses Rage, all allies gain the effect of Rejuvenate lasts 2 rounds, then apply Aging on the enemy with the highest HP permanently. (Rejuvenate: Reduces damage from DOT effects by 50% and the effect of Max HP reduction effects by 80%). (Aging: Each round, takes direct damage equal to 10% of Max HP, with damage doubling after each round. Cannot be removed, disappears when any enemy is successfully defeated, does not stack, affected by Immunity).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Copy Ability [3]",
+      "description": "Passive: At the start of each round, increase own ATK by 50% for 2 round(s) and 65% chance to gain a random effect Indestructible lasts 1 rounds or Sun God Simulation lasts 2 rounds or receive all of 2. (Sun God Simulation: Reflects all debuffs aimed at self). (Indestructible: Completely immune to damage from all sources)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_643.png"
+    }
+  ]
+}

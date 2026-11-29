@@ -1,0 +1,90 @@
+{
+  "id": "char-235",
+  "slug": "zoro-king-of-hell",
+  "name_en": "Zoro King Of Hell",
+  "name_th": "Zoro King Of Hell",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Zoro-King-Of-Hell__576__Kartu.png",
+  "stats": {
+    "ATK": 142248,
+    "HP": 968427,
+    "DEF": 2072,
+    "SPD": 1478
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ippyakusanjo Hiryu Jigoku [3]",
+      "name_th": "อิปปีคุซันโจ ฮิริว จิโกกุ [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s), attacks the single enemy with the lowest HP dealing damage equal to 2000% ATK plus damage equal to 50% of the target's lost HP (max 4000% of own ATK). After attacking, if the target's HP is below 25%, directly Slaughter. (Slaughter: instantly kills the enemy, ignoring immortality, dodge, damage resistance...).",
+      "description_th": "ค่า ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น โจมตีศัตรูเดี่ยวที่มี HP ต่ำสุด สร้างความเสียหายเท่ากับ 2000% ATK บวกกับความเสียหายเท่ากับ 50% ของ HP ที่สูญเสียของเป้าหมาย (สูงสุด 4000% ของ ATK ของตัวเอง) หลังจากโจมตี หาก HP ของเป้าหมายต่ำกว่า 25% จะทำการสังหารโดยตรง (การสังหาร: สังหารศัตรูทันที โดยไม่สนใจความเป็นอมตะ หลบหลีก ต้านทานความเสียหาย...)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Hell Sword Enma [3]",
+      "name_th": "ดาบนรก เอ็นมะ [3]",
+      "description_en": "Passive: Self: ATK +70%, True DMG +70%, Defense Penetration +30%, Rage +50, Speed +150, Direct DMG Immunity +60%, Attacks have a 50% chance to ignore damage-resist effects (Immunity, Immortality,...) of the target. Basic Attack hits the lowest-HP enemy, dealing damage equal to 500% ATK plus 35% of the target's missing HP (max 1000% of your ATK) and reduces the target's ATK by 30% for 3 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, สร้างดาเมจแท้ (True DMG) +70%, เจาะเกราะ +30%, โกรธ +50, ความเร็ว +150, ป้องกันความเสียหายโดยตรง +60%, การโจมตีมีโอกาส 50% ที่จะเพิกเฉยต่อเอฟเฟกต์ต้านทานความเสียหาย (ภูมิคุ้มกัน, ความเป็นอมตะ,...) ของเป้าหมาย การโจมตีปกติโจมตีศัตรูที่มี HP ต่ำสุด สร้างความเสียหายเท่ากับ 500% ATK บวก 35% ของ HP ที่หายไปของเป้าหมาย (สูงสุด 1,000% ของ ATK ของคุณ) และลด ATK ของเป้าหมายลง 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_589.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Conqueror's Haki [3]",
+      "name_th": "ฮาคิของผู้พิชิต [3]",
+      "description_en": "Passive: During the first 3 round(s) of battle, self gains 50% ATK, and when attacked has a 80% chance to be immune to effects and damage from enemies with lower ATK than self (excluding end-of-round damage and marks). If in the front line, the ATK bonus is doubled and self gains 50% Speed; this cannot be removed.",
+      "description_th": "ติดตัว: ในระหว่าง 3 เทิร์นแรกของการต่อสู้ ตัวเองจะได้รับ ATK 50% และเมื่อถูกโจมตีมีโอกาส 80% ที่จะต้านทานต่อเอฟเฟกต์และความเสียหายจากศัตรูที่มี ATK ต่ำกว่าตัวเอง (ไม่รวมความเสียหายและเครื่องหมายเมื่อจบเทิร์น) หากอยู่ในแนวหน้า โบนัส ATK จะเพิ่มเป็นสองเท่าและตัวเองจะได้รับความเร็ว 50% สิ่งนี้ไม่สามารถลบออกได้",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_590.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Decisive Blow [3]",
+      "name_th": "เด็ดขาด [3]",
+      "description_en": "Passive: When self uses Rage, has a 40% chance to trigger the Rage skill 1 additional time(s); if the Rage skill defeats a target, the trigger chance increases to 80%. (Triggers at most 1 time(s) per round)",
+      "description_th": "ติดตัว: เมื่อตัวเองใช้ Rage มีโอกาส 40% ที่จะเรียกใช้ทักษะ Rage เพิ่มเติม 1 ครั้ง; หากทักษะ Rage เอาชนะเป้าหมายได้ โอกาสทริกเกอร์จะเพิ่มขึ้นเป็น 80% (ทริกเกอร์ได้สูงสุด 1 ครั้งต่อเทิร์น)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ippyakusanjo Hiryu Jigoku [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s), attacks the single enemy with the lowest HP dealing damage equal to 2000% ATK plus damage equal to 50% of the target's lost HP (max 4000% of own ATK). After attacking, if the target's HP is below 25%, directly Slaughter. (Slaughter: instantly kills the enemy, ignoring immortality, dodge, damage resistance...).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Hell Sword Enma [3]",
+      "description": "Passive: Self: ATK +70%, True DMG +70%, Defense Penetration +30%, Rage +50, Speed +150, Direct DMG Immunity +60%, Attacks have a 50% chance to ignore damage-resist effects (Immunity, Immortality,...) of the target. Basic Attack hits the lowest-HP enemy, dealing damage equal to 500% ATK plus 35% of the target's missing HP (max 1000% of your ATK) and reduces the target's ATK by 30% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_589.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Conqueror's Haki [3]",
+      "description": "Passive: During the first 3 round(s) of battle, self gains 50% ATK, and when attacked has a 80% chance to be immune to effects and damage from enemies with lower ATK than self (excluding end-of-round damage and marks). If in the front line, the ATK bonus is doubled and self gains 50% Speed; this cannot be removed.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_590.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Decisive Blow [3]",
+      "description": "Passive: When self uses Rage, has a 40% chance to trigger the Rage skill 1 additional time(s); if the Rage skill defeats a target, the trigger chance increases to 80%. (Triggers at most 1 time(s) per round)",
+      "icon_url": ""
+    }
+  ]
+}

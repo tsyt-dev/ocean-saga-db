@@ -1,0 +1,39 @@
+{
+  "id": "char-045",
+  "slug": "cannoneer",
+  "name_en": "Cannoneer",
+  "name_th": "Cannoneer",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Cannoneer__240__Kartu.png",
+  "stats": {
+    "ATK": 164,
+    "HP": 1306,
+    "DEF": 254,
+    "SPD": 225
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Bullet Barrage [1]",
+      "name_th": "กระสุนชุด [1]",
+      "description_en": "Rage: Deals damage (126% ATK) front-line enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (126% ATK) ศัตรูแนวหน้า",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_717.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Bullet Barrage [1]",
+      "description": "Rage: Deals damage (126% ATK) front-line enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_717.png"
+    }
+  ]
+}

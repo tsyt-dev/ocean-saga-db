@@ -1,0 +1,90 @@
+{
+  "id": "char-173",
+  "slug": "queen",
+  "name_en": "Queen",
+  "name_th": "Queen",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Queen__426__Kartu.png",
+  "stats": {
+    "ATK": 51280,
+    "HP": 755079,
+    "DEF": 3885,
+    "SPD": 1123
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Black Flame [3]",
+      "name_th": "เปลวไฟสีดำ [3]",
+      "description_en": "Rage: Deals damage (100% ATK) on 3 enemies with the lowest HP, reduce the target's healing received by 55% for 3 round(s) and create 1 stack(s) of Plague on the target for 3 rounds. (Plague: at the end of each round, deals direct damage equal to 7% of Queen's Max HP). Increases own Defense Penetration Resist by 30% and end-of-round DMG Reduction by 30% for 3 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (100% ATK) ต่อศัตรู 3 ตัวที่มี HP ต่ำสุด ลดการรักษาของเป้าหมายที่ได้รับลง 55% เป็นเวลา 3 เทิร์น และสร้าง 1 สแต็คของ Plague บนเป้าหมายเป็นเวลา 3 เทิร์น (โรคระบาด: เมื่อสิ้นสุดแต่ละเทิร์น จะสร้างความเสียหายโดยตรงเท่ากับ 7% ของ HP สูงสุดของราชินี) เพิ่มค่าต้านทานการเจาะเกราะของตัวเอง 30% และลดความเสียหายเมื่อจบเทิร์น 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_368.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mechanical Body [3]",
+      "name_th": "ตัวเครื่องกล [3]",
+      "description_en": "Passive: Self: ATK +20%, HP +30%, Rage +50, Healing Received +30%",
+      "description_th": "ติดตัว: ตนเอง: ATK +20%, HP +30%, Rage +50, ได้รับการรักษา +30%",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ancient Dinosaur [3]",
+      "name_th": "ไดโนเสาร์โบราณ [3]",
+      "description_en": "Passive: Basic Attack hits 2 enemies with the lowest HP, creating 1 stack(s) of Plague on the target for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรู 2 ตัวที่มี HP ต่ำสุด สร้าง 1 สแต็กของ Plague บนเป้าหมายเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_370.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Plague Disaster [3]",
+      "name_th": "ภัยพิบัติกาฬโรค [3]",
+      "description_en": "Passive: When hit by Basic Attacks and Rage, applies 1 stack(s) of Plague on the attacker for 2 rounds.",
+      "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติและค่า Rage จะทำให้ผู้โจมตีติดโรคระบาด 1 สแต็กเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_371.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Black Flame [3]",
+      "description": "Rage: Deals damage (100% ATK) on 3 enemies with the lowest HP, reduce the target's healing received by 55% for 3 round(s) and create 1 stack(s) of Plague on the target for 3 rounds. (Plague: at the end of each round, deals direct damage equal to 7% of Queen's Max HP). Increases own Defense Penetration Resist by 30% and end-of-round DMG Reduction by 30% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_368.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Mechanical Body [3]",
+      "description": "Passive: Self: ATK +20%, HP +30%, Rage +50, Healing Received +30%",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Ancient Dinosaur [3]",
+      "description": "Passive: Basic Attack hits 2 enemies with the lowest HP, creating 1 stack(s) of Plague on the target for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_370.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Plague Disaster [3]",
+      "description": "Passive: When hit by Basic Attacks and Rage, applies 1 stack(s) of Plague on the attacker for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_371.png"
+    }
+  ]
+}

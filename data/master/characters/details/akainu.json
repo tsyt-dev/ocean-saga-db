@@ -1,0 +1,90 @@
+{
+  "id": "char-007",
+  "slug": "akainu",
+  "name_en": "Akainu",
+  "name_th": "Akainu",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T4",
+  "portrait": "/assets/characters/Akainu__143__Kartu.png",
+  "stats": {
+    "ATK": 66303,
+    "HP": 1206660,
+    "DEF": 1579,
+    "SPD": 1214
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Lava Rain [3]",
+      "name_th": "ลาวาเรน [3]",
+      "description_en": "Rage: Deals damage (115% ATK) the enemy team, inflicting burn (100% ATK) 3 round(s) and increase own Skill DMG by 50%",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (115% ATK) ทีมศัตรู ทำให้เกิดการเผาไหม้ (100% ATK) 3 เทิร์น และเพิ่ม DMG ทักษะของตัวเอง 50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_234.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Flame Nine [3]",
+      "name_th": "เฟลมไนน์ [3]",
+      "description_en": "Passive: Self gains 62,5% skill damage, 30% ATK and 40% HP",
+      "description_th": "ติดตัว: ตนเองได้รับความเสียหายจากทักษะ 62.5%, ATK 30% และ HP 40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_167.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Yang Resolve [3]",
+      "name_th": "หยางรีโซลฟ์ [3]",
+      "description_en": "Passive: On basic attack, increases (20% ATK) and 15 Speed for 3 round(s)",
+      "description_th": "ติดตัว: ในการโจมตีปกติ เพิ่ม (20% ATK) และความเร็ว 15 หน่วยเป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_184.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poplar Tree [3]",
+      "name_th": "ต้นป็อปลาร์ [3]",
+      "description_en": "Passive: When an ally uses a skill, self gains 20% skill damage and 30 Rage",
+      "description_th": "ติดตัว: เมื่อพันธมิตรใช้ทักษะ ตนเองจะได้รับความเสียหายจากทักษะ 20% และ Rage 30 หน่วย",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Lava Rain [3]",
+      "description": "Rage: Deals damage (115% ATK) the enemy team, inflicting burn (100% ATK) 3 round(s) and increase own Skill DMG by 50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_234.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Flame Nine [3]",
+      "description": "Passive: Self gains 62,5% skill damage, 30% ATK and 40% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_167.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Yang Resolve [3]",
+      "description": "Passive: On basic attack, increases (20% ATK) and 15 Speed for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_184.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Poplar Tree [3]",
+      "description": "Passive: When an ally uses a skill, self gains 20% skill damage and 30 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    }
+  ]
+}

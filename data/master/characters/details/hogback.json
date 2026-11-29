@@ -1,0 +1,73 @@
+{
+  "id": "char-087",
+  "slug": "hogback",
+  "name_en": "Hogback",
+  "name_th": "Hogback",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hogback__199__Kartu.png",
+  "stats": {
+    "ATK": 924,
+    "HP": 4918,
+    "DEF": 400,
+    "SPD": 473
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Summon [1]",
+      "name_th": "อัญเชิญ [1]",
+      "description_en": "Rage: Deals damage (160% ATK) 1 random enemies and heal the ally with the lowest HP (75% ATK)",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (160% ATK) สุ่มศัตรู 1 ตัว และรักษาพันธมิตรที่มี HP ต่ำสุด (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_728.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Magic Attack [1]",
+      "name_th": "เวทย์โจมตี [1]",
+      "description_en": "Passive: Self: Skill DMG +37,5%",
+      "description_th": "ติดตัว: ตนเอง: ทักษะ DMG +37,5%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_152.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Praise and Disperse [1]",
+      "name_th": "สรรเสริญและแยกย้ายกันไป [1]",
+      "description_en": "Passive: Basic Attack reduces (5% ATK) enemies for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติจะลดศัตรู (5% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Summon [1]",
+      "description": "Rage: Deals damage (160% ATK) 1 random enemies and heal the ally with the lowest HP (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_728.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Magic Attack [1]",
+      "description": "Passive: Self: Skill DMG +37,5%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_152.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Praise and Disperse [1]",
+      "description": "Passive: Basic Attack reduces (5% ATK) enemies for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
+    }
+  ]
+}

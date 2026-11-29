@@ -1,0 +1,90 @@
+{
+  "id": "char-097",
+  "slug": "jinbe",
+  "name_en": "Jinbe",
+  "name_th": "Jinbe",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "T5",
+  "portrait": "/assets/characters/Jinbe__86__Kartu.png",
+  "stats": {
+    "ATK": 46295,
+    "HP": 719547,
+    "DEF": 1657,
+    "SPD": 1099
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Shockwave Punch [3]",
+      "name_th": "ช็อคเวฟพันช์ [3]",
+      "description_en": "Rage: Deals damage (190% ATK) 3 random back-line enemies and heal all allies (220% ATK) 3 round(s). Also 30% chance to increase healing effect to (350% ATK).",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (190% ATK) สุ่มศัตรู 3 ตัวในแนวหลัง และรักษาพันธมิตรทั้งหมด (220% ATK) 3 เทิร์น มีโอกาส 30% ที่จะเพิ่มเอฟเฟกต์การรักษาเป็น (350% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_21.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Fish-Man Karate",
+      "name_th": "[3] ฟิชแมนคาราเต้",
+      "description_en": "Passive: On Basic Attack, cause bleed equal to (150% ATK) 1 round(s) and heal 1 random ally(ies) for (100% ATK) for 3 rounds",
+      "description_th": "ติดตัว: ในการโจมตีปกติ ทำให้เลือดออกเท่ากับ (150% ATK) 1 เทิร์น และรักษาพันธมิตรแบบสุ่ม 1 ราย (100% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_723.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Water Stream [3]",
+      "name_th": "ธารน้ำ [3]",
+      "description_en": "Passive: Self: HP +35% and ATK +25%",
+      "description_th": "ติดตัว: ตนเอง: HP +35% และ ATK +25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_214.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blessing of the Sea [3]",
+      "name_th": "พรแห่งท้องทะเล [3]",
+      "description_en": "Passive: When HP drops below 30%, heals our team for (135% ATK) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% จะรักษาทีมของเราเป็น (135% ATK) (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Shockwave Punch [3]",
+      "description": "Rage: Deals damage (190% ATK) 3 random back-line enemies and heal all allies (220% ATK) 3 round(s). Also 30% chance to increase healing effect to (350% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_21.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Fish-Man Karate",
+      "description": "Passive: On Basic Attack, cause bleed equal to (150% ATK) 1 round(s) and heal 1 random ally(ies) for (100% ATK) for 3 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_723.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Water Stream [3]",
+      "description": "Passive: Self: HP +35% and ATK +25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_214.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Blessing of the Sea [3]",
+      "description": "Passive: When HP drops below 30%, heals our team for (135% ATK) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
+    }
+  ]
+}

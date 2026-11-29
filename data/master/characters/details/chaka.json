@@ -1,0 +1,56 @@
+{
+  "id": "char-051",
+  "slug": "chaka",
+  "name_en": "Chaka",
+  "name_th": "Chaka",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Chaka__209__Kartu.png",
+  "stats": {
+    "ATK": 856,
+    "HP": 5381,
+    "DEF": 379,
+    "SPD": 473
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Strike Kick [1]",
+      "name_th": "สไตรค์คิก [1]",
+      "description_en": "Rage: Deals damage (160% ATK) If the enemy's role is, heal 1 random front-line allies (75% ATK)",
+      "description_th": "โกรธ: สร้างความเสียหาย (160% ATK) หากบทบาทของศัตรูคือ สุ่มรักษาพันธมิตรแนวหน้า 1 คน (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_6.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [1]",
+      "name_th": "ฟื้นฟู [1]",
+      "description_en": "Passive: Basic Attack has a 80% chance to self-heal equal to (25% ATK)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 80% ที่จะรักษาตัวเองเท่ากับ (25% ATK)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Strike Kick [1]",
+      "description": "Rage: Deals damage (160% ATK) If the enemy's role is, heal 1 random front-line allies (75% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_6.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Recovery [1]",
+      "description": "Passive: Basic Attack has a 80% chance to self-heal equal to (25% ATK)",
+      "icon_url": ""
+    }
+  ]
+}

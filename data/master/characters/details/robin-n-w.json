@@ -1,0 +1,90 @@
+{
+  "id": "char-183",
+  "slug": "robin-n-w",
+  "name_en": "Robin N.W",
+  "name_th": "Robin N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Robin-N-W__336__Kartu.png",
+  "stats": {
+    "ATK": 35873,
+    "HP": 1075359,
+    "DEF": 1683,
+    "SPD": 1398
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Hundred Flowers Bloom [3]",
+      "name_th": "ร้อยดอกไม้บาน [3]",
+      "description_en": "Rage: Attack 3 enemies with the highest ATK, dealing damage (200% ATK), reduces the target's Rage by 35. Also applies a Mark Tu Hua on the target for 2 rounds.(Tu Hua: reduces Rage recovery from all sources by 25%).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตีศัตรู 3 ตัวด้วย ATK สูงสุด สร้างความเสียหาย (200% ATK) ลดค่า Rageของเป้าหมายลง 35 และยังใช้ Mark Tu Hua กับเป้าหมายเป็นเวลา 2 เทิร์น (Tu Hua: ลดการฟื้นฟูค่า Rageจากทุกแหล่งลง 25%)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Archaeology Expert [3]",
+      "name_th": "ผู้เชี่ยวชาญด้านโบราณคดี [3]",
+      "description_en": "Passive: HP +25%, Rage +50, Speed +60, Damage Reduction +15%",
+      "description_th": "ติดตัว: HP +25%, ค่า Rage +50, ความเร็ว +60, ลดความเสียหาย +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Child of the Devil [3]",
+      "name_th": "ลูกปีศาจ [3]",
+      "description_en": "Passive: Basic Attack hits the target with the highest ATK and reduces the target's Rage by 35.",
+      "description_th": "ติดตัว: การโจมตีปกติโจมตีเป้าหมายด้วย ATK สูงสุด และลด Rage ของเป้าหมายลง 35",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_289.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blooming Fruit [3]",
+      "name_th": "ผลไม้บาน [3]",
+      "description_en": "Passive: At the start of the battle, increase the whole team's Defense by 100% for 2 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มพลังป้องกันของทีมทั้งหมด 100% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Hundred Flowers Bloom [3]",
+      "description": "Rage: Attack 3 enemies with the highest ATK, dealing damage (200% ATK), reduces the target's Rage by 35. Also applies a Mark Tu Hua on the target for 2 rounds.(Tu Hua: reduces Rage recovery from all sources by 25%).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Archaeology Expert [3]",
+      "description": "Passive: HP +25%, Rage +50, Speed +60, Damage Reduction +15%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Child of the Devil [3]",
+      "description": "Passive: Basic Attack hits the target with the highest ATK and reduces the target's Rage by 35.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_289.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Blooming Fruit [3]",
+      "description": "Passive: At the start of the battle, increase the whole team's Defense by 100% for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
+    }
+  ]
+}

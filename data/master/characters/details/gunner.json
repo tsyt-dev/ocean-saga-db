@@ -1,0 +1,39 @@
+{
+  "id": "char-079",
+  "slug": "gunner",
+  "name_en": "Gunner",
+  "name_th": "Gunner",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Gunner__239__Kartu.png",
+  "stats": {
+    "ATK": 328,
+    "HP": 1451,
+    "DEF": 249,
+    "SPD": 292
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gem Bullet [1]",
+      "name_th": "กระสุนอัญมณี [1]",
+      "description_en": "Rage: Deals damage (100% ATK) enemies and inflict bleed (48% ATK) for 2 rounds",
+      "description_th": "โกรธ: สร้างความเสียหาย (100% ATK) ศัตรูและทำให้เลือดออก (48% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_696.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gem Bullet [1]",
+      "description": "Rage: Deals damage (100% ATK) enemies and inflict bleed (48% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_696.png"
+    }
+  ]
+}

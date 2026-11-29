@@ -1,0 +1,90 @@
+{
+  "id": "char-228",
+  "slug": "yonko-buggy",
+  "name_en": "Yonko Buggy",
+  "name_th": "Yonko Buggy",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "B",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Yonko-Buggy__477__Kartu.png",
+  "stats": {
+    "ATK": 49408,
+    "HP": 1509132,
+    "DEF": 2849,
+    "SPD": 1388
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Grand Transformation [3]",
+      "name_th": "การเปลี่ยนแปลงครั้งยิ่งใหญ่ [3]",
+      "description_en": "Rage: Increases own Immunity by 50% for 2 round(s) and creates 2 stack(s) Shield to the whole team for 3 rounds. Then deal damage equal to 50% of own Max HP to the 2 enemies with the lowest HP. (Shield: each stack absorbs damage equal to 25% of the Max HP of the shield's creator).",
+      "description_th": "ท่าไม้ตาย: เพิ่มภูมิคุ้มกันของตัวเอง 50% เป็นเวลา 2 เทิร์น และสร้างโล่ 2 สแต็กให้กับทั้งทีมเป็นเวลา 3 เทิร์น จากนั้นสร้างความเสียหายเท่ากับ 50% ของ HP สูงสุดของตัวเองแก่ศัตรู 2 ตัวที่มี HP ต่ำสุด (โล่: แต่ละกองจะดูดซับความเสียหายเท่ากับ 25% ของ HP สูงสุดของผู้สร้างโล่)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_456.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Clown King's Voyage [3]",
+      "name_th": "การเดินทางของราชาตัวตลก [3]",
+      "description_en": "Passive: Self: HP +50%, Rage +50, Speed +100, Dodge +50% (excludes end-of-round damage). Basic Attack hits the 2 lowest-HP enemies 3 times, each hit dealing damage equal to 30% of your Max HP.",
+      "description_th": "ติดตัว: ตนเอง: HP +50%, Rage +50, ความเร็ว +100, Dodge +50% (ไม่รวมความเสียหายเมื่อจบเทิร์น) การโจมตีปกติโจมตีศัตรูที่มี HP ต่ำสุด 2 ตัว 3 ครั้ง โดยการโจมตีแต่ละครั้งจะสร้างความเสียหายเท่ากับ 30% ของ HP สูงสุดของคุณ",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Bara Bara Fruit [3]",
+      "name_th": "บารา ผลไม้บารา [3]",
+      "description_en": "Passive: At the start of each round, team members have 50% chance to gain 1 stack(s) of Shield 3 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สมาชิกในทีมมีโอกาส 50% ที่จะได้รับโล่ 1 สแต็ก 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_458.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Unlucky Saint [3]",
+      "name_th": "นักบุญผู้โชคร้าย [3]",
+      "description_en": "Passive: Each time 1 buffs or debuffs are attempted on self (including stat increases/decreases, marks of all kinds, etc., whether or not they succeed), 35% chance to permanently increase Max HP by 1%.",
+      "description_th": "ติดตัว: แต่ละครั้งที่มีการพยายามบัฟหรือดีบัฟ 1 ครั้งกับตัวเอง (รวมถึงการเพิ่ม/ลดสถานะ เครื่องหมายทุกชนิด ฯลฯ ไม่ว่าจะสำเร็จหรือไม่ก็ตาม) มีโอกาส 35% ที่จะเพิ่ม Max HP อย่างถาวร 1%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_459.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Grand Transformation [3]",
+      "description": "Rage: Increases own Immunity by 50% for 2 round(s) and creates 2 stack(s) Shield to the whole team for 3 rounds. Then deal damage equal to 50% of own Max HP to the 2 enemies with the lowest HP. (Shield: each stack absorbs damage equal to 25% of the Max HP of the shield's creator).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_456.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Clown King's Voyage [3]",
+      "description": "Passive: Self: HP +50%, Rage +50, Speed +100, Dodge +50% (excludes end-of-round damage). Basic Attack hits the 2 lowest-HP enemies 3 times, each hit dealing damage equal to 30% of your Max HP.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Bara Bara Fruit [3]",
+      "description": "Passive: At the start of each round, team members have 50% chance to gain 1 stack(s) of Shield 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_458.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Unlucky Saint [3]",
+      "description": "Passive: Each time 1 buffs or debuffs are attempted on self (including stat increases/decreases, marks of all kinds, etc., whether or not they succeed), 35% chance to permanently increase Max HP by 1%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_459.png"
+    }
+  ]
+}

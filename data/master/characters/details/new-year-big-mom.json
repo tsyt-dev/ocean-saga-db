@@ -1,0 +1,90 @@
+{
+  "id": "char-159",
+  "slug": "new-year-big-mom",
+  "name_en": "New Year Big Mom",
+  "name_th": "New Year Big Mom",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/New-Year-Big-Mom__525__Kartu.png",
+  "stats": {
+    "ATK": 95310,
+    "HP": 968427,
+    "DEF": 2201,
+    "SPD": 1491
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Misery Terror [3]",
+      "name_th": "ความหวาดกลัวอันน่าหวาดหวั่น [3]",
+      "description_en": "Rage: Attack 3 targets with the highest HP, dealing damage equal to 600% ATK plus direct damage equal to 20% of the target's Max HP (max 1500% of own ATK); the enemy with the highest HP takes double damage. Then self enters Stealth for 2 rounds. (Stealth: cannot be targeted except by single-target damage; this effect is nullified if self is the only one alive or all allies have this state).",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตี 3 เป้าหมายที่มี HP สูงสุด สร้างความเสียหายเท่ากับ 600% ATK บวกกับความเสียหายโดยตรงเท่ากับ 20% ของ HP สูงสุดของเป้าหมาย (สูงสุด 1500% ของ ATK ของตัวเอง); ศัตรูที่มี HP สูงสุดจะได้รับความเสียหายสองเท่า จากนั้นตัวเองเข้าสู่ Stealth จำนวน 2 เทิร์น (การซ่อนตัว: ไม่สามารถตกเป็นเป้าหมายได้ ยกเว้นโดยความเสียหายต่อเป้าหมายเดียว เอฟเฟกต์นี้จะไร้ผลหากตนเองเป็นเพียงคนเดียวที่ยังมีชีวิตอยู่หรือพันธมิตรทั้งหมดมีสถานะนี้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_520.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Gluttonous Yonko [3]",
+      "name_th": "ยองโกะตะกละ [3]",
+      "description_en": "Passive: Increase self 30% ATK, 70% Defense Penetration Resist, 120 Speed, 50 Rage, 60% Direct Damage Reduction, 30% Immunity. Basic Attack hits the highest-HP single target, dealing 600% ATK damage plus direct damage equal to 15% of the target's Max HP (up to 750% of own ATK), then gain 20% ATK for 4 round(s).",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%, ต้านทานการเจาะเกราะ 70%, ความเร็ว 120, ค่า Rage 50, ลดความเสียหายโดยตรง 60%, ภูมิคุ้มกัน 30% การโจมตีปกติโจมตีเป้าหมายเดี่ยวที่มี HP สูงสุด สร้างความเสียหาย 600% ATK บวกกับความเสียหายโดยตรงเท่ากับ 15% ของ HP สูงสุดของเป้าหมาย (สูงสุด 750% ของ ATK ของตัวเอง) จากนั้นได้รับ ATK 20% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_521.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Soru Soru Nomi [3]",
+      "name_th": "โซรุ โซรุ โนมิ [3]",
+      "description_en": "Passive: During the first 4 round(s) of battle, self is immune to basic control effects, and when taking damage, transfers 80% of the damage to the ally with the highest HP, reducing the damage by 40% before transferring.",
+      "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ ตนเองจะมีภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐาน และเมื่อได้รับความเสียหาย จะถ่ายโอนความเสียหาย 80% ให้กับพันธมิตรที่มี HP สูงสุด ซึ่งจะลดความเสียหายลง 40% ก่อนที่จะถ่ายโอน",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_522.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Soul Collection [3]",
+      "name_th": "โซล คอลเลคชั่น [3]",
+      "description_en": "Passive: Each time an ally is defeated, gain 1 Homies stack(s) and 40% True DMG for 2 round(s). On own turn, consume all Homies stacks to gain that many extra actions (up to 2 Homies stacks).",
+      "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรพ่ายแพ้ จะได้รับ 1 สแต็ค Homies และ 40% True DMG เป็นเวลา 2 เทิร์น ในเทิร์นของตัวเอง ใช้สแต็ค Homies ทั้งหมดเพื่อรับแอ็กชันพิเศษมากมาย (สูงสุด 2 สแต็ค Homies)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_523.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Misery Terror [3]",
+      "description": "Rage: Attack 3 targets with the highest HP, dealing damage equal to 600% ATK plus direct damage equal to 20% of the target's Max HP (max 1500% of own ATK); the enemy with the highest HP takes double damage. Then self enters Stealth for 2 rounds. (Stealth: cannot be targeted except by single-target damage; this effect is nullified if self is the only one alive or all allies have this state).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_520.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Gluttonous Yonko [3]",
+      "description": "Passive: Increase self 30% ATK, 70% Defense Penetration Resist, 120 Speed, 50 Rage, 60% Direct Damage Reduction, 30% Immunity. Basic Attack hits the highest-HP single target, dealing 600% ATK damage plus direct damage equal to 15% of the target's Max HP (up to 750% of own ATK), then gain 20% ATK for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_521.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Soru Soru Nomi [3]",
+      "description": "Passive: During the first 4 round(s) of battle, self is immune to basic control effects, and when taking damage, transfers 80% of the damage to the ally with the highest HP, reducing the damage by 40% before transferring.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_522.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Soul Collection [3]",
+      "description": "Passive: Each time an ally is defeated, gain 1 Homies stack(s) and 40% True DMG for 2 round(s). On own turn, consume all Homies stacks to gain that many extra actions (up to 2 Homies stacks).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_523.png"
+    }
+  ]
+}

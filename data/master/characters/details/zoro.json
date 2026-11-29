@@ -1,0 +1,90 @@
+{
+  "id": "char-233",
+  "slug": "zoro",
+  "name_en": "Zoro",
+  "name_th": "Zoro",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Zoro__164__Kartu.png",
+  "stats": {
+    "ATK": 10904,
+    "HP": 66452,
+    "DEF": 923,
+    "SPD": 885
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Twin Radiance [3]",
+      "name_th": "ทวินเรเดียนซ์ [3]",
+      "description_en": "Rage: Deals damage (110% ATK) back-line enemies and reduce enemy Defense by 24% for 2 round(s).",
+      "description_th": "โกรธ: สร้างความเสียหาย (110% ATK) ศัตรูในแนวหลัง และลดพลังป้องกันของศัตรูลง 24% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_49.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Metal Breaker [2]",
+      "name_th": "เครื่องสกัดโลหะ (2)",
+      "description_en": "Passive: Increases own Block by 20% and ATK by 35%",
+      "description_th": "ติดตัว: เพิ่มบล็อคของตัวเอง 20% และ ATK 35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_190.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Bleed [2]",
+      "name_th": "เลือดออก [2]",
+      "description_en": "Passive: Basic Attack has a 50% chance to cause bleed equal to (60% ATK) for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะทำให้เลือดออกเท่ากับ (60% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sword Guard [1]",
+      "name_th": "ดาบการ์ด [1]",
+      "description_en": "Passive: When blocking an attack successfully, increases (12% ATK) for 3 rounds.",
+      "description_th": "ติดตัว: เมื่อบล็อกการโจมตีได้สำเร็จ เพิ่ม (12% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_744.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Twin Radiance [3]",
+      "description": "Rage: Deals damage (110% ATK) back-line enemies and reduce enemy Defense by 24% for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_49.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Metal Breaker [2]",
+      "description": "Passive: Increases own Block by 20% and ATK by 35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_190.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Bleed [2]",
+      "description": "Passive: Basic Attack has a 50% chance to cause bleed equal to (60% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Sword Guard [1]",
+      "description": "Passive: When blocking an attack successfully, increases (12% ATK) for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_744.png"
+    }
+  ]
+}

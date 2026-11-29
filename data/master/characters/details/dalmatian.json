@@ -1,0 +1,90 @@
+{
+  "id": "char-059",
+  "slug": "dalmatian",
+  "name_en": "Dalmatian",
+  "name_th": "Dalmatian",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Dalmatian__169__Kartu.png",
+  "stats": {
+    "ATK": 6801,
+    "HP": 81898,
+    "DEF": 998,
+    "SPD": 793
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Dog Fist [3]",
+      "name_th": "หมัดสุนัข [3]",
+      "description_en": "Rage: Deals damage (216% ATK) the enemy with the lowest HP. Assassin enemies take extra damage (100% ATK).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (216% ATK) ศัตรูที่มี HP ต่ำสุด ศัตรูนักฆ่าจะได้รับความเสียหายเพิ่มเติม (100% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_711.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pure Painting [3]",
+      "name_th": "เพียวเพ้นท์ [3]",
+      "description_en": "Passive: Self: ATK +25% and HP +30%",
+      "description_th": "ติดตัว: ตนเอง: ATK +25% และ HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_210.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Silence [3]",
+      "name_th": "ความเงียบ [3]",
+      "description_en": "Passive: Basic Attack has a 45% chance to silence for 2 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 45% ที่จะเงียบเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Demolition [2]",
+      "name_th": "งานรื้อถอน [2]",
+      "description_en": "Passive: When HP drops below 50%, gains 24% Damage Reduction for 4 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ได้รับการลดความเสียหาย 24% เป็นเวลา 4 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Dog Fist [3]",
+      "description": "Rage: Deals damage (216% ATK) the enemy with the lowest HP. Assassin enemies take extra damage (100% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_711.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Pure Painting [3]",
+      "description": "Passive: Self: ATK +25% and HP +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_210.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Silence [3]",
+      "description": "Passive: Basic Attack has a 45% chance to silence for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Demolition [2]",
+      "description": "Passive: When HP drops below 50%, gains 24% Damage Reduction for 4 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
+    }
+  ]
+}

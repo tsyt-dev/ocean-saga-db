@@ -1,0 +1,90 @@
+{
+  "id": "char-070",
+  "slug": "franky-s",
+  "name_en": "Franky - S",
+  "name_th": "Franky - S",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Franky-S__110__Kartu.png",
+  "stats": {
+    "ATK": 40020,
+    "HP": 874274,
+    "DEF": 1579,
+    "SPD": 1206
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Robot Franky",
+      "name_th": "[3] หุ่นยนต์แฟรงกี้",
+      "description_en": "Rage: Deals damage (182% ATK) and burn 3 random enemies for 3 round(s). Burn damage from (150% ATK) and decreases by 24% each round",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (182% ATK) และเผาศัตรู 3 ตัวแบบสุ่มเป็นเวลา 3 เทิร์น ความเสียหายจากการเผา (150% ATK) และลดลง 24% ในแต่ละเทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Remodeling [3]",
+      "name_th": "งานต่อเติม [3]",
+      "description_en": "Passive: Increase self 35% ATK and 30% HP",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 35% และ HP 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fire Cannon [3]",
+      "name_th": "ปืนใหญ่ไฟ [3]",
+      "description_en": "Passive: Basic Attack has a 75% chance to burn equal to (110% ATK) for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 75% ที่จะเผาไหม้เท่ากับ (110% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Counter System [3]",
+      "name_th": "ระบบเคาน์เตอร์ [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, 90% chance to burn equal to (120% ATK) for 1 rounds.",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีด้วยค่า Rageและการโจมตีปกติ มีโอกาส 90% ที่จะเผาไหม้เท่ากับ (120% ATK) เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Robot Franky",
+      "description": "Rage: Deals damage (182% ATK) and burn 3 random enemies for 3 round(s). Burn damage from (150% ATK) and decreases by 24% each round",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Remodeling [3]",
+      "description": "Passive: Increase self 35% ATK and 30% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fire Cannon [3]",
+      "description": "Passive: Basic Attack has a 75% chance to burn equal to (110% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Counter System [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, 90% chance to burn equal to (120% ATK) for 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
+    }
+  ]
+}

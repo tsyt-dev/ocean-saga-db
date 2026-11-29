@@ -1,0 +1,90 @@
+{
+  "id": "char-091",
+  "slug": "inuarashi",
+  "name_en": "Inuarashi",
+  "name_th": "Inuarashi",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Inuarashi__438__Kartu.png",
+  "stats": {
+    "ATK": 83674,
+    "HP": 1260355,
+    "DEF": 1554,
+    "SPD": 1302
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Electric-Coated Assault [3]",
+      "name_th": "เครื่องจู่โจมเคลือบด้วยไฟฟ้า (3)",
+      "description_en": "Rage: Deal 3 waves of damage. Each wave deals (100% ATK) on all enemies, with 70% chance to create 1 stacks Electric Burn on the target for 3 rounds (each wave is counted separately; a crit can trigger Electric Burn, Electric Burn: Whenever Crit damage is taken, it explodes, dealing (650% ATK) of the one who destroyed it).",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย 3 ระลอก แต่ละระลอกสร้างความเสียหาย (100% ATK) กับศัตรูทั้งหมด โดยมีโอกาส 70% ที่จะสร้าง 1 สแต็ค Electric Burn บนเป้าหมายเป็นเวลา 3 เทิร์น (แต่ละระลอกจะนับแยกกัน คริติคอลสามารถทำให้เกิด Electric Burn, Electric Burn: เมื่อใดก็ตามที่ได้รับความเสียหายแบบคริติคอล มันจะระเบิด สร้างความเสียหาย (650% ATK) ของผู้ที่ทำลายมัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_384.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ruler of Dawn [3]",
+      "name_th": "ผู้ปกครองแห่งรุ่งอรุณ [3]",
+      "description_en": "Passive: ATK +40%, HP +30%, Defense Penetration +50%, Speed +60",
+      "description_th": "ติดตัว: ATK +40%, HP +30%, เจาะเกราะ +50%, ความเร็ว +60",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_385.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Sulong Body [3]",
+      "name_th": "สุหลง บอดี้ [3]",
+      "description_en": "Passive: At the start of each round, increase Speed by 30 and Crit by 15% for 3 round(s), with 50% chance to remove all own debuffs. Also 70% chance to mark Sulong Breath on up to 3 random targets for 1 rounds (Sulong Breath: whenever damage is taken from a normal attack or Rage, 50% chance to be Stun or Silence lasts 1 rounds).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่มความเร็ว 30 และคริติคอล 15% เป็นเวลา 3 เทิร์น โดยมีโอกาส 50% ที่จะลบดีบัฟของตัวเองทั้งหมด นอกจากนี้ มีโอกาส 70% ที่จะทำเครื่องหมาย Sulong Breath บนเป้าหมายสุ่มสูงสุด 3 เป้าหมายใน 1 เทิร์น (Sulong Breath: เมื่อใดก็ตามที่ได้รับความเสียหายจากการโจมตีปกติหรือ Rage โอกาส 50% ที่จะมึนงงหรือเงียบคงอยู่ 1 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_386.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Electric Pulse [3]",
+      "name_th": "ชีพจรไฟฟ้า [3]",
+      "description_en": "Passive: Basic Attack deals (100% ATK) to 3 random enemies, with 70% chance to create 1 stacks Electric Burn and has 40% Stun the target for 1 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหาย (100% ATK) ให้กับศัตรูแบบสุ่ม 3 ตัว โดยมีโอกาส 70% ที่จะสร้าง 1 สแต็คการเผาไฟฟ้า และมีโอกาส 40% ที่ทำให้เป้าหมายมึนงง 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_387.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Electric-Coated Assault [3]",
+      "description": "Rage: Deal 3 waves of damage. Each wave deals (100% ATK) on all enemies, with 70% chance to create 1 stacks Electric Burn on the target for 3 rounds (each wave is counted separately; a crit can trigger Electric Burn, Electric Burn: Whenever Crit damage is taken, it explodes, dealing (650% ATK) of the one who destroyed it).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_384.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ruler of Dawn [3]",
+      "description": "Passive: ATK +40%, HP +30%, Defense Penetration +50%, Speed +60",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_385.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Sulong Body [3]",
+      "description": "Passive: At the start of each round, increase Speed by 30 and Crit by 15% for 3 round(s), with 50% chance to remove all own debuffs. Also 70% chance to mark Sulong Breath on up to 3 random targets for 1 rounds (Sulong Breath: whenever damage is taken from a normal attack or Rage, 50% chance to be Stun or Silence lasts 1 rounds).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_386.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Electric Pulse [3]",
+      "description": "Passive: Basic Attack deals (100% ATK) to 3 random enemies, with 70% chance to create 1 stacks Electric Burn and has 40% Stun the target for 1 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_387.png"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "updated_at": null,
+  "user_id": null,
+  "roster": {},
+  "artifacts": {},
+  "pets": {},
+  "stones": {},
+  "haki_tier": 0,
+  "teams": {
+    "team_1": {
+      "name": "Team 1 (Default)",
+      "front": [
+        null,
+        null
+      ],
+      "back": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "team_2": {
+      "name": "Team 2",
+      "front": [
+        null,
+        null
+      ],
+      "back": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "team_3": {
+      "name": "Team 3",
+      "front": [
+        null,
+        null
+      ],
+      "back": [
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}

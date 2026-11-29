@@ -1,0 +1,90 @@
+{
+  "id": "char-066",
+  "slug": "drake",
+  "name_en": "Drake",
+  "name_th": "Drake",
+  "rarity": "S",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Drake__112__Kartu.png",
+  "stats": {
+    "ATK": 38643,
+    "HP": 903865,
+    "DEF": 1502,
+    "SPD": 1241
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Tyrant [3]",
+      "name_th": "ทรราช [3]",
+      "description_en": "Rage: Deals damage (188% ATK) 2 random enemies and make them bleed (140% ATK). If the enemy is a Ranger, additionally inflicts Bleed (95% ATK).",
+      "description_th": "โกรธ: สร้างความเสียหาย (188% ATK) ศัตรู 2 ตัวแบบสุ่มและทำให้พวกมันเลือดออก (140% ATK) หากศัตรูเป็นเรนเจอร์ จะทำให้เลือดออกเพิ่มเติม (95% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_238.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Hemorrhage [3]",
+      "name_th": "อาการตกเลือด [3]",
+      "description_en": "Passive: Basic Attack causes bleed equal to (45% ATK) and increase Defense Penetration by 16,8% for 4 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติทำให้เลือดออกเท่ากับ (45% ATK) และเพิ่มการเจาะป้องกัน 16,8% เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dinosaur Zoan Fruit [3]",
+      "name_th": "ผลไม้โซออนไดโนเสาร์ [3]",
+      "description_en": "Passive: Increase self 50% Accuracy, 30% ATK, 32% Defense Penetration and 20% HP. If the enemy is bleeding, deal extra damage equal to (140% ATK)",
+      "description_th": "ติดตัว: เพิ่มความแม่นยำ 50% ให้กับตนเอง, 30% ATK, เจาะเกราะ 32% และ HP 20% หากศัตรูมีเลือดออก สร้างความเสียหายเพิ่มเติมเท่ากับ (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_215.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Hunting Instinct [3]",
+      "name_th": "สัญชาตญาณการล่าสัตว์ [3]",
+      "description_en": "Passive: Basic Attack deals damage (130% ATK) the enemy with the lowest HP and heal self by (45% ATK).",
+      "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (130% ATK) ศัตรูที่มี HP ต่ำสุด และรักษาตัวเองด้วย (45% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Tyrant [3]",
+      "description": "Rage: Deals damage (188% ATK) 2 random enemies and make them bleed (140% ATK). If the enemy is a Ranger, additionally inflicts Bleed (95% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_238.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Hemorrhage [3]",
+      "description": "Passive: Basic Attack causes bleed equal to (45% ATK) and increase Defense Penetration by 16,8% for 4 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Dinosaur Zoan Fruit [3]",
+      "description": "Passive: Increase self 50% Accuracy, 30% ATK, 32% Defense Penetration and 20% HP. If the enemy is bleeding, deal extra damage equal to (140% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_215.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Hunting Instinct [3]",
+      "description": "Passive: Basic Attack deals damage (130% ATK) the enemy with the lowest HP and heal self by (45% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
+    }
+  ]
+}

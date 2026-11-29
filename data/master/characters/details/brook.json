@@ -1,0 +1,90 @@
+{
+  "id": "char-034",
+  "slug": "brook",
+  "name_en": "Brook",
+  "name_th": "Brook",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Brook__156__Kartu.png",
+  "stats": {
+    "ATK": 8077,
+    "HP": 87355,
+    "DEF": 834,
+    "SPD": 885
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sword Soul [2]",
+      "name_th": "ดาบวิญญาณ [2]",
+      "description_en": "Rage: Deals damage (192% ATK) 2 random back-line enemies and increase own Defense Penetration by 25% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (192% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง และเพิ่มการเจาะเกราะป้องกันของตัวเอง 25% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_45.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Defense Penetration [3]",
+      "name_th": "การเจาะเกราะป้องกัน [3]",
+      "description_en": "Passive: Self: Defense Penetration +64% and HP +10%",
+      "description_th": "ติดตัว: ตนเอง: เจาะเกราะป้องกัน +64% และ HP +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_105.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Spirit Control [2]",
+      "name_th": "ควบคุมวิญญาณ [2]",
+      "description_en": "Passive: Each time an enemy dies, gain 25% Crit",
+      "description_th": "ติดตัว: ทุกครั้งที่ศัตรูตาย ได้รับคริติคอล 25%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Courage [2]",
+      "name_th": "ความกล้า [2]",
+      "description_en": "Passive: Basic Attack increases 21% Crit Damage",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มความเสียหายคริติคอล 21%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sword Soul [2]",
+      "description": "Rage: Deals damage (192% ATK) 2 random back-line enemies and increase own Defense Penetration by 25% for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_45.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Defense Penetration [3]",
+      "description": "Passive: Self: Defense Penetration +64% and HP +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_105.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Spirit Control [2]",
+      "description": "Passive: Each time an enemy dies, gain 25% Crit",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Courage [2]",
+      "description": "Passive: Basic Attack increases 21% Crit Damage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
+    }
+  ]
+}

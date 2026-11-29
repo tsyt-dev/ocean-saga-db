@@ -1,0 +1,56 @@
+{
+  "id": "char-080",
+  "slug": "hacchan",
+  "name_en": "Hacchan",
+  "name_th": "Hacchan",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hacchan__223__Kartu.png",
+  "stats": {
+    "ATK": 512,
+    "HP": 2345,
+    "DEF": 300,
+    "SPD": 380
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Sword Spin [1]",
+      "name_th": "ดาบหมุน [1]",
+      "description_en": "Rage: Deals damage (65% ATK) back-line enemies and inflict bleed (18% ATK) for 2 rounds",
+      "description_th": "โกรธ: สร้างความเสียหาย (65% ATK) ศัตรูในแนวหลัง และทำให้เลือดออก (18% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Crit [1]",
+      "name_th": "คริติคอล [1]",
+      "description_en": "Passive: Self: Crit +10%",
+      "description_th": "ติดตัว: ตนเอง: คริติคอล +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Sword Spin [1]",
+      "description": "Rage: Deals damage (65% ATK) back-line enemies and inflict bleed (18% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Crit [1]",
+      "description": "Passive: Self: Crit +10%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-057",
+  "slug": "cracker",
+  "name_en": "Cracker",
+  "name_th": "Cracker",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Cracker__429__Kartu.png",
+  "stats": {
+    "ATK": 71721,
+    "HP": 1203001,
+    "DEF": 1554,
+    "SPD": 1321
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cookie Army [3]",
+      "name_th": "คุกกี้อาร์มี่ [3]",
+      "description_en": "Rage: Launch 3 waves of attacks, each wave dealing damage (250% ATK) on 2 random enemies, with direct damage equal to 10% of own Max HP (max (1000% ATK) self) Each target has 55% chance to have 1 buffs removed. (each wave determines its attack targets and attack effects separately)",
+      "description_th": "ค่า ท่าไม้ตาย: โจมตี 3 ระลอก แต่ละระลอกสร้างความเสียหาย (250% ATK) ต่อศัตรู 2 ตัวแบบสุ่ม โดยสร้างความเสียหายโดยตรงเท่ากับ 10% ของ HP สูงสุดของตัวเอง (สูงสุด (1000% ATK) ของตัวเอง) แต่ละเป้าหมายมีโอกาส 55% ที่จะลบบัฟ 1 อัน (แต่ละระลอกจะกำหนดเป้าหมายการโจมตีและเอฟเฟกต์การโจมตีแยกกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_372.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Commander of Cake Island [3]",
+      "name_th": "ผู้บัญชาการเกาะเค้ก [3]",
+      "description_en": "Passive: Self: ATK +20%, HP +30%, Speed +50",
+      "description_th": "ติดตัว: ตนเอง: ATK +20%, HP +30%, ความเร็ว +50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_373.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cracker Thousand Hands [3]",
+      "name_th": "แครกเกอร์เทาซันด์แฮนด์ [3]",
+      "description_en": "Passive: Basic Attack launches 2 waves of attacks, each dealing damage (150% ATK) plus damage equal to 10% of own Max HP to 1 random front-line targets, with 75% chance to remove 1 buffs from the target. (each wave determines its attack targets and attack effects separately)",
+      "description_th": "ติดตัว: การโจมตีปกติปล่อยการโจมตี 2 ระลอก แต่ละครั้งสร้างความเสียหาย (150% ATK) บวกกับความเสียหายเท่ากับ 10% ของ HP สูงสุดของตัวเอง ไปยังเป้าหมายแนวหน้าแบบสุ่ม 1 ตัว โดยมีโอกาส 75% ที่จะลบบัฟ 1 แต้มออกจากเป้าหมาย (แต่ละระลอกจะกำหนดเป้าหมายการโจมตีและเอฟเฟกต์การโจมตีแยกกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_374.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cookie Fruit [3]",
+      "name_th": "คุกกี้ผลไม้ [3]",
+      "description_en": "Passive: At the start of each round, 30% chance to purify 2 random ally(ies) (Purify: remove all debuffs). Self has 50% chance to self-purify and 45% chance to gain 200 Rage.",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น มีโอกาส 30% ที่จะชำระล้างพันธมิตรแบบสุ่ม 2 ตัว (ชำระล้าง: ลบดีบัฟทั้งหมด) ตนเองมีโอกาส 50% ที่จะชำระล้างตัวเอง และโอกาส 45% ที่จะได้รับ 200 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_375.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cookie Army [3]",
+      "description": "Rage: Launch 3 waves of attacks, each wave dealing damage (250% ATK) on 2 random enemies, with direct damage equal to 10% of own Max HP (max (1000% ATK) self) Each target has 55% chance to have 1 buffs removed. (each wave determines its attack targets and attack effects separately)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_372.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Commander of Cake Island [3]",
+      "description": "Passive: Self: ATK +20%, HP +30%, Speed +50",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_373.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Cracker Thousand Hands [3]",
+      "description": "Passive: Basic Attack launches 2 waves of attacks, each dealing damage (150% ATK) plus damage equal to 10% of own Max HP to 1 random front-line targets, with 75% chance to remove 1 buffs from the target. (each wave determines its attack targets and attack effects separately)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_374.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Cookie Fruit [3]",
+      "description": "Passive: At the start of each round, 30% chance to purify 2 random ally(ies) (Purify: remove all debuffs). Self has 50% chance to self-purify and 45% chance to gain 200 Rage.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_375.png"
+    }
+  ]
+}

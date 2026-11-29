@@ -1,0 +1,56 @@
+{
+  "id": "char-166",
+  "slug": "pearl",
+  "name_en": "Pearl",
+  "name_th": "Pearl",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Pearl__215__Kartu.png",
+  "stats": {
+    "ATK": 569,
+    "HP": 2679,
+    "DEF": 283,
+    "SPD": 400
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Iron Wall [1]",
+      "name_th": "กำแพงเหล็ก [1]",
+      "description_en": "Rage: Deals damage (104% ATK) 2 random back-line enemies, inflicting poison (18% ATK) 2 round(s)",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (104% ATK) สุ่มศัตรู 2 ตัวในแนวหลัง ทำให้เกิดพิษ (18% ATK) 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_35.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Poison [1]",
+      "name_th": "ยาพิษ [1]",
+      "description_en": "Passive: Basic Attack has a 50% chance to poison equal to (12% ATK) for 2 rounds",
+      "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะสร้างพิษเท่ากับ (12% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Iron Wall [1]",
+      "description": "Rage: Deals damage (104% ATK) 2 random back-line enemies, inflicting poison (18% ATK) 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_35.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Poison [1]",
+      "description": "Passive: Basic Attack has a 50% chance to poison equal to (12% ATK) for 2 rounds",
+      "icon_url": ""
+    }
+  ]
+}

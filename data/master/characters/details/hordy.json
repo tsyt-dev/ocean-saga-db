@@ -1,0 +1,90 @@
+{
+  "id": "char-088",
+  "slug": "hordy",
+  "name_en": "Hordy",
+  "name_th": "Hordy",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Hordy__191__Kartu.png",
+  "stats": {
+    "ATK": 12432,
+    "HP": 80949,
+    "DEF": 879,
+    "SPD": 842
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Ice Dragon [1]",
+      "name_th": "มังกรน้ำแข็ง [1]",
+      "description_en": "Rage: Deals damage (121% ATK) 4 random enemies with 30% chance to stun enemies for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (121% ATK) ศัตรู 4 ตัวแบบสุ่ม โดยมีโอกาส 30% ที่จะทำให้ศัตรูมึนงง 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_32.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Attack Boost [2]",
+      "name_th": "บูสต์การโจมตี [2]",
+      "description_en": "Passive: Increase self 20% ATK",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Taste [3]",
+      "name_th": "รสชาติ [3]",
+      "description_en": "Passive: When taking Rage & Basic Attack damage, gain 30% Skill DMG and 5% True DMG for 3 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ได้รับความเสียหายทักษะ 30% และดาเมจแท้ (True DMG) 5% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_137.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Courage [2]",
+      "name_th": "ความกล้า [2]",
+      "description_en": "Passive: Basic Attack increases 35% Skill ATK and 6% True DMG for 3 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่ม 35% ทักษะ ATK และ 6% True DMG เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_126.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Ice Dragon [1]",
+      "description": "Rage: Deals damage (121% ATK) 4 random enemies with 30% chance to stun enemies for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_32.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Attack Boost [2]",
+      "description": "Passive: Increase self 20% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Taste [3]",
+      "description": "Passive: When taking Rage & Basic Attack damage, gain 30% Skill DMG and 5% True DMG for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_137.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Courage [2]",
+      "description": "Passive: Basic Attack increases 35% Skill ATK and 6% True DMG for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_126.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-142",
+  "slug": "momonga",
+  "name_en": "Momonga",
+  "name_th": "Momonga",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Momonga__175__Kartu.png",
+  "stats": {
+    "ATK": 9718,
+    "HP": 59786,
+    "DEF": 879,
+    "SPD": 839
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Wind Slash [1]",
+      "name_th": "ฟันลม [1]",
+      "description_en": "Rage: Deals damage (140% ATK) 4 random enemies. Assassin enemies take extra damage (60% ATK)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (140% ATK) ศัตรู 4 ตัวแบบสุ่ม ศัตรูนักฆ่าได้รับความเสียหายพิเศษ (60% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_7.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Qi Escape [2]",
+      "name_th": "ชี่ เอสเคป [2]",
+      "description_en": "Passive: Basic Attack copies 18% of the enemy's ATK.",
+      "description_th": "ติดตัว: การโจมตีปกติคัดลอก 18% ของ ATK ของศัตรู",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Faith in Truth [2]",
+      "name_th": "ศรัทธาในความจริง [2]",
+      "description_en": "Passive: If the enemy is a Swordsman, increase damage (30% ATK)",
+      "description_th": "ติดตัว: หากศัตรูเป็นนักดาบ เพิ่มความเสียหาย (30% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Explosive Flame [2]",
+      "name_th": "เปลวไฟระเบิด [2]",
+      "description_en": "Passive: When HP drops below 50%, self gains 10% Crit for 3 round(s) (Triggers 1 time(s)).",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ตัวเองจะได้รับคริติคอล 10% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Wind Slash [1]",
+      "description": "Rage: Deals damage (140% ATK) 4 random enemies. Assassin enemies take extra damage (60% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_7.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Qi Escape [2]",
+      "description": "Passive: Basic Attack copies 18% of the enemy's ATK.",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Faith in Truth [2]",
+      "description": "Passive: If the enemy is a Swordsman, increase damage (30% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Explosive Flame [2]",
+      "description": "Passive: When HP drops below 50%, self gains 10% Crit for 3 round(s) (Triggers 1 time(s)).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-215",
+  "slug": "usop-wano",
+  "name_en": "Usop Wano",
+  "name_th": "Usop Wano",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Usop-Wano__507__Kartu.png",
+  "stats": {
+    "ATK": 117863,
+    "HP": 1234743,
+    "DEF": 2331,
+    "SPD": 1448
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "[3] Sniper Marksman",
+      "name_th": "[3] นักแม่นปืนสไนเปอร์",
+      "description_en": "Rage: Self: Pierce Immunity +70% for 2 rounds, then deals damage 400% ATK on all enemies and has 80% chance to apply the effect Sprouting Seed on enemies for 2 rounds; if the enemy has the effect Sprouting Seed has 40% chance to trigger Bloom and deal DMG immediately. (Sprouting Seed: Cannot be removed. Before an enemy acts, 50% chance to be afflicted with the effect Bloom and deal direct DMG equal to 50% of Max HP (Max 1500% ATK), the enemy is Bloom will be unable to act for 1 rounds).",
+      "description_th": "ท่าไม้ตาย: ตนเอง: ต้านทานการเจาะทะลุ +70% เป็นเวลา 2 เทิร์น จากนั้นสร้างความเสียหาย 400% ATK กับศัตรูทั้งหมด และมีโอกาส 80% ที่จะใช้เอฟเฟกต์ Sprouting Seed กับศัตรูเป็นเวลา 2 เทิร์น หากศัตรูมีเอฟเฟกต์ Sprouting Seed มีโอกาส 40% ที่จะกระตุ้น Bloom และสร้างความเสียหายทันที (เมล็ดงอก: ไม่สามารถเอาออกได้ ก่อนที่ศัตรูจะกระทำ มีโอกาส 50% ที่จะติดเอฟเฟกต์บลูมและสร้างความเสียหายโดยตรงเท่ากับ 50% ของ HP สูงสุด (สูงสุด 1500% ATK) ศัตรูคือบลูมจะไม่สามารถเคลื่อนไหวได้ 1 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_484.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Master of Boasting",
+      "name_th": "(3) ปรมาจารย์ด้านการโอ้อวด",
+      "description_en": "Passive: Increase self 70% ATK, 35% HP, 120 Speed, 50 Rage, 35% Immunity, 35% True DMG. Basic Attack deals single-target damage 400% ATK plus direct DMG equal to 15% of the target's Max HP (max 500% ATK) and 40% chance to apply the effect Sprouting Seed for 1 rounds on 2 random enemies, if the enemy has the effect Sprouting Seed has 40% chance to trigger Bloom and deal DMG immediately.",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 70%, HP 35%, ความเร็ว 120, 50 Rage, ภูมิคุ้มกัน 35%, สร้างดาเมจแท้ (True DMG) 35% การโจมตีปกติสร้างความเสียหายเป้าหมายเดียว 400% ATK บวก DMG โดยตรงเท่ากับ 15% ของ HP สูงสุดของเป้าหมาย (สูงสุด 500% ATK) และโอกาส 40% ที่จะใช้เอฟเฟกต์ Sprouting Seed เป็นเวลา 1 เทิร์นกับศัตรูแบบสุ่ม 2 ตัว หากศัตรูมีเอฟเฟกต์ Sprouting Seed มีโอกาส 40% ที่จะทริกเกอร์ Bloom และสร้างความเสียหายทันที",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_485.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Hundred Shots Hundred Hits",
+      "name_th": "[3] ร้อยนัด ร้อยนัด",
+      "description_en": "Passive: When an ally is hit by a Basic Attack or Rage, 80% chance to trigger a counter Basic Attack on 2 random enemies and gain 40% ATK and 40% True DMG for 4 round(s).",
+      "description_th": "ติดตัว: เมื่อพันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage มีโอกาส 80% ที่จะทริกเกอร์การโจมตีปกติตอบโต้กับศัตรู 2 ตัวแบบสุ่ม และได้รับ 40% ATK และ 40% True DMG เป็นเวลา 4 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_486.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Observation Haki",
+      "name_th": "[3] ฮาคิสังเกตการณ์",
+      "description_en": "Passive: Has a 65% chance to Dodge damage (excluding end-of-round DMG).",
+      "description_th": "ติดตัว: มีโอกาส 65% ที่จะหลบเลี่ยงความเสียหาย (ไม่รวม DMG เมื่อจบเทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_487.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "[3] Sniper Marksman",
+      "description": "Rage: Self: Pierce Immunity +70% for 2 rounds, then deals damage 400% ATK on all enemies and has 80% chance to apply the effect Sprouting Seed on enemies for 2 rounds; if the enemy has the effect Sprouting Seed has 40% chance to trigger Bloom and deal DMG immediately. (Sprouting Seed: Cannot be removed. Before an enemy acts, 50% chance to be afflicted with the effect Bloom and deal direct DMG equal to 50% of Max HP (Max 1500% ATK), the enemy is Bloom will be unable to act for 1 rounds).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_484.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Master of Boasting",
+      "description": "Passive: Increase self 70% ATK, 35% HP, 120 Speed, 50 Rage, 35% Immunity, 35% True DMG. Basic Attack deals single-target damage 400% ATK plus direct DMG equal to 15% of the target's Max HP (max 500% ATK) and 40% chance to apply the effect Sprouting Seed for 1 rounds on 2 random enemies, if the enemy has the effect Sprouting Seed has 40% chance to trigger Bloom and deal DMG immediately.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_485.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "[3] Hundred Shots Hundred Hits",
+      "description": "Passive: When an ally is hit by a Basic Attack or Rage, 80% chance to trigger a counter Basic Attack on 2 random enemies and gain 40% ATK and 40% True DMG for 4 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_486.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "[3] Observation Haki",
+      "description": "Passive: Has a 65% chance to Dodge damage (excluding end-of-round DMG).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_487.png"
+    }
+  ]
+}

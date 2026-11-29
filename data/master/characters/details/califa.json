@@ -1,0 +1,90 @@
+{
+  "id": "char-044",
+  "slug": "califa",
+  "name_en": "Califa",
+  "name_th": "Califa",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Califa__182__Kartu.png",
+  "stats": {
+    "ATK": 9660,
+    "HP": 68251,
+    "DEF": 879,
+    "SPD": 889
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Shadow Shift Kick [2]",
+      "name_th": "เงากะเตะ [2]",
+      "description_en": "Rage: Deals damage (54% ATK) front-line enemies and heal allies (55% ATK) for 3 rounds.",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (54% ATK) ศัตรูในแนวหน้า และรักษาพันธมิตร (55% ATK) เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_730.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Lục thức",
+      "name_th": "ล็อค ทิค",
+      "description_en": "Passive: Self: Crit +30% and ATK +30%",
+      "description_th": "ติดตัว: ตนเอง: คริติคอล +30% และ ATK +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_180.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Seventy [2]",
+      "name_th": "เจ็ดสิบ [2]",
+      "description_en": "Passive: Basic Attack increases 24% Skill DMG",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่ม DMG ทักษะ 24%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Gale [2]",
+      "name_th": "เกล [2]",
+      "description_en": "Passive: When HP drops below 50%, instantly Crit Mark the enemy team. Crit Mark: When an ally lands a critical hit, deal extra damage (55% ATK) (Only 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ทำเครื่องหมายคริติคอลทีมศัตรูทันที เครื่องหมายคริติคอล: เมื่อพันธมิตรได้รับการโจมตีแบบคริติคอล สร้างความเสียหายเพิ่มเติม (55% ATK) (เพียง 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Shadow Shift Kick [2]",
+      "description": "Rage: Deals damage (54% ATK) front-line enemies and heal allies (55% ATK) for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_730.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Lục thức",
+      "description": "Passive: Self: Crit +30% and ATK +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_180.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Seventy [2]",
+      "description": "Passive: Basic Attack increases 24% Skill DMG",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Gale [2]",
+      "description": "Passive: When HP drops below 50%, instantly Crit Mark the enemy team. Crit Mark: When an ally lands a critical hit, deal extra damage (55% ATK) (Only 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
+    }
+  ]
+}

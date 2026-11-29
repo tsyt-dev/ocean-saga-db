@@ -1,0 +1,73 @@
+{
+  "id": "char-168",
+  "slug": "perona",
+  "name_en": "Perona",
+  "name_th": "Perona",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Perona__189__Kartu.png",
+  "stats": {
+    "ATK": 4643,
+    "HP": 16606,
+    "DEF": 599,
+    "SPD": 706
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Demon Lord [2]",
+      "name_th": "จอมมาร [2]",
+      "description_en": "Rage: Deals damage (125% ATK) back-line enemies and heal back-line allies (65% ATK). If the enemy is a Ranger, reduces (25% ATK) of the enemy",
+      "description_th": "โกรธ: สร้างความเสียหาย (125% ATK) ศัตรูในแนวหลัง และรักษาพันธมิตรในแนวหลัง (65% ATK) หากศัตรูเป็นเรนเจอร์ ลด (25% ATK) ของศัตรู",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_692.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ghost Princess [2]",
+      "name_th": "เจ้าหญิงผี [2]",
+      "description_en": "Passive: Self: True DMG +36% and ATK +30%",
+      "description_th": "ติดตัว: ตนเอง: สร้างดาเมจแท้ (True DMG) +36% และ ATK +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_740.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Control [2]",
+      "name_th": "การควบคุม [2]",
+      "description_en": "Passive: Basic Attack increases own True DMG by 10,5%.",
+      "description_th": "ติดตัว: การโจมตีปกติจะเพิ่ม True DMG ของตนเองขึ้น 10.5%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_741.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Demon Lord [2]",
+      "description": "Rage: Deals damage (125% ATK) back-line enemies and heal back-line allies (65% ATK). If the enemy is a Ranger, reduces (25% ATK) of the enemy",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_692.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ghost Princess [2]",
+      "description": "Passive: Self: True DMG +36% and ATK +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_740.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Control [2]",
+      "description": "Passive: Basic Attack increases own True DMG by 10,5%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_741.png"
+    }
+  ]
+}

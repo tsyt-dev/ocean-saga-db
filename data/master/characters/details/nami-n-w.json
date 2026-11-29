@@ -1,0 +1,90 @@
+{
+  "id": "char-156",
+  "slug": "nami-n-w",
+  "name_en": "Nami N.W",
+  "name_th": "Nami N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Nami-N-W__402__Kartu.png",
+  "stats": {
+    "ATK": 45632,
+    "HP": 1144894,
+    "DEF": 1683,
+    "SPD": 1397
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Thunder-Guiding Weather [3]",
+      "name_th": "สภาพอากาศที่ทำให้เกิดฟ้าร้อง [3]",
+      "description_en": "Rage: Attack all enemies, dealing damage (165% ATK), reduces the target's Accuracy by 50% for 3 round(s). Also increases the whole team's DMG Reduction by 15% for 2 round(s).",
+      "description_th": "โกรธ: โจมตีศัตรูทั้งหมด สร้างความเสียหาย (165% ATK) ลดความแม่นยำของเป้าหมายลง 50% เป็นเวลา 3 เทิร์น เพิ่มการลดความเสียหายของทั้งทีม 15% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_320.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Meteorology Mastery [3]",
+      "name_th": "ความเชี่ยวชาญด้านอุตุนิยมวิทยา [3]",
+      "description_en": "Passive: Self: HP +40%, Block +100%, Speed +100 and Damage Reduction +30%",
+      "description_th": "ติดตัว: ตนเอง: HP +40%, บล็อก +100%, ความเร็ว +100 และลดความเสียหาย +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_321.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Wind-Guiding Weather [3]",
+      "name_th": "สภาพอากาศที่นำพาลม [3]",
+      "description_en": "Passive: At the start of each round, increase the whole team's max damage reduction cap by 15% for 1 round(s). (Does not stack)",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่มขีดจำกัดการลดความเสียหายสูงสุดของทั้งทีม 15% เป็นเวลา 1 เทิร์น (ไม่ซ้อนกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_322.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cat Burglar Navigator [3]",
+      "name_th": "เครื่องนำทางแมวขโมย [3]",
+      "description_en": "Passive: At the end of each round, heal the whole team for 20% of the healed hero's max HP.",
+      "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น รักษาทั้งทีมเป็น 20% ของ HP สูงสุดของฮีโร่ที่รักษาแล้ว",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_323.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Thunder-Guiding Weather [3]",
+      "description": "Rage: Attack all enemies, dealing damage (165% ATK), reduces the target's Accuracy by 50% for 3 round(s). Also increases the whole team's DMG Reduction by 15% for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_320.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Meteorology Mastery [3]",
+      "description": "Passive: Self: HP +40%, Block +100%, Speed +100 and Damage Reduction +30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_321.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Wind-Guiding Weather [3]",
+      "description": "Passive: At the start of each round, increase the whole team's max damage reduction cap by 15% for 1 round(s). (Does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_322.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Cat Burglar Navigator [3]",
+      "description": "Passive: At the end of each round, heal the whole team for 20% of the healed hero's max HP.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_323.png"
+    }
+  ]
+}

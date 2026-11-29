@@ -1,0 +1,73 @@
+{
+  "id": "char-073",
+  "slug": "fukuro",
+  "name_en": "Fukuro",
+  "name_th": "Fukuro",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Fukuro__179__Kartu.png",
+  "stats": {
+    "ATK": 1678,
+    "HP": 18478,
+    "DEF": 675,
+    "SPD": 600
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Overwhelm [1]",
+      "name_th": "ล้นหลาม [1]",
+      "description_en": "Rage: Deals damage (120% ATK) 2 random enemies with 35% chance to stun enemies for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (120% ATK) สุ่มศัตรู 2 ตัว โดยมีโอกาส 35% ที่จะทำให้ศัตรูมึนงง 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_33.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Courage",
+      "name_th": "ความกล้าหาญ",
+      "description_en": "Passive: Basic Attack increases 10% Crit.",
+      "description_th": "ติดตัว: การโจมตีปกติเพิ่มขึ้น 10% คริติคอล",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Recovery [2]",
+      "name_th": "การฟื้นตัว [2]",
+      "description_en": "Passive: On a critical hit, self-heal equal to (80% ATK)",
+      "description_th": "ติดตัว: เมื่อโจมตีคริติคอล จะรักษาตัวเองเท่ากับ (80% ATK)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Overwhelm [1]",
+      "description": "Rage: Deals damage (120% ATK) 2 random enemies with 35% chance to stun enemies for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_33.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Courage",
+      "description": "Passive: Basic Attack increases 10% Crit.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Recovery [2]",
+      "description": "Passive: On a critical hit, self-heal equal to (80% ATK)",
+      "icon_url": ""
+    }
+  ]
+}

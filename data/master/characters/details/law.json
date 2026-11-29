@@ -1,0 +1,90 @@
+{
+  "id": "char-120",
+  "slug": "law",
+  "name_en": "Law",
+  "name_th": "Law",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T5",
+  "portrait": "/assets/characters/Law__129__Kartu.png",
+  "stats": {
+    "ATK": 36505,
+    "HP": 941526,
+    "DEF": 1579,
+    "SPD": 1249
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Surgery Sword [3]",
+      "name_th": "ดาบศัลยกรรม [3]",
+      "description_en": "Rage: Deals damage (180% ATK) 4 random enemies and heal allies (220% ATK) for 5 rounds",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) สุ่มศัตรู 4 ตัว และรักษาพันธมิตร (220% ATK) เป็นเวลา 5 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_245.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Heart Snatch [3]",
+      "name_th": "ขโมยหัวใจ [3]",
+      "description_en": "Passive: Increase self 30% ATK, 25% HP and 35% Crit",
+      "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 30%, HP 25% และคริติคอล 35%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_246.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Doctor [3]",
+      "name_th": "คุณหมอ [3]",
+      "description_en": "Passive: Basic Attack self-heals equal to (100% ATK) 3 round(s). Self increases ATK by 30% for 3 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติรักษาตัวเองเท่ากับ (100% ATK) 3 เทิร์น ตนเองเพิ่ม ATK 30% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_247.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Doctor of Death [3]",
+      "name_th": "หมอแห่งความตาย [3]",
+      "description_en": "Passive: When HP drops below 50%, silences the enemy team for 1 round(s) and gains 60% Crit Damage for 6 round(s) (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ปิดปากทีมศัตรูเป็นเวลา 1 เทิร์น และได้รับความเสียหายคริติคอล 60% เป็นเวลา 6 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_248.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Surgery Sword [3]",
+      "description": "Rage: Deals damage (180% ATK) 4 random enemies and heal allies (220% ATK) for 5 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_245.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Heart Snatch [3]",
+      "description": "Passive: Increase self 30% ATK, 25% HP and 35% Crit",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_246.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Doctor [3]",
+      "description": "Passive: Basic Attack self-heals equal to (100% ATK) 3 round(s). Self increases ATK by 30% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_247.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Doctor of Death [3]",
+      "description": "Passive: When HP drops below 50%, silences the enemy team for 1 round(s) and gains 60% Crit Damage for 6 round(s) (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_248.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-035",
+  "slug": "brook-egghead",
+  "name_en": "Brook Egghead",
+  "name_th": "Brook Egghead",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Brook-Egghead__636__Kartu.png",
+  "stats": {
+    "ATK": 102143,
+    "HP": 1076029,
+    "DEF": 1942,
+    "SPD": 1527
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Flash Sword Combo [3]",
+      "name_th": "ดาบคอมโบแฟลช [3]",
+      "description_en": "Rage: Team: True DMG +35% for 3 rounds. Hits one random enemy 6 times, each hit dealing damage 350% ATK (the attack is a guaranteed Crit and the lower your own HP, the higher the damage dealt), plus the effect Slash on the target for 3 rounds. (Slash: At the end of the round, deals direct damage equal to 400% ATK, for every 1% Crit DMG or 1% Crit, damage increases by 15% ATK, and each stack makes enemies take 15% more damage from all sources; stackable, cannot be removed).",
+      "description_th": "ท่าไม้ตาย: ทีม: True DMG +35% เป็นเวลา 3 เทิร์น โจมตีศัตรูแบบสุ่ม 1 ตัว 6 ครั้ง การโจมตีแต่ละครั้งจะสร้างความเสียหาย 350% ATK (การโจมตีนั้นรับประกันคริติคอล และยิ่ง HP ของคุณต่ำ ความเสียหายที่สร้างก็จะยิ่งสูง) บวกกับเอฟเฟกต์ Slash บนเป้าหมายเป็นเวลา 3 เทิร์น (ฟัน: เมื่อสิ้นสุดเทิร์น สร้างความเสียหายโดยตรงเท่ากับ 400% ATK ทุกๆ 1% Crit DMG หรือ 1% Crit ความเสียหายจะเพิ่มขึ้น 15% ATK และแต่ละสแต็คจะทำให้ศัตรูได้รับความเสียหายเพิ่มขึ้น 15% จากทุกแหล่ง สามารถซ้อนกันได้ ไม่สามารถลบออกได้)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Elegant Skeleton [3]",
+      "name_th": "โครงกระดูกหรูหรา [3]",
+      "description_en": "Passive: Self: ATK +70%, Crit DMG +30%, Crit +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits one random enemy 3 times, each hit dealing damage 250% ATK, plus the effect Slash on the target for 2 rounds",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, Crit DMG +30%, Crit +30%, Rage +50, ความเร็ว +120, ภูมิคุ้มกัน DMG โดยตรง +60% การโจมตีปกติโจมตีศัตรู 1 ตัวแบบสุ่ม 3 ครั้ง การโจมตีแต่ละครั้งจะสร้างความเสียหาย 250% ATK พร้อมเอฟเฟกต์ฟันดาบใส่เป้าหมายเป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Encouraging Music [3]",
+      "name_th": "เพลงให้กำลังใจ [3]",
+      "description_en": "Passive: At the start of each round, inspire the ally with the highest ATK to act immediately, remove all incapacitating states, and increase that ally's ATK by 50% for 1 round(s) plus 50 Rage (does not stack with similar effects).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้างแรงบันดาลใจให้พันธมิตรที่มี ATK สูงสุดให้ดำเนินการทันที ลบสถานะไร้ความสามารถทั้งหมด และเพิ่ม ATK ของพันธมิตรนั้น 50% เป็นเวลา 1 เทิร์นบวกกับ 50 Rage (ไม่ซ้อนทับกับเอฟเฟกต์ที่คล้ายกัน)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Hellish Symphony [3]",
+      "name_th": "เฮลลิชซิมโฟนี [3]",
+      "description_en": "Passive: During the first 4 round(s) of battle, when self takes non-critical damage it will not be defeated, and allies taking non-critical damage have that damage reduced by 40%. All of self's critical hits deal triple damage.",
+      "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ เมื่อตนเองได้รับความเสียหายที่ไม่สำคัญ ก็จะไม่ถูกพ่ายแพ้ และพันธมิตรที่ได้รับความเสียหายที่ไม่สำคัญจะได้รับความเสียหายลดลง 40% การโจมตีคริติคอลทั้งหมดของตัวเองจะสร้างความเสียหายสามเท่า",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Flash Sword Combo [3]",
+      "description": "Rage: Team: True DMG +35% for 3 rounds. Hits one random enemy 6 times, each hit dealing damage 350% ATK (the attack is a guaranteed Crit and the lower your own HP, the higher the damage dealt), plus the effect Slash on the target for 3 rounds. (Slash: At the end of the round, deals direct damage equal to 400% ATK, for every 1% Crit DMG or 1% Crit, damage increases by 15% ATK, and each stack makes enemies take 15% more damage from all sources; stackable, cannot be removed).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Elegant Skeleton [3]",
+      "description": "Passive: Self: ATK +70%, Crit DMG +30%, Crit +30%, Rage +50, Speed +120, Direct DMG Immunity +60%. Basic Attack hits one random enemy 3 times, each hit dealing damage 250% ATK, plus the effect Slash on the target for 2 rounds",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Encouraging Music [3]",
+      "description": "Passive: At the start of each round, inspire the ally with the highest ATK to act immediately, remove all incapacitating states, and increase that ally's ATK by 50% for 1 round(s) plus 50 Rage (does not stack with similar effects).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Hellish Symphony [3]",
+      "description": "Passive: During the first 4 round(s) of battle, when self takes non-critical damage it will not be defeated, and allies taking non-critical damage have that damage reduced by 40%. All of self's critical hits deal triple damage.",
+      "icon_url": ""
+    }
+  ]
+}

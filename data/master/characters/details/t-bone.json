@@ -1,0 +1,73 @@
+{
+  "id": "char-210",
+  "slug": "t-bone",
+  "name_en": "T Bone",
+  "name_th": "T Bone",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/T-Bone__159__Kartu.png",
+  "stats": {
+    "ATK": 2105,
+    "HP": 18747,
+    "DEF": 643,
+    "SPD": 603
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Black Sword [2]",
+      "name_th": "ดาบดำ [2]",
+      "description_en": "Rage: Deals damage (130% ATK) front-line enemies and reduce their Block by 15% for 2 round(s)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (130% ATK) ศัตรูในแนวหน้า และลด Block ลง 15% เป็นเวลา 2 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Purple Thunder",
+      "name_th": "ฟ้าร้องสีม่วง",
+      "description_en": "Passive: When taking damage from Rage or Basic Attack, gain 8% Defense Penetration for 2 round(s)",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageหรือการโจมตีปกติ ได้รับการเจาะป้องกัน 8% เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_136.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Fighting Spirit [2]",
+      "name_th": "จิตวิญญาณนักสู้ [2]",
+      "description_en": "Passive: When in the back line, increases (40% ATK) but reduce Defense by 40%.",
+      "description_th": "ติดตัว: เมื่ออยู่ในแนวหลัง เพิ่ม (40% ATK) แต่ลดพลังป้องกัน 40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Black Sword [2]",
+      "description": "Rage: Deals damage (130% ATK) front-line enemies and reduce their Block by 15% for 2 round(s)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Purple Thunder",
+      "description": "Passive: When taking damage from Rage or Basic Attack, gain 8% Defense Penetration for 2 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_136.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Fighting Spirit [2]",
+      "description": "Passive: When in the back line, increases (40% ATK) but reduce Defense by 40%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
+    }
+  ]
+}

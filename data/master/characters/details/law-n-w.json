@@ -1,0 +1,90 @@
+{
+  "id": "char-121",
+  "slug": "law-n-w",
+  "name_en": "Law N.W",
+  "name_th": "Law N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Law-N-W__393__Kartu.png",
+  "stats": {
+    "ATK": 57554,
+    "HP": 1022226,
+    "DEF": 1683,
+    "SPD": 1233
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gamma Surgical Knife. [3]",
+      "name_th": "มีดผ่าตัดแกมม่า. [3]",
+      "description_en": "Rage: Deals damage (300% ATK) 4 random enemies, reduce the target's healing received by 45% for 3 round(s). Increase the whole team's healing received by 35% for 3 round(s). Also 35% chance to restore 150 Rage.",
+      "description_th": "โกรธ: สร้างความเสียหาย (300% ATK) ศัตรู 4 ตัวแบบสุ่ม ลดการรักษาของเป้าหมายที่ได้รับ 45% เป็นเวลา 3 เทิร์น เพิ่มการรักษาของทั้งทีมที่ได้รับ 35% เป็นเวลา 3 เทิร์น มีโอกาส 35% ที่จะฟื้นฟู 150 Rage",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dissection Room. [3]",
+      "name_th": "ห้องผ่า. [3]",
+      "description_en": "Passive: Increase HP 25%, ATK 30%, Defense Penetration 80%, Rage 50, Petrify Resist 100%. When used Rage, 80% chance to gain 1 extra action(s).",
+      "description_th": "ติดตัว: เพิ่ม HP 25%, ATK 30%, เจาะเกราะ 80%, ค่า Rage 50, ต้านทานกลายเป็นหิน 100% เมื่อใช้ Rage มีโอกาส 80% ที่จะได้รับ 1 การกระทำพิเศษ",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_317.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Iron-Cutting Slash. [3]",
+      "name_th": "ฟันตัดเหล็ก [3]",
+      "description_en": "Passive: At the start of each round, create a Mark Dissection on 1 enemies with the lowest HP for 1 rounds. When the target Dissection is attacked by a Normal Attack or Rage skill, they take an additional attack dealing damage (750% ATK) ATK from Law N.W.",
+      "description_th": "ติดตัว: เมื่อเริ่มต้นแต่ละเทิร์น สร้าง Mark Dissection กับศัตรู 1 ตัวที่มี HP ต่ำสุดเป็นเวลา 1 เทิร์น เมื่อ Dissection เป้าหมายถูกโจมตีด้วยการโจมตีปกติหรือทักษะ Rage พวกเขาจะได้รับการโจมตีเพิ่มเติมสร้างความเสียหาย (750% ATK) ATK จาก Law N.W.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_318.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Dissection Fruit. [3]",
+      "name_th": "ผลไม้ผ่า. [3]",
+      "description_en": "Passive: On Basic Attack, deal damage (115% ATK) to the enemy back line and reduce the target's Defense Penetration by 35% for 3 rounds.",
+      "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (115% ATK) ไปยังแนวหลังของศัตรู และลดการเจาะป้องกันของเป้าหมาย 35% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_319.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gamma Surgical Knife. [3]",
+      "description": "Rage: Deals damage (300% ATK) 4 random enemies, reduce the target's healing received by 45% for 3 round(s). Increase the whole team's healing received by 35% for 3 round(s). Also 35% chance to restore 150 Rage.",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Dissection Room. [3]",
+      "description": "Passive: Increase HP 25%, ATK 30%, Defense Penetration 80%, Rage 50, Petrify Resist 100%. When used Rage, 80% chance to gain 1 extra action(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_317.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Iron-Cutting Slash. [3]",
+      "description": "Passive: At the start of each round, create a Mark Dissection on 1 enemies with the lowest HP for 1 rounds. When the target Dissection is attacked by a Normal Attack or Rage skill, they take an additional attack dealing damage (750% ATK) ATK from Law N.W.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_318.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Dissection Fruit. [3]",
+      "description": "Passive: On Basic Attack, deal damage (115% ATK) to the enemy back line and reduce the target's Defense Penetration by 35% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_319.png"
+    }
+  ]
+}

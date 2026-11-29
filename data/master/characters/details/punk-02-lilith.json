@@ -1,0 +1,90 @@
+{
+  "id": "char-172",
+  "slug": "punk-02-lilith",
+  "name_en": "Punk-02 Lilith",
+  "name_th": "Punk-02 Lilith",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Punk-02-Lilith__585__Kartu.png",
+  "stats": {
+    "ATK": 84950,
+    "HP": 1156732,
+    "DEF": 2227,
+    "SPD": 1510
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "VegaForce-01 [3]",
+      "name_th": "เวก้าฟอร์ซ-01 [3]",
+      "description_en": "Rage: The whole team gains 40% Defense Penetration Resist for 4 round(s), then attacks all enemies dealing damage equal to 500% ATK; this damage increases by 150% for each stat-reduction effect on the target. Targets hit will also receive a mark Corruption, also reduces ATK and Defense by 30% for 3 round(s). (Corruption: when the target gains a stat-boosting effect, it is converted into the corresponding stat-reducing effect)",
+      "description_th": "เดือดดาล: ทั้งทีมได้รับค่าต้านทานการเจาะเกราะ 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูทั้งหมดที่สร้างความเสียหายเท่ากับ 500% ATK; ความเสียหายนี้เพิ่มขึ้น 150% สำหรับแต่ละผลการลดสถานะต่อเป้าหมาย เป้าหมายที่โดนจะได้รับเครื่องหมายคอร์รัปชัน ลด ATK และป้องกัน 30% เป็นเวลา 3 เทิร์น (คอร์รัปชัน: เมื่อเป้าหมายได้รับเอฟเฟกต์เพิ่มสถานะ มันจะถูกแปลงเป็นเอฟเฟกต์ลดสถานะที่สอดคล้องกัน)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ruthless Vegapunk Lilith [3]",
+      "name_th": "เวก้าพังค์ผู้โหดเหี้ยม ลิลิธ [3]",
+      "description_en": "Passive: Self: ATK +30%, True DMG +70%, Immunity +70%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK, this attack's damage increases by an extra 75% for each stat-reduction effect on the target, and reduces the target's True DMG by 35% for 3 rounds.",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, ดาเมจแท้ (True DMG) +70%, ภูมิคุ้มกัน +70%, ค่า Rage +50, ความเร็ว +150, ภูมิคุ้มกันความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมดที่สร้างความเสียหายเท่ากับ 250% ATK ความเสียหายของการโจมตีนี้จะเพิ่มขึ้นอีก 75% สำหรับแต่ละเอฟเฟกต์การลดสถิติบนเป้าหมาย และลด True DMG ของเป้าหมายลง 35% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_601.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Impulsive Personality [3]",
+      "name_th": "บุคลิกภาพหุนหันพลันแล่น [3]",
+      "description_en": "Passive: At the start of the battle, the owner has 75% chance to act first, and for the first 4 round(s) of the battle, when taking damage, transfer all damage to the ally with the highest HP and reduce it by 50% before transferring. Whenever an ally is defeated, sacrifice 35% of current HP to revive that ally with 100% HP and 100 Rage (up to 4 times per battle).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เจ้าของมีโอกาส 75% ที่จะดำเนินการก่อน และสำหรับ 4 เทิร์นแรกของการต่อสู้ เมื่อได้รับความเสียหาย ให้โอนความเสียหายทั้งหมดไปยังพันธมิตรที่มี HP สูงสุด และลดความเสียหายลง 50% ก่อนที่จะถ่ายโอน เมื่อใดก็ตามที่พันธมิตรพ่ายแพ้ ให้สังเวย 35% ของ HP ปัจจุบันเพื่อชุบชีวิตพันธมิตรนั้นด้วย HP 100% และ 100 Rage (สูงสุด 4 ครั้งต่อการต่อสู้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_602.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cutting-Edge Weapon [3]",
+      "name_th": "อาวุธล้ำสมัย [3]",
+      "description_en": "Passive: At the start of each round, for each enemy with a stat-reduction effect, increase own ATK by 30% and Speed by 300 for 4 round(s). (An enemy with multiple effects counts as 1).",
+      "description_th": "ติดตัว: เมื่อเริ่มต้นแต่ละเทิร์น สำหรับศัตรูแต่ละตัวที่มีเอฟเฟกต์ลดสถิติ เพิ่ม ATK ของตัวเอง 30% และความเร็ว 300 เป็นเวลา 4 เทิร์น (ศัตรูที่มีเอฟเฟกต์หลายตัวนับเป็น 1)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "VegaForce-01 [3]",
+      "description": "Rage: The whole team gains 40% Defense Penetration Resist for 4 round(s), then attacks all enemies dealing damage equal to 500% ATK; this damage increases by 150% for each stat-reduction effect on the target. Targets hit will also receive a mark Corruption, also reduces ATK and Defense by 30% for 3 round(s). (Corruption: when the target gains a stat-boosting effect, it is converted into the corresponding stat-reducing effect)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Ruthless Vegapunk Lilith [3]",
+      "description": "Passive: Self: ATK +30%, True DMG +70%, Immunity +70%, Rage +50, Speed +150, Direct DMG Immunity +60%. Basic Attack hits all enemies dealing damage equal to 250% ATK, this attack's damage increases by an extra 75% for each stat-reduction effect on the target, and reduces the target's True DMG by 35% for 3 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_601.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Impulsive Personality [3]",
+      "description": "Passive: At the start of the battle, the owner has 75% chance to act first, and for the first 4 round(s) of the battle, when taking damage, transfer all damage to the ally with the highest HP and reduce it by 50% before transferring. Whenever an ally is defeated, sacrifice 35% of current HP to revive that ally with 100% HP and 100 Rage (up to 4 times per battle).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_602.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Cutting-Edge Weapon [3]",
+      "description": "Passive: At the start of each round, for each enemy with a stat-reduction effect, increase own ATK by 30% and Speed by 300 for 4 round(s). (An enemy with multiple effects counts as 1).",
+      "icon_url": ""
+    }
+  ]
+}

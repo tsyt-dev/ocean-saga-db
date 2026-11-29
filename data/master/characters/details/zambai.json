@@ -1,0 +1,39 @@
+{
+  "id": "char-230",
+  "slug": "zambai",
+  "name_en": "Zambai",
+  "name_th": "Zambai",
+  "rarity": "C",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Zambai__221__Kartu.png",
+  "stats": {
+    "ATK": 483,
+    "HP": 2905,
+    "DEF": 330,
+    "SPD": 359
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Cannon Barrage [1]",
+      "name_th": "ปืนใหญ่ยิงเป็นชุด [1]",
+      "description_en": "Rage: Deals damage (190% ATK) random enemies",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (190% ATK) ศัตรูแบบสุ่ม",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Cannon Barrage [1]",
+      "description": "Rage: Deals damage (190% ATK) random enemies",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
+    }
+  ]
+}

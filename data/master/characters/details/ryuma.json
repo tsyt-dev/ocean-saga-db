@@ -1,0 +1,90 @@
+{
+  "id": "char-186",
+  "slug": "ryuma",
+  "name_en": "Ryuma",
+  "name_th": "Ryuma",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Ryuma__184__Kartu.png",
+  "stats": {
+    "ATK": 9037,
+    "HP": 78039,
+    "DEF": 879,
+    "SPD": 885
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Phantom Sword [2]",
+      "name_th": "ดาบปีศาจ [2]",
+      "description_en": "Rage: Deals damage (216% ATK) the enemy with the lowest HP, causing bleeding (83% ATK) 2 round(s) on Commander heroes",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (216% ATK) ศัตรูที่มี HP ต่ำสุด ทำให้เลือดออก (83% ATK) 2 เทิร์นสำหรับฮีโร่ Commander",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_698.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Full Recovery [3]",
+      "name_th": "ฟื้นฟูเต็มที่ [3]",
+      "description_en": "Passive: Basic Attack steals 40 Rage and increases Skill DMG by 30%",
+      "description_th": "ติดตัว: การโจมตีปกติขโมย 40 Rage และเพิ่ม DMG ทักษะ 30%",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Ultimate Slash [2]",
+      "name_th": "อัลติเมทสแลช [2]",
+      "description_en": "Passive: Increase self 15% Accuracy and 20% ATK",
+      "description_th": "ติดตัว: เพิ่มความแม่นยำ 15% ให้กับตนเอง และ 20% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_212.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blood Soul [2]",
+      "name_th": "วิญญาณสีเลือด [2]",
+      "description_en": "Passive: On Basic Attack, deal damage (110% ATK) 1 random back-line enemies.",
+      "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (110% ATK) ศัตรูแนวหลังแบบสุ่ม 1 ตัว",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Phantom Sword [2]",
+      "description": "Rage: Deals damage (216% ATK) the enemy with the lowest HP, causing bleeding (83% ATK) 2 round(s) on Commander heroes",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_698.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Full Recovery [3]",
+      "description": "Passive: Basic Attack steals 40 Rage and increases Skill DMG by 30%",
+      "icon_url": ""
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Ultimate Slash [2]",
+      "description": "Passive: Increase self 15% Accuracy and 20% ATK",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_212.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Blood Soul [2]",
+      "description": "Passive: On Basic Attack, deal damage (110% ATK) 1 random back-line enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
+    }
+  ]
+}

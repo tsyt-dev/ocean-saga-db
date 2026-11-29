@@ -1,0 +1,90 @@
+{
+  "id": "char-021",
+  "slug": "benn-beckman",
+  "name_en": "Benn Beckman",
+  "name_th": "Benn Beckman",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Benn-Beckman__399__Kartu.png",
+  "stats": {
+    "ATK": 87819,
+    "HP": 1278322,
+    "DEF": 3367,
+    "SPD": 1340
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Devastating Destruction [3]",
+      "name_th": "การทำลายล้างที่รุนแรง [3]",
+      "description_en": "Rage: Deals (250% ATK) to all enemies, with 80/60/40% chance to hit the enemy's Weak Point for extra 80/170/270% DMG just dealt. Also grant self an extra 50% True DMG and 25% ATK for 3 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (250% ATK) ให้กับศัตรูทั้งหมด โดยมีโอกาส 80/60/40% ที่จะโจมตีจุดอ่อนของศัตรู และสร้างความเสียหายเพิ่มเติม 80/170/270% ที่เพิ่งสร้าง นอกจากนี้ยังมอบ True DMG พิเศษ 50% และ ATK 25% ให้กับตนเองเป็นเวลา 3 เทิร์น",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mysterious Power [3]",
+      "name_th": "พลังลึกลับ [3]",
+      "description_en": "Passive: ATK +45%, HP +35%, Immunity +50%, Crit DMG Reduction +35%, Speed +80",
+      "description_th": "ติดตัว: ATK +45%, HP +35%, ภูมิคุ้มกัน +50%, ลดความเสียหายคริติคอล +35%, ความเร็ว +80",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_397.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Master Tactician [3]",
+      "name_th": "ปรมาจารย์ยุทธวิธี [3]",
+      "description_en": "Passive: When an ally's Basic Attack or Rage crits, heal equal to (100% ATK) of self, and permanently increase self True DMG 25% and ATK 15%.",
+      "description_th": "ติดตัว: เมื่อพันธมิตรคริติคอลจากการโจมตีปกติหรือค่า Rageของพันธมิตร จะรักษาตัวเองเท่ากับ (100% ATK) และเพิ่ม True DMG 25% และ ATK 15% ให้กับตนเองอย่างถาวร",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_398.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Aim and Shoot [3]",
+      "name_th": "เล็งแล้วยิง [3]",
+      "description_en": "Passive: Whenever anyone uses Rage in battle, deal (200% ATK) on 3 enemies with the lowest HP, and has 50% chance to hit the target's Weak Point for extra 100% DMG just dealt.",
+      "description_th": "ติดตัว: เมื่อใดก็ตามที่ใครก็ตามใช้ Rage ในการต่อสู้ สร้างความเสียหาย (200% ATK) กับศัตรู 3 ตัวที่มี HP ต่ำสุด และมีโอกาส 50% ที่จะโจมตีจุดอ่อนของเป้าหมาย เพื่อสร้างความเสียหายเพิ่มเติม 100% ที่เพิ่งจัดการ",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Devastating Destruction [3]",
+      "description": "Rage: Deals (250% ATK) to all enemies, with 80/60/40% chance to hit the enemy's Weak Point for extra 80/170/270% DMG just dealt. Also grant self an extra 50% True DMG and 25% ATK for 3 round(s).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Mysterious Power [3]",
+      "description": "Passive: ATK +45%, HP +35%, Immunity +50%, Crit DMG Reduction +35%, Speed +80",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_397.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Master Tactician [3]",
+      "description": "Passive: When an ally's Basic Attack or Rage crits, heal equal to (100% ATK) of self, and permanently increase self True DMG 25% and ATK 15%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_398.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Aim and Shoot [3]",
+      "description": "Passive: Whenever anyone uses Rage in battle, deal (200% ATK) on 3 enemies with the lowest HP, and has 50% chance to hit the target's Weak Point for extra 100% DMG just dealt.",
+      "icon_url": ""
+    }
+  ]
+}

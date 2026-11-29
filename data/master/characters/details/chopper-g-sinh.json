@@ -1,0 +1,90 @@
+{
+  "id": "char-053",
+  "slug": "chopper-g-sinh",
+  "name_en": "Chopper G.Sinh",
+  "name_th": "Chopper G.Sinh",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Chopper-G-Sinh__462__Kartu.png",
+  "stats": {
+    "ATK": 42824,
+    "HP": 1404219,
+    "DEF": 2253,
+    "SPD": 1470
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Spinning Attack [3]",
+      "name_th": "การโจมตีแบบหมุนตัว [3]",
+      "description_en": "Rage: Deals 200% ATK on the whole enemy side, plus 55% chance to create the effect Frost on the target for 2 rounds. Also give allies on our side Block 35% and SPD 50 for 3 rounds. (Frost: Limits the target to acting no more than 1 time(s) within 1 round(s)).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างพลังโจมตี 200% ให้กับศัตรูทั้งหมด บวกโอกาส 55% ที่จะสร้างเอฟเฟกต์ฟรอสต์บนเป้าหมายเป็นเวลา 2 เทิร์น มอบพันธมิตรในบล็อกฝั่งเรา 35% และ SPD 50 เป็นเวลา 3 เทิร์น (ฟรอสต์: จำกัดเป้าหมายให้แสดงได้ไม่เกิน 1 ครั้งภายใน 1 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_440.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Reindeer Doctor [3]",
+      "name_th": "หมอกวางเรนเดียร์ [3]",
+      "description_en": "Passive: Increase HP 45%, SPD 105, Immunity 50%, Rage 50, Block 75%.",
+      "description_th": "ติดตัว: เพิ่ม HP 45%, SPD 105, ภูมิคุ้มกัน 50%, Rage 50, บล็อก 75%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_441.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Blessing Spirit [3]",
+      "name_th": "ดวงวิญญาณอวยพร [3]",
+      "description_en": "Passive: At the start of each round, create the effect Blessing on our whole side for 1 rounds, and give allies 15% DMG Reduction for 2 rounds. (Blessing: Blocks damage equal to 35% of the ally's Max HP, effect Blessing will not stack).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้างเอฟเฟกต์ Blessing ให้กับทั้งฝั่งของเราเป็นเวลา 1 เทิร์น และมอบลดความเสียหายให้พันธมิตร 15% เป็นเวลา 2 เทิร์น (พร: บล็อกความเสียหายเท่ากับ 35% ของ HP สูงสุดของพันธมิตร เอฟเฟกต์ Blessing จะไม่ซ้อนทับกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_442.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Item Throw [3]",
+      "name_th": "โยนไอเทม [3]",
+      "description_en": "Passive: Basic Attack, deals 150% ATK on 3 enemies with the highest ATK, reducing the target's True DMG by 35% for 3 rounds, and give allies on our side 50 SPD for 2 rounds.",
+      "description_th": "ติดตัว: การโจมตีปกติ สร้าง 150% ATK ต่อศัตรู 3 ตัวที่มี ATK สูงสุด ลดดาเมจแท้ (True DMG)ของเป้าหมายลง 35% เป็นเวลา 3 เทิร์น และมอบ 50 SPD ให้กับพันธมิตรฝั่งเรา 50 SPD เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_443.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Spinning Attack [3]",
+      "description": "Rage: Deals 200% ATK on the whole enemy side, plus 55% chance to create the effect Frost on the target for 2 rounds. Also give allies on our side Block 35% and SPD 50 for 3 rounds. (Frost: Limits the target to acting no more than 1 time(s) within 1 round(s)).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_440.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Reindeer Doctor [3]",
+      "description": "Passive: Increase HP 45%, SPD 105, Immunity 50%, Rage 50, Block 75%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_441.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Blessing Spirit [3]",
+      "description": "Passive: At the start of each round, create the effect Blessing on our whole side for 1 rounds, and give allies 15% DMG Reduction for 2 rounds. (Blessing: Blocks damage equal to 35% of the ally's Max HP, effect Blessing will not stack).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_442.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Item Throw [3]",
+      "description": "Passive: Basic Attack, deals 150% ATK on 3 enemies with the highest ATK, reducing the target's True DMG by 35% for 3 rounds, and give allies on our side 50 SPD for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_443.png"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "char-054",
+  "slug": "chopper-n-w",
+  "name_en": "Chopper N.W",
+  "name_th": "Chopper N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "A",
+  "tier_guragon": "T1",
+  "portrait": "/assets/characters/Chopper-N-W__297__Kartu.png",
+  "stats": {
+    "ATK": 37909,
+    "HP": 1089480,
+    "DEF": 1657,
+    "SPD": 1369
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Variant Mastery [3]",
+      "name_th": "การเรียนรู้แบบแปรผัน [3]",
+      "description_en": "Rage: Deals damage (195% ATK) to 4 random enemies. Also summon Spirit to 4 random allies for 2 rounds. Spirit has HP equal to 30% of the ally's Max HP and takes all damage on their behalf. Each Spirit is destroyed, it deals damage (150% ATK) of Chopper to the one who just defeated it. (Effect Spirit does not stack)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (195% ATK) ให้กับศัตรูแบบสุ่ม 4 ตัว สุ่มเรียกสปิริตไปยังพันธมิตร 4 คนเป็นเวลา 2 เทิร์น Spirit มี HP เท่ากับ 30% ของ HP สูงสุดของพันธมิตรและรับความเสียหายทั้งหมดแทนพวกเขา วิญญาณแต่ละดวงถูกทำลาย สร้างความเสียหาย (150% ATK) ของชอปเปอร์ให้กับผู้ที่เพิ่งเอาชนะมันได้ (เอฟเฟคสปิริตไม่ซ้อนกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_300.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "[3] Hồi Phục Phi Thường Bị động: Khi tấn công thường sẽ tăng 50 tốc độ cho toàn đội trong 3 lượt",
+      "name_th": "[3] Hồi Phục Phi Thường Bị động: Khi tấn công thường sẽ tăng 50 tốc độ cho toàn đội trong 3 lợt",
+      "description_en": "Passive: Basic Attack increases the whole team's Speed by 50 for 3 round(s) and restores 25 Rage to the whole team.",
+      "description_th": "ติดตัว: การโจมตีปกติจะเพิ่มความเร็วของทั้งทีม 50 เป็นเวลา 3 เทิร์น และฟื้นฟู Rage 25 ให้กับทั้งทีม",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_303.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Medical Expert [3]",
+      "name_th": "แพทย์ผู้เชี่ยวชาญ [3]",
+      "description_en": "Passive: Self: HP +35%, ATK +20%, Immunity +30%, Speed +60",
+      "description_th": "ติดตัว: ตนเอง: HP +35%, ATK +20%, ภูมิคุ้มกัน +30%, ความเร็ว +60",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_302.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Humanization Fruit [3]",
+      "name_th": "ผลไม้มีเมตตา [3]",
+      "description_en": "Passive: When HP is below 50%, immediately copy (20% ATK) of all enemies for 3 rounds. Self recovers 100 Rage and removes all debuffs (Triggers 1 time(s))",
+      "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 50% ให้คัดลอก (20% ATK) ของศัตรูทั้งหมดทันทีเป็นเวลา 3 เทิร์น ฟื้นฟู Rage 100 ด้วยตนเอง และลบดีบัฟทั้งหมด (ทริกเกอร์ 1 ครั้ง)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_301.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Variant Mastery [3]",
+      "description": "Rage: Deals damage (195% ATK) to 4 random enemies. Also summon Spirit to 4 random allies for 2 rounds. Spirit has HP equal to 30% of the ally's Max HP and takes all damage on their behalf. Each Spirit is destroyed, it deals damage (150% ATK) of Chopper to the one who just defeated it. (Effect Spirit does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_300.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "[3] Hồi Phục Phi Thường Bị động: Khi tấn công thường sẽ tăng 50 tốc độ cho toàn đội trong 3 lượt",
+      "description": "Passive: Basic Attack increases the whole team's Speed by 50 for 3 round(s) and restores 25 Rage to the whole team.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_303.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Medical Expert [3]",
+      "description": "Passive: Self: HP +35%, ATK +20%, Immunity +30%, Speed +60",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_302.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Humanization Fruit [3]",
+      "description": "Passive: When HP is below 50%, immediately copy (20% ATK) of all enemies for 3 rounds. Self recovers 100 Rage and removes all debuffs (Triggers 1 time(s))",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_301.png"
+    }
+  ]
+}

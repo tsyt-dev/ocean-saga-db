@@ -1,0 +1,56 @@
+{
+  "id": "char-167",
+  "slug": "pell",
+  "name_en": "Pell",
+  "name_th": "Pell",
+  "rarity": "",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Pell__208__Kartu.png",
+  "stats": {
+    "ATK": 706,
+    "HP": 3822,
+    "DEF": 365,
+    "SPD": 366
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Bomber [1]",
+      "name_th": "เครื่องบินทิ้งระเบิด [1]",
+      "description_en": "Rage: Deals damage (147% ATK) on 2 random back-line enemies.",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (147% ATK) กับศัตรูแนวหลังแบบสุ่ม 2 ตัว",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Power Gathering [1]",
+      "name_th": "รวบรวมพลัง [1]",
+      "description_en": "Passive: Increase self 25% Crit and 125% HP",
+      "description_th": "ติดตัว: เพิ่มคริติคอลให้ตัวเอง 25% และ HP 125%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Bomber [1]",
+      "description": "Rage: Deals damage (147% ATK) on 2 random back-line enemies.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Power Gathering [1]",
+      "description": "Passive: Increase self 25% Crit and 125% HP",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
+    }
+  ]
+}

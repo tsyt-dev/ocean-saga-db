@@ -1,0 +1,90 @@
+{
+  "id": "char-129",
+  "slug": "luffy-reverse",
+  "name_en": "Luffy Reverse",
+  "name_th": "Luffy Reverse",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Luffy-Reverse__633__Kartu.png",
+  "stats": {
+    "ATK": 142248,
+    "HP": 1076029,
+    "DEF": 2382,
+    "SPD": 1503
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Gomu Gomu no Bajrang Gun [3]",
+      "name_th": "โกมุ โกมุ โนะ บาจรัง กัน [3]",
+      "description_en": "Rage: Increases own ATK by 40% for 4 round(s). Attacks the single enemy with the highest HP, dealing damage 2000% ATK, plus direct damage equal to 400% of the target's Max HP (Max 4000% ATK self), then apply Blood Seal on all enemies for 2 rounds. If any enemy shares the same class as the attacked target, those enemies also take the same amount of damage. (Blood Seal: cannot increase Max HP cap, cannot receive healing, cannot be removed).",
+      "description_th": "ท่าไม้ตาย: เพิ่ม ATK ของตัวเอง 40% เป็นเวลา 4 เทิร์น โจมตีศัตรูเดี่ยวที่มี HP สูงสุด สร้างความเสียหาย 2000% ATK บวกกับความเสียหายโดยตรงเท่ากับ 400% ของ HP สูงสุดของเป้าหมาย (สูงสุด 4000% ATK ด้วยตนเอง) จากนั้นใช้ Blood Seal กับศัตรูทั้งหมดเป็นเวลา 2 เทิร์น หากศัตรูคนใดมีคลาสเดียวกันกับเป้าหมายที่ถูกโจมตี ศัตรูเหล่านั้นจะได้รับความเสียหายเท่ากันด้วย (Blood Seal: ไม่สามารถเพิ่มขีดจำกัด HP สูงสุด, ไม่สามารถรับการรักษา, ไม่สามารถเอาออกได้)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_664.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Animated World [3]",
+      "name_th": "โลกการ์ตูน [3]",
+      "description_en": "Passive: Self: ATK +70%, True DMG +70%, Rage DMG +30%, Rage +50, Speed +120, Direct DMG Immunity +60%, 80% of your damage directly reduces the target's Max HP (cannot reduce below 20% of original HP). Basic Attack hits all enemies, dealing damage equal to 700% ATK Attack with damage equal to 200% of the Max HP difference (higher or lower) between self and the target (max 2500% ATK).",
+      "description_th": "ติดตัว: ตนเอง: ATK +70%, True DMG +70%, Rage DMG +30%, Rage +50, ความเร็ว +120, Direct DMG Immunity +60%, 80% ของความเสียหายของคุณลด HP สูงสุดของเป้าหมายโดยตรง (ไม่สามารถลดต่ำกว่า 20% ของ HP ดั้งเดิม) การโจมตีปกติโจมตีศัตรูทั้งหมด สร้างความเสียหายเท่ากับ 700% ATK โจมตีด้วยความเสียหายเท่ากับ 200% ของความแตกต่าง HP สูงสุด (สูงหรือต่ำกว่า) ระหว่างตนเองและเป้าหมาย (สูงสุด 2500% ATK)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_665.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Advanced Haki Fusion [3]",
+      "name_th": "ฟิวชั่นฮาคิขั้นสูง [3]",
+      "description_en": "Passive: During the first 4 round(s) of battle, self is immune to effects that cause loss of control, then enters the state Armament lasts 12 rounds. (Armament: Own attacks ignore the target's damage-sharing effect. When attacking an enemy whose current Max HP is higher than own, damage dealt increases by 400%. When attacking an enemy with lower ATK than own, ignores Immortality, Immunity and Dodge).",
+      "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ ตนเองจะไม่ได้รับผลกระทบจากเอฟเฟกต์ที่ทำให้สูญเสียการควบคุม จากนั้นจะเข้าสู่สถานะ อาวุธยุทโธปกรณ์คงอยู่ 12 เทิร์น (อาวุธยุทโธปกรณ์: การโจมตีของตัวเองจะเพิกเฉยต่อเอฟเฟกต์การแบ่งความเสียหายของเป้าหมาย เมื่อโจมตีศัตรูที่มี HP สูงสุดในปัจจุบันสูงกว่าของตัวเอง ความเสียหายที่สร้างจะเพิ่มขึ้น 400% เมื่อโจมตีศัตรูที่มี ATK ต่ำกว่าของตัวเอง จะเพิกเฉยต่อความเป็นอมตะ ภูมิคุ้มกัน และการหลบหลีก)",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Nika Variant [3]",
+      "name_th": "นิก้า รุ่นต่างๆ [3]",
+      "description_en": "Passive: Damage dealt to enemies with lower current ATK than self increases by 50%, with a 40% chance to ignore damage and effects they inflict. For 10 round(s) of battle, when taking lethal damage, self is not defeated and instead enters the state Exhaustion (Exhaustion: cannot act or be targeted. After every 4 round(s) of ally actions the effect disappears, restoring 100% Max HP and permanently increasing ATK by 150% and True DMG by 150%; nullified when no allies remain alive).",
+      "description_th": "ติดตัว: ความเสียหายที่ทำกับศัตรูที่มี ATK ปัจจุบันต่ำกว่าตัวเองจะเพิ่มขึ้น 50% โดยมีโอกาส 40% ที่จะเพิกเฉยต่อความเสียหายและเอฟเฟกต์ที่พวกเขาสร้าง เป็นเวลา 10 เทิร์นของการต่อสู้ เมื่อได้รับความเสียหายร้ายแรง ตนเองจะไม่พ่ายแพ้และเข้าสู่สถานะหมดแรงแทน (ความเหนื่อยล้า: ไม่สามารถดำเนินการหรือตกเป็นเป้าหมายได้ หลังจากการกระทำของพันธมิตรทุก ๆ 4 เทิร์น เอฟเฟกต์จะหายไป ฟื้นฟู HP สูงสุด 100% และเพิ่ม ATK อย่างถาวร 150% และ True DMG 150%; จะถือเป็นโมฆะเมื่อไม่มีพันธมิตรยังมีชีวิตอยู่)",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Gomu Gomu no Bajrang Gun [3]",
+      "description": "Rage: Increases own ATK by 40% for 4 round(s). Attacks the single enemy with the highest HP, dealing damage 2000% ATK, plus direct damage equal to 400% of the target's Max HP (Max 4000% ATK self), then apply Blood Seal on all enemies for 2 rounds. If any enemy shares the same class as the attacked target, those enemies also take the same amount of damage. (Blood Seal: cannot increase Max HP cap, cannot receive healing, cannot be removed).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_664.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Animated World [3]",
+      "description": "Passive: Self: ATK +70%, True DMG +70%, Rage DMG +30%, Rage +50, Speed +120, Direct DMG Immunity +60%, 80% of your damage directly reduces the target's Max HP (cannot reduce below 20% of original HP). Basic Attack hits all enemies, dealing damage equal to 700% ATK Attack with damage equal to 200% of the Max HP difference (higher or lower) between self and the target (max 2500% ATK).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_665.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Advanced Haki Fusion [3]",
+      "description": "Passive: During the first 4 round(s) of battle, self is immune to effects that cause loss of control, then enters the state Armament lasts 12 rounds. (Armament: Own attacks ignore the target's damage-sharing effect. When attacking an enemy whose current Max HP is higher than own, damage dealt increases by 400%. When attacking an enemy with lower ATK than own, ignores Immortality, Immunity and Dodge).",
+      "icon_url": ""
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Nika Variant [3]",
+      "description": "Passive: Damage dealt to enemies with lower current ATK than self increases by 50%, with a 40% chance to ignore damage and effects they inflict. For 10 round(s) of battle, when taking lethal damage, self is not defeated and instead enters the state Exhaustion (Exhaustion: cannot act or be targeted. After every 4 round(s) of ally actions the effect disappears, restoring 100% Max HP and permanently increasing ATK by 150% and True DMG by 150%; nullified when no allies remain alive).",
+      "icon_url": ""
+    }
+  ]
+}

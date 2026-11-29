@@ -1,0 +1,39 @@
+{
+  "id": "char-016",
+  "slug": "bandit",
+  "name_en": "Bandit",
+  "name_th": "Bandit",
+  "rarity": "D",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Bandit__237__Kartu.png",
+  "stats": {
+    "ATK": 188,
+    "HP": 1415,
+    "DEF": 249,
+    "SPD": 225
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Crossbow Hand [1]",
+      "name_th": "หน้าไม้แฮนด์ [1]",
+      "description_en": "Deals damage equal to 126% ATK to the enemy front line.",
+      "description_th": "สร้างความเสียหายเท่ากับ 126% ATK ไปยังแนวหน้าของศัตรู",
+      "icon_url": ""
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Crossbow Hand [1]",
+      "description": "Deals damage equal to 126% ATK to the enemy front line.",
+      "icon_url": ""
+    }
+  ]
+}

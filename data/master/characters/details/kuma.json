@@ -1,0 +1,90 @@
+{
+  "id": "char-114",
+  "slug": "kuma",
+  "name_en": "Kuma",
+  "name_th": "Kuma",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "T2",
+  "portrait": "/assets/characters/Kuma__148__Kartu.png",
+  "stats": {
+    "ATK": 37605,
+    "HP": 819996,
+    "DEF": 1657,
+    "SPD": 1152
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Great Bear Seal [3]",
+      "name_th": "แมวน้ำหมีใหญ่ [3]",
+      "description_en": "Rage: Deals damage (195% ATK) 3 enemies with the lowest HP. Create Great Bear Mark on self and allies in the same row for 3 rounds. (Great Bear Mark: When hit by Basic Attacks and Rage, reflects 100% of the damage just received to the 2 enemies with the lowest HP, with reflected damage up to 1000% of Kuma's ATK. Great Bear Mark does not stack)",
+      "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (195% ATK) ศัตรู 3 ตัวที่มี HP ต่ำสุด สร้าง Great Bear Mark บนตัวเองและพันธมิตรในแถวเดียวกันเป็นเวลา 3 เทิร์น (เครื่องหมายหมีใหญ่: เมื่อถูกโจมตีด้วยการโจมตีปกติและค่า Rage สะท้อน 100% ของความเสียหายที่เพิ่งได้รับไปยังศัตรู 2 ตัวที่มี HP ต่ำสุด พร้อมสะท้อนความเสียหายได้มากถึง 1000% ของ ATK ของ Kuma เครื่องหมายหมีใหญ่ไม่ทับซ้อนกัน)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_219.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Mech Tyrant [3]",
+      "name_th": "เมคทรราช [3]",
+      "description_en": "Passive: Increase HP 50%, ATK 20%, Healing Received 30%.",
+      "description_th": "ติดตัว: เพิ่ม HP 50%, ATK 20%, รับการรักษา 30%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_229.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Baptism Scripture [3]",
+      "name_th": "พระคัมภีร์บัพติศมา [3]",
+      "description_en": "Passive: On Basic Attack, heal self for 20% Max HP.",
+      "description_th": "ติดตัว: เมื่อโจมตีปกติ จะรักษาตัวเองเป็นจำนวน 20% HP สูงสุด",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_230.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Cushion Meat Fruit [3]",
+      "name_th": "เบาะเนื้อผลไม้ [3]",
+      "description_en": "Passive: At the start of the battle, increase damage reduction by 50%, shared equally among allies in the same row, for 1 round(s).",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มการลดความเสียหาย 50% แบ่งเท่า ๆ กันในหมู่พันธมิตรในแถวเดียวกัน เป็นเวลา 1 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_231.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Great Bear Seal [3]",
+      "description": "Rage: Deals damage (195% ATK) 3 enemies with the lowest HP. Create Great Bear Mark on self and allies in the same row for 3 rounds. (Great Bear Mark: When hit by Basic Attacks and Rage, reflects 100% of the damage just received to the 2 enemies with the lowest HP, with reflected damage up to 1000% of Kuma's ATK. Great Bear Mark does not stack)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_219.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Mech Tyrant [3]",
+      "description": "Passive: Increase HP 50%, ATK 20%, Healing Received 30%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_229.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Baptism Scripture [3]",
+      "description": "Passive: On Basic Attack, heal self for 20% Max HP.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_230.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Cushion Meat Fruit [3]",
+      "description": "Passive: At the start of the battle, increase damage reduction by 50%, shared equally among allies in the same row, for 1 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_231.png"
+    }
+  ]
+}

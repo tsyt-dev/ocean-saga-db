@@ -1,0 +1,90 @@
+{
+  "id": "char-036",
+  "slug": "brook-n-w",
+  "name_en": "Brook N.W",
+  "name_th": "Brook N.W",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "D",
+  "tier_guragon": "T3",
+  "portrait": "/assets/characters/Brook-N-W__307__Kartu.png",
+  "stats": {
+    "ATK": 39466,
+    "HP": 1049129,
+    "DEF": 1554,
+    "SPD": 1214
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Arrow Roar Slash [3]",
+      "name_th": "แอร์โรว์ โรร์ สแลช [3]",
+      "description_en": "Rage: Deals damage (295% ATK) 3 random enemies, also inflicting permanent poison equal to (295% ATK), also each target has a 60% chance to be stunned for 2 round(s).",
+      "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (295% ATK) ศัตรู 3 ตัวแบบสุ่ม และยังสร้างพิษถาวรเท่ากับ (295% ATK) นอกจากนี้แต่ละเป้าหมายยังมีโอกาส 60% ที่จะสตันเป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_269.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Soul King Nocturne [3]",
+      "name_th": "โซลคิงน็อคเทิร์น [3]",
+      "description_en": "Passive: Normal Attack, dealing damage (120% ATK) on 2 random enemies, inflicting permanent bleed (235% ATK) and steal 15% of the target's ATK for 5 round(s).",
+      "description_th": "ติดตัว: การโจมตีปกติ สร้างความเสียหาย (120% ATK) กับศัตรูแบบสุ่ม 2 ตัว ทำให้เลือดออกถาวร (235% ATK) และขโมย 15% ของ ATK ของเป้าหมายเป็นเวลา 5 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_270.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Curse of Immortality [3]",
+      "name_th": "คำสาปแห่งความอมตะ [3]",
+      "description_en": "Passive: Self: ATK +30%, Crit +25%, HP +25% and increases damage to targets suffering Bleed by 50%",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, Crit +25%, HP +25% และเพิ่มความเสียหายให้กับเป้าหมายที่ติดเลือดออก 50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_271.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Revival Fruit [3]",
+      "name_th": "ผลไม้คืนชีพ [3]",
+      "description_en": "Passive: Heals self when taking Rage damage (250% ATK) and increase own Skill DMG by 25% for 3 round(s).",
+      "description_th": "ติดตัว: ฮีลตัวเองเมื่อได้รับความเสียหายจากค่า Rage (250% ATK) และเพิ่มความเสียหายทักษะของตัวเอง 25% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_272.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Arrow Roar Slash [3]",
+      "description": "Rage: Deals damage (295% ATK) 3 random enemies, also inflicting permanent poison equal to (295% ATK), also each target has a 60% chance to be stunned for 2 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_269.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Soul King Nocturne [3]",
+      "description": "Passive: Normal Attack, dealing damage (120% ATK) on 2 random enemies, inflicting permanent bleed (235% ATK) and steal 15% of the target's ATK for 5 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_270.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Curse of Immortality [3]",
+      "description": "Passive: Self: ATK +30%, Crit +25%, HP +25% and increases damage to targets suffering Bleed by 50%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_271.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Revival Fruit [3]",
+      "description": "Passive: Heals self when taking Rage damage (250% ATK) and increase own Skill DMG by 25% for 3 round(s).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_272.png"
+    }
+  ]
+}

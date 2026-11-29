@@ -1,0 +1,73 @@
+{
+  "id": "char-190",
+  "slug": "sanji",
+  "name_en": "Sanji",
+  "name_th": "Sanji",
+  "rarity": "A",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Sanji__174__Kartu.png",
+  "stats": {
+    "ATK": 2180,
+    "HP": 16043,
+    "DEF": 675,
+    "SPD": 603
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Hook Kick [2]",
+      "name_th": "ฮุกคิก [2]",
+      "description_en": "Rage: Deals damage (50% ATK) back-line enemies and inflict burn (45% ATK) for 2 rounds.",
+      "description_th": "เดือดดาล: สร้างความเสียหาย (50% ATK) ศัตรูในแนวหลัง และทำให้เผาไหม้ (45% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Thorns of Love [2]",
+      "name_th": "หนามแห่งความรัก [2]",
+      "description_en": "Passive: When taking damage from a Basic Attack or Rage, increase (6% ATK) for 2 rounds",
+      "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage เพิ่ม (6% ATK) เป็นเวลา 2 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_137.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Accumulated Power [2]",
+      "name_th": "กำลังสะสม [2]",
+      "description_en": "Passive: Basic Attack reduces enemy Skill DMG by 25% and increases own Skill DMG by 25% for 3 round(s)",
+      "description_th": "ติดตัว: การโจมตีปกติจะลด DMG ทักษะของศัตรูลง 25% และเพิ่ม DMG ทักษะของตัวเองลง 25% เป็นเวลา 3 เทิร์น",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_747.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Hook Kick [2]",
+      "description": "Rage: Deals damage (50% ATK) back-line enemies and inflict burn (45% ATK) for 2 rounds.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Thorns of Love [2]",
+      "description": "Passive: When taking damage from a Basic Attack or Rage, increase (6% ATK) for 2 rounds",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_137.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Accumulated Power [2]",
+      "description": "Passive: Basic Attack reduces enemy Skill DMG by 25% and increases own Skill DMG by 25% for 3 round(s)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_747.png"
+    }
+  ]
+}

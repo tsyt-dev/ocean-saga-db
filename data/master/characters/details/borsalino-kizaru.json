@@ -1,0 +1,90 @@
+{
+  "id": "char-033",
+  "slug": "borsalino-kizaru",
+  "name_en": "Borsalino Kizaru",
+  "name_th": "Borsalino Kizaru",
+  "rarity": "SS",
+  "element": null,
+  "profession": null,
+  "tier_real": "Unranked",
+  "tier_guragon": "Unranked",
+  "portrait": "/assets/characters/Borsalino-Kizaru__612__Kartu.png",
+  "stats": {
+    "ATK": 98418,
+    "HP": 1022228,
+    "DEF": 2123,
+    "SPD": 1541
+  },
+  "skills_th": [
+    {
+      "index": "01",
+      "type_en": "Rage",
+      "type_th": "ท่าไม้ตาย (Rage)",
+      "name_en": "Yasakani no Magatama [3]",
+      "name_th": "ยาซาคานิ โนะ มากาทามะ [3]",
+      "description_en": "Rage: Increases own True DMG by 40% for 4 round(s), then attacks a single random enemy 20 time(s), each dealing damage 120% ATK plus damage equal to 35% of the target's Max HP (max 700% of own ATK) and apply 1 stacks of the effect Dazzle on all enemies for 2 rounds. (Dazzle: Each stack gives the enemy a 10% chance to miss the target, stacks without limit, can be removed. When a miss occurs, the damage dealt equals 1; the ability to apply effects is not affected).",
+      "description_th": "ท่าไม้ตาย: เพิ่ม True DMG ของตัวเอง 40% เป็นเวลา 4 เทิร์น จากนั้นโจมตีศัตรูแบบสุ่ม 1 ตัว 20 ครั้ง โดยแต่ละตัวสร้างความเสียหาย 120% ATK บวกกับความเสียหายเท่ากับ 35% ของ HP สูงสุดของเป้าหมาย (สูงสุด 700% ของ ATK ของตัวเอง) และใช้เอฟเฟกต์ Dazzle 1 สแต็คกับศัตรูทั้งหมดเป็นเวลา 2 เทิร์น (Dazzle: แต่ละสแต็คทำให้ศัตรูมีโอกาส 10% ที่จะพลาดเป้าหมาย สามารถลบสแต็คได้ไม่จำกัด เมื่อพลาดเกิดขึ้น ความเสียหายที่เกิดขึ้นจะเท่ากับ 1; ความสามารถในการใช้เอฟเฟกต์จะไม่ได้รับผลกระทบ)",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Admiral [3]",
+      "name_th": "พลเรือเอก [3]",
+      "description_en": "Passive: Self: ATK +30%, True DMG +70%, Defense Penetration +30%, Rage +50, Speed +150, End-of-Round DMG Reduction +60%, Direct DMG Immunity +60%. Basic Attack hits all enemies 2 times, each hit dealing damage 200% ATK plus 35% chance to apply Dazzle lasts 2 rounds, then self gains 35 Rage",
+      "description_th": "ติดตัว: ตนเอง: ATK +30%, ดาเมจแท้ (True DMG) +70%, การเจาะป้องกัน +30%, ค่า Rage +50, ความเร็ว +150, ลดความเสียหายเมื่อจบเทิร์น +60%, ภูมิคุ้มกันความเสียหายโดยตรง +60% การโจมตีปกติโจมตีศัตรูทั้งหมด 2 ครั้ง การโจมตีแต่ละครั้งจะสร้างความเสียหาย 200% ATK บวกโอกาส 35% ที่จะใช้ Dazzle เป็นเวลา 2 เทิร์น จากนั้นตัวเองได้รับ 35 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_637.png"
+    },
+    {
+      "index": "03",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Navy Pillar [3]",
+      "name_th": "เสากองทัพเรือ [3]",
+      "description_en": "Passive: At the start of each round, link with 2 allies \"Akainu Sakazuki\" and \"Aokiji Kuzan\". If \"Akainu Sakazuki\" is present, the linked hero gains 100% Max HP, 50% Immunity Penetration and receives Eternal Magma Armor for 1 rounds. If \"Aokiji Kuzan\" is present, linked heroes gain 50% ATK, 500 SPD and receive Eternal Ice Armor for 1 rounds. (Eternal Magma Armor: Reflects 150% of damage taken, not limited by Max HP). (Eternal Ice Armor: Reduces damage from multi-target attacks, including direct damage, by 75%. When attacked, 50% chance to inflict the effect on the attacker Ice Prison for 2 rounds and 1 stacks of the effect Frostbite for 5 rounds).",
+      "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เชื่อมโยงกับพันธมิตร 2 คน \"อาคาอินุ ซาคาซึกิ\" และ \"อาโอกิจิ คุซัน\" หากมี \"อาคาอินุ ซาคาซึกิ\" อยู่ ฮีโร่ที่เชื่อมโยงจะได้รับ HP สูงสุด 100% การเจาะเกราะ 50% และได้รับเกราะแมกม่านิรันดร์เป็นเวลา 1 เทิร์น หากมี \"อาโอกิจิ คุซัน\" ฮีโร่ที่เชื่อมโยงจะได้รับ ATK 50%, 500 SPD และได้รับเกราะน้ำแข็งนิรันดร์เป็นเวลา 1 เทิร์น (เกราะแมกม่านิรันดร์: สะท้อนความเสียหายที่ได้รับ 150% ไม่จำกัดโดย HP สูงสุด) (เกราะน้ำแข็งนิรันดร์: ลดความเสียหายจากการโจมตีหลายเป้าหมาย รวมถึงความเสียหายโดยตรง 75% เมื่อถูกโจมตี มีโอกาส 50% ที่จะสร้างเอฟเฟกต์ให้กับผู้โจมตี Ice Prison เป็นเวลา 2 เทิร์น และเอฟเฟกต์ Frostbite 1 สแต็ค เป็นเวลา 5 เทิร์น)",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_638.png"
+    },
+    {
+      "index": "04",
+      "type_en": "Passive",
+      "type_th": "สกิลติดตัว (Passive)",
+      "name_en": "Pika Pika Nomi [3]",
+      "name_th": "ปิก้า ปิก้า โนมิ [3]",
+      "description_en": "Passive: At the start of the battle, allies in the same row become permanently immune to self-control-loss states. While self is alive, 2 heroes \"Akainu Sakazuki\" and \"Aokiji Kuzan\" cannot be defeated. At the end of each round, for each effect Dazzle that exist on enemies, permanently increase self and 2 heroes \"Akainu Sakazuki\" and \"Aokiji Kuzan\" by ATK 4% and Max HP 4%, up to a max of ATK 40% and Max HP 40%.",
+      "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ พันธมิตรในแถวเดียวกันจะมีภูมิคุ้มกันต่อสภาวะสูญเสียการควบคุมตนเองอย่างถาวร ในขณะที่ตัวเองยังมีชีวิตอยู่ ฮีโร่ 2 คน \"อาคาอินุ ซาคาซึกิ\" และ \"อาโอคิจิ คุซัน\" ก็ไม่สามารถเอาชนะได้ เมื่อสิ้นสุดแต่ละเทิร์น สำหรับแต่ละเอฟเฟกต์ Dazzle ที่มีอยู่กับศัตรู เพิ่มตนเองและฮีโร่ 2 ตัวอย่างถาวร \"อาคาอินุ ซาคาซึกิ\" และ \"อาโอกิจิ คุซัน\" เป็น ATK 4% และ HP สูงสุด 4% สูงสุดเป็น ATK 40% และ HP สูงสุด 40%",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_639.png"
+    }
+  ],
+  "skills_en": [
+    {
+      "index": "01",
+      "type": "Rage",
+      "name": "Yasakani no Magatama [3]",
+      "description": "Rage: Increases own True DMG by 40% for 4 round(s), then attacks a single random enemy 20 time(s), each dealing damage 120% ATK plus damage equal to 35% of the target's Max HP (max 700% of own ATK) and apply 1 stacks of the effect Dazzle on all enemies for 2 rounds. (Dazzle: Each stack gives the enemy a 10% chance to miss the target, stacks without limit, can be removed. When a miss occurs, the damage dealt equals 1; the ability to apply effects is not affected).",
+      "icon_url": ""
+    },
+    {
+      "index": "02",
+      "type": "Passive",
+      "name": "Navy Admiral [3]",
+      "description": "Passive: Self: ATK +30%, True DMG +70%, Defense Penetration +30%, Rage +50, Speed +150, End-of-Round DMG Reduction +60%, Direct DMG Immunity +60%. Basic Attack hits all enemies 2 times, each hit dealing damage 200% ATK plus 35% chance to apply Dazzle lasts 2 rounds, then self gains 35 Rage",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_637.png"
+    },
+    {
+      "index": "03",
+      "type": "Passive",
+      "name": "Navy Pillar [3]",
+      "description": "Passive: At the start of each round, link with 2 allies \"Akainu Sakazuki\" and \"Aokiji Kuzan\". If \"Akainu Sakazuki\" is present, the linked hero gains 100% Max HP, 50% Immunity Penetration and receives Eternal Magma Armor for 1 rounds. If \"Aokiji Kuzan\" is present, linked heroes gain 50% ATK, 500 SPD and receive Eternal Ice Armor for 1 rounds. (Eternal Magma Armor: Reflects 150% of damage taken, not limited by Max HP). (Eternal Ice Armor: Reduces damage from multi-target attacks, including direct damage, by 75%. When attacked, 50% chance to inflict the effect on the attacker Ice Prison for 2 rounds and 1 stacks of the effect Frostbite for 5 rounds).",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_638.png"
+    },
+    {
+      "index": "04",
+      "type": "Passive",
+      "name": "Pika Pika Nomi [3]",
+      "description": "Passive: At the start of the battle, allies in the same row become permanently immune to self-control-loss states. While self is alive, 2 heroes \"Akainu Sakazuki\" and \"Aokiji Kuzan\" cannot be defeated. At the end of each round, for each effect Dazzle that exist on enemies, permanently increase self and 2 heroes \"Akainu Sakazuki\" and \"Aokiji Kuzan\" by ATK 4% and Max HP 4%, up to a max of ATK 40% and Max HP 40%.",
+      "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_639.png"
+    }
+  ]
+}
