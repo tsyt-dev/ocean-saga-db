@@ -5,7 +5,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-shrimp-1",
     "rarity": "s",
     "type": "speed",
-    "image_local": "/assets/pets/pet-1.png",
+    "image_local": "assets/pets/pet-1.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-1.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -50,7 +50,7 @@
     "url": "https://guragon.com/ocean-saga/pets/green-shrimp-2",
     "rarity": "b",
     "type": "speed",
-    "image_local": "/assets/pets/pet-2.png",
+    "image_local": "assets/pets/pet-2.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-2.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -85,7 +85,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-shrimp-3",
     "rarity": "b",
     "type": "speed",
-    "image_local": "/assets/pets/pet-3.png",
+    "image_local": "assets/pets/pet-3.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-3.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -120,7 +120,7 @@
     "url": "https://guragon.com/ocean-saga/pets/yellow-shrimp-4",
     "rarity": "s",
     "type": "speed",
-    "image_local": "/assets/pets/pet-4.png",
+    "image_local": "assets/pets/pet-4.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-4.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -165,7 +165,7 @@
     "url": "https://guragon.com/ocean-saga/pets/purple-shrimp-5",
     "rarity": "a",
     "type": "speed",
-    "image_local": "/assets/pets/pet-5.png",
+    "image_local": "assets/pets/pet-5.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-5.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -205,7 +205,7 @@
     "url": "https://guragon.com/ocean-saga/pets/rainbow-shrimp-6",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-6.png",
+    "image_local": "assets/pets/pet-6.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-6.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -265,7 +265,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-crab-7",
     "rarity": "s",
     "type": "attack",
-    "image_local": "/assets/pets/pet-7.png",
+    "image_local": "assets/pets/pet-7.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-7.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -310,7 +310,7 @@
     "url": "https://guragon.com/ocean-saga/pets/green-crab-8",
     "rarity": "b",
     "type": "attack",
-    "image_local": "/assets/pets/pet-8.png",
+    "image_local": "assets/pets/pet-8.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-8.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -345,7 +345,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-crab-9",
     "rarity": "b",
     "type": "attack",
-    "image_local": "/assets/pets/pet-9.png",
+    "image_local": "assets/pets/pet-9.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-9.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -380,7 +380,7 @@
     "url": "https://guragon.com/ocean-saga/pets/yellow-crab-10",
     "rarity": "s",
     "type": "attack",
-    "image_local": "/assets/pets/pet-10.png",
+    "image_local": "assets/pets/pet-10.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-10.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -425,7 +425,7 @@
     "url": "https://guragon.com/ocean-saga/pets/purple-crab-11",
     "rarity": "a",
     "type": "attack",
-    "image_local": "/assets/pets/pet-11.png",
+    "image_local": "assets/pets/pet-11.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-11.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -465,7 +465,7 @@
     "url": "https://guragon.com/ocean-saga/pets/rainbow-crab-12",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-12.png",
+    "image_local": "assets/pets/pet-12.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-12.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -525,7 +525,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-snail-13",
     "rarity": "s",
     "type": "hp",
-    "image_local": "/assets/pets/pet-13.png",
+    "image_local": "assets/pets/pet-13.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-13.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -570,7 +570,7 @@
     "url": "https://guragon.com/ocean-saga/pets/green-snail-14",
     "rarity": "b",
     "type": "hp",
-    "image_local": "/assets/pets/pet-14.png",
+    "image_local": "assets/pets/pet-14.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-14.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -605,7 +605,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-snail-15",
     "rarity": "b",
     "type": "hp",
-    "image_local": "/assets/pets/pet-15.png",
+    "image_local": "assets/pets/pet-15.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-15.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -640,7 +640,7 @@
     "url": "https://guragon.com/ocean-saga/pets/yellow-snail-16",
     "rarity": "s",
     "type": "hp",
-    "image_local": "/assets/pets/pet-16.png",
+    "image_local": "assets/pets/pet-16.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-16.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -685,7 +685,7 @@
     "url": "https://guragon.com/ocean-saga/pets/purple-snail-17",
     "rarity": "a",
     "type": "hp",
-    "image_local": "/assets/pets/pet-17.png",
+    "image_local": "assets/pets/pet-17.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-17.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -725,7 +725,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-penguin-young-18",
     "rarity": "a",
     "type": "attack",
-    "image_local": "/assets/pets/pet-18.png",
+    "image_local": "assets/pets/pet-18.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-18.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -765,7 +765,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-penguin-young-19",
     "rarity": "a",
     "type": "hp",
-    "image_local": "/assets/pets/pet-19.png",
+    "image_local": "assets/pets/pet-19.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-19.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -805,7 +805,7 @@
     "url": "https://guragon.com/ocean-saga/pets/green-penguin-young-20",
     "rarity": "a",
     "type": "hp",
-    "image_local": "/assets/pets/pet-20.png",
+    "image_local": "assets/pets/pet-20.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-20.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -845,7 +845,7 @@
     "url": "https://guragon.com/ocean-saga/pets/yellow-penguin-young-21",
     "rarity": "a",
     "type": "speed",
-    "image_local": "/assets/pets/pet-21.png",
+    "image_local": "assets/pets/pet-21.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-21.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -885,7 +885,7 @@
     "url": "https://guragon.com/ocean-saga/pets/purple-penguin-young-22",
     "rarity": "a",
     "type": "attack",
-    "image_local": "/assets/pets/pet-22.png",
+    "image_local": "assets/pets/pet-22.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-22.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -925,7 +925,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-penguin-adult-23",
     "rarity": "s",
     "type": "attack",
-    "image_local": "/assets/pets/pet-23.png",
+    "image_local": "assets/pets/pet-23.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-23.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -970,7 +970,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-penguin-adult-24",
     "rarity": "s",
     "type": "hp",
-    "image_local": "/assets/pets/pet-24.png",
+    "image_local": "assets/pets/pet-24.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-24.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -1015,7 +1015,7 @@
     "url": "https://guragon.com/ocean-saga/pets/green-penguin-adult-25",
     "rarity": "s",
     "type": "hp",
-    "image_local": "/assets/pets/pet-25.png",
+    "image_local": "assets/pets/pet-25.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-25.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -1060,7 +1060,7 @@
     "url": "https://guragon.com/ocean-saga/pets/yellow-penguin-adult-26",
     "rarity": "s",
     "type": "speed",
-    "image_local": "/assets/pets/pet-26.png",
+    "image_local": "assets/pets/pet-26.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-26.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1105,7 +1105,7 @@
     "url": "https://guragon.com/ocean-saga/pets/purple-penguin-adult-27",
     "rarity": "s",
     "type": "attack",
-    "image_local": "/assets/pets/pet-27.png",
+    "image_local": "assets/pets/pet-27.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-27.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1150,7 +1150,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-dragon-28",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-28.png",
+    "image_local": "assets/pets/pet-28.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-28.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1210,7 +1210,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-dragon-speed-29",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-29.png",
+    "image_local": "assets/pets/pet-29.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-29.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1270,7 +1270,7 @@
     "url": "https://guragon.com/ocean-saga/pets/green-dragon-30",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-30.png",
+    "image_local": "assets/pets/pet-30.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-30.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -1330,7 +1330,7 @@
     "url": "https://guragon.com/ocean-saga/pets/yellow-dragon-31",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-31.png",
+    "image_local": "assets/pets/pet-31.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-31.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1390,7 +1390,7 @@
     "url": "https://guragon.com/ocean-saga/pets/purple-dragon-32",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-32.png",
+    "image_local": "assets/pets/pet-32.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-32.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -1450,7 +1450,7 @@
     "url": "https://guragon.com/ocean-saga/pets/3-horned-dinosaur-33",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-33.png",
+    "image_local": "assets/pets/pet-33.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-33.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1510,7 +1510,7 @@
     "url": "https://guragon.com/ocean-saga/pets/tyrant-dinosaur-34",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-34.png",
+    "image_local": "assets/pets/pet-34.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-34.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1570,7 +1570,7 @@
     "url": "https://guragon.com/ocean-saga/pets/long-neck-dinosaur-35",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-35.png",
+    "image_local": "assets/pets/pet-35.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-35.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -1630,7 +1630,7 @@
     "url": "https://guragon.com/ocean-saga/pets/royal-duck-36",
     "rarity": "b",
     "type": "attack",
-    "image_local": "/assets/pets/pet-36.png",
+    "image_local": "assets/pets/pet-36.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-36.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1665,7 +1665,7 @@
     "url": "https://guragon.com/ocean-saga/pets/seahorse-baby-37",
     "rarity": "b",
     "type": "speed",
-    "image_local": "/assets/pets/pet-37.png",
+    "image_local": "assets/pets/pet-37.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-37.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1700,7 +1700,7 @@
     "url": "https://guragon.com/ocean-saga/pets/seahorse-young-38",
     "rarity": "b",
     "type": "speed",
-    "image_local": "/assets/pets/pet-38.png",
+    "image_local": "assets/pets/pet-38.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-38.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1735,7 +1735,7 @@
     "url": "https://guragon.com/ocean-saga/pets/seahorse-adult-39",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-39.png",
+    "image_local": "assets/pets/pet-39.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-39.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -1795,7 +1795,7 @@
     "url": "https://guragon.com/ocean-saga/pets/seahorse-elder-40",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-40.png",
+    "image_local": "assets/pets/pet-40.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-40.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1855,7 +1855,7 @@
     "url": "https://guragon.com/ocean-saga/pets/battle-octopus-41",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-41.png",
+    "image_local": "assets/pets/pet-41.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-41.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1915,7 +1915,7 @@
     "url": "https://guragon.com/ocean-saga/pets/shark-42",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-42.png",
+    "image_local": "assets/pets/pet-42.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-42.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -1975,7 +1975,7 @@
     "url": "https://guragon.com/ocean-saga/pets/rainbow-snail-43",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-43.png",
+    "image_local": "assets/pets/pet-43.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-43.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -2035,7 +2035,7 @@
     "url": "https://guragon.com/ocean-saga/pets/boss-rabbit-44",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-44.png",
+    "image_local": "assets/pets/pet-44.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-44.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -2095,7 +2095,7 @@
     "url": "https://guragon.com/ocean-saga/pets/manticore-45",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-45.png",
+    "image_local": "assets/pets/pet-45.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-45.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -2155,7 +2155,7 @@
     "url": "https://guragon.com/ocean-saga/pets/blue-dragon-attack-46",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-46.png",
+    "image_local": "assets/pets/pet-46.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-46.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -2215,7 +2215,7 @@
     "url": "https://guragon.com/ocean-saga/pets/basilisk-47",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-47.png",
+    "image_local": "assets/pets/pet-47.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-47.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -2275,7 +2275,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-sea-turtle-48",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-48.png",
+    "image_local": "assets/pets/pet-48.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-48.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -2335,7 +2335,7 @@
     "url": "https://guragon.com/ocean-saga/pets/red-pig-king-49",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-49.png",
+    "image_local": "assets/pets/pet-49.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-49.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -2395,7 +2395,7 @@
     "url": "https://guragon.com/ocean-saga/pets/black-star-turtle-50",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-50.png",
+    "image_local": "assets/pets/pet-50.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-50.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -2455,7 +2455,7 @@
     "url": "https://guragon.com/ocean-saga/pets/golden-pig-king-51",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-51.png",
+    "image_local": "assets/pets/pet-51.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-51.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -2515,7 +2515,7 @@
     "url": "https://guragon.com/ocean-saga/pets/rainbow-penguin-52",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-52.png",
+    "image_local": "assets/pets/pet-52.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-52.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -2575,7 +2575,7 @@
     "url": "https://guragon.com/ocean-saga/pets/inuppe-53",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-53.png",
+    "image_local": "assets/pets/pet-53.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-53.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -2635,7 +2635,7 @@
     "url": "https://guragon.com/ocean-saga/pets/banana-crocodile-54",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-54.png",
+    "image_local": "assets/pets/pet-54.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-54.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -2695,7 +2695,7 @@
     "url": "https://guragon.com/ocean-saga/pets/kung-fu-seal-55",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-55.png",
+    "image_local": "assets/pets/pet-55.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-55.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -2755,7 +2755,7 @@
     "url": "https://guragon.com/ocean-saga/pets/golden-turtle-elder-56",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-56.png",
+    "image_local": "assets/pets/pet-56.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-56.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -2815,7 +2815,7 @@
     "url": "https://guragon.com/ocean-saga/pets/minokoala-57",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-57.png",
+    "image_local": "assets/pets/pet-57.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-57.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -2875,7 +2875,7 @@
     "url": "https://guragon.com/ocean-saga/pets/nora-snake-58",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-58.png",
+    "image_local": "assets/pets/pet-58.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-58.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -2935,7 +2935,7 @@
     "url": "https://guragon.com/ocean-saga/pets/bepo-59",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-59.png",
+    "image_local": "assets/pets/pet-59.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-59.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -2995,7 +2995,7 @@
     "url": "https://guragon.com/ocean-saga/pets/sea-cat-60",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-60.png",
+    "image_local": "assets/pets/pet-60.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-60.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -3055,7 +3055,7 @@
     "url": "https://guragon.com/ocean-saga/pets/minorhinoceros-61",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-61.png",
+    "image_local": "assets/pets/pet-61.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-61.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {
@@ -3115,7 +3115,7 @@
     "url": "https://guragon.com/ocean-saga/pets/pappag-62",
     "rarity": "ss",
     "type": "attack",
-    "image_local": "/assets/pets/pet-62.png",
+    "image_local": "assets/pets/pet-62.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-62.png",
     "type_icon_local": "assets/icons/atk.png",
     "info": {
@@ -3175,7 +3175,7 @@
     "url": "https://guragon.com/ocean-saga/pets/laboon-63",
     "rarity": "ss",
     "type": "hp",
-    "image_local": "/assets/pets/pet-63.png",
+    "image_local": "assets/pets/pet-63.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-63.png",
     "type_icon_local": "assets/icons/hp.png",
     "info": {
@@ -3235,7 +3235,7 @@
     "url": "https://guragon.com/ocean-saga/pets/karoo-64",
     "rarity": "ss",
     "type": "speed",
-    "image_local": "/assets/pets/pet-64.png",
+    "image_local": "assets/pets/pet-64.png",
     "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-64.png",
     "type_icon_local": "assets/icons/spd.png",
     "info": {

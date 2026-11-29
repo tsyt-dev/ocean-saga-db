@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Bellamy__192__Kartu.png",
+  "portrait": "assets/characters/Bellamy__192__Kartu.png",
   "stats": {
     "ATK": 540,
     "HP": 4243,

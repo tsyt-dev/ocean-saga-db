@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Vergo__125__Kartu.png",
+  "portrait": "assets/characters/Vergo__125__Kartu.png",
   "stats": {
     "ATK": 25413,
     "HP": 866202,

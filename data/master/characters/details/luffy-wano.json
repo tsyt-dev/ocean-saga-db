@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Luffy-Wano__468__Kartu.png",
+  "portrait": "assets/characters/Luffy-Wano__468__Kartu.png",
   "stats": {
     "ATK": 62159,
     "HP": 1509132,

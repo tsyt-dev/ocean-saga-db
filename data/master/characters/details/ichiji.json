@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Ichiji__366__Kartu.png",
+  "portrait": "assets/characters/Ichiji__366__Kartu.png",
   "stats": {
     "ATK": 83674,
     "HP": 1032988,

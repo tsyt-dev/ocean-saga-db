@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Kyrus__193__Kartu.png",
+  "portrait": "assets/characters/Kyrus__193__Kartu.png",
   "stats": {
     "ATK": 881,
     "HP": 4989,

@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Yonko-Buggy__477__Kartu.png",
+  "portrait": "assets/characters/Yonko-Buggy__477__Kartu.png",
   "stats": {
     "ATK": 49408,
     "HP": 1509132,

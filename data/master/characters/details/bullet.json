@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Bullet__489__Kartu.png",
+  "portrait": "assets/characters/Bullet__489__Kartu.png",
   "stats": {
     "ATK": 38176,
     "HP": 978870,

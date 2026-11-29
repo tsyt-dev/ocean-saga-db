@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Lady-Perona__564__Kartu.png",
+  "portrait": "assets/characters/Lady-Perona__564__Kartu.png",
   "stats": {
     "ATK": 56162,
     "HP": 1538723,

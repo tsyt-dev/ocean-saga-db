@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/S-Hawk__621__Kartu.png",
+  "portrait": "assets/characters/S-Hawk__621__Kartu.png",
   "stats": {
     "ATK": 80577,
     "HP": 1468782,

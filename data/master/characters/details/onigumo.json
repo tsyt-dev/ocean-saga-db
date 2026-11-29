@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Onigumo__158__Kartu.png",
+  "portrait": "assets/characters/Onigumo__158__Kartu.png",
   "stats": {
     "ATK": 2005,
     "HP": 22875,

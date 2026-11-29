@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Nezumi__233__Kartu.png",
+  "portrait": "assets/characters/Nezumi__233__Kartu.png",
   "stats": {
     "ATK": 205,
     "HP": 1000,

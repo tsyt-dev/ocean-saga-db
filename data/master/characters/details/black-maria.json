@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Black-Maria__603__Kartu.png",
+  "portrait": "assets/characters/Black-Maria__603__Kartu.png",
   "stats": {
     "ATK": 51281,
     "HP": 932747,

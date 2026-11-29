@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Carina__360__Kartu.png",
+  "portrait": "assets/characters/Carina__360__Kartu.png",
   "stats": {
     "ATK": 28080,
     "HP": 979187,

@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Blueno__183__Kartu.png",
+  "portrait": "assets/characters/Blueno__183__Kartu.png",
   "stats": {
     "ATK": 1896,
     "HP": 18006,

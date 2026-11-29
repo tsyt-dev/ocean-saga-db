@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T5",
   "tier_guragon": "T5",
-  "portrait": "/assets/characters/Fujitora__104__Kartu.png",
+  "portrait": "assets/characters/Fujitora__104__Kartu.png",
   "stats": {
     "ATK": 30509,
     "HP": 1107234,

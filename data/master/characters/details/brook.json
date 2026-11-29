@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Brook__156__Kartu.png",
+  "portrait": "assets/characters/Brook__156__Kartu.png",
   "stats": {
     "ATK": 8077,
     "HP": 87355,

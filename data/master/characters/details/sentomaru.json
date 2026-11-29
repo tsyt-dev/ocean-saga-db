@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Sentomaru__168__Kartu.png",
+  "portrait": "assets/characters/Sentomaru__168__Kartu.png",
   "stats": {
     "ATK": 1744,
     "HP": 20445,

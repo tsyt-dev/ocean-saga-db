@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Luffy-Reverse__633__Kartu.png",
+  "portrait": "assets/characters/Luffy-Reverse__633__Kartu.png",
   "stats": {
     "ATK": 142248,
     "HP": 1076029,

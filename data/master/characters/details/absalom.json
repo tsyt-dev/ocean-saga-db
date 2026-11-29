@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Absalom__200__Kartu.png",
+  "portrait": "assets/characters/Absalom__200__Kartu.png",
   "stats": {
     "ATK": 972,
     "HP": 5839,

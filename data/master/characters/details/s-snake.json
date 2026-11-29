@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/S-Snake__579__Kartu.png",
+  "portrait": "assets/characters/S-Snake__579__Kartu.png",
   "stats": {
     "ATK": 82138,
     "HP": 1398838,

@@ -4,7 +4,7 @@
     "slug": "blue-stone",
     "url": "https://guragon.com/ocean-saga/stones/blue-stone",
     "rarity": "blue",
-    "image_local": "/assets/stones/stone-1.png",
+    "image_local": "assets/stones/stone-1.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-1.png",
     "info": {
       "Name": "Blue Stone",
@@ -45,7 +45,7 @@
     "slug": "yellow-stone",
     "url": "https://guragon.com/ocean-saga/stones/yellow-stone",
     "rarity": "yellow",
-    "image_local": "/assets/stones/stone-2.png",
+    "image_local": "assets/stones/stone-2.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-2.png",
     "info": {
       "Name": "Yellow Stone",
@@ -86,7 +86,7 @@
     "slug": "purple-stone",
     "url": "https://guragon.com/ocean-saga/stones/purple-stone",
     "rarity": "purple",
-    "image_local": "/assets/stones/stone-3.png",
+    "image_local": "assets/stones/stone-3.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-3.png",
     "info": {
       "Name": "Purple Stone",
@@ -137,7 +137,7 @@
     "slug": "green-stone",
     "url": "https://guragon.com/ocean-saga/stones/green-stone",
     "rarity": "green",
-    "image_local": "/assets/stones/stone-4.png",
+    "image_local": "assets/stones/stone-4.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-4.png",
     "info": {
       "Name": "Green Stone",
@@ -188,7 +188,7 @@
     "slug": "red-stone",
     "url": "https://guragon.com/ocean-saga/stones/red-stone",
     "rarity": "red",
-    "image_local": "/assets/stones/stone-5.png",
+    "image_local": "assets/stones/stone-5.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-5.png",
     "info": {
       "Name": "Red Stone",
@@ -249,7 +249,7 @@
     "slug": "orange-stone",
     "url": "https://guragon.com/ocean-saga/stones/orange-stone",
     "rarity": "orange",
-    "image_local": "/assets/stones/stone-6.png",
+    "image_local": "assets/stones/stone-6.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-6.png",
     "info": {
       "Name": "Orange Stone",
@@ -330,7 +330,7 @@
     "slug": "golden-stone",
     "url": "https://guragon.com/ocean-saga/stones/golden-stone",
     "rarity": "golden",
-    "image_local": "/assets/stones/stone-7.png",
+    "image_local": "assets/stones/stone-7.png",
     "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-7.png",
     "info": {
       "Name": "Golden Stone",

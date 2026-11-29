@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Smoker__186__Kartu.png",
+  "portrait": "assets/characters/Smoker__186__Kartu.png",
   "stats": {
     "ATK": 3566,
     "HP": 23464,

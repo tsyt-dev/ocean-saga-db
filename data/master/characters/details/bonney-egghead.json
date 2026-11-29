@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Bonney-Egghead__615__Kartu.png",
+  "portrait": "assets/characters/Bonney-Egghead__615__Kartu.png",
   "stats": {
     "ATK": 110993,
     "HP": 1398838,

@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Bepo__124__Kartu.png",
+  "portrait": "assets/characters/Bepo__124__Kartu.png",
   "stats": {
     "ATK": 26817,
     "HP": 613336,

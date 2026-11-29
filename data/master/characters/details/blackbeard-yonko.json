@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Blackbeard-Yonko__546__Kartu.png",
+  "portrait": "assets/characters/Blackbeard-Yonko__546__Kartu.png",
   "stats": {
     "ATK": 128700,
     "HP": 1328897,

@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Law-Wano__459__Kartu.png",
+  "portrait": "assets/characters/Law-Wano__459__Kartu.png",
   "stats": {
     "ATK": 55498,
     "HP": 1400991,

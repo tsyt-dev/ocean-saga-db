@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Luffy-SM__417__Kartu.png",
+  "portrait": "assets/characters/Luffy-SM__417__Kartu.png",
   "stats": {
     "ATK": 77698,
     "HP": 1119070,

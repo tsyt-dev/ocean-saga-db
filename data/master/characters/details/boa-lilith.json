@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Boa-Lilith__516__Kartu.png",
+  "portrait": "assets/characters/Boa-Lilith__516__Kartu.png",
   "stats": {
     "ATK": 68448,
     "HP": 1293925,

@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Karasu__552__Kartu.png",
+  "portrait": "assets/characters/Karasu__552__Kartu.png",
   "stats": {
     "ATK": 98418,
     "HP": 1022228,

@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Blamenco__157__Kartu.png",
+  "portrait": "assets/characters/Blamenco__157__Kartu.png",
   "stats": {
     "ATK": 8359,
     "HP": 110943,

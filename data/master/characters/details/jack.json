@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Jack__423__Kartu.png",
+  "portrait": "assets/characters/Jack__423__Kartu.png",
   "stats": {
     "ATK": 41109,
     "HP": 1411749,

@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Violet__206__Kartu.png",
+  "portrait": "assets/characters/Violet__206__Kartu.png",
   "stats": {
     "ATK": 1206,
     "HP": 5326,

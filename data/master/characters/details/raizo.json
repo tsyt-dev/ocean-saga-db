@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Raizo__435__Kartu.png",
+  "portrait": "assets/characters/Raizo__435__Kartu.png",
   "stats": {
     "ATK": 82878,
     "HP": 1420358,

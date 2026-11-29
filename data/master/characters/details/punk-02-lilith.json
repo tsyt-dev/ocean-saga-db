@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Punk-02-Lilith__585__Kartu.png",
+  "portrait": "assets/characters/Punk-02-Lilith__585__Kartu.png",
   "stats": {
     "ATK": 84950,
     "HP": 1156732,

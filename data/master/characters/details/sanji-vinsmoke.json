@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Sanji-Vinsmoke__405__Kartu.png",
+  "portrait": "assets/characters/Sanji-Vinsmoke__405__Kartu.png",
   "stats": {
     "ATK": 48146,
     "HP": 675129,

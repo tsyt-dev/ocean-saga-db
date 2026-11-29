@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Jinbe-Wano__480__Kartu.png",
+  "portrait": "assets/characters/Jinbe-Wano__480__Kartu.png",
   "stats": {
     "ATK": 37036,
     "HP": 638914,

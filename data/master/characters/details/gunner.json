@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Gunner__239__Kartu.png",
+  "portrait": "assets/characters/Gunner__239__Kartu.png",
   "stats": {
     "ATK": 328,
     "HP": 1451,

@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Chopper__176__Kartu.png",
+  "portrait": "assets/characters/Chopper__176__Kartu.png",
   "stats": {
     "ATK": 10759,
     "HP": 83295,

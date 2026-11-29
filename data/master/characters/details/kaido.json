@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Kaido__408__Kartu.png",
+  "portrait": "assets/characters/Kaido__408__Kartu.png",
   "stats": {
     "ATK": 62158,
     "HP": 1484383,

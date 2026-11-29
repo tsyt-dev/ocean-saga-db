@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Katakuri__414__Kartu.png",
+  "portrait": "assets/characters/Katakuri__414__Kartu.png",
   "stats": {
     "ATK": 51850,
     "HP": 675129,

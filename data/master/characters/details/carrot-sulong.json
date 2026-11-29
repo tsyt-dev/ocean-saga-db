@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Carrot-Sulong__543__Kartu.png",
+  "portrait": "assets/characters/Carrot-Sulong__543__Kartu.png",
   "stats": {
     "ATK": 45583,
     "HP": 1219746,

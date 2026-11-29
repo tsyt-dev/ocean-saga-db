@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Shirahoshi__501__Kartu.png",
+  "portrait": "assets/characters/Shirahoshi__501__Kartu.png",
   "stats": {
     "ATK": 43526,
     "HP": 1695716,

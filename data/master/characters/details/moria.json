@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Moria__89__Kartu.png",
+  "portrait": "assets/characters/Moria__89__Kartu.png",
   "stats": {
     "ATK": 71403,
     "HP": 1008777,

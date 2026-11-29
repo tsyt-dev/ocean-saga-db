@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Izo__130__Kartu.png",
+  "portrait": "assets/characters/Izo__130__Kartu.png",
   "stats": {
     "ATK": 43510,
     "HP": 969772,

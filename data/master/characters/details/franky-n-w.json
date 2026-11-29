@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T4",
   "tier_guragon": "T4",
-  "portrait": "/assets/characters/Franky-N-W__316__Kartu.png",
+  "portrait": "assets/characters/Franky-N-W__316__Kartu.png",
   "stats": {
     "ATK": 43032,
     "HP": 1098087,

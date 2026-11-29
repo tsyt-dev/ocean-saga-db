@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Sabo__88__Kartu.png",
+  "portrait": "assets/characters/Sabo__88__Kartu.png",
   "stats": {
     "ATK": 67338,
     "HP": 1119070,

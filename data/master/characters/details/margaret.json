@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Margaret__155__Kartu.png",
+  "portrait": "assets/characters/Margaret__155__Kartu.png",
   "stats": {
     "ATK": 4153,
     "HP": 26300,

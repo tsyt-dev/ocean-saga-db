@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Zoro__164__Kartu.png",
+  "portrait": "assets/characters/Zoro__164__Kartu.png",
   "stats": {
     "ATK": 10904,
     "HP": 66452,

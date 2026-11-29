@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Robin-N-W__336__Kartu.png",
+  "portrait": "assets/characters/Robin-N-W__336__Kartu.png",
   "stats": {
     "ATK": 35873,
     "HP": 1075359,

@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Aokiji__140__Kartu.png",
+  "portrait": "assets/characters/Aokiji__140__Kartu.png",
   "stats": {
     "ATK": 50923,
     "HP": 1241611,

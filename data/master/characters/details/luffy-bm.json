@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Luffy-BM__378__Kartu.png",
+  "portrait": "assets/characters/Luffy-BM__378__Kartu.png",
   "stats": {
     "ATK": 64748,
     "HP": 981337,

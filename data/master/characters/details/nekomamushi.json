@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Nekomamushi__444__Kartu.png",
+  "portrait": "assets/characters/Nekomamushi__444__Kartu.png",
   "stats": {
     "ATK": 64194,
     "HP": 1321902,

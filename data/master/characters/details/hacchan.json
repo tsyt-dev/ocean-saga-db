@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Hacchan__223__Kartu.png",
+  "portrait": "assets/characters/Hacchan__223__Kartu.png",
   "stats": {
     "ATK": 512,
     "HP": 2345,

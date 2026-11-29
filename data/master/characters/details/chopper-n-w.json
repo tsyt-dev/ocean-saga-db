@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Chopper-N-W__297__Kartu.png",
+  "portrait": "assets/characters/Chopper-N-W__297__Kartu.png",
   "stats": {
     "ATK": 37909,
     "HP": 1089480,

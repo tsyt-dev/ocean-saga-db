@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Pool-Party-Pudding__486__Kartu.png",
+  "portrait": "assets/characters/Pool-Party-Pudding__486__Kartu.png",
   "stats": {
     "ATK": 50597,
     "HP": 1350956,

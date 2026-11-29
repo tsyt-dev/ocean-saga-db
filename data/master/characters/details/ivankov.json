@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Ivankov__106__Kartu.png",
+  "portrait": "assets/characters/Ivankov__106__Kartu.png",
   "stats": {
     "ATK": 45527,
     "HP": 866204,

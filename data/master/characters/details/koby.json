@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Koby__154__Kartu.png",
+  "portrait": "assets/characters/Koby__154__Kartu.png",
   "stats": {
     "ATK": 1787,
     "HP": 27402,

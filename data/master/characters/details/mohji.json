@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Mohji__226__Kartu.png",
+  "portrait": "assets/characters/Mohji__226__Kartu.png",
   "stats": {
     "ATK": 439,
     "HP": 2438,

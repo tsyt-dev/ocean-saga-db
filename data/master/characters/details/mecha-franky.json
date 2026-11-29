@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Mecha-Franky__492__Kartu.png",
+  "portrait": "assets/characters/Mecha-Franky__492__Kartu.png",
   "stats": {
     "ATK": 45583,
     "HP": 848354,

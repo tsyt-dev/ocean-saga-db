@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Mr-2__162__Kartu.png",
+  "portrait": "assets/characters/Mr-2__162__Kartu.png",
   "stats": {
     "ATK": 5258,
     "HP": 19897,

@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Dalton__214__Kartu.png",
+  "portrait": "assets/characters/Dalton__214__Kartu.png",
   "stats": {
     "ATK": 646,
     "HP": 2679,

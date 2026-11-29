@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Shiki__531__Kartu.png",
+  "portrait": "assets/characters/Shiki__531__Kartu.png",
   "stats": {
     "ATK": 73998,
     "HP": 1300920,

@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Nami-S__85__Kartu.png",
+  "portrait": "assets/characters/Nami-S__85__Kartu.png",
   "stats": {
     "ATK": 24009,
     "HP": 793894,

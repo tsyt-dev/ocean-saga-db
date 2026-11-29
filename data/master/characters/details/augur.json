@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Augur__70__Kartu.png",
+  "portrait": "assets/characters/Augur__70__Kartu.png",
   "stats": {
     "ATK": 46857,
     "HP": 988602,

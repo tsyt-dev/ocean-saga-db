@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Akainu-Sakazuki__528__Kartu.png",
+  "portrait": "assets/characters/Akainu-Sakazuki__528__Kartu.png",
   "stats": {
     "ATK": 45583,
     "HP": 1184896,

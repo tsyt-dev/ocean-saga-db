@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Jabra__177__Kartu.png",
+  "portrait": "assets/characters/Jabra__177__Kartu.png",
   "stats": {
     "ATK": 2267,
     "HP": 20275,

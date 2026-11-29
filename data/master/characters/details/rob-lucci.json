@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Rob-Lucci__558__Kartu.png",
+  "portrait": "assets/characters/Rob-Lucci__558__Kartu.png",
   "stats": {
     "ATK": 65346,
     "HP": 1920715,

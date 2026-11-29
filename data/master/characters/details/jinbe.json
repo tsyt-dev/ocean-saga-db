@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T5",
   "tier_guragon": "T5",
-  "portrait": "/assets/characters/Jinbe__86__Kartu.png",
+  "portrait": "assets/characters/Jinbe__86__Kartu.png",
   "stats": {
     "ATK": 46295,
     "HP": 719547,

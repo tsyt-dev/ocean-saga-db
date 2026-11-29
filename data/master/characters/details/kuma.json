@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Kuma__148__Kartu.png",
+  "portrait": "assets/characters/Kuma__148__Kartu.png",
   "stats": {
     "ATK": 37605,
     "HP": 819996,

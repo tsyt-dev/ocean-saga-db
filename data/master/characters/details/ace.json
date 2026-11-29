@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T4",
   "tier_guragon": "T4",
-  "portrait": "/assets/characters/Ace__107__Kartu.png",
+  "portrait": "assets/characters/Ace__107__Kartu.png",
   "stats": {
     "ATK": 21058,
     "HP": 608506,

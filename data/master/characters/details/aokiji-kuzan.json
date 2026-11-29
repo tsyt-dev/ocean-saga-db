@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Aokiji-Kuzan__519__Kartu.png",
+  "portrait": "assets/characters/Aokiji-Kuzan__519__Kartu.png",
   "stats": {
     "ATK": 121926,
     "HP": 1000708,

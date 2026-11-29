@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Sugar__540__Kartu.png",
+  "portrait": "assets/characters/Sugar__540__Kartu.png",
   "stats": {
     "ATK": 124637,
     "HP": 1022228,

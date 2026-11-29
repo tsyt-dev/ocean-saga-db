@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T4",
   "tier_guragon": "T4",
-  "portrait": "/assets/characters/Big-Mom__387__Kartu.png",
+  "portrait": "assets/characters/Big-Mom__387__Kartu.png",
   "stats": {
     "ATK": 52652,
     "HP": 1205152,

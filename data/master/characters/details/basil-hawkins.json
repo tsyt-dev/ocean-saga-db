@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Basil-Hawkins__570__Kartu.png",
+  "portrait": "assets/characters/Basil-Hawkins__570__Kartu.png",
   "stats": {
     "ATK": 102143,
     "HP": 1022228,

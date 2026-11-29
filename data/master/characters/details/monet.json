@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Monet__196__Kartu.png",
+  "portrait": "assets/characters/Monet__196__Kartu.png",
   "stats": {
     "ATK": 496,
     "HP": 5793,

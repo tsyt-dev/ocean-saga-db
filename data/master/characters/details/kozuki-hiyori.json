@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Kozuki-Hiyori__522__Kartu.png",
+  "portrait": "assets/characters/Kozuki-Hiyori__522__Kartu.png",
   "stats": {
     "ATK": 77574,
     "HP": 1398838,

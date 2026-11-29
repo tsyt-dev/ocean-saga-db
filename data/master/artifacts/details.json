@@ -30,7 +30,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0001.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0001.png"
+    "icon_local": "assets/artifacts/artifact-0001.png"
   },
   {
     "name": "Trident Skewer",
@@ -78,7 +78,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0002.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0002.png"
+    "icon_local": "assets/artifacts/artifact-0002.png"
   },
   {
     "name": "Boxing Gloves",
@@ -127,7 +127,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0003.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0003.png"
+    "icon_local": "assets/artifacts/artifact-0003.png"
   },
   {
     "name": "Hypnosis Bracelet",
@@ -175,7 +175,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0004.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0004.png"
+    "icon_local": "assets/artifacts/artifact-0004.png"
   },
   {
     "name": "Camellia",
@@ -223,7 +223,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0005.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0005.png"
+    "icon_local": "assets/artifacts/artifact-0005.png"
   },
   {
     "name": "Silk Scarf",
@@ -271,7 +271,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0006.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0006.png"
+    "icon_local": "assets/artifacts/artifact-0006.png"
   },
   {
     "name": "Dove",
@@ -319,7 +319,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0007.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0007.png"
+    "icon_local": "assets/artifacts/artifact-0007.png"
   },
   {
     "name": "Striped Horn",
@@ -367,7 +367,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0008.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0008.png"
+    "icon_local": "assets/artifacts/artifact-0008.png"
   },
   {
     "name": "Stone Pillar",
@@ -415,7 +415,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0009.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0009.png"
+    "icon_local": "assets/artifacts/artifact-0009.png"
   },
   {
     "name": "Holy Book",
@@ -463,7 +463,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0010.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0010.png"
+    "icon_local": "assets/artifacts/artifact-0010.png"
   },
   {
     "name": "Wine Glass",
@@ -511,7 +511,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0011.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0011.png"
+    "icon_local": "assets/artifacts/artifact-0011.png"
   },
   {
     "name": "Rose",
@@ -564,7 +564,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0012.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0012.png"
+    "icon_local": "assets/artifacts/artifact-0012.png"
   },
   {
     "name": "Nami's Shirt (Q3 #13)",
@@ -617,7 +617,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0013.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0013.png"
+    "icon_local": "assets/artifacts/artifact-0013.png"
   },
   {
     "name": "Law's Hat (Q3 #14)",
@@ -670,7 +670,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0014.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0014.png"
+    "icon_local": "assets/artifacts/artifact-0014.png"
   },
   {
     "name": "Surgical Knife",
@@ -723,7 +723,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0015.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0015.png"
+    "icon_local": "assets/artifacts/artifact-0015.png"
   },
   {
     "name": "Orange Glasses",
@@ -776,7 +776,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0016.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0016.png"
+    "icon_local": "assets/artifacts/artifact-0016.png"
   },
   {
     "name": "Star Shield",
@@ -829,7 +829,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0017.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0017.png"
+    "icon_local": "assets/artifacts/artifact-0017.png"
   },
   {
     "name": "Baseball Bat",
@@ -882,7 +882,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0018.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0018.png"
+    "icon_local": "assets/artifacts/artifact-0018.png"
   },
   {
     "name": "Sleep Mask",
@@ -935,7 +935,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0019.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0019.png"
+    "icon_local": "assets/artifacts/artifact-0019.png"
   },
   {
     "name": "Iron Shoulder Defense",
@@ -988,7 +988,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0020.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0020.png"
+    "icon_local": "assets/artifacts/artifact-0020.png"
   },
   {
     "name": "Purple Lewd Glasses",
@@ -1041,7 +1041,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0021.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0021.png"
+    "icon_local": "assets/artifacts/artifact-0021.png"
   },
   {
     "name": "Backpack",
@@ -1094,7 +1094,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0022.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0022.png"
+    "icon_local": "assets/artifacts/artifact-0022.png"
   },
   {
     "name": "Gomu Gomu Pistol",
@@ -1147,7 +1147,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0023.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0023.png"
+    "icon_local": "assets/artifacts/artifact-0023.png"
   },
   {
     "name": "Pearl Bracelet",
@@ -1205,7 +1205,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0024.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0024.png"
+    "icon_local": "assets/artifacts/artifact-0024.png"
   },
   {
     "name": "Pendulum Clock",
@@ -1263,7 +1263,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0025.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0025.png"
+    "icon_local": "assets/artifacts/artifact-0025.png"
   },
   {
     "name": "Silver Ring",
@@ -1321,7 +1321,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0026.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0026.png"
+    "icon_local": "assets/artifacts/artifact-0026.png"
   },
   {
     "name": "Rattle Box",
@@ -1379,7 +1379,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0027.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0027.png"
+    "icon_local": "assets/artifacts/artifact-0027.png"
   },
   {
     "name": "Wooden-Handle Knife",
@@ -1437,7 +1437,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0028.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0028.png"
+    "icon_local": "assets/artifacts/artifact-0028.png"
   },
   {
     "name": "Pearl Earring",
@@ -1495,7 +1495,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0029.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0029.png"
+    "icon_local": "assets/artifacts/artifact-0029.png"
   },
   {
     "name": "Gucci Glasses",
@@ -1553,7 +1553,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0030.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0030.png"
+    "icon_local": "assets/artifacts/artifact-0030.png"
   },
   {
     "name": "Magic Cards",
@@ -1611,7 +1611,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0031.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0031.png"
+    "icon_local": "assets/artifacts/artifact-0031.png"
   },
   {
     "name": "Square Goggle Hat",
@@ -1669,7 +1669,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0032.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0032.png"
+    "icon_local": "assets/artifacts/artifact-0032.png"
   },
   {
     "name": "Purple Goggle Hat",
@@ -1727,7 +1727,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0033.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0033.png"
+    "icon_local": "assets/artifacts/artifact-0033.png"
   },
   {
     "name": "Pink Ribbon Strap",
@@ -1785,7 +1785,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0034.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0034.png"
+    "icon_local": "assets/artifacts/artifact-0034.png"
   },
   {
     "name": "Leather Belt",
@@ -1843,7 +1843,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0035.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0035.png"
+    "icon_local": "assets/artifacts/artifact-0035.png"
   },
   {
     "name": "Purple Jade Bracelet",
@@ -1901,7 +1901,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0036.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0036.png"
+    "icon_local": "assets/artifacts/artifact-0036.png"
   },
   {
     "name": "Teardrop Bracelet",
@@ -1959,7 +1959,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0037.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0037.png"
+    "icon_local": "assets/artifacts/artifact-0037.png"
   },
   {
     "name": "Leather Gloves",
@@ -2017,7 +2017,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0038.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0038.png"
+    "icon_local": "assets/artifacts/artifact-0038.png"
   },
   {
     "name": "Chef's Knife",
@@ -2075,7 +2075,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0039.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0039.png"
+    "icon_local": "assets/artifacts/artifact-0039.png"
   },
   {
     "name": "Bat Skin Strap",
@@ -2133,7 +2133,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0040.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0040.png"
+    "icon_local": "assets/artifacts/artifact-0040.png"
   },
   {
     "name": "Japanese Sword",
@@ -2191,7 +2191,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0041.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0041.png"
+    "icon_local": "assets/artifacts/artifact-0041.png"
   },
   {
     "name": "Silver-Plated Sword",
@@ -2249,7 +2249,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0042.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0042.png"
+    "icon_local": "assets/artifacts/artifact-0042.png"
   },
   {
     "name": "Cross Bracelet",
@@ -2307,7 +2307,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0043.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0043.png"
+    "icon_local": "assets/artifacts/artifact-0043.png"
   },
   {
     "name": "Round Chain Ring",
@@ -2365,7 +2365,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0044.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0044.png"
+    "icon_local": "assets/artifacts/artifact-0044.png"
   },
   {
     "name": "Headphones",
@@ -2423,7 +2423,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0045.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0045.png"
+    "icon_local": "assets/artifacts/artifact-0045.png"
   },
   {
     "name": "Bamboo-Handle Sword",
@@ -2481,7 +2481,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0046.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0046.png"
+    "icon_local": "assets/artifacts/artifact-0046.png"
   },
   {
     "name": "Gold Star Chain",
@@ -2539,7 +2539,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0047.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0047.png"
+    "icon_local": "assets/artifacts/artifact-0047.png"
   },
   {
     "name": "Traveler Glasses",
@@ -2597,7 +2597,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0048.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0048.png"
+    "icon_local": "assets/artifacts/artifact-0048.png"
   },
   {
     "name": "Red Stone Ring",
@@ -2655,7 +2655,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0049.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0049.png"
+    "icon_local": "assets/artifacts/artifact-0049.png"
   },
   {
     "name": "Blue Stone Ring",
@@ -2713,7 +2713,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0050.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0050.png"
+    "icon_local": "assets/artifacts/artifact-0050.png"
   },
   {
     "name": "Gold Revolver",
@@ -2771,7 +2771,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0051.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0051.png"
+    "icon_local": "assets/artifacts/artifact-0051.png"
   },
   {
     "name": "Weather Staff",
@@ -2829,7 +2829,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0052.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0052.png"
+    "icon_local": "assets/artifacts/artifact-0052.png"
   },
   {
     "name": "Durandal Sword",
@@ -2887,7 +2887,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0053.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0053.png"
+    "icon_local": "assets/artifacts/artifact-0053.png"
   },
   {
     "name": "Yoru Black Sword",
@@ -2945,7 +2945,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0054.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0054.png"
+    "icon_local": "assets/artifacts/artifact-0054.png"
   },
   {
     "name": "Dagger Gauntlets",
@@ -3003,7 +3003,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0055.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0055.png"
+    "icon_local": "assets/artifacts/artifact-0055.png"
   },
   {
     "name": "Blue-Handle Sword",
@@ -3061,7 +3061,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0056.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0056.png"
+    "icon_local": "assets/artifacts/artifact-0056.png"
   },
   {
     "name": "Edge Chariot Mace",
@@ -3119,7 +3119,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0057.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0057.png"
+    "icon_local": "assets/artifacts/artifact-0057.png"
   },
   {
     "name": "Black Dragon Blade",
@@ -3177,7 +3177,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0058.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0058.png"
+    "icon_local": "assets/artifacts/artifact-0058.png"
   },
   {
     "name": "Great Wind Mace",
@@ -3235,7 +3235,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0059.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0059.png"
+    "icon_local": "assets/artifacts/artifact-0059.png"
   },
   {
     "name": "Nanashaku - Smoker",
@@ -3293,7 +3293,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0060.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0060.png"
+    "icon_local": "assets/artifacts/artifact-0060.png"
   },
   {
     "name": "Captain's Ship Hook",
@@ -3351,7 +3351,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0061.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0061.png"
+    "icon_local": "assets/artifacts/artifact-0061.png"
   },
   {
     "name": "Python Earring",
@@ -3409,7 +3409,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0062.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0062.png"
+    "icon_local": "assets/artifacts/artifact-0062.png"
   },
   {
     "name": "Thunderbolt Bracelet",
@@ -3467,7 +3467,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0063.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0063.png"
+    "icon_local": "assets/artifacts/artifact-0063.png"
   },
   {
     "name": "Iron Gloves",
@@ -3525,7 +3525,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0064.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0064.png"
+    "icon_local": "assets/artifacts/artifact-0064.png"
   },
   {
     "name": "Bazooka",
@@ -3583,7 +3583,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0065.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0065.png"
+    "icon_local": "assets/artifacts/artifact-0065.png"
   },
   {
     "name": "Royal Sword",
@@ -3641,7 +3641,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0066.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0066.png"
+    "icon_local": "assets/artifacts/artifact-0066.png"
   },
   {
     "name": "Holy War Sword",
@@ -3699,7 +3699,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0067.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0067.png"
+    "icon_local": "assets/artifacts/artifact-0067.png"
   },
   {
     "name": "Whitebeard's Bisento",
@@ -3757,7 +3757,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0068.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0068.png"
+    "icon_local": "assets/artifacts/artifact-0068.png"
   },
   {
     "name": "Great Dagger",
@@ -3815,7 +3815,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0069.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0069.png"
+    "icon_local": "assets/artifacts/artifact-0069.png"
   },
   {
     "name": "Holy Exorcist",
@@ -3873,7 +3873,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0070.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0070.png"
+    "icon_local": "assets/artifacts/artifact-0070.png"
   },
   {
     "name": "Kikoku Sword - Law",
@@ -3931,7 +3931,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0071.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0071.png"
+    "icon_local": "assets/artifacts/artifact-0071.png"
   },
   {
     "name": "Python Axe",
@@ -3989,7 +3989,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0072.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0072.png"
+    "icon_local": "assets/artifacts/artifact-0072.png"
   },
   {
     "name": "Gold Sand Belt",
@@ -4047,7 +4047,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0073.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0073.png"
+    "icon_local": "assets/artifacts/artifact-0073.png"
   },
   {
     "name": "Guard Sword",
@@ -4105,7 +4105,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0074.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0074.png"
+    "icon_local": "assets/artifacts/artifact-0074.png"
   },
   {
     "name": "Short Revolver",
@@ -4163,7 +4163,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0075.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0075.png"
+    "icon_local": "assets/artifacts/artifact-0075.png"
   },
   {
     "name": "Sledgehammer",
@@ -4221,7 +4221,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0076.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0076.png"
+    "icon_local": "assets/artifacts/artifact-0076.png"
   },
   {
     "name": "Cuong Linh Sword",
@@ -4279,7 +4279,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0077.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0077.png"
+    "icon_local": "assets/artifacts/artifact-0077.png"
   },
   {
     "name": "Little Demon Umbrella",
@@ -4337,7 +4337,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0078.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0078.png"
+    "icon_local": "assets/artifacts/artifact-0078.png"
   },
   {
     "name": "Shusui Sword – Autumn Water",
@@ -4395,7 +4395,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0079.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0079.png"
+    "icon_local": "assets/artifacts/artifact-0079.png"
   },
   {
     "name": "Sandai Kitetsu - Third Demon Sword",
@@ -4453,7 +4453,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0080.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0080.png"
+    "icon_local": "assets/artifacts/artifact-0080.png"
   },
   {
     "name": "Python Bow",
@@ -4511,7 +4511,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0081.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0081.png"
+    "icon_local": "assets/artifacts/artifact-0081.png"
   },
   {
     "name": "Hook Sickle",
@@ -4569,7 +4569,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0082.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0082.png"
+    "icon_local": "assets/artifacts/artifact-0082.png"
   },
   {
     "name": "Twin Mace Sword",
@@ -4627,7 +4627,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0083.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0083.png"
+    "icon_local": "assets/artifacts/artifact-0083.png"
   },
   {
     "name": "Yubashiri - Snow Pipe",
@@ -4685,7 +4685,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0084.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0084.png"
+    "icon_local": "assets/artifacts/artifact-0084.png"
   },
   {
     "name": "Silver Pipe",
@@ -4743,7 +4743,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0085.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0085.png"
+    "icon_local": "assets/artifacts/artifact-0085.png"
   },
   {
     "name": "Machine Gun",
@@ -4801,7 +4801,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0086.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0086.png"
+    "icon_local": "assets/artifacts/artifact-0086.png"
   },
   {
     "name": "Twin-Blade Sickle",
@@ -4859,7 +4859,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0087.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0087.png"
+    "icon_local": "assets/artifacts/artifact-0087.png"
   },
   {
     "name": "Compass Watch",
@@ -4917,7 +4917,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0088.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0088.png"
+    "icon_local": "assets/artifacts/artifact-0088.png"
   },
   {
     "name": "Green Gem Ring",
@@ -4975,7 +4975,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0089.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0089.png"
+    "icon_local": "assets/artifacts/artifact-0089.png"
   },
   {
     "name": "Fire Trident",
@@ -5033,7 +5033,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0090.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0090.png"
+    "icon_local": "assets/artifacts/artifact-0090.png"
   },
   {
     "name": "Anti-Air Slingshot",
@@ -5091,7 +5091,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0091.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0091.png"
+    "icon_local": "assets/artifacts/artifact-0091.png"
   },
   {
     "name": "Bronze Revolver",
@@ -5149,7 +5149,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0092.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0092.png"
+    "icon_local": "assets/artifacts/artifact-0092.png"
   },
   {
     "name": "Silver Revolver",
@@ -5207,7 +5207,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0093.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0093.png"
+    "icon_local": "assets/artifacts/artifact-0093.png"
   },
   {
     "name": "Star Microphone",
@@ -5265,7 +5265,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0094.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0094.png"
+    "icon_local": "assets/artifacts/artifact-0094.png"
   },
   {
     "name": "Green Bamboo Flute",
@@ -5323,7 +5323,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0095.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0095.png"
+    "icon_local": "assets/artifacts/artifact-0095.png"
   },
   {
     "name": "Fire Sword",
@@ -5381,7 +5381,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0096.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0096.png"
+    "icon_local": "assets/artifacts/artifact-0096.png"
   },
   {
     "name": "Glitter Glasses",
@@ -5439,7 +5439,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0097.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0097.png"
+    "icon_local": "assets/artifacts/artifact-0097.png"
   },
   {
     "name": "Royal Guard Sword",
@@ -5497,7 +5497,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0098.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0098.png"
+    "icon_local": "assets/artifacts/artifact-0098.png"
   },
   {
     "name": "Emerald Bracelet",
@@ -5555,7 +5555,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0099.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0099.png"
+    "icon_local": "assets/artifacts/artifact-0099.png"
   },
   {
     "name": "Tiger Fang Bracelet",
@@ -5613,7 +5613,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0100.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0100.png"
+    "icon_local": "assets/artifacts/artifact-0100.png"
   },
   {
     "name": "Half-Moon Bracelet",
@@ -5671,7 +5671,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0101.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0101.png"
+    "icon_local": "assets/artifacts/artifact-0101.png"
   },
   {
     "name": "Gold Star Ring",
@@ -5729,7 +5729,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0102.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0102.png"
+    "icon_local": "assets/artifacts/artifact-0102.png"
   },
   {
     "name": "Gold Star Bracelet",
@@ -5787,7 +5787,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0103.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0103.png"
+    "icon_local": "assets/artifacts/artifact-0103.png"
   },
   {
     "name": "Red Ruby Ring",
@@ -5845,7 +5845,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0104.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0104.png"
+    "icon_local": "assets/artifacts/artifact-0104.png"
   },
   {
     "name": "Gold Sand Earring",
@@ -5903,7 +5903,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0105.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0105.png"
+    "icon_local": "assets/artifacts/artifact-0105.png"
   },
   {
     "name": "Gold Sand Ring",
@@ -5961,7 +5961,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0106.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0106.png"
+    "icon_local": "assets/artifacts/artifact-0106.png"
   },
   {
     "name": "Skull Bracelet",
@@ -6019,7 +6019,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0107.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0107.png"
+    "icon_local": "assets/artifacts/artifact-0107.png"
   },
   {
     "name": "Stone Water Bracelet",
@@ -6077,7 +6077,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0108.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0108.png"
+    "icon_local": "assets/artifacts/artifact-0108.png"
   },
   {
     "name": "ROUND KIM SA",
@@ -6135,7 +6135,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0109.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0109.png"
+    "icon_local": "assets/artifacts/artifact-0109.png"
   },
   {
     "name": "Blue Ruby Ring",
@@ -6193,7 +6193,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0110.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0110.png"
+    "icon_local": "assets/artifacts/artifact-0110.png"
   },
   {
     "name": "Jadeite Bracelet",
@@ -6251,7 +6251,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0111.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0111.png"
+    "icon_local": "assets/artifacts/artifact-0111.png"
   },
   {
     "name": "Ace's Hat",
@@ -6309,7 +6309,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0112.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0112.png"
+    "icon_local": "assets/artifacts/artifact-0112.png"
   },
   {
     "name": "Mysterious Necklace",
@@ -6367,7 +6367,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0113.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0113.png"
+    "icon_local": "assets/artifacts/artifact-0113.png"
   },
   {
     "name": "Skull Axe",
@@ -6425,7 +6425,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0114.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0114.png"
+    "icon_local": "assets/artifacts/artifact-0114.png"
   },
   {
     "name": "Doflamingo's Cloak",
@@ -6483,7 +6483,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0115.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0115.png"
+    "icon_local": "assets/artifacts/artifact-0115.png"
   },
   {
     "name": "Blue Tree Earring",
@@ -6541,7 +6541,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0116.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0116.png"
+    "icon_local": "assets/artifacts/artifact-0116.png"
   },
   {
     "name": "Precious Jade Bracelet",
@@ -6599,7 +6599,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0117.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0117.png"
+    "icon_local": "assets/artifacts/artifact-0117.png"
   },
   {
     "name": "White Stone Ring",
@@ -6657,7 +6657,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0118.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0118.png"
+    "icon_local": "assets/artifacts/artifact-0118.png"
   },
   {
     "name": "Three Swords",
@@ -6715,7 +6715,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0119.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0119.png"
+    "icon_local": "assets/artifacts/artifact-0119.png"
   },
   {
     "name": "Star Forest Bracelet",
@@ -6773,7 +6773,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0120.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0120.png"
+    "icon_local": "assets/artifacts/artifact-0120.png"
   },
   {
     "name": "Super Snail Dial",
@@ -6831,7 +6831,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0121.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0121.png"
+    "icon_local": "assets/artifacts/artifact-0121.png"
   },
   {
     "name": "Jade Ring",
@@ -6889,7 +6889,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0122.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0122.png"
+    "icon_local": "assets/artifacts/artifact-0122.png"
   },
   {
     "name": "Flower Ring",
@@ -6947,7 +6947,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0123.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0123.png"
+    "icon_local": "assets/artifacts/artifact-0123.png"
   },
   {
     "name": "Big Mom's Hat",
@@ -7005,7 +7005,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0124.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0124.png"
+    "icon_local": "assets/artifacts/artifact-0124.png"
   },
   {
     "name": "Shanks's Hat",
@@ -7063,7 +7063,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0125.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0125.png"
+    "icon_local": "assets/artifacts/artifact-0125.png"
   },
   {
     "name": "Nami's Shirt (Q6 #126)",
@@ -7121,7 +7121,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0126.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0126.png"
+    "icon_local": "assets/artifacts/artifact-0126.png"
   },
   {
     "name": "Law's Hat (Q6 #127)",
@@ -7179,7 +7179,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0127.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0127.png"
+    "icon_local": "assets/artifacts/artifact-0127.png"
   },
   {
     "name": "Enma",
@@ -7237,7 +7237,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0128.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0128.png"
+    "icon_local": "assets/artifacts/artifact-0128.png"
   },
   {
     "name": "BIRD-LION (Vitality, Q6 #130)",
@@ -7296,7 +7296,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0130.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0130.png"
+    "icon_local": "assets/artifacts/artifact-0130.png"
   },
   {
     "name": "BIRD-LION (Strength, Q6 #131)",
@@ -7355,7 +7355,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0131.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0131.png"
+    "icon_local": "assets/artifacts/artifact-0131.png"
   },
   {
     "name": "BIRD-LION (Agility, Q6 #132)",
@@ -7414,7 +7414,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0132.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0132.png"
+    "icon_local": "assets/artifacts/artifact-0132.png"
   },
   {
     "name": "BIRD-LION (Dexterity, Q6 #133)",
@@ -7473,7 +7473,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0133.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0133.png"
+    "icon_local": "assets/artifacts/artifact-0133.png"
   },
   {
     "name": "BIRD-LION (Intelligence, Q6 #134)",
@@ -7532,7 +7532,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0134.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0134.png"
+    "icon_local": "assets/artifacts/artifact-0134.png"
   },
   {
     "name": "BIRD-LION (Psycho, Q6 #135)",
@@ -7591,7 +7591,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0135.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0135.png"
+    "icon_local": "assets/artifacts/artifact-0135.png"
   },
   {
     "name": "Yasopp's Shirt (Vitality, Q6 #136)",
@@ -7649,7 +7649,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0136.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0136.png"
+    "icon_local": "assets/artifacts/artifact-0136.png"
   },
   {
     "name": "Yasopp's Shirt (Strength, Q6 #137)",
@@ -7707,7 +7707,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0137.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0137.png"
+    "icon_local": "assets/artifacts/artifact-0137.png"
   },
   {
     "name": "Yasopp's Shirt (Agility, Q6 #138)",
@@ -7765,7 +7765,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0138.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0138.png"
+    "icon_local": "assets/artifacts/artifact-0138.png"
   },
   {
     "name": "Yasopp's Shirt (Dexterity, Q6 #139)",
@@ -7823,7 +7823,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0139.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0139.png"
+    "icon_local": "assets/artifacts/artifact-0139.png"
   },
   {
     "name": "Yasopp's Shirt (Intelligence, Q6 #140)",
@@ -7881,7 +7881,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0140.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0140.png"
+    "icon_local": "assets/artifacts/artifact-0140.png"
   },
   {
     "name": "Yasopp's Shirt (Psycho, Q6 #141)",
@@ -7939,7 +7939,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0141.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0141.png"
+    "icon_local": "assets/artifacts/artifact-0141.png"
   },
   {
     "name": "Whitebeard's Supreme Blade - Legendary (Vitality, Q6 #142)",
@@ -7997,7 +7997,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0142.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0142.png"
+    "icon_local": "assets/artifacts/artifact-0142.png"
   },
   {
     "name": "Whitebeard's Supreme Blade - Legendary (Strength, Q6 #143)",
@@ -8055,7 +8055,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0143.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0143.png"
+    "icon_local": "assets/artifacts/artifact-0143.png"
   },
   {
     "name": "Whitebeard's Supreme Blade - Legendary (Agility, Q6 #144)",
@@ -8113,7 +8113,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0144.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0144.png"
+    "icon_local": "assets/artifacts/artifact-0144.png"
   },
   {
     "name": "Whitebeard's Supreme Blade - Legendary (Dexterity, Q6 #145)",
@@ -8171,7 +8171,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0145.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0145.png"
+    "icon_local": "assets/artifacts/artifact-0145.png"
   },
   {
     "name": "Whitebeard's Supreme Blade - Legendary (Intelligence, Q6 #146)",
@@ -8229,7 +8229,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0146.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0146.png"
+    "icon_local": "assets/artifacts/artifact-0146.png"
   },
   {
     "name": "Whitebeard's Supreme Blade - Legendary (Psycho, Q6 #147)",
@@ -8287,7 +8287,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0147.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0147.png"
+    "icon_local": "assets/artifacts/artifact-0147.png"
   },
   {
     "name": "WHITEBEARD'S BISENTO-LEGEND (Psycho, Q6 #148)",
@@ -8345,7 +8345,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0148.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0148.png"
+    "icon_local": "assets/artifacts/artifact-0148.png"
   },
   {
     "name": "WHITEBEARD'S BISENTO-LEGEND (Intelligence, Q6 #149)",
@@ -8403,7 +8403,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0149.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0149.png"
+    "icon_local": "assets/artifacts/artifact-0149.png"
   },
   {
     "name": "WHITEBEARD'S BISENTO-LEGEND (Dexterity, Q6 #150)",
@@ -8461,7 +8461,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0150.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0150.png"
+    "icon_local": "assets/artifacts/artifact-0150.png"
   },
   {
     "name": "WHITEBEARD'S BISENTO-LEGEND (Agility, Q6 #151)",
@@ -8519,7 +8519,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0151.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0151.png"
+    "icon_local": "assets/artifacts/artifact-0151.png"
   },
   {
     "name": "WHITEBEARD'S BISENTO-LEGEND (Strength, Q6 #152)",
@@ -8577,7 +8577,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0152.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0152.png"
+    "icon_local": "assets/artifacts/artifact-0152.png"
   },
   {
     "name": "WHITEBEARD'S BISENTO-LEGEND (Vitality, Q6 #153)",
@@ -8635,7 +8635,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0153.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0153.png"
+    "icon_local": "assets/artifacts/artifact-0153.png"
   },
   {
     "name": "Mogura (Vitality, Q6 #154)",
@@ -8693,7 +8693,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0154.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0154.png"
+    "icon_local": "assets/artifacts/artifact-0154.png"
   },
   {
     "name": "Mogura (Strength, Q6 #155)",
@@ -8751,7 +8751,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0155.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0155.png"
+    "icon_local": "assets/artifacts/artifact-0155.png"
   },
   {
     "name": "Mogura (Agility, Q6 #156)",
@@ -8809,7 +8809,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0156.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0156.png"
+    "icon_local": "assets/artifacts/artifact-0156.png"
   },
   {
     "name": "Mogura (Dexterity, Q6 #157)",
@@ -8867,7 +8867,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0157.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0157.png"
+    "icon_local": "assets/artifacts/artifact-0157.png"
   },
   {
     "name": "Mogura (Intelligence, Q6 #158)",
@@ -8925,7 +8925,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0158.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0158.png"
+    "icon_local": "assets/artifacts/artifact-0158.png"
   },
   {
     "name": "Mogura (Psycho, Q6 #159)",
@@ -8983,7 +8983,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0159.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0159.png"
+    "icon_local": "assets/artifacts/artifact-0159.png"
   },
   {
     "name": "Chopper's Hat (Vitality, Q6 #160)",
@@ -9041,7 +9041,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0160.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0160.png"
+    "icon_local": "assets/artifacts/artifact-0160.png"
   },
   {
     "name": "Chopper's Hat (Strength, Q6 #161)",
@@ -9099,7 +9099,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0161.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0161.png"
+    "icon_local": "assets/artifacts/artifact-0161.png"
   },
   {
     "name": "Chopper's Hat (Agility, Q6 #162)",
@@ -9157,7 +9157,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0162.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0162.png"
+    "icon_local": "assets/artifacts/artifact-0162.png"
   },
   {
     "name": "Chopper's Hat (Dexterity, Q6 #163)",
@@ -9215,7 +9215,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0163.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0163.png"
+    "icon_local": "assets/artifacts/artifact-0163.png"
   },
   {
     "name": "Chopper's Hat (Intelligence, Q6 #164)",
@@ -9273,7 +9273,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0164.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0164.png"
+    "icon_local": "assets/artifacts/artifact-0164.png"
   },
   {
     "name": "Chopper's Hat (Psycho, Q6 #165)",
@@ -9331,7 +9331,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0165.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0165.png"
+    "icon_local": "assets/artifacts/artifact-0165.png"
   },
   {
     "name": "Mihawk's Hat (Vitality, Slasher, Q6 #166)",
@@ -9389,7 +9389,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0166.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0166.png"
+    "icon_local": "assets/artifacts/artifact-0166.png"
   },
   {
     "name": "Mihawk's Hat (Strength, Slasher, Q6 #167)",
@@ -9447,7 +9447,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0167.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0167.png"
+    "icon_local": "assets/artifacts/artifact-0167.png"
   },
   {
     "name": "Mihawk's Hat (Agility, Slasher, Q6 #168)",
@@ -9505,7 +9505,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0168.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0168.png"
+    "icon_local": "assets/artifacts/artifact-0168.png"
   },
   {
     "name": "Mihawk's Hat (Dexterity, Slasher, Q6 #169)",
@@ -9563,7 +9563,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0169.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0169.png"
+    "icon_local": "assets/artifacts/artifact-0169.png"
   },
   {
     "name": "Mihawk's Hat (Intelligence, Slasher, Q6 #170)",
@@ -9621,7 +9621,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0170.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0170.png"
+    "icon_local": "assets/artifacts/artifact-0170.png"
   },
   {
     "name": "Mihawk's Hat (Psycho, Slasher, Q6 #171)",
@@ -9679,7 +9679,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0171.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0171.png"
+    "icon_local": "assets/artifacts/artifact-0171.png"
   },
   {
     "name": "Mihawk's Hat (Vitality, Shooter, Q6 #172)",
@@ -9737,7 +9737,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0172.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0172.png"
+    "icon_local": "assets/artifacts/artifact-0172.png"
   },
   {
     "name": "Mihawk's Hat (Strength, Shooter, Q6 #173)",
@@ -9795,7 +9795,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0173.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0173.png"
+    "icon_local": "assets/artifacts/artifact-0173.png"
   },
   {
     "name": "Mihawk's Hat (Agility, Shooter, Q6 #174)",
@@ -9853,7 +9853,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0174.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0174.png"
+    "icon_local": "assets/artifacts/artifact-0174.png"
   },
   {
     "name": "Mihawk's Hat (Dexterity, Shooter, Q6 #175)",
@@ -9911,7 +9911,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0175.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0175.png"
+    "icon_local": "assets/artifacts/artifact-0175.png"
   },
   {
     "name": "Mihawk's Hat (Intelligence, Shooter, Q6 #176)",
@@ -9969,7 +9969,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0176.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0176.png"
+    "icon_local": "assets/artifacts/artifact-0176.png"
   },
   {
     "name": "Mihawk's Hat (Psycho, Shooter, Q6 #177)",
@@ -10027,7 +10027,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0177.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0177.png"
+    "icon_local": "assets/artifacts/artifact-0177.png"
   },
   {
     "name": "Mihawk's Hat (Vitality, Support, Q6 #178)",
@@ -10085,7 +10085,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0178.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0178.png"
+    "icon_local": "assets/artifacts/artifact-0178.png"
   },
   {
     "name": "Mihawk's Hat (Strength, Support, Q6 #179)",
@@ -10143,7 +10143,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0179.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0179.png"
+    "icon_local": "assets/artifacts/artifact-0179.png"
   },
   {
     "name": "Mihawk's Hat (Agility, Support, Q6 #180)",
@@ -10201,7 +10201,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0180.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0180.png"
+    "icon_local": "assets/artifacts/artifact-0180.png"
   },
   {
     "name": "Mihawk's Hat (Dexterity, Support, Q6 #181)",
@@ -10259,7 +10259,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0181.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0181.png"
+    "icon_local": "assets/artifacts/artifact-0181.png"
   },
   {
     "name": "Mihawk's Hat (Intelligence, Support, Q6 #182)",
@@ -10317,7 +10317,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0182.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0182.png"
+    "icon_local": "assets/artifacts/artifact-0182.png"
   },
   {
     "name": "Mihawk's Hat (Psycho, Support, Q6 #183)",
@@ -10375,7 +10375,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0183.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0183.png"
+    "icon_local": "assets/artifacts/artifact-0183.png"
   },
   {
     "name": "Mihawk's Hat (Vitality, Fighter, Q6 #184)",
@@ -10433,7 +10433,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0184.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0184.png"
+    "icon_local": "assets/artifacts/artifact-0184.png"
   },
   {
     "name": "Mihawk's Hat (Strength, Fighter, Q6 #185)",
@@ -10491,7 +10491,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0185.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0185.png"
+    "icon_local": "assets/artifacts/artifact-0185.png"
   },
   {
     "name": "Mihawk's Hat (Agility, Fighter, Q6 #186)",
@@ -10549,7 +10549,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0186.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0186.png"
+    "icon_local": "assets/artifacts/artifact-0186.png"
   },
   {
     "name": "Mihawk's Hat (Dexterity, Fighter, Q6 #187)",
@@ -10607,7 +10607,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0187.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0187.png"
+    "icon_local": "assets/artifacts/artifact-0187.png"
   },
   {
     "name": "Mihawk's Hat (Intelligence, Fighter, Q6 #188)",
@@ -10665,7 +10665,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0188.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0188.png"
+    "icon_local": "assets/artifacts/artifact-0188.png"
   },
   {
     "name": "Mihawk's Hat (Psycho, Fighter, Q6 #189)",
@@ -10723,7 +10723,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0189.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0189.png"
+    "icon_local": "assets/artifacts/artifact-0189.png"
   },
   {
     "name": "Mihawk's Hat (Vitality, Captain, Q6 #190)",
@@ -10781,7 +10781,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0190.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0190.png"
+    "icon_local": "assets/artifacts/artifact-0190.png"
   },
   {
     "name": "Mihawk's Hat (Strength, Captain, Q6 #191)",
@@ -10839,7 +10839,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0191.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0191.png"
+    "icon_local": "assets/artifacts/artifact-0191.png"
   },
   {
     "name": "Mihawk's Hat (Agility, Captain, Q6 #192)",
@@ -10897,7 +10897,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0192.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0192.png"
+    "icon_local": "assets/artifacts/artifact-0192.png"
   },
   {
     "name": "Mihawk's Hat (Dexterity, Captain, Q6 #193)",
@@ -10955,7 +10955,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0193.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0193.png"
+    "icon_local": "assets/artifacts/artifact-0193.png"
   },
   {
     "name": "Mihawk's Hat (Intelligence, Captain, Q6 #194)",
@@ -11013,7 +11013,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0194.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0194.png"
+    "icon_local": "assets/artifacts/artifact-0194.png"
   },
   {
     "name": "Mihawk's Hat (Psycho, Captain, Q6 #195)",
@@ -11071,7 +11071,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0195.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0195.png"
+    "icon_local": "assets/artifacts/artifact-0195.png"
   },
   {
     "name": "Pirate Ring (Vitality, Captain, Q6 #196)",
@@ -11129,7 +11129,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0196.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0196.png"
+    "icon_local": "assets/artifacts/artifact-0196.png"
   },
   {
     "name": "Pirate Ring (Vitality, Fighter, Q6 #197)",
@@ -11187,7 +11187,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0197.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0197.png"
+    "icon_local": "assets/artifacts/artifact-0197.png"
   },
   {
     "name": "Pirate Ring (Vitality, Support, Q6 #198)",
@@ -11245,7 +11245,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0198.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0198.png"
+    "icon_local": "assets/artifacts/artifact-0198.png"
   },
   {
     "name": "Pirate Ring (Vitality, Shooter, Q6 #199)",
@@ -11303,7 +11303,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0199.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0199.png"
+    "icon_local": "assets/artifacts/artifact-0199.png"
   },
   {
     "name": "Pirate Ring (Vitality, Slasher, Q6 #200)",
@@ -11361,7 +11361,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0200.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0200.png"
+    "icon_local": "assets/artifacts/artifact-0200.png"
   },
   {
     "name": "Pirate Ring (Strength, Captain, Q6 #201)",
@@ -11419,7 +11419,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0201.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0201.png"
+    "icon_local": "assets/artifacts/artifact-0201.png"
   },
   {
     "name": "Pirate Ring (Strength, Fighter, Q6 #202)",
@@ -11477,7 +11477,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0202.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0202.png"
+    "icon_local": "assets/artifacts/artifact-0202.png"
   },
   {
     "name": "Pirate Ring (Strength, Support, Q6 #203)",
@@ -11535,7 +11535,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0203.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0203.png"
+    "icon_local": "assets/artifacts/artifact-0203.png"
   },
   {
     "name": "Pirate Ring (Strength, Shooter, Q6 #204)",
@@ -11593,7 +11593,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0204.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0204.png"
+    "icon_local": "assets/artifacts/artifact-0204.png"
   },
   {
     "name": "Pirate Ring (Strength, Slasher, Q6 #205)",
@@ -11651,7 +11651,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0205.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0205.png"
+    "icon_local": "assets/artifacts/artifact-0205.png"
   },
   {
     "name": "Pirate Ring (Agility, Captain, Q6 #206)",
@@ -11709,7 +11709,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0206.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0206.png"
+    "icon_local": "assets/artifacts/artifact-0206.png"
   },
   {
     "name": "Pirate Ring (Agility, Fighter, Q6 #207)",
@@ -11767,7 +11767,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0207.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0207.png"
+    "icon_local": "assets/artifacts/artifact-0207.png"
   },
   {
     "name": "Pirate Ring (Agility, Support, Q6 #208)",
@@ -11825,7 +11825,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0208.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0208.png"
+    "icon_local": "assets/artifacts/artifact-0208.png"
   },
   {
     "name": "Pirate Ring (Agility, Shooter, Q6 #209)",
@@ -11883,7 +11883,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0209.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0209.png"
+    "icon_local": "assets/artifacts/artifact-0209.png"
   },
   {
     "name": "Pirate Ring (Agility, Slasher, Q6 #210)",
@@ -11941,7 +11941,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0210.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0210.png"
+    "icon_local": "assets/artifacts/artifact-0210.png"
   },
   {
     "name": "Pirate Ring (Dexterity, Captain, Q6 #211)",
@@ -11999,7 +11999,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0211.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0211.png"
+    "icon_local": "assets/artifacts/artifact-0211.png"
   },
   {
     "name": "Pirate Ring (Dexterity, Fighter, Q6 #212)",
@@ -12057,7 +12057,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0212.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0212.png"
+    "icon_local": "assets/artifacts/artifact-0212.png"
   },
   {
     "name": "Pirate Ring (Dexterity, Support, Q6 #213)",
@@ -12115,7 +12115,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0213.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0213.png"
+    "icon_local": "assets/artifacts/artifact-0213.png"
   },
   {
     "name": "Pirate Ring (Dexterity, Shooter, Q6 #214)",
@@ -12173,7 +12173,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0214.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0214.png"
+    "icon_local": "assets/artifacts/artifact-0214.png"
   },
   {
     "name": "Pirate Ring (Dexterity, Slasher, Q6 #215)",
@@ -12231,7 +12231,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0215.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0215.png"
+    "icon_local": "assets/artifacts/artifact-0215.png"
   },
   {
     "name": "Pirate Ring (Intelligence, Captain, Q6 #216)",
@@ -12289,7 +12289,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0216.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0216.png"
+    "icon_local": "assets/artifacts/artifact-0216.png"
   },
   {
     "name": "Pirate Ring (Intelligence, Fighter, Q6 #217)",
@@ -12347,7 +12347,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0217.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0217.png"
+    "icon_local": "assets/artifacts/artifact-0217.png"
   },
   {
     "name": "Pirate Ring (Intelligence, Support, Q6 #218)",
@@ -12405,7 +12405,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0218.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0218.png"
+    "icon_local": "assets/artifacts/artifact-0218.png"
   },
   {
     "name": "Pirate Ring (Intelligence, Shooter, Q6 #219)",
@@ -12463,7 +12463,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0219.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0219.png"
+    "icon_local": "assets/artifacts/artifact-0219.png"
   },
   {
     "name": "Pirate Ring (Intelligence, Slasher, Q6 #220)",
@@ -12521,7 +12521,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0220.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0220.png"
+    "icon_local": "assets/artifacts/artifact-0220.png"
   },
   {
     "name": "Pirate Ring (Psycho, Captain, Q6 #221)",
@@ -12579,7 +12579,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0221.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0221.png"
+    "icon_local": "assets/artifacts/artifact-0221.png"
   },
   {
     "name": "Pirate Ring (Psycho, Fighter, Q6 #222)",
@@ -12637,7 +12637,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0222.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0222.png"
+    "icon_local": "assets/artifacts/artifact-0222.png"
   },
   {
     "name": "Pirate Ring (Psycho, Support, Q6 #223)",
@@ -12695,7 +12695,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0223.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0223.png"
+    "icon_local": "assets/artifacts/artifact-0223.png"
   },
   {
     "name": "Pirate Ring (Psycho, Shooter, Q6 #224)",
@@ -12753,7 +12753,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0224.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0224.png"
+    "icon_local": "assets/artifacts/artifact-0224.png"
   },
   {
     "name": "Pirate Ring (Psycho, Slasher, Q6 #225)",
@@ -12811,7 +12811,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0225.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0225.png"
+    "icon_local": "assets/artifacts/artifact-0225.png"
   },
   {
     "name": "Pirate Whip (Captain, Q6 #226)",
@@ -12869,7 +12869,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0226.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0226.png"
+    "icon_local": "assets/artifacts/artifact-0226.png"
   },
   {
     "name": "Pirate Whip (Fighter, Q6 #227)",
@@ -12927,7 +12927,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0227.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0227.png"
+    "icon_local": "assets/artifacts/artifact-0227.png"
   },
   {
     "name": "Pirate Whip (Support, Q6 #228)",
@@ -12985,7 +12985,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0228.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0228.png"
+    "icon_local": "assets/artifacts/artifact-0228.png"
   },
   {
     "name": "Pirate Whip (Shooter, Q6 #229)",
@@ -13043,7 +13043,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0229.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0229.png"
+    "icon_local": "assets/artifacts/artifact-0229.png"
   },
   {
     "name": "Pirate Whip (Slasher, Q6 #230)",
@@ -13101,7 +13101,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0230.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0230.png"
+    "icon_local": "assets/artifacts/artifact-0230.png"
   },
   {
     "name": "Pirate Compass",
@@ -13159,7 +13159,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0231.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0231.png"
+    "icon_local": "assets/artifacts/artifact-0231.png"
   },
   {
     "name": "Perfume Yuda Ship",
@@ -13217,7 +13217,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0232.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0232.png"
+    "icon_local": "assets/artifacts/artifact-0232.png"
   },
   {
     "name": "Yamato's Mask (Vitality, Captain, Q6 #234)",
@@ -13275,7 +13275,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0234.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0234.png"
+    "icon_local": "assets/artifacts/artifact-0234.png"
   },
   {
     "name": "Yamato's Mask (Vitality, Fighter, Q6 #235)",
@@ -13333,7 +13333,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0235.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0235.png"
+    "icon_local": "assets/artifacts/artifact-0235.png"
   },
   {
     "name": "Yamato's Mask (Vitality, Support, Q6 #236)",
@@ -13391,7 +13391,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0236.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0236.png"
+    "icon_local": "assets/artifacts/artifact-0236.png"
   },
   {
     "name": "Yamato's Mask (Vitality, Shooter, Q6 #237)",
@@ -13449,7 +13449,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0237.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0237.png"
+    "icon_local": "assets/artifacts/artifact-0237.png"
   },
   {
     "name": "Yamato's Mask (Vitality, Slasher, Q6 #238)",
@@ -13507,7 +13507,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0238.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0238.png"
+    "icon_local": "assets/artifacts/artifact-0238.png"
   },
   {
     "name": "Yamato's Mask (Strength, Captain, Q6 #239)",
@@ -13565,7 +13565,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0239.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0239.png"
+    "icon_local": "assets/artifacts/artifact-0239.png"
   },
   {
     "name": "Yamato's Mask (Strength, Fighter, Q6 #240)",
@@ -13623,7 +13623,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0240.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0240.png"
+    "icon_local": "assets/artifacts/artifact-0240.png"
   },
   {
     "name": "Yamato's Mask (Strength, Support, Q6 #241)",
@@ -13681,7 +13681,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0241.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0241.png"
+    "icon_local": "assets/artifacts/artifact-0241.png"
   },
   {
     "name": "Yamato's Mask (Strength, Shooter, Q6 #242)",
@@ -13739,7 +13739,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0242.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0242.png"
+    "icon_local": "assets/artifacts/artifact-0242.png"
   },
   {
     "name": "Yamato's Mask (Strength, Slasher, Q6 #243)",
@@ -13797,7 +13797,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0243.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0243.png"
+    "icon_local": "assets/artifacts/artifact-0243.png"
   },
   {
     "name": "Yamato's Mask (Agility, Captain, Q6 #244)",
@@ -13855,7 +13855,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0244.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0244.png"
+    "icon_local": "assets/artifacts/artifact-0244.png"
   },
   {
     "name": "Yamato's Mask (Agility, Fighter, Q6 #245)",
@@ -13913,7 +13913,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0245.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0245.png"
+    "icon_local": "assets/artifacts/artifact-0245.png"
   },
   {
     "name": "Yamato's Mask (Agility, Support, Q6 #246)",
@@ -13971,7 +13971,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0246.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0246.png"
+    "icon_local": "assets/artifacts/artifact-0246.png"
   },
   {
     "name": "Yamato's Mask (Agility, Shooter, Q6 #247)",
@@ -14029,7 +14029,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0247.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0247.png"
+    "icon_local": "assets/artifacts/artifact-0247.png"
   },
   {
     "name": "Yamato's Mask (Agility, Slasher, Q6 #248)",
@@ -14087,7 +14087,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0248.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0248.png"
+    "icon_local": "assets/artifacts/artifact-0248.png"
   },
   {
     "name": "Yamato's Mask (Dexterity, Captain, Q6 #249)",
@@ -14145,7 +14145,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0249.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0249.png"
+    "icon_local": "assets/artifacts/artifact-0249.png"
   },
   {
     "name": "Yamato's Mask (Dexterity, Fighter, Q6 #250)",
@@ -14203,7 +14203,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0250.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0250.png"
+    "icon_local": "assets/artifacts/artifact-0250.png"
   },
   {
     "name": "Yamato's Mask (Dexterity, Support, Q6 #251)",
@@ -14261,7 +14261,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0251.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0251.png"
+    "icon_local": "assets/artifacts/artifact-0251.png"
   },
   {
     "name": "Yamato's Mask (Dexterity, Shooter, Q6 #252)",
@@ -14319,7 +14319,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0252.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0252.png"
+    "icon_local": "assets/artifacts/artifact-0252.png"
   },
   {
     "name": "Yamato's Mask (Dexterity, Slasher, Q6 #253)",
@@ -14377,7 +14377,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0253.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0253.png"
+    "icon_local": "assets/artifacts/artifact-0253.png"
   },
   {
     "name": "Yamato's Mask (Intelligence, Captain, Q6 #254)",
@@ -14435,7 +14435,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0254.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0254.png"
+    "icon_local": "assets/artifacts/artifact-0254.png"
   },
   {
     "name": "Yamato's Mask (Intelligence, Fighter, Q6 #255)",
@@ -14493,7 +14493,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0255.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0255.png"
+    "icon_local": "assets/artifacts/artifact-0255.png"
   },
   {
     "name": "Yamato's Mask (Intelligence, Support, Q6 #256)",
@@ -14551,7 +14551,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0256.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0256.png"
+    "icon_local": "assets/artifacts/artifact-0256.png"
   },
   {
     "name": "Yamato's Mask (Intelligence, Shooter, Q6 #257)",
@@ -14609,7 +14609,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0257.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0257.png"
+    "icon_local": "assets/artifacts/artifact-0257.png"
   },
   {
     "name": "Yamato's Mask (Intelligence, Slasher, Q6 #258)",
@@ -14667,7 +14667,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0258.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0258.png"
+    "icon_local": "assets/artifacts/artifact-0258.png"
   },
   {
     "name": "Yamato's Mask (Psycho, Captain, Q6 #259)",
@@ -14725,7 +14725,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0259.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0259.png"
+    "icon_local": "assets/artifacts/artifact-0259.png"
   },
   {
     "name": "Yamato's Mask (Psycho, Fighter, Q6 #260)",
@@ -14783,7 +14783,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0260.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0260.png"
+    "icon_local": "assets/artifacts/artifact-0260.png"
   },
   {
     "name": "Yamato's Mask (Psycho, Support, Q6 #261)",
@@ -14841,7 +14841,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0261.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0261.png"
+    "icon_local": "assets/artifacts/artifact-0261.png"
   },
   {
     "name": "Yamato's Mask (Psycho, Shooter, Q6 #262)",
@@ -14899,7 +14899,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0262.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0262.png"
+    "icon_local": "assets/artifacts/artifact-0262.png"
   },
   {
     "name": "Yamato's Mask (Psycho, Slasher, Q6 #263)",
@@ -14957,7 +14957,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0263.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0263.png"
+    "icon_local": "assets/artifacts/artifact-0263.png"
   },
   {
     "name": "Zeus Electric Cloud (Captain, Q6 #264)",
@@ -15015,7 +15015,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0264.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0264.png"
+    "icon_local": "assets/artifacts/artifact-0264.png"
   },
   {
     "name": "Zeus Electric Cloud (Fighter, Q6 #265)",
@@ -15073,7 +15073,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0265.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0265.png"
+    "icon_local": "assets/artifacts/artifact-0265.png"
   },
   {
     "name": "Zeus Electric Cloud (Support, Q6 #266)",
@@ -15131,7 +15131,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0266.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0266.png"
+    "icon_local": "assets/artifacts/artifact-0266.png"
   },
   {
     "name": "Zeus Electric Cloud (Shooter, Q6 #267)",
@@ -15189,7 +15189,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0267.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0267.png"
+    "icon_local": "assets/artifacts/artifact-0267.png"
   },
   {
     "name": "Zeus Electric Cloud (Slasher, Q6 #268)",
@@ -15247,7 +15247,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0268.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0268.png"
+    "icon_local": "assets/artifacts/artifact-0268.png"
   },
   {
     "name": "Uta's Headphones",
@@ -15305,7 +15305,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0269.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0269.png"
+    "icon_local": "assets/artifacts/artifact-0269.png"
   },
   {
     "name": "Hidden Black Fire Kick (Vitality, Captain, Q6 #270)",
@@ -15363,7 +15363,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0270.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0270.png"
+    "icon_local": "assets/artifacts/artifact-0270.png"
   },
   {
     "name": "Hidden Black Fire Kick (Strength, Captain, Q6 #271)",
@@ -15421,7 +15421,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0271.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0271.png"
+    "icon_local": "assets/artifacts/artifact-0271.png"
   },
   {
     "name": "Hidden Black Fire Kick (Agility, Captain, Q6 #272)",
@@ -15479,7 +15479,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0272.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0272.png"
+    "icon_local": "assets/artifacts/artifact-0272.png"
   },
   {
     "name": "Hidden Black Fire Kick (Dexterity, Captain, Q6 #273)",
@@ -15537,7 +15537,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0273.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0273.png"
+    "icon_local": "assets/artifacts/artifact-0273.png"
   },
   {
     "name": "Hidden Black Fire Kick (Intelligence, Captain, Q6 #274)",
@@ -15595,7 +15595,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0274.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0274.png"
+    "icon_local": "assets/artifacts/artifact-0274.png"
   },
   {
     "name": "Hidden Black Fire Kick (Psycho, Captain, Q6 #275)",
@@ -15653,7 +15653,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0275.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0275.png"
+    "icon_local": "assets/artifacts/artifact-0275.png"
   },
   {
     "name": "Hidden Black Fire Kick (Vitality, Fighter, Q6 #276)",
@@ -15711,7 +15711,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0276.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0276.png"
+    "icon_local": "assets/artifacts/artifact-0276.png"
   },
   {
     "name": "Hidden Black Fire Kick (Strength, Fighter, Q6 #277)",
@@ -15769,7 +15769,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0277.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0277.png"
+    "icon_local": "assets/artifacts/artifact-0277.png"
   },
   {
     "name": "Hidden Black Fire Kick (Agility, Fighter, Q6 #278)",
@@ -15827,7 +15827,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0278.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0278.png"
+    "icon_local": "assets/artifacts/artifact-0278.png"
   },
   {
     "name": "Hidden Black Fire Kick (Dexterity, Fighter, Q6 #279)",
@@ -15885,7 +15885,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0279.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0279.png"
+    "icon_local": "assets/artifacts/artifact-0279.png"
   },
   {
     "name": "Hidden Black Fire Kick (Intelligence, Fighter, Q6 #280)",
@@ -15943,7 +15943,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0280.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0280.png"
+    "icon_local": "assets/artifacts/artifact-0280.png"
   },
   {
     "name": "Hidden Black Fire Kick (Psycho, Fighter, Q6 #281)",
@@ -16001,7 +16001,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0281.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0281.png"
+    "icon_local": "assets/artifacts/artifact-0281.png"
   },
   {
     "name": "Hidden Black Fire Kick (Vitality, Support, Q6 #282)",
@@ -16059,7 +16059,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0282.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0282.png"
+    "icon_local": "assets/artifacts/artifact-0282.png"
   },
   {
     "name": "Hidden Black Fire Kick (Strength, Support, Q6 #283)",
@@ -16117,7 +16117,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0283.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0283.png"
+    "icon_local": "assets/artifacts/artifact-0283.png"
   },
   {
     "name": "Hidden Black Fire Kick (Agility, Support, Q6 #284)",
@@ -16175,7 +16175,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0284.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0284.png"
+    "icon_local": "assets/artifacts/artifact-0284.png"
   },
   {
     "name": "Hidden Black Fire Kick (Dexterity, Support, Q6 #285)",
@@ -16233,7 +16233,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0285.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0285.png"
+    "icon_local": "assets/artifacts/artifact-0285.png"
   },
   {
     "name": "Hidden Black Fire Kick (Intelligence, Support, Q6 #286)",
@@ -16291,7 +16291,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0286.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0286.png"
+    "icon_local": "assets/artifacts/artifact-0286.png"
   },
   {
     "name": "Hidden Black Fire Kick (Psycho, Support, Q6 #287)",
@@ -16349,7 +16349,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0287.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0287.png"
+    "icon_local": "assets/artifacts/artifact-0287.png"
   },
   {
     "name": "Hidden Black Fire Kick (Vitality, Shooter, Q6 #288)",
@@ -16407,7 +16407,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0288.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0288.png"
+    "icon_local": "assets/artifacts/artifact-0288.png"
   },
   {
     "name": "Hidden Black Fire Kick (Strength, Shooter, Q6 #289)",
@@ -16465,7 +16465,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0289.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0289.png"
+    "icon_local": "assets/artifacts/artifact-0289.png"
   },
   {
     "name": "Hidden Black Fire Kick (Agility, Shooter, Q6 #290)",
@@ -16523,7 +16523,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0290.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0290.png"
+    "icon_local": "assets/artifacts/artifact-0290.png"
   },
   {
     "name": "Hidden Black Fire Kick (Dexterity, Shooter, Q6 #291)",
@@ -16581,7 +16581,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0291.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0291.png"
+    "icon_local": "assets/artifacts/artifact-0291.png"
   },
   {
     "name": "Hidden Black Fire Kick (Intelligence, Shooter, Q6 #292)",
@@ -16639,7 +16639,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0292.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0292.png"
+    "icon_local": "assets/artifacts/artifact-0292.png"
   },
   {
     "name": "Hidden Black Fire Kick (Psycho, Shooter, Q6 #293)",
@@ -16697,7 +16697,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0293.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0293.png"
+    "icon_local": "assets/artifacts/artifact-0293.png"
   },
   {
     "name": "Hidden Black Fire Kick (Vitality, Slasher, Q6 #294)",
@@ -16755,7 +16755,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0294.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0294.png"
+    "icon_local": "assets/artifacts/artifact-0294.png"
   },
   {
     "name": "Hidden Black Fire Kick (Strength, Slasher, Q6 #295)",
@@ -16813,7 +16813,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0295.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0295.png"
+    "icon_local": "assets/artifacts/artifact-0295.png"
   },
   {
     "name": "Hidden Black Fire Kick (Agility, Slasher, Q6 #296)",
@@ -16871,7 +16871,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0296.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0296.png"
+    "icon_local": "assets/artifacts/artifact-0296.png"
   },
   {
     "name": "Hidden Black Fire Kick (Dexterity, Slasher, Q6 #297)",
@@ -16929,7 +16929,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0297.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0297.png"
+    "icon_local": "assets/artifacts/artifact-0297.png"
   },
   {
     "name": "Hidden Black Fire Kick (Intelligence, Slasher, Q6 #298)",
@@ -16987,7 +16987,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0298.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0298.png"
+    "icon_local": "assets/artifacts/artifact-0298.png"
   },
   {
     "name": "Hidden Black Fire Kick (Psycho, Slasher, Q6 #299)",
@@ -17045,7 +17045,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0299.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0299.png"
+    "icon_local": "assets/artifacts/artifact-0299.png"
   },
   {
     "name": "Clown King Hat (Vitality, Q6 #300)",
@@ -17103,7 +17103,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0300.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0300.png"
+    "icon_local": "assets/artifacts/artifact-0300.png"
   },
   {
     "name": "Clown King Hat (Strength, Q6 #301)",
@@ -17161,7 +17161,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0301.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0301.png"
+    "icon_local": "assets/artifacts/artifact-0301.png"
   },
   {
     "name": "Clown King Hat (Agility, Q6 #302)",
@@ -17219,7 +17219,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0302.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0302.png"
+    "icon_local": "assets/artifacts/artifact-0302.png"
   },
   {
     "name": "Clown King Hat (Dexterity, Q6 #303)",
@@ -17277,7 +17277,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0303.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0303.png"
+    "icon_local": "assets/artifacts/artifact-0303.png"
   },
   {
     "name": "Clown King Hat (Intelligence, Q6 #304)",
@@ -17335,7 +17335,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0304.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0304.png"
+    "icon_local": "assets/artifacts/artifact-0304.png"
   },
   {
     "name": "Clown King Hat (Psycho, Q6 #305)",
@@ -17393,7 +17393,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0305.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0305.png"
+    "icon_local": "assets/artifacts/artifact-0305.png"
   },
   {
     "name": "Snake King Mask (Captain, Q6 #306)",
@@ -17451,7 +17451,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0306.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0306.png"
+    "icon_local": "assets/artifacts/artifact-0306.png"
   },
   {
     "name": "Snake King Mask (Fighter, Q6 #307)",
@@ -17509,7 +17509,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0307.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0307.png"
+    "icon_local": "assets/artifacts/artifact-0307.png"
   },
   {
     "name": "Snake King Mask (Support, Q6 #308)",
@@ -17567,7 +17567,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0308.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0308.png"
+    "icon_local": "assets/artifacts/artifact-0308.png"
   },
   {
     "name": "Snake King Mask (Shooter, Q6 #309)",
@@ -17625,7 +17625,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0309.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0309.png"
+    "icon_local": "assets/artifacts/artifact-0309.png"
   },
   {
     "name": "Snake King Mask (Slasher, Q6 #310)",
@@ -17683,7 +17683,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0310.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0310.png"
+    "icon_local": "assets/artifacts/artifact-0310.png"
   },
   {
     "name": "Buraikan",
@@ -17741,7 +17741,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0311.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0311.png"
+    "icon_local": "assets/artifacts/artifact-0311.png"
   },
   {
     "name": "Napoleon Sword",
@@ -17799,7 +17799,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0312.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0312.png"
+    "icon_local": "assets/artifacts/artifact-0312.png"
   },
   {
     "name": "Nika Steam Belt",
@@ -17857,7 +17857,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0313.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0313.png"
+    "icon_local": "assets/artifacts/artifact-0313.png"
   },
   {
     "name": "Kuzan's Hat",
@@ -17915,7 +17915,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0314.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0314.png"
+    "icon_local": "assets/artifacts/artifact-0314.png"
   },
   {
     "name": "Akainu's Dai Funka",
@@ -17973,7 +17973,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0315.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0315.png"
+    "icon_local": "assets/artifacts/artifact-0315.png"
   },
   {
     "name": "Marco's Glasses",
@@ -18031,7 +18031,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0316.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0316.png"
+    "icon_local": "assets/artifacts/artifact-0316.png"
   },
   {
     "name": "Meito Raiu",
@@ -18089,7 +18089,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0317.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0317.png"
+    "icon_local": "assets/artifacts/artifact-0317.png"
   },
   {
     "name": "Kuma's Hat",
@@ -18147,7 +18147,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0318.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0318.png"
+    "icon_local": "assets/artifacts/artifact-0318.png"
   },
   {
     "name": "Blackbeard's Hat (Strength, Captain, Q6 #319)",
@@ -18205,7 +18205,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0319.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0319.png"
+    "icon_local": "assets/artifacts/artifact-0319.png"
   },
   {
     "name": "Blackbeard's Hat (Strength, Fighter, Q6 #320)",
@@ -18263,7 +18263,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0320.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0320.png"
+    "icon_local": "assets/artifacts/artifact-0320.png"
   },
   {
     "name": "Blackbeard's Hat (Strength, Support, Q6 #321)",
@@ -18321,7 +18321,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0321.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0321.png"
+    "icon_local": "assets/artifacts/artifact-0321.png"
   },
   {
     "name": "Blackbeard's Hat (Strength, Shooter, Q6 #322)",
@@ -18379,7 +18379,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0322.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0322.png"
+    "icon_local": "assets/artifacts/artifact-0322.png"
   },
   {
     "name": "Blackbeard's Hat (Strength, Slasher, Q6 #323)",
@@ -18437,7 +18437,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0323.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0323.png"
+    "icon_local": "assets/artifacts/artifact-0323.png"
   },
   {
     "name": "Blackbeard's Hat (Dexterity, Captain, Q6 #324)",
@@ -18495,7 +18495,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0324.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0324.png"
+    "icon_local": "assets/artifacts/artifact-0324.png"
   },
   {
     "name": "Blackbeard's Hat (Dexterity, Fighter, Q6 #325)",
@@ -18553,7 +18553,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0325.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0325.png"
+    "icon_local": "assets/artifacts/artifact-0325.png"
   },
   {
     "name": "Blackbeard's Hat (Dexterity, Support, Q6 #326)",
@@ -18611,7 +18611,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0326.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0326.png"
+    "icon_local": "assets/artifacts/artifact-0326.png"
   },
   {
     "name": "Blackbeard's Hat (Dexterity, Shooter, Q6 #327)",
@@ -18669,7 +18669,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0327.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0327.png"
+    "icon_local": "assets/artifacts/artifact-0327.png"
   },
   {
     "name": "Blackbeard's Hat (Dexterity, Slasher, Q6 #328)",
@@ -18727,7 +18727,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0328.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0328.png"
+    "icon_local": "assets/artifacts/artifact-0328.png"
   },
   {
     "name": "Blackbeard's Hat (Agility, Captain, Q6 #329)",
@@ -18785,7 +18785,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0329.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0329.png"
+    "icon_local": "assets/artifacts/artifact-0329.png"
   },
   {
     "name": "Blackbeard's Hat (Agility, Fighter, Q6 #330)",
@@ -18843,7 +18843,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0330.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0330.png"
+    "icon_local": "assets/artifacts/artifact-0330.png"
   },
   {
     "name": "Blackbeard's Hat (Agility, Support, Q6 #331)",
@@ -18901,7 +18901,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0331.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0331.png"
+    "icon_local": "assets/artifacts/artifact-0331.png"
   },
   {
     "name": "Blackbeard's Hat (Agility, Shooter, Q6 #332)",
@@ -18959,7 +18959,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0332.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0332.png"
+    "icon_local": "assets/artifacts/artifact-0332.png"
   },
   {
     "name": "Blackbeard's Hat (Agility, Slasher, Q6 #333)",
@@ -19017,7 +19017,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0333.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0333.png"
+    "icon_local": "assets/artifacts/artifact-0333.png"
   },
   {
     "name": "Blackbeard's Hat (Vitality, Captain, Q6 #334)",
@@ -19075,7 +19075,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0334.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0334.png"
+    "icon_local": "assets/artifacts/artifact-0334.png"
   },
   {
     "name": "Blackbeard's Hat (Vitality, Fighter, Q6 #335)",
@@ -19133,7 +19133,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0335.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0335.png"
+    "icon_local": "assets/artifacts/artifact-0335.png"
   },
   {
     "name": "Blackbeard's Hat (Vitality, Support, Q6 #336)",
@@ -19191,7 +19191,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0336.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0336.png"
+    "icon_local": "assets/artifacts/artifact-0336.png"
   },
   {
     "name": "Blackbeard's Hat (Vitality, Shooter, Q6 #337)",
@@ -19249,7 +19249,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0337.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0337.png"
+    "icon_local": "assets/artifacts/artifact-0337.png"
   },
   {
     "name": "Blackbeard's Hat (Vitality, Slasher, Q6 #338)",
@@ -19307,7 +19307,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0338.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0338.png"
+    "icon_local": "assets/artifacts/artifact-0338.png"
   },
   {
     "name": "Blackbeard's Hat (Psycho, Captain, Q6 #339)",
@@ -19365,7 +19365,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0339.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0339.png"
+    "icon_local": "assets/artifacts/artifact-0339.png"
   },
   {
     "name": "Blackbeard's Hat (Psycho, Fighter, Q6 #340)",
@@ -19423,7 +19423,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0340.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0340.png"
+    "icon_local": "assets/artifacts/artifact-0340.png"
   },
   {
     "name": "Blackbeard's Hat (Psycho, Support, Q6 #341)",
@@ -19481,7 +19481,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0341.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0341.png"
+    "icon_local": "assets/artifacts/artifact-0341.png"
   },
   {
     "name": "Blackbeard's Hat (Psycho, Shooter, Q6 #342)",
@@ -19539,7 +19539,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0342.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0342.png"
+    "icon_local": "assets/artifacts/artifact-0342.png"
   },
   {
     "name": "Blackbeard's Hat (Psycho, Slasher, Q6 #343)",
@@ -19597,7 +19597,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0343.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0343.png"
+    "icon_local": "assets/artifacts/artifact-0343.png"
   },
   {
     "name": "Blackbeard's Hat (Intelligence, Captain, Q6 #344)",
@@ -19655,7 +19655,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0344.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0344.png"
+    "icon_local": "assets/artifacts/artifact-0344.png"
   },
   {
     "name": "Blackbeard's Hat (Intelligence, Fighter, Q6 #345)",
@@ -19713,7 +19713,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0345.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0345.png"
+    "icon_local": "assets/artifacts/artifact-0345.png"
   },
   {
     "name": "Blackbeard's Hat (Intelligence, Support, Q6 #346)",
@@ -19771,7 +19771,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0346.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0346.png"
+    "icon_local": "assets/artifacts/artifact-0346.png"
   },
   {
     "name": "Blackbeard's Hat (Intelligence, Shooter, Q6 #347)",
@@ -19829,7 +19829,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0347.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0347.png"
+    "icon_local": "assets/artifacts/artifact-0347.png"
   },
   {
     "name": "Blackbeard's Hat (Intelligence, Slasher, Q6 #348)",
@@ -19887,7 +19887,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0348.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0348.png"
+    "icon_local": "assets/artifacts/artifact-0348.png"
   },
   {
     "name": "Sabo's Hat (Captain, Q6 #349)",
@@ -19945,7 +19945,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0349.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0349.png"
+    "icon_local": "assets/artifacts/artifact-0349.png"
   },
   {
     "name": "Sabo's Hat (Fighter, Q6 #350)",
@@ -20003,7 +20003,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0350.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0350.png"
+    "icon_local": "assets/artifacts/artifact-0350.png"
   },
   {
     "name": "Sabo's Hat (Support, Q6 #351)",
@@ -20061,7 +20061,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0351.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0351.png"
+    "icon_local": "assets/artifacts/artifact-0351.png"
   },
   {
     "name": "Sabo's Hat (Shooter, Q6 #352)",
@@ -20119,7 +20119,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0352.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0352.png"
+    "icon_local": "assets/artifacts/artifact-0352.png"
   },
   {
     "name": "Sabo's Hat (Slasher, Q6 #353)",
@@ -20177,7 +20177,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0353.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0353.png"
+    "icon_local": "assets/artifacts/artifact-0353.png"
   },
   {
     "name": "Oto and Kogarashi (Strength, Q6 #354)",
@@ -20235,7 +20235,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0354.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0354.png"
+    "icon_local": "assets/artifacts/artifact-0354.png"
   },
   {
     "name": "Oto and Kogarashi (Dexterity, Q6 #355)",
@@ -20293,7 +20293,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0355.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0355.png"
+    "icon_local": "assets/artifacts/artifact-0355.png"
   },
   {
     "name": "Oto and Kogarashi (Agility, Q6 #356)",
@@ -20351,7 +20351,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0356.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0356.png"
+    "icon_local": "assets/artifacts/artifact-0356.png"
   },
   {
     "name": "Oto and Kogarashi (Vitality, Q6 #357)",
@@ -20409,7 +20409,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0357.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0357.png"
+    "icon_local": "assets/artifacts/artifact-0357.png"
   },
   {
     "name": "Oto and Kogarashi (Psycho, Q6 #358)",
@@ -20467,7 +20467,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0358.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0358.png"
+    "icon_local": "assets/artifacts/artifact-0358.png"
   },
   {
     "name": "Oto and Kogarashi (Intelligence, Q6 #359)",
@@ -20525,7 +20525,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0359.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0359.png"
+    "icon_local": "assets/artifacts/artifact-0359.png"
   },
   {
     "name": "Battle Smasher (Strength, Q6 #360)",
@@ -20583,7 +20583,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0360.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0360.png"
+    "icon_local": "assets/artifacts/artifact-0360.png"
   },
   {
     "name": "Battle Smasher (Dexterity, Q6 #361)",
@@ -20641,7 +20641,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0361.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0361.png"
+    "icon_local": "assets/artifacts/artifact-0361.png"
   },
   {
     "name": "Battle Smasher (Agility, Q6 #362)",
@@ -20699,7 +20699,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0362.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0362.png"
+    "icon_local": "assets/artifacts/artifact-0362.png"
   },
   {
     "name": "Battle Smasher (Vitality, Q6 #363)",
@@ -20757,7 +20757,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0363.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0363.png"
+    "icon_local": "assets/artifacts/artifact-0363.png"
   },
   {
     "name": "Battle Smasher (Psycho, Q6 #364)",
@@ -20815,7 +20815,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0364.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0364.png"
+    "icon_local": "assets/artifacts/artifact-0364.png"
   },
   {
     "name": "Battle Smasher (Intelligence, Q6 #365)",
@@ -20873,7 +20873,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0365.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0365.png"
+    "icon_local": "assets/artifacts/artifact-0365.png"
   },
   {
     "name": "Sunny Ship",
@@ -20931,7 +20931,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0366.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0366.png"
+    "icon_local": "assets/artifacts/artifact-0366.png"
   },
   {
     "name": "Franky's Cola",
@@ -20989,7 +20989,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0367.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0367.png"
+    "icon_local": "assets/artifacts/artifact-0367.png"
   },
   {
     "name": "Hattori",
@@ -21047,7 +21047,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0368.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0368.png"
+    "icon_local": "assets/artifacts/artifact-0368.png"
   },
   {
     "name": "Robin's Hana (Strength, Q6 #369)",
@@ -21105,7 +21105,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0369.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0369.png"
+    "icon_local": "assets/artifacts/artifact-0369.png"
   },
   {
     "name": "Robin's Hana (Dexterity, Q6 #370)",
@@ -21163,7 +21163,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0370.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0370.png"
+    "icon_local": "assets/artifacts/artifact-0370.png"
   },
   {
     "name": "Robin's Hana (Agility, Q6 #371)",
@@ -21221,7 +21221,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0371.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0371.png"
+    "icon_local": "assets/artifacts/artifact-0371.png"
   },
   {
     "name": "Robin's Hana (Vitality, Q6 #372)",
@@ -21279,7 +21279,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0372.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0372.png"
+    "icon_local": "assets/artifacts/artifact-0372.png"
   },
   {
     "name": "Robin's Hana (Psycho, Q6 #373)",
@@ -21337,7 +21337,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0373.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0373.png"
+    "icon_local": "assets/artifacts/artifact-0373.png"
   },
   {
     "name": "Robin's Hana (Intelligence, Q6 #374)",
@@ -21395,7 +21395,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0374.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0374.png"
+    "icon_local": "assets/artifacts/artifact-0374.png"
   },
   {
     "name": "Carrot's Eleclaw (Strength, Q6 #375)",
@@ -21453,7 +21453,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0375.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0375.png"
+    "icon_local": "assets/artifacts/artifact-0375.png"
   },
   {
     "name": "Carrot's Eleclaw (Dexterity, Q6 #376)",
@@ -21511,7 +21511,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0376.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0376.png"
+    "icon_local": "assets/artifacts/artifact-0376.png"
   },
   {
     "name": "Carrot's Eleclaw (Agility, Q6 #377)",
@@ -21569,7 +21569,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0377.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0377.png"
+    "icon_local": "assets/artifacts/artifact-0377.png"
   },
   {
     "name": "Carrot's Eleclaw (Vitality, Q6 #378)",
@@ -21627,7 +21627,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0378.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0378.png"
+    "icon_local": "assets/artifacts/artifact-0378.png"
   },
   {
     "name": "Carrot's Eleclaw (Psycho, Q6 #379)",
@@ -21685,7 +21685,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0379.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0379.png"
+    "icon_local": "assets/artifacts/artifact-0379.png"
   },
   {
     "name": "Carrot's Eleclaw (Intelligence, Q6 #380)",
@@ -21743,7 +21743,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0380.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0380.png"
+    "icon_local": "assets/artifacts/artifact-0380.png"
   },
   {
     "name": "Kumashi (Strength, Q6 #381)",
@@ -21801,7 +21801,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0381.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0381.png"
+    "icon_local": "assets/artifacts/artifact-0381.png"
   },
   {
     "name": "Kumashi (Dexterity, Q6 #382)",
@@ -21859,7 +21859,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0382.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0382.png"
+    "icon_local": "assets/artifacts/artifact-0382.png"
   },
   {
     "name": "Kumashi (Agility, Q6 #383)",
@@ -21917,7 +21917,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0383.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0383.png"
+    "icon_local": "assets/artifacts/artifact-0383.png"
   },
   {
     "name": "Kumashi (Vitality, Q6 #384)",
@@ -21975,7 +21975,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0384.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0384.png"
+    "icon_local": "assets/artifacts/artifact-0384.png"
   },
   {
     "name": "Kumashi (Psycho, Q6 #385)",
@@ -22033,7 +22033,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0385.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0385.png"
+    "icon_local": "assets/artifacts/artifact-0385.png"
   },
   {
     "name": "Kumashi (Intelligence, Q6 #386)",
@@ -22091,7 +22091,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0386.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0386.png"
+    "icon_local": "assets/artifacts/artifact-0386.png"
   },
   {
     "name": "Whitebeard's Cloak (Strength, Captain, Q6 #387)",
@@ -22149,7 +22149,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0387.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0387.png"
+    "icon_local": "assets/artifacts/artifact-0387.png"
   },
   {
     "name": "Whitebeard's Cloak (Dexterity, Captain, Q6 #388)",
@@ -22207,7 +22207,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0388.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0388.png"
+    "icon_local": "assets/artifacts/artifact-0388.png"
   },
   {
     "name": "Whitebeard's Cloak (Agility, Captain, Q6 #389)",
@@ -22265,7 +22265,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0389.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0389.png"
+    "icon_local": "assets/artifacts/artifact-0389.png"
   },
   {
     "name": "Whitebeard's Cloak (Vitality, Captain, Q6 #390)",
@@ -22323,7 +22323,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0390.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0390.png"
+    "icon_local": "assets/artifacts/artifact-0390.png"
   },
   {
     "name": "Whitebeard's Cloak (Psycho, Captain, Q6 #391)",
@@ -22381,7 +22381,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0391.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0391.png"
+    "icon_local": "assets/artifacts/artifact-0391.png"
   },
   {
     "name": "Whitebeard's Cloak (Intelligence, Captain, Q6 #392)",
@@ -22439,7 +22439,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0392.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0392.png"
+    "icon_local": "assets/artifacts/artifact-0392.png"
   },
   {
     "name": "Whitebeard's Cloak (Strength, Fighter, Q6 #393)",
@@ -22497,7 +22497,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0393.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0393.png"
+    "icon_local": "assets/artifacts/artifact-0393.png"
   },
   {
     "name": "Whitebeard's Cloak (Dexterity, Fighter, Q6 #394)",
@@ -22555,7 +22555,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0394.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0394.png"
+    "icon_local": "assets/artifacts/artifact-0394.png"
   },
   {
     "name": "Whitebeard's Cloak (Agility, Fighter, Q6 #395)",
@@ -22613,7 +22613,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0395.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0395.png"
+    "icon_local": "assets/artifacts/artifact-0395.png"
   },
   {
     "name": "Whitebeard's Cloak (Vitality, Fighter, Q6 #396)",
@@ -22671,7 +22671,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0396.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0396.png"
+    "icon_local": "assets/artifacts/artifact-0396.png"
   },
   {
     "name": "Whitebeard's Cloak (Psycho, Fighter, Q6 #397)",
@@ -22729,7 +22729,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0397.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0397.png"
+    "icon_local": "assets/artifacts/artifact-0397.png"
   },
   {
     "name": "Whitebeard's Cloak (Intelligence, Fighter, Q6 #398)",
@@ -22787,7 +22787,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0398.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0398.png"
+    "icon_local": "assets/artifacts/artifact-0398.png"
   },
   {
     "name": "Whitebeard's Cloak (Strength, Support, Q6 #399)",
@@ -22845,7 +22845,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0399.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0399.png"
+    "icon_local": "assets/artifacts/artifact-0399.png"
   },
   {
     "name": "Whitebeard's Cloak (Dexterity, Support, Q6 #400)",
@@ -22903,7 +22903,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0400.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0400.png"
+    "icon_local": "assets/artifacts/artifact-0400.png"
   },
   {
     "name": "Whitebeard's Cloak (Agility, Support, Q6 #401)",
@@ -22961,7 +22961,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0401.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0401.png"
+    "icon_local": "assets/artifacts/artifact-0401.png"
   },
   {
     "name": "Whitebeard's Cloak (Vitality, Support, Q6 #402)",
@@ -23019,7 +23019,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0402.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0402.png"
+    "icon_local": "assets/artifacts/artifact-0402.png"
   },
   {
     "name": "Whitebeard's Cloak (Psycho, Support, Q6 #403)",
@@ -23077,7 +23077,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0403.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0403.png"
+    "icon_local": "assets/artifacts/artifact-0403.png"
   },
   {
     "name": "Whitebeard's Cloak (Intelligence, Support, Q6 #404)",
@@ -23135,7 +23135,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0404.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0404.png"
+    "icon_local": "assets/artifacts/artifact-0404.png"
   },
   {
     "name": "Whitebeard's Cloak (Strength, Shooter, Q6 #405)",
@@ -23193,7 +23193,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0405.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0405.png"
+    "icon_local": "assets/artifacts/artifact-0405.png"
   },
   {
     "name": "Whitebeard's Cloak (Dexterity, Shooter, Q6 #406)",
@@ -23251,7 +23251,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0406.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0406.png"
+    "icon_local": "assets/artifacts/artifact-0406.png"
   },
   {
     "name": "Whitebeard's Cloak (Agility, Shooter, Q6 #407)",
@@ -23309,7 +23309,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0407.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0407.png"
+    "icon_local": "assets/artifacts/artifact-0407.png"
   },
   {
     "name": "Whitebeard's Cloak (Vitality, Shooter, Q6 #408)",
@@ -23367,7 +23367,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0408.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0408.png"
+    "icon_local": "assets/artifacts/artifact-0408.png"
   },
   {
     "name": "Whitebeard's Cloak (Psycho, Shooter, Q6 #409)",
@@ -23425,7 +23425,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0409.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0409.png"
+    "icon_local": "assets/artifacts/artifact-0409.png"
   },
   {
     "name": "Whitebeard's Cloak (Intelligence, Shooter, Q6 #410)",
@@ -23483,7 +23483,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0410.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0410.png"
+    "icon_local": "assets/artifacts/artifact-0410.png"
   },
   {
     "name": "Whitebeard's Cloak (Strength, Slasher, Q6 #411)",
@@ -23541,7 +23541,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0411.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0411.png"
+    "icon_local": "assets/artifacts/artifact-0411.png"
   },
   {
     "name": "Whitebeard's Cloak (Dexterity, Slasher, Q6 #412)",
@@ -23599,7 +23599,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0412.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0412.png"
+    "icon_local": "assets/artifacts/artifact-0412.png"
   },
   {
     "name": "Whitebeard's Cloak (Agility, Slasher, Q6 #413)",
@@ -23657,7 +23657,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0413.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0413.png"
+    "icon_local": "assets/artifacts/artifact-0413.png"
   },
   {
     "name": "Whitebeard's Cloak (Vitality, Slasher, Q6 #414)",
@@ -23715,7 +23715,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0414.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0414.png"
+    "icon_local": "assets/artifacts/artifact-0414.png"
   },
   {
     "name": "Whitebeard's Cloak (Psycho, Slasher, Q6 #415)",
@@ -23773,7 +23773,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0415.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0415.png"
+    "icon_local": "assets/artifacts/artifact-0415.png"
   },
   {
     "name": "Whitebeard's Cloak (Intelligence, Slasher, Q6 #416)",
@@ -23831,7 +23831,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0416.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0416.png"
+    "icon_local": "assets/artifacts/artifact-0416.png"
   },
   {
     "name": "Kaido's Sake Gourd (Captain, Q6 #417)",
@@ -23889,7 +23889,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0417.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0417.png"
+    "icon_local": "assets/artifacts/artifact-0417.png"
   },
   {
     "name": "Kaido's Sake Gourd (Fighter, Q6 #418)",
@@ -23947,7 +23947,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0418.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0418.png"
+    "icon_local": "assets/artifacts/artifact-0418.png"
   },
   {
     "name": "Kaido's Sake Gourd (Support, Q6 #419)",
@@ -24005,7 +24005,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0419.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0419.png"
+    "icon_local": "assets/artifacts/artifact-0419.png"
   },
   {
     "name": "Kaido's Sake Gourd (Shooter, Q6 #420)",
@@ -24063,7 +24063,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0420.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0420.png"
+    "icon_local": "assets/artifacts/artifact-0420.png"
   },
   {
     "name": "Kaido's Sake Gourd (Slasher, Q6 #421)",
@@ -24121,7 +24121,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0421.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0421.png"
+    "icon_local": "assets/artifacts/artifact-0421.png"
   },
   {
     "name": "Black Cloud Haki (Captain, Q6 #422)",
@@ -24179,7 +24179,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0422.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0422.png"
+    "icon_local": "assets/artifacts/artifact-0422.png"
   },
   {
     "name": "Black Cloud Haki (Fighter, Q6 #423)",
@@ -24237,7 +24237,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0423.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0423.png"
+    "icon_local": "assets/artifacts/artifact-0423.png"
   },
   {
     "name": "Black Cloud Haki (Support, Q6 #424)",
@@ -24295,7 +24295,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0424.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0424.png"
+    "icon_local": "assets/artifacts/artifact-0424.png"
   },
   {
     "name": "Black Cloud Haki (Shooter, Q6 #425)",
@@ -24353,7 +24353,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0425.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0425.png"
+    "icon_local": "assets/artifacts/artifact-0425.png"
   },
   {
     "name": "Black Cloud Haki (Slasher, Q6 #426)",
@@ -24411,7 +24411,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0426.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0426.png"
+    "icon_local": "assets/artifacts/artifact-0426.png"
   },
   {
     "name": "Yakuza Kasen (Captain, Q6 #427)",
@@ -24469,7 +24469,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0427.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0427.png"
+    "icon_local": "assets/artifacts/artifact-0427.png"
   },
   {
     "name": "Yakuza Kasen (Fighter, Q6 #428)",
@@ -24527,7 +24527,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0428.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0428.png"
+    "icon_local": "assets/artifacts/artifact-0428.png"
   },
   {
     "name": "Yakuza Kasen (Support, Q6 #429)",
@@ -24585,7 +24585,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0429.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0429.png"
+    "icon_local": "assets/artifacts/artifact-0429.png"
   },
   {
     "name": "Yakuza Kasen (Shooter, Q6 #430)",
@@ -24643,7 +24643,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0430.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0430.png"
+    "icon_local": "assets/artifacts/artifact-0430.png"
   },
   {
     "name": "Yakuza Kasen (Slasher, Q6 #431)",
@@ -24701,7 +24701,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0431.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0431.png"
+    "icon_local": "assets/artifacts/artifact-0431.png"
   },
   {
     "name": "Bonney's Tech Shirt (Captain, Q6 #432)",
@@ -24759,7 +24759,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0432.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0432.png"
+    "icon_local": "assets/artifacts/artifact-0432.png"
   },
   {
     "name": "Bonney's Tech Shirt (Fighter, Q6 #433)",
@@ -24817,7 +24817,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0433.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0433.png"
+    "icon_local": "assets/artifacts/artifact-0433.png"
   },
   {
     "name": "Bonney's Tech Shirt (Support, Q6 #434)",
@@ -24875,7 +24875,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0434.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0434.png"
+    "icon_local": "assets/artifacts/artifact-0434.png"
   },
   {
     "name": "Bonney's Tech Shirt (Shooter, Q6 #435)",
@@ -24933,7 +24933,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0435.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0435.png"
+    "icon_local": "assets/artifacts/artifact-0435.png"
   },
   {
     "name": "Bonney's Tech Shirt (Slasher, Q6 #436)",
@@ -24991,7 +24991,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0436.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0436.png"
+    "icon_local": "assets/artifacts/artifact-0436.png"
   },
   {
     "name": "Dom's Tech Shoes (Captain, Q6 #437)",
@@ -25049,7 +25049,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0437.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0437.png"
+    "icon_local": "assets/artifacts/artifact-0437.png"
   },
   {
     "name": "Dom's Tech Shoes (Fighter, Q6 #438)",
@@ -25107,7 +25107,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0438.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0438.png"
+    "icon_local": "assets/artifacts/artifact-0438.png"
   },
   {
     "name": "Dom's Tech Shoes (Support, Q6 #439)",
@@ -25165,7 +25165,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0439.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0439.png"
+    "icon_local": "assets/artifacts/artifact-0439.png"
   },
   {
     "name": "Dom's Tech Shoes (Shooter, Q6 #440)",
@@ -25223,7 +25223,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0440.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0440.png"
+    "icon_local": "assets/artifacts/artifact-0440.png"
   },
   {
     "name": "Dom's Tech Shoes (Slasher, Q6 #441)",
@@ -25281,7 +25281,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0441.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0441.png"
+    "icon_local": "assets/artifacts/artifact-0441.png"
   },
   {
     "name": "Bullet Badge (Captain, Q6 #442)",
@@ -25339,7 +25339,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0442.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0442.png"
+    "icon_local": "assets/artifacts/artifact-0442.png"
   },
   {
     "name": "Bullet Badge (Fighter, Q6 #443)",
@@ -25397,7 +25397,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0443.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0443.png"
+    "icon_local": "assets/artifacts/artifact-0443.png"
   },
   {
     "name": "Bullet Badge (Support, Q6 #444)",
@@ -25455,7 +25455,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0444.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0444.png"
+    "icon_local": "assets/artifacts/artifact-0444.png"
   },
   {
     "name": "Bullet Badge (Shooter, Q6 #445)",
@@ -25513,7 +25513,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0445.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0445.png"
+    "icon_local": "assets/artifacts/artifact-0445.png"
   },
   {
     "name": "Bullet Badge (Slasher, Q6 #446)",
@@ -25571,7 +25571,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0446.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0446.png"
+    "icon_local": "assets/artifacts/artifact-0446.png"
   },
   {
     "name": "Golden Glasses",
@@ -25629,7 +25629,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0447.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0447.png"
+    "icon_local": "assets/artifacts/artifact-0447.png"
   },
   {
     "name": "Wano Hat",
@@ -25687,7 +25687,7 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0448.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0448.png"
+    "icon_local": "assets/artifacts/artifact-0448.png"
   },
   {
     "name": "Franky's Drill",
@@ -25745,6 +25745,6 @@
         "icon": "assets/ocean-saga/artifacts/artifact-0449.png"
       }
     ],
-    "icon_local": "/assets/artifacts/artifact-0449.png"
+    "icon_local": "assets/artifacts/artifact-0449.png"
   }
 ]

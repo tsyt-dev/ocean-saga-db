@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Robin__185__Kartu.png",
+  "portrait": "assets/characters/Robin__185__Kartu.png",
   "stats": {
     "ATK": 7794,
     "HP": 110943,

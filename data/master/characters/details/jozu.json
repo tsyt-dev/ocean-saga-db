@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Jozu__75__Kartu.png",
+  "portrait": "assets/characters/Jozu__75__Kartu.png",
   "stats": {
     "ATK": 30921,
     "HP": 589372,

@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/T-Bone__159__Kartu.png",
+  "portrait": "assets/characters/T-Bone__159__Kartu.png",
   "stats": {
     "ATK": 2105,
     "HP": 18747,

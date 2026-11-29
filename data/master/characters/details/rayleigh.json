@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Rayleigh__113__Kartu.png",
+  "portrait": "assets/characters/Rayleigh__113__Kartu.png",
   "stats": {
     "ATK": 30257,
     "HP": 1133059,

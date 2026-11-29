@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Zoro-Wano__453__Kartu.png",
+  "portrait": "assets/characters/Zoro-Wano__453__Kartu.png",
   "stats": {
     "ATK": 68780,
     "HP": 1321902,

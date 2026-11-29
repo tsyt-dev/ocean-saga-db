@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Brook-Wano__498__Kartu.png",
+  "portrait": "assets/characters/Brook-Wano__498__Kartu.png",
   "stats": {
     "ATK": 91391,
     "HP": 860823,

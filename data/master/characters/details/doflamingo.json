@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Doflamingo__131__Kartu.png",
+  "portrait": "assets/characters/Doflamingo__131__Kartu.png",
   "stats": {
     "ATK": 36323,
     "HP": 692897,

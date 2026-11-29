@@ -10,7 +10,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Califa__182__Kartu.png"
+    "portrait": "assets/characters/Califa__182__Kartu.png"
   },
   {
     "id": "char-002",
@@ -23,7 +23,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Nami__161__Kartu.png"
+    "portrait": "assets/characters/Nami__161__Kartu.png"
   },
   {
     "id": "char-003",
@@ -36,7 +36,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Brook__156__Kartu.png"
+    "portrait": "assets/characters/Brook__156__Kartu.png"
   },
   {
     "id": "char-004",
@@ -49,7 +49,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Blamenco__157__Kartu.png"
+    "portrait": "assets/characters/Blamenco__157__Kartu.png"
   },
   {
     "id": "char-005",
@@ -62,7 +62,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Zoro__164__Kartu.png"
+    "portrait": "assets/characters/Zoro__164__Kartu.png"
   },
   {
     "id": "char-006",
@@ -75,7 +75,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hina__165__Kartu.png"
+    "portrait": "assets/characters/Hina__165__Kartu.png"
   },
   {
     "id": "char-007",
@@ -88,7 +88,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Dalmatian__169__Kartu.png"
+    "portrait": "assets/characters/Dalmatian__169__Kartu.png"
   },
   {
     "id": "char-008",
@@ -101,7 +101,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Momonga__175__Kartu.png"
+    "portrait": "assets/characters/Momonga__175__Kartu.png"
   },
   {
     "id": "char-009",
@@ -114,7 +114,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Gladius__171__Kartu.png"
+    "portrait": "assets/characters/Gladius__171__Kartu.png"
   },
   {
     "id": "char-010",
@@ -127,7 +127,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Chopper__176__Kartu.png"
+    "portrait": "assets/characters/Chopper__176__Kartu.png"
   },
   {
     "id": "char-011",
@@ -140,7 +140,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Robin__185__Kartu.png"
+    "portrait": "assets/characters/Robin__185__Kartu.png"
   },
   {
     "id": "char-012",
@@ -153,7 +153,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Ryuma__184__Kartu.png"
+    "portrait": "assets/characters/Ryuma__184__Kartu.png"
   },
   {
     "id": "char-013",
@@ -166,7 +166,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Kumadori__188__Kartu.png"
+    "portrait": "assets/characters/Kumadori__188__Kartu.png"
   },
   {
     "id": "char-014",
@@ -179,7 +179,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hordy__191__Kartu.png"
+    "portrait": "assets/characters/Hordy__191__Kartu.png"
   },
   {
     "id": "char-015",
@@ -192,7 +192,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Koby__154__Kartu.png"
+    "portrait": "assets/characters/Koby__154__Kartu.png"
   },
   {
     "id": "char-016",
@@ -205,7 +205,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Margaret__155__Kartu.png"
+    "portrait": "assets/characters/Margaret__155__Kartu.png"
   },
   {
     "id": "char-017",
@@ -218,7 +218,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Onigumo__158__Kartu.png"
+    "portrait": "assets/characters/Onigumo__158__Kartu.png"
   },
   {
     "id": "char-018",
@@ -231,7 +231,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/T-Bone__159__Kartu.png"
+    "portrait": "assets/characters/T-Bone__159__Kartu.png"
   },
   {
     "id": "char-019",
@@ -244,7 +244,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Baby-5__160__Kartu.png"
+    "portrait": "assets/characters/Baby-5__160__Kartu.png"
   },
   {
     "id": "char-020",
@@ -257,7 +257,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mr-2__162__Kartu.png"
+    "portrait": "assets/characters/Mr-2__162__Kartu.png"
   },
   {
     "id": "char-021",
@@ -270,7 +270,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Helmeppo__163__Kartu.png"
+    "portrait": "assets/characters/Helmeppo__163__Kartu.png"
   },
   {
     "id": "char-022",
@@ -283,7 +283,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Franky__166__Kartu.png"
+    "portrait": "assets/characters/Franky__166__Kartu.png"
   },
   {
     "id": "char-023",
@@ -296,7 +296,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Decken__167__Kartu.png"
+    "portrait": "assets/characters/Decken__167__Kartu.png"
   },
   {
     "id": "char-024",
@@ -309,7 +309,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sentomaru__168__Kartu.png"
+    "portrait": "assets/characters/Sentomaru__168__Kartu.png"
   },
   {
     "id": "char-025",
@@ -322,7 +322,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Tashigis__170__Kartu.png"
+    "portrait": "assets/characters/Tashigis__170__Kartu.png"
   },
   {
     "id": "char-026",
@@ -335,7 +335,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Kaku__172__Kartu.png"
+    "portrait": "assets/characters/Kaku__172__Kartu.png"
   },
   {
     "id": "char-027",
@@ -348,7 +348,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Cavendish__173__Kartu.png"
+    "portrait": "assets/characters/Cavendish__173__Kartu.png"
   },
   {
     "id": "char-028",
@@ -361,7 +361,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sanji__174__Kartu.png"
+    "portrait": "assets/characters/Sanji__174__Kartu.png"
   },
   {
     "id": "char-029",
@@ -374,7 +374,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Jabra__177__Kartu.png"
+    "portrait": "assets/characters/Jabra__177__Kartu.png"
   },
   {
     "id": "char-030",
@@ -387,7 +387,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Usopp__178__Kartu.png"
+    "portrait": "assets/characters/Usopp__178__Kartu.png"
   },
   {
     "id": "char-031",
@@ -400,7 +400,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Fukuro__179__Kartu.png"
+    "portrait": "assets/characters/Fukuro__179__Kartu.png"
   },
   {
     "id": "char-032",
@@ -413,7 +413,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Diamante__180__Kartu.png"
+    "portrait": "assets/characters/Diamante__180__Kartu.png"
   },
   {
     "id": "char-033",
@@ -426,7 +426,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mr-1__181__Kartu.png"
+    "portrait": "assets/characters/Mr-1__181__Kartu.png"
   },
   {
     "id": "char-034",
@@ -439,7 +439,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Blueno__183__Kartu.png"
+    "portrait": "assets/characters/Blueno__183__Kartu.png"
   },
   {
     "id": "char-035",
@@ -452,7 +452,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Smoker__186__Kartu.png"
+    "portrait": "assets/characters/Smoker__186__Kartu.png"
   },
   {
     "id": "char-036",
@@ -465,7 +465,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bartolomeo__187__Kartu.png"
+    "portrait": "assets/characters/Bartolomeo__187__Kartu.png"
   },
   {
     "id": "char-037",
@@ -478,7 +478,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Perona__189__Kartu.png"
+    "portrait": "assets/characters/Perona__189__Kartu.png"
   },
   {
     "id": "char-038",
@@ -491,7 +491,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Luffy-Kid__190__Kartu.png"
+    "portrait": "assets/characters/Luffy-Kid__190__Kartu.png"
   },
   {
     "id": "char-039",
@@ -504,7 +504,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bellamy__192__Kartu.png"
+    "portrait": "assets/characters/Bellamy__192__Kartu.png"
   },
   {
     "id": "char-040",
@@ -517,7 +517,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Kyrus__193__Kartu.png"
+    "portrait": "assets/characters/Kyrus__193__Kartu.png"
   },
   {
     "id": "char-041",
@@ -530,7 +530,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/ArLong__194__Kartu.png"
+    "portrait": "assets/characters/ArLong__194__Kartu.png"
   },
   {
     "id": "char-042",
@@ -543,7 +543,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Valentine__195__Kartu.png"
+    "portrait": "assets/characters/Valentine__195__Kartu.png"
   },
   {
     "id": "char-043",
@@ -556,7 +556,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Monet__196__Kartu.png"
+    "portrait": "assets/characters/Monet__196__Kartu.png"
   },
   {
     "id": "char-044",
@@ -569,7 +569,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Ms-3__197__Kartu.png"
+    "portrait": "assets/characters/Ms-3__197__Kartu.png"
   },
   {
     "id": "char-045",
@@ -582,7 +582,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Lulu__198__Kartu.png"
+    "portrait": "assets/characters/Lulu__198__Kartu.png"
   },
   {
     "id": "char-046",
@@ -595,7 +595,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hogback__199__Kartu.png"
+    "portrait": "assets/characters/Hogback__199__Kartu.png"
   },
   {
     "id": "char-047",
@@ -608,7 +608,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Absalom__200__Kartu.png"
+    "portrait": "assets/characters/Absalom__200__Kartu.png"
   },
   {
     "id": "char-048",
@@ -621,7 +621,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mr-4__201__Kartu.png"
+    "portrait": "assets/characters/Mr-4__201__Kartu.png"
   },
   {
     "id": "char-049",
@@ -634,7 +634,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Rebecca__202__Kartu.png"
+    "portrait": "assets/characters/Rebecca__202__Kartu.png"
   },
   {
     "id": "char-050",
@@ -647,7 +647,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Buggy__203__Kartu.png"
+    "portrait": "assets/characters/Buggy__203__Kartu.png"
   },
   {
     "id": "char-051",
@@ -660,7 +660,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mr-3__204__Kartu.png"
+    "portrait": "assets/characters/Mr-3__204__Kartu.png"
   },
   {
     "id": "char-052",
@@ -673,7 +673,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Zeff__205__Kartu.png"
+    "portrait": "assets/characters/Zeff__205__Kartu.png"
   },
   {
     "id": "char-053",
@@ -686,7 +686,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Violet__206__Kartu.png"
+    "portrait": "assets/characters/Violet__206__Kartu.png"
   },
   {
     "id": "char-054",
@@ -699,7 +699,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Tilestone__207__Kartu.png"
+    "portrait": "assets/characters/Tilestone__207__Kartu.png"
   },
   {
     "id": "char-055",
@@ -712,7 +712,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Pell__208__Kartu.png"
+    "portrait": "assets/characters/Pell__208__Kartu.png"
   },
   {
     "id": "char-056",
@@ -725,7 +725,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Chaka__209__Kartu.png"
+    "portrait": "assets/characters/Chaka__209__Kartu.png"
   },
   {
     "id": "char-057",
@@ -738,7 +738,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Paulie__210__Kartu.png"
+    "portrait": "assets/characters/Paulie__210__Kartu.png"
   },
   {
     "id": "char-058",
@@ -751,7 +751,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Doublefinger__211__Kartu.png"
+    "portrait": "assets/characters/Doublefinger__211__Kartu.png"
   },
   {
     "id": "char-059",
@@ -764,7 +764,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Krieg__212__Kartu.png"
+    "portrait": "assets/characters/Krieg__212__Kartu.png"
   },
   {
     "id": "char-060",
@@ -777,7 +777,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mr-5__213__Kartu.png"
+    "portrait": "assets/characters/Mr-5__213__Kartu.png"
   },
   {
     "id": "char-061",
@@ -790,7 +790,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Dalton__214__Kartu.png"
+    "portrait": "assets/characters/Dalton__214__Kartu.png"
   },
   {
     "id": "char-062",
@@ -803,7 +803,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Pearl__215__Kartu.png"
+    "portrait": "assets/characters/Pearl__215__Kartu.png"
   },
   {
     "id": "char-063",
@@ -816,7 +816,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Chuu__216__Kartu.png"
+    "portrait": "assets/characters/Chuu__216__Kartu.png"
   },
   {
     "id": "char-064",
@@ -829,7 +829,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Kuroobi__217__Kartu.png"
+    "portrait": "assets/characters/Kuroobi__217__Kartu.png"
   },
   {
     "id": "char-065",
@@ -842,7 +842,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Kuro__218__Kartu.png"
+    "portrait": "assets/characters/Kuro__218__Kartu.png"
   },
   {
     "id": "char-066",
@@ -855,7 +855,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sham__219__Kartu.png"
+    "portrait": "assets/characters/Sham__219__Kartu.png"
   },
   {
     "id": "char-067",
@@ -868,7 +868,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Buchi__220__Kartu.png"
+    "portrait": "assets/characters/Buchi__220__Kartu.png"
   },
   {
     "id": "char-068",
@@ -881,7 +881,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Zambai__221__Kartu.png"
+    "portrait": "assets/characters/Zambai__221__Kartu.png"
   },
   {
     "id": "char-069",
@@ -894,7 +894,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Cabaji__222__Kartu.png"
+    "portrait": "assets/characters/Cabaji__222__Kartu.png"
   },
   {
     "id": "char-070",
@@ -907,7 +907,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hacchan__223__Kartu.png"
+    "portrait": "assets/characters/Hacchan__223__Kartu.png"
   },
   {
     "id": "char-071",
@@ -920,7 +920,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Gin__224__Kartu.png"
+    "portrait": "assets/characters/Gin__224__Kartu.png"
   },
   {
     "id": "char-072",
@@ -933,7 +933,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Jango__225__Kartu.png"
+    "portrait": "assets/characters/Jango__225__Kartu.png"
   },
   {
     "id": "char-073",
@@ -946,7 +946,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mohji__226__Kartu.png"
+    "portrait": "assets/characters/Mohji__226__Kartu.png"
   },
   {
     "id": "char-074",
@@ -959,7 +959,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Patty__227__Kartu.png"
+    "portrait": "assets/characters/Patty__227__Kartu.png"
   },
   {
     "id": "char-075",
@@ -972,7 +972,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Alwida__228__Kartu.png"
+    "portrait": "assets/characters/Alwida__228__Kartu.png"
   },
   {
     "id": "char-076",
@@ -985,7 +985,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Spearman__229__Kartu.png"
+    "portrait": "assets/characters/Spearman__229__Kartu.png"
   },
   {
     "id": "char-077",
@@ -998,7 +998,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Morgan__230__Kartu.png"
+    "portrait": "assets/characters/Morgan__230__Kartu.png"
   },
   {
     "id": "char-078",
@@ -1011,7 +1011,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Swordsman__231__Kartu.png"
+    "portrait": "assets/characters/Swordsman__231__Kartu.png"
   },
   {
     "id": "char-079",
@@ -1024,7 +1024,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Marine__232__Kartu.png"
+    "portrait": "assets/characters/Marine__232__Kartu.png"
   },
   {
     "id": "char-080",
@@ -1037,7 +1037,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Nezumi__233__Kartu.png"
+    "portrait": "assets/characters/Nezumi__233__Kartu.png"
   },
   {
     "id": "char-081",
@@ -1050,7 +1050,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Rich-Kid__234__Kartu.png"
+    "portrait": "assets/characters/Rich-Kid__234__Kartu.png"
   },
   {
     "id": "char-082",
@@ -1063,7 +1063,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hai-tac-1__235__Kartu.png"
+    "portrait": "assets/characters/Hai-tac-1__235__Kartu.png"
   },
   {
     "id": "char-083",
@@ -1076,7 +1076,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hai-tac-2__236__Kartu.png"
+    "portrait": "assets/characters/Hai-tac-2__236__Kartu.png"
   },
   {
     "id": "char-084",
@@ -1089,7 +1089,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bandit__237__Kartu.png"
+    "portrait": "assets/characters/Bandit__237__Kartu.png"
   },
   {
     "id": "char-085",
@@ -1102,7 +1102,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Swordsman__238__Kartu.png"
+    "portrait": "assets/characters/Swordsman__238__Kartu.png"
   },
   {
     "id": "char-086",
@@ -1115,7 +1115,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Gunner__239__Kartu.png"
+    "portrait": "assets/characters/Gunner__239__Kartu.png"
   },
   {
     "id": "char-087",
@@ -1128,7 +1128,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Cannoneer__240__Kartu.png"
+    "portrait": "assets/characters/Cannoneer__240__Kartu.png"
   },
   {
     "id": "char-088",
@@ -1141,7 +1141,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Ace__107__Kartu.png"
+    "portrait": "assets/characters/Ace__107__Kartu.png"
   },
   {
     "id": "char-089",
@@ -1154,7 +1154,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Garp__105__Kartu.png"
+    "portrait": "assets/characters/Garp__105__Kartu.png"
   },
   {
     "id": "char-090",
@@ -1167,7 +1167,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Franky-S__110__Kartu.png"
+    "portrait": "assets/characters/Franky-S__110__Kartu.png"
   },
   {
     "id": "char-091",
@@ -1180,7 +1180,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Urouge__111__Kartu.png"
+    "portrait": "assets/characters/Urouge__111__Kartu.png"
   },
   {
     "id": "char-092",
@@ -1193,7 +1193,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Drake__112__Kartu.png"
+    "portrait": "assets/characters/Drake__112__Kartu.png"
   },
   {
     "id": "char-093",
@@ -1206,7 +1206,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Rayleigh__113__Kartu.png"
+    "portrait": "assets/characters/Rayleigh__113__Kartu.png"
   },
   {
     "id": "char-094",
@@ -1219,7 +1219,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Luffy-S__109__Kartu.png"
+    "portrait": "assets/characters/Luffy-S__109__Kartu.png"
   },
   {
     "id": "char-095",
@@ -1232,7 +1232,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Ivankov__106__Kartu.png"
+    "portrait": "assets/characters/Ivankov__106__Kartu.png"
   },
   {
     "id": "char-096",
@@ -1245,7 +1245,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Kid__108__Kartu.png"
+    "portrait": "assets/characters/Kid__108__Kartu.png"
   },
   {
     "id": "char-097",
@@ -1258,7 +1258,7 @@
     "tier": "T5",
     "tier_guragon": "T5",
     "tier_real": "T5",
-    "portrait": "/assets/characters/Fujitora__104__Kartu.png"
+    "portrait": "assets/characters/Fujitora__104__Kartu.png"
   },
   {
     "id": "char-098",
@@ -1271,7 +1271,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Mihawk__141__Kartu.png"
+    "portrait": "assets/characters/Mihawk__141__Kartu.png"
   },
   {
     "id": "char-099",
@@ -1284,7 +1284,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Aokiji__140__Kartu.png"
+    "portrait": "assets/characters/Aokiji__140__Kartu.png"
   },
   {
     "id": "char-100",
@@ -1297,7 +1297,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Akainu__143__Kartu.png"
+    "portrait": "assets/characters/Akainu__143__Kartu.png"
   },
   {
     "id": "char-101",
@@ -1310,7 +1310,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Crocodile__142__Kartu.png"
+    "portrait": "assets/characters/Crocodile__142__Kartu.png"
   },
   {
     "id": "char-102",
@@ -1323,7 +1323,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Marco__122__Kartu.png"
+    "portrait": "assets/characters/Marco__122__Kartu.png"
   },
   {
     "id": "char-103",
@@ -1336,7 +1336,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Caesar__123__Kartu.png"
+    "portrait": "assets/characters/Caesar__123__Kartu.png"
   },
   {
     "id": "char-104",
@@ -1349,7 +1349,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Lucci__128__Kartu.png"
+    "portrait": "assets/characters/Lucci__128__Kartu.png"
   },
   {
     "id": "char-105",
@@ -1362,7 +1362,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bepo__124__Kartu.png"
+    "portrait": "assets/characters/Bepo__124__Kartu.png"
   },
   {
     "id": "char-106",
@@ -1375,7 +1375,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bonney__127__Kartu.png"
+    "portrait": "assets/characters/Bonney__127__Kartu.png"
   },
   {
     "id": "char-107",
@@ -1388,7 +1388,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Doflamingo__131__Kartu.png"
+    "portrait": "assets/characters/Doflamingo__131__Kartu.png"
   },
   {
     "id": "char-108",
@@ -1401,7 +1401,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Izo__130__Kartu.png"
+    "portrait": "assets/characters/Izo__130__Kartu.png"
   },
   {
     "id": "char-109",
@@ -1414,7 +1414,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Vergo__125__Kartu.png"
+    "portrait": "assets/characters/Vergo__125__Kartu.png"
   },
   {
     "id": "char-110",
@@ -1427,7 +1427,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Apoo__126__Kartu.png"
+    "portrait": "assets/characters/Apoo__126__Kartu.png"
   },
   {
     "id": "char-111",
@@ -1440,7 +1440,7 @@
     "tier": "T5",
     "tier_guragon": "T5",
     "tier_real": "T5",
-    "portrait": "/assets/characters/Law__129__Kartu.png"
+    "portrait": "assets/characters/Law__129__Kartu.png"
   },
   {
     "id": "char-112",
@@ -1453,7 +1453,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Robin-S__90__Kartu.png"
+    "portrait": "assets/characters/Robin-S__90__Kartu.png"
   },
   {
     "id": "char-113",
@@ -1466,7 +1466,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Nami-S__85__Kartu.png"
+    "portrait": "assets/characters/Nami-S__85__Kartu.png"
   },
   {
     "id": "char-114",
@@ -1479,7 +1479,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Sabo__88__Kartu.png"
+    "portrait": "assets/characters/Sabo__88__Kartu.png"
   },
   {
     "id": "char-115",
@@ -1492,7 +1492,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Smoker-S__87__Kartu.png"
+    "portrait": "assets/characters/Smoker-S__87__Kartu.png"
   },
   {
     "id": "char-116",
@@ -1505,7 +1505,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Moria__89__Kartu.png"
+    "portrait": "assets/characters/Moria__89__Kartu.png"
   },
   {
     "id": "char-117",
@@ -1518,7 +1518,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sogeking__93__Kartu.png"
+    "portrait": "assets/characters/Sogeking__93__Kartu.png"
   },
   {
     "id": "char-118",
@@ -1531,7 +1531,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Killer__92__Kartu.png"
+    "portrait": "assets/characters/Killer__92__Kartu.png"
   },
   {
     "id": "char-119",
@@ -1544,7 +1544,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Inazuma__94__Kartu.png"
+    "portrait": "assets/characters/Inazuma__94__Kartu.png"
   },
   {
     "id": "char-120",
@@ -1557,7 +1557,7 @@
     "tier": "T5",
     "tier_guragon": "T5",
     "tier_real": "T5",
-    "portrait": "/assets/characters/Jinbe__86__Kartu.png"
+    "portrait": "assets/characters/Jinbe__86__Kartu.png"
   },
   {
     "id": "char-121",
@@ -1570,7 +1570,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hawkins__91__Kartu.png"
+    "portrait": "assets/characters/Hawkins__91__Kartu.png"
   },
   {
     "id": "char-122",
@@ -1583,7 +1583,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Kuma__148__Kartu.png"
+    "portrait": "assets/characters/Kuma__148__Kartu.png"
   },
   {
     "id": "char-123",
@@ -1596,7 +1596,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Kizaru__150__Kartu.png"
+    "portrait": "assets/characters/Kizaru__150__Kartu.png"
   },
   {
     "id": "char-124",
@@ -1609,7 +1609,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Sengoku__147__Kartu.png"
+    "portrait": "assets/characters/Sengoku__147__Kartu.png"
   },
   {
     "id": "char-125",
@@ -1622,7 +1622,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Hancock__149__Kartu.png"
+    "portrait": "assets/characters/Hancock__149__Kartu.png"
   },
   {
     "id": "char-126",
@@ -1635,7 +1635,7 @@
     "tier": "T5",
     "tier_guragon": "T5",
     "tier_real": "T5",
-    "portrait": "/assets/characters/Enel__74__Kartu.png"
+    "portrait": "assets/characters/Enel__74__Kartu.png"
   },
   {
     "id": "char-127",
@@ -1648,7 +1648,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Vista__72__Kartu.png"
+    "portrait": "assets/characters/Vista__72__Kartu.png"
   },
   {
     "id": "char-128",
@@ -1661,7 +1661,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Shiryu__67__Kartu.png"
+    "portrait": "assets/characters/Shiryu__67__Kartu.png"
   },
   {
     "id": "char-129",
@@ -1674,7 +1674,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Burgess__71__Kartu.png"
+    "portrait": "assets/characters/Burgess__71__Kartu.png"
   },
   {
     "id": "char-130",
@@ -1687,7 +1687,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sanji-S__68__Kartu.png"
+    "portrait": "assets/characters/Sanji-S__68__Kartu.png"
   },
   {
     "id": "char-131",
@@ -1700,7 +1700,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Augur__70__Kartu.png"
+    "portrait": "assets/characters/Augur__70__Kartu.png"
   },
   {
     "id": "char-132",
@@ -1713,7 +1713,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Magellan__73__Kartu.png"
+    "portrait": "assets/characters/Magellan__73__Kartu.png"
   },
   {
     "id": "char-133",
@@ -1726,7 +1726,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Doc-Q__66__Kartu.png"
+    "portrait": "assets/characters/Doc-Q__66__Kartu.png"
   },
   {
     "id": "char-134",
@@ -1739,7 +1739,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Zoro-S__69__Kartu.png"
+    "portrait": "assets/characters/Zoro-S__69__Kartu.png"
   },
   {
     "id": "char-135",
@@ -1752,7 +1752,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Jozu__75__Kartu.png"
+    "portrait": "assets/characters/Jozu__75__Kartu.png"
   },
   {
     "id": "char-136",
@@ -1765,7 +1765,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Brook-N-W__307__Kartu.png"
+    "portrait": "assets/characters/Brook-N-W__307__Kartu.png"
   },
   {
     "id": "char-137",
@@ -1778,7 +1778,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Franky-N-W__316__Kartu.png"
+    "portrait": "assets/characters/Franky-N-W__316__Kartu.png"
   },
   {
     "id": "char-138",
@@ -1791,7 +1791,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Luffy-N-W__319__Kartu.png"
+    "portrait": "assets/characters/Luffy-N-W__319__Kartu.png"
   },
   {
     "id": "char-139",
@@ -1804,7 +1804,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Sanji-N-W__328__Kartu.png"
+    "portrait": "assets/characters/Sanji-N-W__328__Kartu.png"
   },
   {
     "id": "char-140",
@@ -1817,7 +1817,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Zoro-N-W__331__Kartu.png"
+    "portrait": "assets/characters/Zoro-N-W__331__Kartu.png"
   },
   {
     "id": "char-141",
@@ -1830,7 +1830,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Chopper-N-W__297__Kartu.png"
+    "portrait": "assets/characters/Chopper-N-W__297__Kartu.png"
   },
   {
     "id": "char-142",
@@ -1843,7 +1843,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Robin-N-W__336__Kartu.png"
+    "portrait": "assets/characters/Robin-N-W__336__Kartu.png"
   },
   {
     "id": "char-143",
@@ -1856,7 +1856,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Usopp-N-W__339__Kartu.png"
+    "portrait": "assets/characters/Usopp-N-W__339__Kartu.png"
   },
   {
     "id": "char-144",
@@ -1869,7 +1869,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Carina__360__Kartu.png"
+    "portrait": "assets/characters/Carina__360__Kartu.png"
   },
   {
     "id": "char-145",
@@ -1882,7 +1882,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Ichiji__366__Kartu.png"
+    "portrait": "assets/characters/Ichiji__366__Kartu.png"
   },
   {
     "id": "char-146",
@@ -1895,7 +1895,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Niji__369__Kartu.png"
+    "portrait": "assets/characters/Niji__369__Kartu.png"
   },
   {
     "id": "char-147",
@@ -1908,7 +1908,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Reiju__372__Kartu.png"
+    "portrait": "assets/characters/Reiju__372__Kartu.png"
   },
   {
     "id": "char-148",
@@ -1921,7 +1921,7 @@
     "tier": "T5",
     "tier_guragon": "T5",
     "tier_real": "T5",
-    "portrait": "/assets/characters/Carrot__375__Kartu.png"
+    "portrait": "assets/characters/Carrot__375__Kartu.png"
   },
   {
     "id": "char-149",
@@ -1934,7 +1934,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Luffy-BM__378__Kartu.png"
+    "portrait": "assets/characters/Luffy-BM__378__Kartu.png"
   },
   {
     "id": "char-150",
@@ -1947,7 +1947,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Whitebeard__381__Kartu.png"
+    "portrait": "assets/characters/Whitebeard__381__Kartu.png"
   },
   {
     "id": "char-151",
@@ -1960,7 +1960,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Blackbeard__384__Kartu.png"
+    "portrait": "assets/characters/Blackbeard__384__Kartu.png"
   },
   {
     "id": "char-152",
@@ -1973,7 +1973,7 @@
     "tier": "T4",
     "tier_guragon": "T4",
     "tier_real": "T4",
-    "portrait": "/assets/characters/Big-Mom__387__Kartu.png"
+    "portrait": "assets/characters/Big-Mom__387__Kartu.png"
   },
   {
     "id": "char-153",
@@ -1986,7 +1986,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Shanks__390__Kartu.png"
+    "portrait": "assets/characters/Shanks__390__Kartu.png"
   },
   {
     "id": "char-154",
@@ -1999,7 +1999,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Law-N-W__393__Kartu.png"
+    "portrait": "assets/characters/Law-N-W__393__Kartu.png"
   },
   {
     "id": "char-155",
@@ -2012,7 +2012,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Yasopp__396__Kartu.png"
+    "portrait": "assets/characters/Yasopp__396__Kartu.png"
   },
   {
     "id": "char-156",
@@ -2025,7 +2025,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Benn-Beckman__399__Kartu.png"
+    "portrait": "assets/characters/Benn-Beckman__399__Kartu.png"
   },
   {
     "id": "char-157",
@@ -2038,7 +2038,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Nami-N-W__402__Kartu.png"
+    "portrait": "assets/characters/Nami-N-W__402__Kartu.png"
   },
   {
     "id": "char-158",
@@ -2051,7 +2051,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Sanji-Vinsmoke__405__Kartu.png"
+    "portrait": "assets/characters/Sanji-Vinsmoke__405__Kartu.png"
   },
   {
     "id": "char-159",
@@ -2064,7 +2064,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Kaido__408__Kartu.png"
+    "portrait": "assets/characters/Kaido__408__Kartu.png"
   },
   {
     "id": "char-160",
@@ -2077,7 +2077,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Oden__411__Kartu.png"
+    "portrait": "assets/characters/Oden__411__Kartu.png"
   },
   {
     "id": "char-161",
@@ -2090,7 +2090,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Katakuri__414__Kartu.png"
+    "portrait": "assets/characters/Katakuri__414__Kartu.png"
   },
   {
     "id": "char-162",
@@ -2103,7 +2103,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Luffy-SM__417__Kartu.png"
+    "portrait": "assets/characters/Luffy-SM__417__Kartu.png"
   },
   {
     "id": "char-163",
@@ -2116,7 +2116,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Kin-emon__420__Kartu.png"
+    "portrait": "assets/characters/Kin-emon__420__Kartu.png"
   },
   {
     "id": "char-164",
@@ -2129,7 +2129,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Jack__423__Kartu.png"
+    "portrait": "assets/characters/Jack__423__Kartu.png"
   },
   {
     "id": "char-165",
@@ -2142,7 +2142,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Queen__426__Kartu.png"
+    "portrait": "assets/characters/Queen__426__Kartu.png"
   },
   {
     "id": "char-166",
@@ -2155,7 +2155,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Cracker__429__Kartu.png"
+    "portrait": "assets/characters/Cracker__429__Kartu.png"
   },
   {
     "id": "char-167",
@@ -2168,7 +2168,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Capone-Bege__432__Kartu.png"
+    "portrait": "assets/characters/Capone-Bege__432__Kartu.png"
   },
   {
     "id": "char-168",
@@ -2181,7 +2181,7 @@
     "tier": "T3",
     "tier_guragon": "T3",
     "tier_real": "T3",
-    "portrait": "/assets/characters/Raizo__435__Kartu.png"
+    "portrait": "assets/characters/Raizo__435__Kartu.png"
   },
   {
     "id": "char-169",
@@ -2194,7 +2194,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Inuarashi__438__Kartu.png"
+    "portrait": "assets/characters/Inuarashi__438__Kartu.png"
   },
   {
     "id": "char-170",
@@ -2207,7 +2207,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/King__441__Kartu.png"
+    "portrait": "assets/characters/King__441__Kartu.png"
   },
   {
     "id": "char-171",
@@ -2220,7 +2220,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Nekomamushi__444__Kartu.png"
+    "portrait": "assets/characters/Nekomamushi__444__Kartu.png"
   },
   {
     "id": "char-172",
@@ -2233,7 +2233,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Robin-Wano__447__Kartu.png"
+    "portrait": "assets/characters/Robin-Wano__447__Kartu.png"
   },
   {
     "id": "char-173",
@@ -2246,7 +2246,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Kid-Wano__450__Kartu.png"
+    "portrait": "assets/characters/Kid-Wano__450__Kartu.png"
   },
   {
     "id": "char-174",
@@ -2259,7 +2259,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Zoro-Wano__453__Kartu.png"
+    "portrait": "assets/characters/Zoro-Wano__453__Kartu.png"
   },
   {
     "id": "char-175",
@@ -2272,7 +2272,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Uta__456__Kartu.png"
+    "portrait": "assets/characters/Uta__456__Kartu.png"
   },
   {
     "id": "char-176",
@@ -2285,7 +2285,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Law-Wano__459__Kartu.png"
+    "portrait": "assets/characters/Law-Wano__459__Kartu.png"
   },
   {
     "id": "char-177",
@@ -2298,7 +2298,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Chopper-G-Sinh__462__Kartu.png"
+    "portrait": "assets/characters/Chopper-G-Sinh__462__Kartu.png"
   },
   {
     "id": "char-178",
@@ -2311,7 +2311,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Yamato__465__Kartu.png"
+    "portrait": "assets/characters/Yamato__465__Kartu.png"
   },
   {
     "id": "char-179",
@@ -2324,7 +2324,7 @@
     "tier": "T2",
     "tier_guragon": "T2",
     "tier_real": "T2",
-    "portrait": "/assets/characters/Luffy-Wano__468__Kartu.png"
+    "portrait": "assets/characters/Luffy-Wano__468__Kartu.png"
   },
   {
     "id": "char-180",
@@ -2337,7 +2337,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Nami-Wano__471__Kartu.png"
+    "portrait": "assets/characters/Nami-Wano__471__Kartu.png"
   },
   {
     "id": "char-181",
@@ -2350,7 +2350,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Hidden-Black-Sanji__474__Kartu.png"
+    "portrait": "assets/characters/Hidden-Black-Sanji__474__Kartu.png"
   },
   {
     "id": "char-182",
@@ -2363,7 +2363,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Yonko-Buggy__477__Kartu.png"
+    "portrait": "assets/characters/Yonko-Buggy__477__Kartu.png"
   },
   {
     "id": "char-183",
@@ -2376,7 +2376,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Jinbe-Wano__480__Kartu.png"
+    "portrait": "assets/characters/Jinbe-Wano__480__Kartu.png"
   },
   {
     "id": "char-184",
@@ -2389,7 +2389,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Pool-Party-Pudding__486__Kartu.png"
+    "portrait": "assets/characters/Pool-Party-Pudding__486__Kartu.png"
   },
   {
     "id": "char-185",
@@ -2402,7 +2402,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Bullet__489__Kartu.png"
+    "portrait": "assets/characters/Bullet__489__Kartu.png"
   },
   {
     "id": "char-186",
@@ -2415,7 +2415,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Mecha-Franky__492__Kartu.png"
+    "portrait": "assets/characters/Mecha-Franky__492__Kartu.png"
   },
   {
     "id": "char-187",
@@ -2428,7 +2428,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Kaido-Hybrid__495__Kartu.png"
+    "portrait": "assets/characters/Kaido-Hybrid__495__Kartu.png"
   },
   {
     "id": "char-188",
@@ -2441,7 +2441,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Brook-Wano__498__Kartu.png"
+    "portrait": "assets/characters/Brook-Wano__498__Kartu.png"
   },
   {
     "id": "char-189",
@@ -2454,7 +2454,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Shirahoshi__501__Kartu.png"
+    "portrait": "assets/characters/Shirahoshi__501__Kartu.png"
   },
   {
     "id": "char-190",
@@ -2467,7 +2467,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Ace-Sabo__504__Kartu.png"
+    "portrait": "assets/characters/Ace-Sabo__504__Kartu.png"
   },
   {
     "id": "char-191",
@@ -2480,7 +2480,7 @@
     "tier": "T1",
     "tier_guragon": "T1",
     "tier_real": "T1",
-    "portrait": "/assets/characters/Usop-Wano__507__Kartu.png"
+    "portrait": "assets/characters/Usop-Wano__507__Kartu.png"
   },
   {
     "id": "char-192",
@@ -2493,7 +2493,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Luffy-Nika__510__Kartu.png"
+    "portrait": "assets/characters/Luffy-Nika__510__Kartu.png"
   },
   {
     "id": "char-193",
@@ -2506,7 +2506,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Vivi-Festival__513__Kartu.png"
+    "portrait": "assets/characters/Vivi-Festival__513__Kartu.png"
   },
   {
     "id": "char-194",
@@ -2519,7 +2519,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Boa-Lilith__516__Kartu.png"
+    "portrait": "assets/characters/Boa-Lilith__516__Kartu.png"
   },
   {
     "id": "char-195",
@@ -2532,7 +2532,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Aokiji-Kuzan__519__Kartu.png"
+    "portrait": "assets/characters/Aokiji-Kuzan__519__Kartu.png"
   },
   {
     "id": "char-196",
@@ -2545,7 +2545,7 @@
     "tier": "T0",
     "tier_guragon": "T0",
     "tier_real": "T0",
-    "portrait": "/assets/characters/Kozuki-Hiyori__522__Kartu.png"
+    "portrait": "assets/characters/Kozuki-Hiyori__522__Kartu.png"
   },
   {
     "id": "char-197",
@@ -2558,7 +2558,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/New-Year-Big-Mom__525__Kartu.png"
+    "portrait": "assets/characters/New-Year-Big-Mom__525__Kartu.png"
   },
   {
     "id": "char-198",
@@ -2571,7 +2571,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Akainu-Sakazuki__528__Kartu.png"
+    "portrait": "assets/characters/Akainu-Sakazuki__528__Kartu.png"
   },
   {
     "id": "char-199",
@@ -2584,7 +2584,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Shiki__531__Kartu.png"
+    "portrait": "assets/characters/Shiki__531__Kartu.png"
   },
   {
     "id": "char-200",
@@ -2597,7 +2597,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bartolomeo-Wano__534__Kartu.png"
+    "portrait": "assets/characters/Bartolomeo-Wano__534__Kartu.png"
   },
   {
     "id": "char-201",
@@ -2610,7 +2610,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Mihawk-Samurai__537__Kartu.png"
+    "portrait": "assets/characters/Mihawk-Samurai__537__Kartu.png"
   },
   {
     "id": "char-202",
@@ -2623,7 +2623,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sugar__540__Kartu.png"
+    "portrait": "assets/characters/Sugar__540__Kartu.png"
   },
   {
     "id": "char-203",
@@ -2636,7 +2636,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Carrot-Sulong__543__Kartu.png"
+    "portrait": "assets/characters/Carrot-Sulong__543__Kartu.png"
   },
   {
     "id": "char-204",
@@ -2649,7 +2649,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Blackbeard-Yonko__546__Kartu.png"
+    "portrait": "assets/characters/Blackbeard-Yonko__546__Kartu.png"
   },
   {
     "id": "char-205",
@@ -2662,7 +2662,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Zephyr__549__Kartu.png"
+    "portrait": "assets/characters/Zephyr__549__Kartu.png"
   },
   {
     "id": "char-206",
@@ -2675,7 +2675,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Karasu__552__Kartu.png"
+    "portrait": "assets/characters/Karasu__552__Kartu.png"
   },
   {
     "id": "char-207",
@@ -2688,7 +2688,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Yonko-Shanks__555__Kartu.png"
+    "portrait": "assets/characters/Yonko-Shanks__555__Kartu.png"
   },
   {
     "id": "char-208",
@@ -2701,7 +2701,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Rob-Lucci__558__Kartu.png"
+    "portrait": "assets/characters/Rob-Lucci__558__Kartu.png"
   },
   {
     "id": "char-209",
@@ -2714,7 +2714,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Ace-Cerberus__561__Kartu.png"
+    "portrait": "assets/characters/Ace-Cerberus__561__Kartu.png"
   },
   {
     "id": "char-210",
@@ -2727,7 +2727,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Lady-Perona__564__Kartu.png"
+    "portrait": "assets/characters/Lady-Perona__564__Kartu.png"
   },
   {
     "id": "char-211",
@@ -2740,7 +2740,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Golden-Tesoro__567__Kartu.png"
+    "portrait": "assets/characters/Golden-Tesoro__567__Kartu.png"
   },
   {
     "id": "char-212",
@@ -2753,7 +2753,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Basil-Hawkins__570__Kartu.png"
+    "portrait": "assets/characters/Basil-Hawkins__570__Kartu.png"
   },
   {
     "id": "char-213",
@@ -2766,7 +2766,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Chopper-Wano__573__Kartu.png"
+    "portrait": "assets/characters/Chopper-Wano__573__Kartu.png"
   },
   {
     "id": "char-214",
@@ -2779,7 +2779,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Zoro-King-Of-Hell__576__Kartu.png"
+    "portrait": "assets/characters/Zoro-King-Of-Hell__576__Kartu.png"
   },
   {
     "id": "char-215",
@@ -2792,7 +2792,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/S-Snake__579__Kartu.png"
+    "portrait": "assets/characters/S-Snake__579__Kartu.png"
   },
   {
     "id": "char-216",
@@ -2805,7 +2805,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Edward-Newgate__582__Kartu.png"
+    "portrait": "assets/characters/Edward-Newgate__582__Kartu.png"
   },
   {
     "id": "char-217",
@@ -2818,7 +2818,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Punk-02-Lilith__585__Kartu.png"
+    "portrait": "assets/characters/Punk-02-Lilith__585__Kartu.png"
   },
   {
     "id": "char-218",
@@ -2831,7 +2831,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Sugar-the-Water-Sprite__588__Kartu.png"
+    "portrait": "assets/characters/Sugar-the-Water-Sprite__588__Kartu.png"
   },
   {
     "id": "char-219",
@@ -2844,7 +2844,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Ulti__591__Kartu.png"
+    "portrait": "assets/characters/Ulti__591__Kartu.png"
   },
   {
     "id": "char-220",
@@ -2857,7 +2857,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Ryokugyu__594__Kartu.png"
+    "portrait": "assets/characters/Ryokugyu__594__Kartu.png"
   },
   {
     "id": "char-221",
@@ -2870,7 +2870,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Miss-Law__597__Kartu.png"
+    "portrait": "assets/characters/Miss-Law__597__Kartu.png"
   },
   {
     "id": "char-222",
@@ -2883,7 +2883,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Black-Cage-Hina__600__Kartu.png"
+    "portrait": "assets/characters/Black-Cage-Hina__600__Kartu.png"
   },
   {
     "id": "char-223",
@@ -2896,7 +2896,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Black-Maria__603__Kartu.png"
+    "portrait": "assets/characters/Black-Maria__603__Kartu.png"
   },
   {
     "id": "char-224",
@@ -2909,7 +2909,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Gol-D-Roger__606__Kartu.png"
+    "portrait": "assets/characters/Gol-D-Roger__606__Kartu.png"
   },
   {
     "id": "char-225",
@@ -2922,7 +2922,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Nami-Robin__609__Kartu.png"
+    "portrait": "assets/characters/Nami-Robin__609__Kartu.png"
   },
   {
     "id": "char-226",
@@ -2935,7 +2935,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Borsalino-Kizaru__612__Kartu.png"
+    "portrait": "assets/characters/Borsalino-Kizaru__612__Kartu.png"
   },
   {
     "id": "char-227",
@@ -2948,7 +2948,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Bonney-Egghead__615__Kartu.png"
+    "portrait": "assets/characters/Bonney-Egghead__615__Kartu.png"
   },
   {
     "id": "char-228",
@@ -2961,7 +2961,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Hero-Koby__618__Kartu.png"
+    "portrait": "assets/characters/Hero-Koby__618__Kartu.png"
   },
   {
     "id": "char-229",
@@ -2974,7 +2974,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/S-Hawk__621__Kartu.png"
+    "portrait": "assets/characters/S-Hawk__621__Kartu.png"
   },
   {
     "id": "char-230",
@@ -2987,7 +2987,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Phoenix-Marco__624__Kartu.png"
+    "portrait": "assets/characters/Phoenix-Marco__624__Kartu.png"
   },
   {
     "id": "char-231",
@@ -3000,7 +3000,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Shirahoshi-Noel__627__Kartu.png"
+    "portrait": "assets/characters/Shirahoshi-Noel__627__Kartu.png"
   },
   {
     "id": "char-232",
@@ -3013,7 +3013,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Robin-Egghead__630__Kartu.png"
+    "portrait": "assets/characters/Robin-Egghead__630__Kartu.png"
   },
   {
     "id": "char-233",
@@ -3026,7 +3026,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Luffy-Reverse__633__Kartu.png"
+    "portrait": "assets/characters/Luffy-Reverse__633__Kartu.png"
   },
   {
     "id": "char-234",
@@ -3039,7 +3039,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Brook-Egghead__636__Kartu.png"
+    "portrait": "assets/characters/Brook-Egghead__636__Kartu.png"
   },
   {
     "id": "char-235",
@@ -3052,7 +3052,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Perospero__639__Kartu.png"
+    "portrait": "assets/characters/Perospero__639__Kartu.png"
   },
   {
     "id": "char-236",
@@ -3065,7 +3065,7 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Monkey-D-Garp__642__Kartu.png"
+    "portrait": "assets/characters/Monkey-D-Garp__642__Kartu.png"
   },
   {
     "id": "char-237",
@@ -3078,6 +3078,6 @@
     "tier": "Unranked",
     "tier_guragon": "Unranked",
     "tier_real": "Unranked",
-    "portrait": "/assets/characters/Uta-Last-Wish__645__Kartu.png"
+    "portrait": "assets/characters/Uta-Last-Wish__645__Kartu.png"
   }
 ]

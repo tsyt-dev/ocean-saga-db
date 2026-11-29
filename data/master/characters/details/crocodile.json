@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T4",
   "tier_guragon": "T4",
-  "portrait": "/assets/characters/Crocodile__142__Kartu.png",
+  "portrait": "assets/characters/Crocodile__142__Kartu.png",
   "stats": {
     "ATK": 50604,
     "HP": 952286,

@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Niji__369__Kartu.png",
+  "portrait": "assets/characters/Niji__369__Kartu.png",
   "stats": {
     "ATK": 61665,
     "HP": 1049128,

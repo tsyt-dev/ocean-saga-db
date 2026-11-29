@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Blackbeard__384__Kartu.png",
+  "portrait": "assets/characters/Blackbeard__384__Kartu.png",
   "stats": {
     "ATK": 83674,
     "HP": 1275093,

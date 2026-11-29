@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T5",
   "tier_guragon": "T5",
-  "portrait": "/assets/characters/Law__129__Kartu.png",
+  "portrait": "assets/characters/Law__129__Kartu.png",
   "stats": {
     "ATK": 36505,
     "HP": 941526,

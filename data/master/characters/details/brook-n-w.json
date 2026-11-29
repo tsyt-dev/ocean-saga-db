@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Brook-N-W__307__Kartu.png",
+  "portrait": "assets/characters/Brook-N-W__307__Kartu.png",
   "stats": {
     "ATK": 39466,
     "HP": 1049129,

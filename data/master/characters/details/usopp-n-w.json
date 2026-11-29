@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T3",
   "tier_guragon": "T3",
-  "portrait": "/assets/characters/Usopp-N-W__339__Kartu.png",
+  "portrait": "assets/characters/Usopp-N-W__339__Kartu.png",
   "stats": {
     "ATK": 45902,
     "HP": 1007164,

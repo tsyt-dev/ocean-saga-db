@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Inazuma__94__Kartu.png",
+  "portrait": "assets/characters/Inazuma__94__Kartu.png",
   "stats": {
     "ATK": 28847,
     "HP": 932918,

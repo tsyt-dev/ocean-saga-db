@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Drake__112__Kartu.png",
+  "portrait": "assets/characters/Drake__112__Kartu.png",
   "stats": {
     "ATK": 38643,
     "HP": 903865,

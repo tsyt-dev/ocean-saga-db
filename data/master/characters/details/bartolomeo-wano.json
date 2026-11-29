@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Bartolomeo-Wano__534__Kartu.png",
+  "portrait": "assets/characters/Bartolomeo-Wano__534__Kartu.png",
   "stats": {
     "ATK": 60375,
     "HP": 1328897,

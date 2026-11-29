@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Mihawk-Samurai__537__Kartu.png",
+  "portrait": "assets/characters/Mihawk-Samurai__537__Kartu.png",
   "stats": {
     "ATK": 85382,
     "HP": 968427,

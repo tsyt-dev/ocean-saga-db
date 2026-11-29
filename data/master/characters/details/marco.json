@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Marco__122__Kartu.png",
+  "portrait": "assets/characters/Marco__122__Kartu.png",
   "stats": {
     "ATK": 45925,
     "HP": 546664,

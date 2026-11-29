@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/New-Year-Big-Mom__525__Kartu.png",
+  "portrait": "assets/characters/New-Year-Big-Mom__525__Kartu.png",
   "stats": {
     "ATK": 95310,
     "HP": 968427,

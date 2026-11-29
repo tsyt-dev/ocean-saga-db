@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T5",
   "tier_guragon": "T5",
-  "portrait": "/assets/characters/Enel__74__Kartu.png",
+  "portrait": "assets/characters/Enel__74__Kartu.png",
   "stats": {
     "ATK": 44754,
     "HP": 776354,

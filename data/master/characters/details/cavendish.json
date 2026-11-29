@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Cavendish__173__Kartu.png",
+  "portrait": "assets/characters/Cavendish__173__Kartu.png",
   "stats": {
     "ATK": 3890,
     "HP": 25332,

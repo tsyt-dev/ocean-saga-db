@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Black-Cage-Hina__600__Kartu.png",
+  "portrait": "assets/characters/Black-Cage-Hina__600__Kartu.png",
   "stats": {
     "ATK": 135474,
     "HP": 1022228,

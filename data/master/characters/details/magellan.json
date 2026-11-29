@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T4",
   "tier_guragon": "T4",
-  "portrait": "/assets/characters/Magellan__73__Kartu.png",
+  "portrait": "assets/characters/Magellan__73__Kartu.png",
   "stats": {
     "ATK": 49230,
     "HP": 667102,

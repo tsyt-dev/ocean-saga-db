@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Yamato__465__Kartu.png",
+  "portrait": "assets/characters/Yamato__465__Kartu.png",
   "stats": {
     "ATK": 44444,
     "HP": 958371,

@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Sanji__174__Kartu.png",
+  "portrait": "assets/characters/Sanji__174__Kartu.png",
   "stats": {
     "ATK": 2180,
     "HP": 16043,

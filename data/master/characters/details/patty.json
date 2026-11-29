@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Patty__227__Kartu.png",
+  "portrait": "assets/characters/Patty__227__Kartu.png",
   "stats": {
     "ATK": 518,
     "HP": 3132,

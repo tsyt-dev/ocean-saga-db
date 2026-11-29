@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Yonko-Shanks__555__Kartu.png",
+  "portrait": "assets/characters/Yonko-Shanks__555__Kartu.png",
   "stats": {
     "ATK": 79754,
     "HP": 968427,

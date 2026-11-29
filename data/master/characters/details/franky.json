@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Franky__166__Kartu.png",
+  "portrait": "assets/characters/Franky__166__Kartu.png",
   "stats": {
     "ATK": 3961,
     "HP": 23327,

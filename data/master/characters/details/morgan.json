@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Morgan__230__Kartu.png",
+  "portrait": "assets/characters/Morgan__230__Kartu.png",
   "stats": {
     "ATK": 377,
     "HP": 1431,

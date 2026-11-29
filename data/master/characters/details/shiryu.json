@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Shiryu__67__Kartu.png",
+  "portrait": "assets/characters/Shiryu__67__Kartu.png",
   "stats": {
     "ATK": 42690,
     "HP": 968426,

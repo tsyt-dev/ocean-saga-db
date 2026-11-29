@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "T2",
   "tier_guragon": "T2",
-  "portrait": "/assets/characters/Benn-Beckman__399__Kartu.png",
+  "portrait": "assets/characters/Benn-Beckman__399__Kartu.png",
   "stats": {
     "ATK": 87819,
     "HP": 1278322,

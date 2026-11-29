@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Law-N-W__393__Kartu.png",
+  "portrait": "assets/characters/Law-N-W__393__Kartu.png",
   "stats": {
     "ATK": 57554,
     "HP": 1022226,

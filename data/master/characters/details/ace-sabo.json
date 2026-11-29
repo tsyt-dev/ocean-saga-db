@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "T0",
   "tier_guragon": "T0",
-  "portrait": "/assets/characters/Ace-Sabo__504__Kartu.png",
+  "portrait": "assets/characters/Ace-Sabo__504__Kartu.png",
   "stats": {
     "ATK": 162569,
     "HP": 1670537,

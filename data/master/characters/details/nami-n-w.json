@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Nami-N-W__402__Kartu.png",
+  "portrait": "assets/characters/Nami-N-W__402__Kartu.png",
   "stats": {
     "ATK": 45632,
     "HP": 1144894,

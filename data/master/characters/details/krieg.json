@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Krieg__212__Kartu.png",
+  "portrait": "assets/characters/Krieg__212__Kartu.png",
   "stats": {
     "ATK": 1125,
     "HP": 5245,

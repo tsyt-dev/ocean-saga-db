@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Tilestone__207__Kartu.png",
+  "portrait": "assets/characters/Tilestone__207__Kartu.png",
   "stats": {
     "ATK": 833,
     "HP": 6181,

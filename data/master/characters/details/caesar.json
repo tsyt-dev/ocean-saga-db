@@ -8,7 +8,7 @@
   "profession": "shooter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Caesar__123__Kartu.png",
+  "portrait": "assets/characters/Caesar__123__Kartu.png",
   "stats": {
     "ATK": 21356,
     "HP": 1299758,

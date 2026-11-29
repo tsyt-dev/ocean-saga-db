@@ -8,7 +8,7 @@
   "profession": "support",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Robin-Egghead__630__Kartu.png",
+  "portrait": "assets/characters/Robin-Egghead__630__Kartu.png",
   "stats": {
     "ATK": 63183,
     "HP": 1874982,

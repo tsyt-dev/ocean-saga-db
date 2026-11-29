@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Hero-Koby__618__Kartu.png",
+  "portrait": "assets/characters/Hero-Koby__618__Kartu.png",
   "stats": {
     "ATK": 138184,
     "HP": 1022228,

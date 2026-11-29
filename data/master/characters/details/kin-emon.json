@@ -8,7 +8,7 @@
   "profession": "slasher",
   "tier_real": "T1",
   "tier_guragon": "T1",
-  "portrait": "/assets/characters/Kin-emon__420__Kartu.png",
+  "portrait": "assets/characters/Kin-emon__420__Kartu.png",
   "stats": {
     "ATK": 57553,
     "HP": 1144894,

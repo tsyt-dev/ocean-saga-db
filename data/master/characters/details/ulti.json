@@ -8,7 +8,7 @@
   "profession": "fighter",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Ulti__591__Kartu.png",
+  "portrait": "assets/characters/Ulti__591__Kartu.png",
   "stats": {
     "ATK": 51281,
     "HP": 683330,

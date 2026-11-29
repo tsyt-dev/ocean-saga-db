@@ -8,7 +8,7 @@
   "profession": "captain",
   "tier_real": "Unranked",
   "tier_guragon": "Unranked",
-  "portrait": "/assets/characters/Hai-tac-2__236__Kartu.png",
+  "portrait": "assets/characters/Hai-tac-2__236__Kartu.png",
   "stats": {
     "ATK": 434,
     "HP": 1423,
