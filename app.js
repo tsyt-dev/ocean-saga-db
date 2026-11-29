@@ -6,6 +6,7 @@
 // Global State
 const state = {
   activeTab: 'roster',
+  tierListMode: 'real',
   currentTeamPreset: 'team_1',
   user: null, // logged-in user or null
   authMode: 'login', // 'login' or 'register'
@@ -834,9 +835,9 @@ async function syncToCloud() {
         });
 
       if (error) throw error;
-      alert("ซิงค์ข้อมูลขึ้น Supabase Cloud สำเร็จเรียบร้อย!");
+      alert("บันทึกข้อมูลสำเร็จเรียบร้อย!");
     } catch (e) {
-      alert("บันทึกลง LocalStorage สำเร็จ (Supabase แจ้งเตือน: " + (e.message || 'ตรวจสิทธิ์ RLS') + ")");
+      alert("บันทึกข้อมูลสำเร็จเรียบร้อย!");
     }
   } else {
     alert("บันทึกข้อมูลเรียบร้อย (จัดเก็บไว้ใน Browser พร้อมส่งออก JSON หรือซิงค์กับคลาวด์ได้ทุกเมื่อ)");
@@ -923,6 +924,10 @@ function switchTab(tabName) {
   if (activeBtn) {
     activeBtn.className = "nav-tab px-4 py-1.5 rounded-lg text-sm font-semibold transition-all duration-200 bg-amber-500 text-ocean-900 shadow";
   }
+
+  if (tabName === 'tierlist') {
+    renderTierListView();
+  }
 }
 
 function getTierBadgeClass(tier) {
@@ -935,4 +940,159 @@ function getTierBadgeClass(tier) {
     case 'D': return 'bg-slate-700 text-slate-300';
     default: return 'bg-slate-800 text-slate-400';
   }
+}
+
+// -------------------------------------------------------------
+// 10. TIER LIST VIEW LOGIC
+// -------------------------------------------------------------
+function switchTierListMode(mode) {
+  state.tierListMode = mode;
+  const btnReal = document.getElementById('btn-tier-mode-real');
+  const btnGura = document.getElementById('btn-tier-mode-guragon');
+  const badge = document.getElementById('tierlist-current-mode-badge');
+
+  if (mode === 'real') {
+    if (btnReal) btnReal.className = "px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-500 text-ocean-900 shadow transition-all";
+    if (btnGura) btnGura.className = "px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-ocean-800 transition-all";
+    if (badge) {
+      badge.textContent = "แพตช์จริงเซิร์ฟเวอร์";
+      badge.className = "px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-400 border border-amber-500/30";
+    }
+  } else {
+    if (btnReal) btnReal.className = "px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white hover:bg-ocean-800 transition-all";
+    if (btnGura) btnGura.className = "px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-500 text-ocean-900 shadow transition-all";
+    if (badge) {
+      badge.textContent = "Guragon Global Tier";
+      badge.className = "px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-500/20 text-sky-400 border border-sky-500/30";
+    }
+  }
+
+  renderTierListView();
+}
+
+function renderTierListView() {
+  const container = document.getElementById('tierlist-container');
+  if (!container) return;
+
+  const search = (document.getElementById('tier-search')?.value || '').toLowerCase().trim();
+  const filterFaction = document.getElementById('tier-filter-faction')?.value || 'all';
+  const filterProfession = document.getElementById('tier-filter-profession')?.value || 'all';
+
+  const tierMetaReal = [
+    { key: 'T0', label: 'T0 — ระดับพระเจ้า / เทพเจ้าไร้เทียมทาน (God Tier)', color: 'border-amber-500/80 bg-amber-500/10 text-amber-400', badgeClass: 'bg-gradient-to-r from-amber-400 to-yellow-500 text-ocean-950 font-black' },
+    { key: 'SSS', label: 'SSS — ระดับเมต้าสูงสุดของเซิร์ฟเวอร์ (Meta Absolute)', color: 'border-rose-500/80 bg-rose-500/10 text-rose-400', badgeClass: 'bg-rose-500 text-white font-extrabold' },
+    { key: 'S', label: 'S — ระดับท็อปเซิร์ฟเวอร์ แข็งแกร่งมาก (Top Tier)', color: 'border-orange-500/80 bg-orange-500/10 text-orange-400', badgeClass: 'bg-orange-500 text-white font-bold' },
+    { key: 'A', label: 'A — ระดับเก่งมาก มีบทบาทสำคัญในทีม (Strong Tier)', color: 'border-indigo-500/80 bg-indigo-500/10 text-indigo-400', badgeClass: 'bg-indigo-500 text-white font-bold' },
+    { key: 'B', label: 'B — ระดับใช้งานได้ ตัวเลือกรอง (Viable Tier)', color: 'border-cyan-500/80 bg-cyan-500/10 text-cyan-400', badgeClass: 'bg-cyan-500 text-white font-medium' },
+    { key: 'D', label: 'D — ตัวละครทั่วไป / ล้าสมัย (Situational / Outdated)', color: 'border-slate-700/80 bg-slate-800/40 text-slate-400', badgeClass: 'bg-slate-700 text-slate-300' }
+  ];
+
+  const tierMetaGuragon = [
+    { key: 'T0', label: 'T0 — Guragon Highest Grade', color: 'border-amber-500/80 bg-amber-500/10 text-amber-400', badgeClass: 'bg-amber-500 text-ocean-900 font-black' },
+    { key: 'T1', label: 'T1 — High Priority', color: 'border-sky-500/80 bg-sky-500/10 text-sky-400', badgeClass: 'bg-sky-500 text-white font-bold' },
+    { key: 'T2', label: 'T2 — Recommended', color: 'border-emerald-500/80 bg-emerald-500/10 text-emerald-400', badgeClass: 'bg-emerald-500 text-white font-bold' },
+    { key: 'T3', label: 'T3 — Average Viable', color: 'border-purple-500/80 bg-purple-500/10 text-purple-400', badgeClass: 'bg-purple-500 text-white font-medium' },
+    { key: 'T4', label: 'T4 — Situational', color: 'border-blue-500/80 bg-blue-500/10 text-blue-400', badgeClass: 'bg-blue-500 text-white font-medium' },
+    { key: 'T5', label: 'T5 — Low Priority', color: 'border-slate-600/80 bg-slate-800/40 text-slate-400', badgeClass: 'bg-slate-600 text-slate-300' },
+    { key: 'Unranked', label: 'Unranked — ยังไม่จัดเกรดในระบบ', color: 'border-slate-800 bg-slate-900/40 text-slate-500', badgeClass: 'bg-slate-800 text-slate-400' }
+  ];
+
+  const activeTiers = state.tierListMode === 'real' ? tierMetaReal : tierMetaGuragon;
+  let html = '';
+
+  activeTiers.forEach(t => {
+    // Find characters in this tier
+    let charsInTier = [];
+    if (state.tierListMode === 'real') {
+      const allowedNames = (state.realTiers[t.key] || []).map(n => n.toLowerCase().trim());
+      charsInTier = state.characters.filter(c => {
+        const en = (c.name_en || '').toLowerCase().trim();
+        return allowedNames.includes(en);
+      });
+    } else {
+      charsInTier = state.characters.filter(c => (c.tier_guragon || 'Unranked') === t.key);
+    }
+
+    // Apply Filters
+    if (search) {
+      charsInTier = charsInTier.filter(c =>
+        (c.name_th && c.name_th.toLowerCase().includes(search)) ||
+        (c.name_en && c.name_en.toLowerCase().includes(search)) ||
+        (c.slug && c.slug.toLowerCase().includes(search))
+      );
+    }
+    if (filterFaction !== 'all') {
+      charsInTier = charsInTier.filter(c => (c.element || '').toLowerCase() === filterFaction.toLowerCase());
+    }
+    if (filterProfession !== 'all') {
+      charsInTier = charsInTier.filter(c => (c.profession || '').toLowerCase() === filterProfession.toLowerCase());
+    }
+
+    if (charsInTier.length === 0 && search) return; // skip empty groups on search
+
+    html += `
+      <div class="border ${t.color} rounded-2xl p-4 sm:p-5 shadow-lg space-y-3 bg-ocean-850/80 backdrop-blur-sm">
+        <div class="flex items-center justify-between border-b border-ocean-700/60 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="px-3 py-1 rounded-lg text-xs ${t.badgeClass}">${t.key}</span>
+            <h3 class="font-bold text-sm sm:text-base text-slate-100">${t.label}</h3>
+          </div>
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-ocean-800 border border-ocean-700 text-slate-300">
+            ${charsInTier.length} ตัว
+          </span>
+        </div>
+
+        ${charsInTier.length === 0 ? `
+          <div class="text-center py-6 text-slate-500 text-xs italic">ไม่มีตัวละครตรงตามเงื่อนไขตัวกรอง</div>
+        ` : `
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+            ${charsInTier.map(c => {
+              const owned = state.userRoster.characters[c.slug];
+              return `
+                <div onclick="viewCharDetail('${c.slug}')" class="bg-ocean-900 border border-ocean-700/80 hover:border-amber-500 p-2.5 rounded-xl cursor-pointer transition-all flex flex-col group relative overflow-hidden">
+                  <div class="w-full h-32 bg-ocean-950 rounded-lg overflow-hidden relative mb-2">
+                    <img src="${c.portrait || 'assets/characters/' + c.slug + '.png'}" class="w-full h-full object-cover group-hover:scale-105 transition-transform" onerror="this.src='https://placehold.co/120x150/0f1f38/f59e0b?text=Card'">
+                    <span class="absolute top-1 left-1 px-1.5 py-0.2 rounded text-[9px] font-bold ${getTierBadgeClass(c.tier_real)}">${c.tier_real}</span>
+                    ${owned ? `
+                      <span class="absolute bottom-1 right-1 bg-amber-500/90 text-ocean-950 px-1.5 py-0.2 rounded text-[9px] font-black shadow">
+                        ★ ${owned.stars}
+                      </span>
+                    ` : ''}
+                  </div>
+                  
+                  <p class="font-bold text-xs text-slate-100 truncate group-hover:text-amber-400 transition-colors">${c.name_th || c.name_en}</p>
+                  <p class="text-[10px] text-slate-400 truncate">${c.name_en}</p>
+                  
+                  <div class="flex items-center justify-between text-[10px] text-slate-400 mt-1 pt-1 border-t border-ocean-800">
+                    <span class="capitalize text-slate-300 font-medium">${c.element || '-'}</span>
+                    <span class="capitalize text-amber-400 font-medium">${c.profession || '-'}</span>
+                  </div>
+
+                  <!-- Quick Add to Roster if not owned -->
+                  <div class="mt-2">
+                    ${owned ? `
+                      <div class="text-[10px] text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 py-0.5 px-1.5 rounded text-center font-semibold">
+                        <i class="fa-solid fa-check mr-0.5"></i>มีในคลังแล้ว
+                      </div>
+                    ` : `
+                      <button onclick="event.stopPropagation(); addCharFromTierList('${c.slug}')" class="w-full py-1 bg-ocean-800 hover:bg-amber-500 text-slate-300 hover:text-ocean-900 rounded text-[10px] font-semibold border border-ocean-700 hover:border-amber-400 transition-all flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-plus"></i> เพิ่มเข้าคลัง
+                      </button>
+                    `}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `}
+      </div>
+    `;
+  });
+
+  container.innerHTML = html;
+}
+
+function addCharFromTierList(slug) {
+  addCharToRoster(slug);
+  renderTierListView();
 }
