@@ -757,7 +757,7 @@ function toggleAuthMode() {
 }
 
 async function handleAuthSubmit() {
-  const rawUsername = (document.getElementById('auth-username')?.value || '').trim();
+  const rawUsername = (document.getElementById('auth-username')?.value || document.getElementById('auth-email')?.value || '').trim();
   const password = document.getElementById('auth-password')?.value;
   const errorElem = document.getElementById('auth-error-msg');
   errorElem.classList.add('hidden');
