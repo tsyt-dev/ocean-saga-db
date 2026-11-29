@@ -1,0 +1,3292 @@
+[
+  {
+    "name": "Red Shrimp",
+    "slug": "red-shrimp-1",
+    "url": "https://guragon.com/ocean-saga/pets/red-shrimp-1",
+    "rarity": "s",
+    "type": "speed",
+    "image_local": "assets/pets/pet-1.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-1.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Red Shrimp",
+      "Type": "Speed",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "787 - 1942",
+      "Base ATK": "41.6 - 46.1",
+      "Base Defense": "1.6 - 2.5",
+      "Base HP": "605.2 - 690.4",
+      "Base Speed": "8.9 - 15",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nFast Swimming [1]",
+        "desc": "Passive: Owner: Speed +50",
+        "icon": "assets/ocean-saga/pets/skills/skill-5000.png"
+      },
+      {
+        "title": "Passive / -\nClaw Sharpening [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 10% Defense Penetration for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5001.png"
+      },
+      {
+        "title": "Passive / -\nLast Line of Defense [1]",
+        "desc": "Passive: When the owner first drops below 30% each battle, grants the owner 100 energy",
+        "icon": "assets/ocean-saga/pets/skills/skill-5002.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Shrimp",
+    "slug": "green-shrimp-2",
+    "url": "https://guragon.com/ocean-saga/pets/green-shrimp-2",
+    "rarity": "b",
+    "type": "speed",
+    "image_local": "assets/pets/pet-2.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-2.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Green Shrimp",
+      "Type": "Speed",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "520 - 1282",
+      "Base ATK": "27.8 - 48.4",
+      "Base Defense": "1.1 - 1.2",
+      "Base HP": "436.3 - 448.9",
+      "Base Speed": "5.4 - 9.9",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSturdy Shrimp [1]",
+        "desc": "Passive: Owner: Speed +50, HP +5%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5003.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Shrimp",
+    "slug": "blue-shrimp-3",
+    "url": "https://guragon.com/ocean-saga/pets/blue-shrimp-3",
+    "rarity": "b",
+    "type": "speed",
+    "image_local": "assets/pets/pet-3.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-3.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Blue Shrimp",
+      "Type": "Speed",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "531 - 1354",
+      "Base ATK": "28.6 - 34.6",
+      "Base Defense": "1.1 - 1.8",
+      "Base HP": "427.3 - 444.2",
+      "Base Speed": "5.1 - 7.1",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nAggressive Shrimp [1]",
+        "desc": "Passive: Owner: Speed +50, ATK +5%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5004.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Shrimp",
+    "slug": "yellow-shrimp-4",
+    "url": "https://guragon.com/ocean-saga/pets/yellow-shrimp-4",
+    "rarity": "s",
+    "type": "speed",
+    "image_local": "assets/pets/pet-4.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-4.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Yellow Shrimp",
+      "Type": "Speed",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "785 - 1967",
+      "Base ATK": "45.4 - 65.8",
+      "Base Defense": "1.6 - 2.9",
+      "Base HP": "639.8 - 1107.4",
+      "Base Speed": "8.6 - 14.8",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nFast Swimming II [1]",
+        "desc": "Passive: Owner: Speed +75",
+        "icon": "assets/ocean-saga/pets/skills/skill-5005.png"
+      },
+      {
+        "title": "Passive / -\nSturdy Shrimp Shell [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 10% Damage Reduction for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5006.png"
+      },
+      {
+        "title": "Passive / -\nExpose Weakness [1]",
+        "desc": "Passive: When using Rage, reduces the Speed of all enemies by 50 for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5007.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Shrimp",
+    "slug": "purple-shrimp-5",
+    "url": "https://guragon.com/ocean-saga/pets/purple-shrimp-5",
+    "rarity": "a",
+    "type": "speed",
+    "image_local": "assets/pets/pet-5.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-5.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Purple Shrimp",
+      "Type": "Speed",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "635 - 1522",
+      "Base ATK": "35.3 - 63.9",
+      "Base Defense": "1.2 - 1.4",
+      "Base HP": "485.7 - 804.7",
+      "Base Speed": "6.3 - 8.5",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSturdy Shrimp II [1]",
+        "desc": "Passive: Owner: Speed +40, HP +5%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5008.png"
+      },
+      {
+        "title": "Passive / -\nSlippery [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 8% Block for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5009.png"
+      }
+    ]
+  },
+  {
+    "name": "Rainbow Shrimp",
+    "slug": "rainbow-shrimp-6",
+    "url": "https://guragon.com/ocean-saga/pets/rainbow-shrimp-6",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-6.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-6.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Rainbow Shrimp",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1092 - 2755",
+      "Base ATK": "59.7 - 93.9",
+      "Base Defense": "2.3 - 3.1",
+      "Base HP": "863.7 - 1486.2",
+      "Base Speed": "12.4 - 17.8",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSuper Speed Shrimp [1]",
+        "desc": "Passive: Owner: Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5010.png"
+      },
+      {
+        "title": "Passive / -\nPrecise Penetration [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 24% True DMG for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5011.png"
+      },
+      {
+        "title": "Passive / -\nEnergy Collection [1]",
+        "desc": "Passive: Each time a hero uses Rage, the owner gains 15% Defense Penetration and 10% Lifesteal for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5012.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSuper Speed Shrimp [2]",
+        "desc": "Passive: Owner: Speed +150",
+        "icon": "assets/ocean-saga/pets/skills/skill-5010.png"
+      },
+      {
+        "title": "Awakened Passive / -\nPrecise Penetration [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 36% True DMG for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5011.png"
+      },
+      {
+        "title": "Awakened Passive / -\nEnergy Collection [2]",
+        "desc": "Passive: Each time a hero uses Rage, the owner gains 25% Defense Penetration and 15% Lifesteal for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5012.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Crab",
+    "slug": "red-crab-7",
+    "url": "https://guragon.com/ocean-saga/pets/red-crab-7",
+    "rarity": "s",
+    "type": "attack",
+    "image_local": "assets/pets/pet-7.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-7.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Red Crab",
+      "Type": "Attack",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "754 - 1898",
+      "Base ATK": "86.8 - 111.5",
+      "Base Defense": "1.5 - 2.7",
+      "Base HP": "615 - 1188.3",
+      "Base Speed": "4.2 - 7.4",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSharp Crab Claw II [1]",
+        "desc": "Passive: Owner: Crit +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5013.png"
+      },
+      {
+        "title": "Passive / -\nClaw Smash [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 15% Crit DMG for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5014.png"
+      },
+      {
+        "title": "Passive / -\nLife Force Absorption [1]",
+        "desc": "Passive: When the owner deals a critical hit (Basic Attack, Rage), heals for 50% of the damage dealt",
+        "icon": "assets/ocean-saga/pets/skills/skill-5015.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Crab",
+    "slug": "green-crab-8",
+    "url": "https://guragon.com/ocean-saga/pets/green-crab-8",
+    "rarity": "b",
+    "type": "attack",
+    "image_local": "assets/pets/pet-8.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-8.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Green Crab",
+      "Type": "Attack",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "547 - 1272",
+      "Base ATK": "56.1 - 79.4",
+      "Base Defense": "1.1 - 1.3",
+      "Base HP": "421.7 - 705.2",
+      "Base Speed": "2.6 - 3.7",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHard Crab Claw [1]",
+        "desc": "Passive: Owner: ATK +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5016.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Crab",
+    "slug": "blue-crab-9",
+    "url": "https://guragon.com/ocean-saga/pets/blue-crab-9",
+    "rarity": "b",
+    "type": "attack",
+    "image_local": "assets/pets/pet-9.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-9.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Blue Crab",
+      "Type": "Attack",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "536 - 1267",
+      "Base ATK": "57.3 - 103.9",
+      "Base Defense": "1.1 - 1.3",
+      "Base HP": "411.2 - 585",
+      "Base Speed": "2.7 - 4.4",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSharp Crab Claw [1]",
+        "desc": "Passive: Owner: Crit +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5017.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Crab",
+    "slug": "yellow-crab-10",
+    "url": "https://guragon.com/ocean-saga/pets/yellow-crab-10",
+    "rarity": "s",
+    "type": "attack",
+    "image_local": "assets/pets/pet-10.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-10.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Yellow Crab",
+      "Type": "Attack",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "824 - 1943",
+      "Base ATK": "91.1 - 151.9",
+      "Base Defense": "1.6 - 2.2",
+      "Base HP": "659.3 - 761.3",
+      "Base Speed": "4.4 - 6.3",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nNimble Crab Claw [1]",
+        "desc": "Passive: Owner: Skill DMG +36%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5018.png"
+      },
+      {
+        "title": "Passive / -\nSkillful Block [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 36% Accuracy for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5019.png"
+      },
+      {
+        "title": "Passive / -\nTenacious [1]",
+        "desc": "Passive: When the owner uses a Basic Attack, heals for 100% of ATK",
+        "icon": "assets/ocean-saga/pets/skills/skill-5020.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Crab",
+    "slug": "purple-crab-11",
+    "url": "https://guragon.com/ocean-saga/pets/purple-crab-11",
+    "rarity": "a",
+    "type": "attack",
+    "image_local": "assets/pets/pet-11.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-11.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Purple Crab",
+      "Type": "Attack",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "657 - 1612",
+      "Base ATK": "67.7 - 116.5",
+      "Base Defense": "1.3 - 1.3",
+      "Base HP": "513.6 - 648.8",
+      "Base Speed": "3.6 - 5.9",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHard Crab Claw II [1]",
+        "desc": "Passive: Owner: ATK +12%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5021.png"
+      },
+      {
+        "title": "Passive / -\nCrushed Stone Armor [1]",
+        "desc": "Passive: At the start of each round, grant the owner a shield equal to 5% of Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5022.png"
+      }
+    ]
+  },
+  {
+    "name": "Rainbow Crab",
+    "slug": "rainbow-crab-12",
+    "url": "https://guragon.com/ocean-saga/pets/rainbow-crab-12",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-12.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-12.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Rainbow Crab",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1148 - 2636",
+      "Base ATK": "119.3 - 184.5",
+      "Base Defense": "2.3 - 3.1",
+      "Base HP": "900.2 - 1174.2",
+      "Base Speed": "5.7 - 9.1",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nDestructive Claw [1]",
+        "desc": "Passive: Owner: True DMG +24%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5023.png"
+      },
+      {
+        "title": "Passive / -\nSteel Crab Shell [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 20% Damage Reduction for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5024.png"
+      },
+      {
+        "title": "Passive / -\nReveal Power [1]",
+        "desc": "Passive: The first time the owner drops below 50% HP, gain 40% True DMG and 30% Damage Reduction for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5025.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDestructive Claw [2]",
+        "desc": "Passive: Owner: True DMG +36%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5023.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSteel Crab Shell [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 30% Damage Reduction for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5024.png"
+      },
+      {
+        "title": "Awakened Passive / -\nReveal Power [2]",
+        "desc": "Passive: The first time the owner drops below 50% HP, gain 60% True DMG and 45% Damage Reduction for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5025.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Snail",
+    "slug": "red-snail-13",
+    "url": "https://guragon.com/ocean-saga/pets/red-snail-13",
+    "rarity": "s",
+    "type": "hp",
+    "image_local": "assets/pets/pet-13.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-13.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Red Snail",
+      "Type": "HP",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "769 - 1979",
+      "Base ATK": "21 - 32.3",
+      "Base Defense": "3.3 - 3.3",
+      "Base HP": "1242 - 1349",
+      "Base Speed": "2.2 - 2.5",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHard Shell III [1]",
+        "desc": "Passive: Owner: Defense +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5026.png"
+      },
+      {
+        "title": "Passive / -\nImpenetrable [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 10% Defense Penetration Resist for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5027.png"
+      },
+      {
+        "title": "Passive / -\nExploding Snail Shell [1]",
+        "desc": "Passive: Each time the owner takes damage (Rage, Basic Attack), deal damage to the lowest-HP enemy equal to 10% of that enemy's HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5028.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Snail",
+    "slug": "green-snail-14",
+    "url": "https://guragon.com/ocean-saga/pets/green-snail-14",
+    "rarity": "b",
+    "type": "hp",
+    "image_local": "assets/pets/pet-14.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-14.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Green Snail",
+      "Type": "HP",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "526 - 1310",
+      "Base ATK": "14.5 - 17.3",
+      "Base Defense": "2 - 3.6",
+      "Base HP": "819.1 - 1300",
+      "Base Speed": "1.5 - 1.6",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nThick Fat [1]",
+        "desc": "Passive: Owner: HP +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5029.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Snail",
+    "slug": "blue-snail-15",
+    "url": "https://guragon.com/ocean-saga/pets/blue-snail-15",
+    "rarity": "b",
+    "type": "hp",
+    "image_local": "assets/pets/pet-15.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-15.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Blue Snail",
+      "Type": "HP",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "547 - 1283",
+      "Base ATK": "14.3 - 21.3",
+      "Base Defense": "2.1 - 3.4",
+      "Base HP": "821.9 - 937.5",
+      "Base Speed": "1.3 - 2",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHard Shell [1]",
+        "desc": "Passive: Owner: Defense +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5030.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Snail",
+    "slug": "yellow-snail-16",
+    "url": "https://guragon.com/ocean-saga/pets/yellow-snail-16",
+    "rarity": "s",
+    "type": "hp",
+    "image_local": "assets/pets/pet-16.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-16.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Yellow Snail",
+      "Type": "HP",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "772 - 1900",
+      "Base ATK": "21.4 - 32",
+      "Base Defense": "3.3 - 5.4",
+      "Base HP": "1292.4 - 2119.6",
+      "Base Speed": "2.1 - 2.5",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nThick Fat II [1]",
+        "desc": "Passive: Owner: HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5031.png"
+      },
+      {
+        "title": "Passive / -\nTemporary Reinforcement [1]",
+        "desc": "Passive: At the start of the battle, the owner gains a shield equal to 15% of Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5032.png"
+      },
+      {
+        "title": "Passive / -\nJagged Snail Shell [1]",
+        "desc": "Passive: When hit by a Basic Attack or Rage, reduces the attacker's ATK by 20% for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5033.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Snail",
+    "slug": "purple-snail-17",
+    "url": "https://guragon.com/ocean-saga/pets/purple-snail-17",
+    "rarity": "a",
+    "type": "hp",
+    "image_local": "assets/pets/pet-17.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-17.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Purple Snail",
+      "Type": "HP",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "660 - 1576",
+      "Base ATK": "18.2 - 31.3",
+      "Base Defense": "2.4 - 4.3",
+      "Base HP": "1044 - 1899.7",
+      "Base Speed": "1.5 - 1.9",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHard Shell II [1]",
+        "desc": "Passive: Owner: Defense +12%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5034.png"
+      },
+      {
+        "title": "Passive / -\nVanguard [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 10% Damage Reduction for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5035.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Penguin (Young)",
+    "slug": "red-penguin-young-18",
+    "url": "https://guragon.com/ocean-saga/pets/red-penguin-young-18",
+    "rarity": "a",
+    "type": "attack",
+    "image_local": "assets/pets/pet-18.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-18.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Red Penguin (Young)",
+      "Type": "Attack",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "624 - 1526",
+      "Base ATK": "66.7 - 125.6",
+      "Base Defense": "1.3 - 1.6",
+      "Base HP": "519.4 - 672.9",
+      "Base Speed": "3.5 - 5.9",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nPenguin Martial Arts [1]",
+        "desc": "Passive: Owner: ATK +12%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5036.png"
+      },
+      {
+        "title": "Passive / -\nFeather Defense [1]",
+        "desc": "Passive: At the start of the battle, the owner gains a shield that nullifies 2 hit(s) of damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5037.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Penguin (Young)",
+    "slug": "blue-penguin-young-19",
+    "url": "https://guragon.com/ocean-saga/pets/blue-penguin-young-19",
+    "rarity": "a",
+    "type": "hp",
+    "image_local": "assets/pets/pet-19.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-19.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Blue Penguin (Young)",
+      "Type": "HP",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "630 - 1625",
+      "Base ATK": "16.9 - 21",
+      "Base Defense": "2.4 - 3.9",
+      "Base HP": "1003.5 - 1326.1",
+      "Base Speed": "1.7 - 3",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nFat Penguin [1]",
+        "desc": "Passive: Owner: HP +12%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5038.png"
+      },
+      {
+        "title": "Passive / -\nWeak Penguin [1]",
+        "desc": "Passive: At the start of the battle, reduces the Crit of all enemies by 10% for 1 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5039.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Penguin (Young)",
+    "slug": "green-penguin-young-20",
+    "url": "https://guragon.com/ocean-saga/pets/green-penguin-young-20",
+    "rarity": "a",
+    "type": "hp",
+    "image_local": "assets/pets/pet-20.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-20.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Green Penguin (Young)",
+      "Type": "HP",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "650 - 1575",
+      "Base ATK": "17.6 - 27.7",
+      "Base Defense": "2.4 - 3.6",
+      "Base HP": "976.2 - 1510.1",
+      "Base Speed": "1.6 - 2.4",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nThick Fur [1]",
+        "desc": "Passive: Owner: Damage Reduction +12%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5040.png"
+      },
+      {
+        "title": "Passive / -\nEmergency Recovery [1]",
+        "desc": "Passive: Once per battle, when damage taken drops HP below 80%, restore 10% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5041.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Penguin (Young)",
+    "slug": "yellow-penguin-young-21",
+    "url": "https://guragon.com/ocean-saga/pets/yellow-penguin-young-21",
+    "rarity": "a",
+    "type": "speed",
+    "image_local": "assets/pets/pet-21.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-21.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Yellow Penguin (Young)",
+      "Type": "Speed",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "643 - 1619",
+      "Base ATK": "35.2 - 44.9",
+      "Base Defense": "1.3 - 1.8",
+      "Base HP": "506.6 - 779.8",
+      "Base Speed": "6.9 - 7.4",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nAgile Penguin [1]",
+        "desc": "Passive: Owner: Speed +60",
+        "icon": "assets/ocean-saga/pets/skills/skill-5042.png"
+      },
+      {
+        "title": "Passive / -\nSharp Claws [1]",
+        "desc": "Passive: At the start of the battle, the owner gains 10% Crit for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5043.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Penguin (Young)",
+    "slug": "purple-penguin-young-22",
+    "url": "https://guragon.com/ocean-saga/pets/purple-penguin-young-22",
+    "rarity": "a",
+    "type": "attack",
+    "image_local": "assets/pets/pet-22.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-22.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Purple Penguin (Young)",
+      "Type": "Attack",
+      "Rarity": "A",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "641 - 1619",
+      "Base ATK": "69 - 98.2",
+      "Base Defense": "1.2 - 1.6",
+      "Base HP": "492.5 - 894.5",
+      "Base Speed": "3.3 - 3.6",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSharp Beak [1]",
+        "desc": "Passive: Owner: Crit +12%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5044.png"
+      },
+      {
+        "title": "Passive / -\nMine Drilling [1]",
+        "desc": "Passive: At the start of the battle, the owner gains 10% Defense Penetration for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5045.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Penguin (Adult)",
+    "slug": "red-penguin-adult-23",
+    "url": "https://guragon.com/ocean-saga/pets/red-penguin-adult-23",
+    "rarity": "s",
+    "type": "attack",
+    "image_local": "assets/pets/pet-23.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-23.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Red Penguin (Adult)",
+      "Type": "Attack",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "807 - 1891",
+      "Base ATK": "86.6 - 116",
+      "Base Defense": "1.6 - 2.2",
+      "Base HP": "605.4 - 1093.5",
+      "Base Speed": "3.9 - 6.4",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nPenguin Martial Arts II [1]",
+        "desc": "Passive: Owner: ATK +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5046.png"
+      },
+      {
+        "title": "Passive / -\nPreemptive Strike [1]",
+        "desc": "Passive: At the start of the battle, the owner inflicts Bleed for 50% ATK on all enemies for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5047.png"
+      },
+      {
+        "title": "Passive / -\nDirty Tricks [1]",
+        "desc": "Passive: When the owner deals damage to an enemy suffering damage over time (burn, poison, bleed), deals additional damage equal to 30% ATK",
+        "icon": "assets/ocean-saga/pets/skills/skill-5048.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Penguin (Adult)",
+    "slug": "blue-penguin-adult-24",
+    "url": "https://guragon.com/ocean-saga/pets/blue-penguin-adult-24",
+    "rarity": "s",
+    "type": "hp",
+    "image_local": "assets/pets/pet-24.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-24.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Blue Penguin (Adult)",
+      "Type": "HP",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "800 - 2037",
+      "Base ATK": "21.9 - 31.2",
+      "Base Defense": "3.2 - 4.1",
+      "Base HP": "1215 - 1996.2",
+      "Base Speed": "2 - 2.4",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nFat Penguin II [1]",
+        "desc": "Passive: Owner: HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5049.png"
+      },
+      {
+        "title": "Passive / -\nPenguin Fat [1]",
+        "desc": "Passive: During the first 3 round(s) of battle, damage taken within 1 round(s) cannot exceed 20% of own Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5050.png"
+      },
+      {
+        "title": "Passive / -\nEnergy Absorption [1]",
+        "desc": "Passive: Each time 1 Rage skills are used, the owner restores 10% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5051.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Penguin (Adult)",
+    "slug": "green-penguin-adult-25",
+    "url": "https://guragon.com/ocean-saga/pets/green-penguin-adult-25",
+    "rarity": "s",
+    "type": "hp",
+    "image_local": "assets/pets/pet-25.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-25.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Green Penguin (Adult)",
+      "Type": "HP",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "817 - 2013",
+      "Base ATK": "20.9 - 34.7",
+      "Base Defense": "3.2 - 3.7",
+      "Base HP": "1218.6 - 1605.7",
+      "Base Speed": "1.9 - 3.2",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nThick Fur II [1]",
+        "desc": "Passive: Owner: HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5052.png"
+      },
+      {
+        "title": "Passive / -\nMolting [1]",
+        "desc": "Passive: At the start of each round, the owner removes 1 debuff(s) (stun, petrify, freeze, silence) from self",
+        "icon": "assets/ocean-saga/pets/skills/skill-5053.png"
+      },
+      {
+        "title": "Passive / -\nDefense Mechanism [1]",
+        "desc": "Passive: When the owner drops below 50% HP, reduces the ATK of all back-line enemies by 50% for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5054.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Penguin (Adult)",
+    "slug": "yellow-penguin-adult-26",
+    "url": "https://guragon.com/ocean-saga/pets/yellow-penguin-adult-26",
+    "rarity": "s",
+    "type": "speed",
+    "image_local": "assets/pets/pet-26.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-26.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Yellow Penguin (Adult)",
+      "Type": "Speed",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "811 - 1921",
+      "Base ATK": "42.1 - 53.6",
+      "Base Defense": "1.6 - 2.2",
+      "Base HP": "621.9 - 1040.4",
+      "Base Speed": "7.6 - 14.1",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nAgile Penguin II [1]",
+        "desc": "Passive: Owner: Speed +60, Immunity +5%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5055.png"
+      },
+      {
+        "title": "Passive / -\nSmall Body [1]",
+        "desc": "Passive: At the start of the battle, reduces 20 Rage from a random enemy.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5056.png"
+      },
+      {
+        "title": "Passive / -\nProtect Friends [1]",
+        "desc": "Passive: Each time the owner uses a Rage skill, all allies gain 25 Speed for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5057.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Penguin (Adult)",
+    "slug": "purple-penguin-adult-27",
+    "url": "https://guragon.com/ocean-saga/pets/purple-penguin-adult-27",
+    "rarity": "s",
+    "type": "attack",
+    "image_local": "assets/pets/pet-27.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-27.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Purple Penguin (Adult)",
+      "Type": "Attack",
+      "Rarity": "S",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "755 - 1986",
+      "Base ATK": "90.6 - 106.3",
+      "Base Defense": "1.5 - 1.9",
+      "Base HP": "635.4 - 935.1",
+      "Base Speed": "4.1 - 7.2",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSharp Beak II [1]",
+        "desc": "Passive: Owner: True DMG +18%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5058.png"
+      },
+      {
+        "title": "Passive / -\nOff Guard [1]",
+        "desc": "Passive: At the start of the battle, reduces the ATK of the entire enemy side by 10% for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5059.png"
+      },
+      {
+        "title": "Passive / -\nFearsome Presence [1]",
+        "desc": "Passive: When an enemy is defeated, self removes 1 debuff(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5060.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Dragon",
+    "slug": "red-dragon-28",
+    "url": "https://guragon.com/ocean-saga/pets/red-dragon-28",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-28.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-28.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Red Dragon",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1054 - 2868",
+      "Base ATK": "126.3 - 130.6",
+      "Base Defense": "2.3 - 3.6",
+      "Base HP": "860.9 - 1548.9",
+      "Base Speed": "6.3 - 7.3",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nPiercing Dragon Claw [1]",
+        "desc": "Passive: Owner: Defense Penetration +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5061.png"
+      },
+      {
+        "title": "Passive / -\nDragon Blood [1]",
+        "desc": "Passive: At the start of the round, the owner recovers 10% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5062.png"
+      },
+      {
+        "title": "Passive / -\nSoul Collection [1]",
+        "desc": "Passive: Each time an enemy dies, the owner gains an extra 25% ATK and 15% Lifesteal",
+        "icon": "assets/ocean-saga/pets/skills/skill-5063.png"
+      },
+      {
+        "title": "Awakened Passive / -\nPiercing Dragon Claw [2]",
+        "desc": "Passive: Owner: Defense Penetration +45%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5061.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDragon Blood [2]",
+        "desc": "Passive: At the start of the round, the owner recovers 15% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5062.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSoul Collection [2]",
+        "desc": "Passive: Each time an enemy dies, the owner permanently gains 35% ATK and 20% Lifesteal",
+        "icon": "assets/ocean-saga/pets/skills/skill-5063.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Dragon (Speed)",
+    "slug": "blue-dragon-speed-29",
+    "url": "https://guragon.com/ocean-saga/pets/blue-dragon-speed-29",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-29.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-29.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Blue Dragon (Speed)",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1053 - 2656",
+      "Base ATK": "58.6 - 105.8",
+      "Base Defense": "2.1 - 3.1",
+      "Base HP": "841.2 - 1232.9",
+      "Base Speed": "11 - 17.7",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nBlue Dragon Scale [1]",
+        "desc": "Passive: Owner: Speed +75, ATK +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5064.png"
+      },
+      {
+        "title": "Passive / -\nScale Reinforcement [1]",
+        "desc": "Passive: When hit by a Basic Attack or Rage, recovers 5% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5065.png"
+      },
+      {
+        "title": "Passive / -\nSelf-Heal [1]",
+        "desc": "Passive: Each time the owner uses Rage, reduce all enemies' Immunity by 20% for 1 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5066.png"
+      },
+      {
+        "title": "Awakened Passive / -\nBlue Dragon Scale [2]",
+        "desc": "Passive: Owner: Speed +100, ATK +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5064.png"
+      },
+      {
+        "title": "Awakened Passive / -\nScale Reinforcement [2]",
+        "desc": "Passive: Each time the owner is attacked (Basic Attack, Rage), restore 8% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5065.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSelf-Heal [2]",
+        "desc": "Passive: Each time the owner uses Rage, reduce all enemies' Immunity by 30% for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5066.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Dragon",
+    "slug": "green-dragon-30",
+    "url": "https://guragon.com/ocean-saga/pets/green-dragon-30",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-30.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-30.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Green Dragon",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1087 - 2833",
+      "Base ATK": "30.6 - 36.7",
+      "Base Defense": "4.3 - 7.2",
+      "Base HP": "1758 - 3229.2",
+      "Base Speed": "2.8 - 3.2",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nGreen Dragon Scale [1]",
+        "desc": "Passive: Owner: Block +60%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5067.png"
+      },
+      {
+        "title": "Passive / -\nSteel Scale [1]",
+        "desc": "Passive: At the start of the battle, increase Defense Penetration Resist by 20% for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5068.png"
+      },
+      {
+        "title": "Passive / -\nEat Corpse [1]",
+        "desc": "Passive: When 1 enemies die, the owner restores 40% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5069.png"
+      },
+      {
+        "title": "Awakened Passive / -\nGreen Dragon Scale [2]",
+        "desc": "Passive: Owner: Block +90%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5067.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSteel Scale [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 30% Defense Penetration Resist for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5068.png"
+      },
+      {
+        "title": "Awakened Passive / -\nEat Corpse [2]",
+        "desc": "Passive: When 1 enemies die, the owner restores 30% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5069.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Dragon",
+    "slug": "yellow-dragon-31",
+    "url": "https://guragon.com/ocean-saga/pets/yellow-dragon-31",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-31.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-31.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Yellow Dragon",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1085 - 2736",
+      "Base ATK": "63 - 97.5",
+      "Base Defense": "2.2 - 3.9",
+      "Base HP": "840.9 - 1311.5",
+      "Base Speed": "10.9 - 12.7",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nWide Wings [1]",
+        "desc": "Passive: Owner: Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5070.png"
+      },
+      {
+        "title": "Passive / -\nStrong Fighting Will [1]",
+        "desc": "Passive: At the start of each round, the owner removes 1 debuff(s) (stun, petrify, freeze, silence) from self",
+        "icon": "assets/ocean-saga/pets/skills/skill-5071.png"
+      },
+      {
+        "title": "Passive / -\nLead the Pack [1]",
+        "desc": "Passive: When using Rage, the whole team gains 20% ATK for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5072.png"
+      },
+      {
+        "title": "Awakened Passive / -\nWide Wings [2]",
+        "desc": "Passive: Owner: Speed +150",
+        "icon": "assets/ocean-saga/pets/skills/skill-5070.png"
+      },
+      {
+        "title": "Awakened Passive / -\nStrong Fighting Will [2]",
+        "desc": "Passive: At the start of each round, the owner removes 2 debuff(s) (stun, petrify, freeze, silence) from self",
+        "icon": "assets/ocean-saga/pets/skills/skill-5071.png"
+      },
+      {
+        "title": "Awakened Passive / -\nLead the Pack [2]",
+        "desc": "Passive: After the owner uses Rage, the whole team gains 30% ATK for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5072.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Dragon",
+    "slug": "purple-dragon-32",
+    "url": "https://guragon.com/ocean-saga/pets/purple-dragon-32",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-32.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-32.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Purple Dragon",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1105 - 2717",
+      "Base ATK": "30.9 - 41",
+      "Base Defense": "4.4 - 7.3",
+      "Base HP": "1694.1 - 2289.4",
+      "Base Speed": "2.8 - 3.7",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nDestructive Nature [1]",
+        "desc": "Passive: Owner: Defense +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5073.png"
+      },
+      {
+        "title": "Passive / -\nDefensive Stance [1]",
+        "desc": "Passive: At the start of each round, gain a Shield equal to 25% of Max HP for 1 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5074.png"
+      },
+      {
+        "title": "Passive / -\nProvoke [1]",
+        "desc": "Passive: When hit by a Basic Attack or Rage, gains 5% Damage Reduction permanently.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5075.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDestructive Nature [2]",
+        "desc": "Passive: Owner: Defense +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5073.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDefensive Stance [2]",
+        "desc": "Passive: At the start of the round, gain Defense equal to 40% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5074.png"
+      },
+      {
+        "title": "Awakened Passive / -\nProvoke [2]",
+        "desc": "Passive: Each time attacked (Basic Attack, Rage), the owner permanently gains 10% Damage Reduction (up to 70% Damage Reduction)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5075.png"
+      }
+    ]
+  },
+  {
+    "name": "3-Horned Dinosaur",
+    "slug": "3-horned-dinosaur-33",
+    "url": "https://guragon.com/ocean-saga/pets/3-horned-dinosaur-33",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-33.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-33.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "3-Horned Dinosaur",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1132 - 2755",
+      "Base ATK": "60 - 74.2",
+      "Base Defense": "2.2 - 2.6",
+      "Base HP": "910.4 - 1666",
+      "Base Speed": "11.5 - 14.3",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSweeping Strike [1]",
+        "desc": "Passive: At the start of the battle, the owner gains 100 Rage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5076.png"
+      },
+      {
+        "title": "Passive / -\nTriple-Prong Attack [1]",
+        "desc": "Passive: When hit by a Basic Attack or Rage, the owner recovers 25 Rage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5077.png"
+      },
+      {
+        "title": "Passive / -\nTriple-Horn Attack [1]",
+        "desc": "Passive: At the start of the battle, the owner becomes immune to basic control effects for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5078.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSweeping Strike [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 200 Rage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5076.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTriple-Prong Attack [2]",
+        "desc": "Passive: Each time the owner is hit by a Basic Attack or Rage, restore 50 Rage to the owner",
+        "icon": "assets/ocean-saga/pets/skills/skill-5077.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTriple-Horn Attack [2]",
+        "desc": "Passive: During the first 3 round(s), the owner is immune to all action-control effects.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5078.png"
+      }
+    ]
+  },
+  {
+    "name": "Tyrant Dinosaur",
+    "slug": "tyrant-dinosaur-34",
+    "url": "https://guragon.com/ocean-saga/pets/tyrant-dinosaur-34",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-34.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-34.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Tyrant Dinosaur",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1060 - 2853",
+      "Base ATK": "125.3 - 213.9",
+      "Base Defense": "2.2 - 3.4",
+      "Base HP": "895.3 - 1627.8",
+      "Base Speed": "6.2 - 6.5",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHunting [1]",
+        "desc": "Passive: Owner: Speed +100, Crit +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5079.png"
+      },
+      {
+        "title": "Passive / -\nTyrant's Will [1]",
+        "desc": "Passive: When the owner uses Rage, permanently gains 20% Crit Damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5080.png"
+      },
+      {
+        "title": "Passive / -\nAncient Tyrant [1]",
+        "desc": "Passive: When an ally is defeated, the owner gains 20% True DMG for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5081.png"
+      },
+      {
+        "title": "Awakened Passive / -\nHunting [2]",
+        "desc": "Passive: Owner: Speed +150, Crit +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5079.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTyrant's Will [2]",
+        "desc": "Passive: When the owner uses Rage, permanently gains 30% Crit Damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5080.png"
+      },
+      {
+        "title": "Awakened Passive / -\nAncient Tyrant [2]",
+        "desc": "Passive: When an ally is defeated, the owner permanently gains 30% True DMG for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5081.png"
+      }
+    ]
+  },
+  {
+    "name": "Long-Neck Dinosaur",
+    "slug": "long-neck-dinosaur-35",
+    "url": "https://guragon.com/ocean-saga/pets/long-neck-dinosaur-35",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-35.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-35.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Long-Neck Dinosaur",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1101 - 2751",
+      "Base ATK": "29.5 - 49.8",
+      "Base Defense": "4.5 - 7.6",
+      "Base HP": "1752 - 2187.6",
+      "Base Speed": "2.8 - 4.4",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nAncient Bloodline [1]",
+        "desc": "Passive: Owner: HP +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5082.png"
+      },
+      {
+        "title": "Passive / -\nIntimidate [1]",
+        "desc": "Passive: At the start of the battle, reduces the ATK of all enemies by 30% for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5083.png"
+      },
+      {
+        "title": "Passive / -\nGiant Body [1]",
+        "desc": "Passive: When entering battle, for the first 3 round(s), damage taken cannot exceed 10% of own Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5084.png"
+      },
+      {
+        "title": "Awakened Passive / -\nAncient Bloodline [2]",
+        "desc": "Passive: Owner: HP +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5082.png"
+      },
+      {
+        "title": "Awakened Passive / -\nIntimidate [1]",
+        "desc": "Passive: At the start of the battle, reduces the ATK of all enemies by 50% for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5083.png"
+      },
+      {
+        "title": "Awakened Passive / -\nGiant Body [2]",
+        "desc": "Passive: During the first 4 round(s), damage taken cannot exceed 5% of own Max HP (excluding end-of-round damage)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5084.png"
+      }
+    ]
+  },
+  {
+    "name": "Royal Duck",
+    "slug": "royal-duck-36",
+    "url": "https://guragon.com/ocean-saga/pets/royal-duck-36",
+    "rarity": "b",
+    "type": "attack",
+    "image_local": "assets/pets/pet-36.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-36.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Royal Duck",
+      "Type": "Attack",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "509 - 1319",
+      "Base ATK": "56.6 - 98.8",
+      "Base Defense": "1.1 - 1.4",
+      "Base HP": "418.1 - 715.4",
+      "Base Speed": "3 - 3.8",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nPrecise Duck [1]",
+        "desc": "Passive: Owner: Crit DMG +8%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5085.png"
+      }
+    ]
+  },
+  {
+    "name": "Seahorse (Baby)",
+    "slug": "seahorse-baby-37",
+    "url": "https://guragon.com/ocean-saga/pets/seahorse-baby-37",
+    "rarity": "b",
+    "type": "speed",
+    "image_local": "assets/pets/pet-37.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-37.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Seahorse (Baby)",
+      "Type": "Speed",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "500 - 1305",
+      "Base ATK": "29.1 - 50.7",
+      "Base Defense": "1 - 1.2",
+      "Base HP": "429 - 661.7",
+      "Base Speed": "5.8 - 6.2",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nMischievous Seahorse [1]",
+        "desc": "Passive: Owner: Speed +30, True DMG +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5086.png"
+      }
+    ]
+  },
+  {
+    "name": "Seahorse (Young)",
+    "slug": "seahorse-young-38",
+    "url": "https://guragon.com/ocean-saga/pets/seahorse-young-38",
+    "rarity": "b",
+    "type": "speed",
+    "image_local": "assets/pets/pet-38.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-38.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Seahorse (Young)",
+      "Type": "Speed",
+      "Rarity": "B",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "550 - 1294",
+      "Base ATK": "28.9 - 45.8",
+      "Base Defense": "1.1 - 1.7",
+      "Base HP": "427.8 - 503.1",
+      "Base Speed": "5.5 - 6.6",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nStrong Seahorse [1]",
+        "desc": "Passive: Owner: Speed +30, Crit +5%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5087.png"
+      }
+    ]
+  },
+  {
+    "name": "Seahorse (Adult)",
+    "slug": "seahorse-adult-39",
+    "url": "https://guragon.com/ocean-saga/pets/seahorse-adult-39",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-39.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-39.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Seahorse (Adult)",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1063 - 2746",
+      "Base ATK": "59.6 - 91.9",
+      "Base Defense": "2.2 - 2.6",
+      "Base HP": "865.5 - 1034.2",
+      "Base Speed": "10.9 - 18.2",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Unreleased"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSpeed Seahorse [1]",
+        "desc": "Passive: Owner: Speed +75, HP +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5088.png"
+      },
+      {
+        "title": "Passive / -\nSeahorse Skin (Adult) [1]",
+        "desc": "Passive: Owner: Crit Resist +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5089.png"
+      },
+      {
+        "title": "Passive / -\nPerfect Dodge [1]",
+        "desc": "Passive: When the owner uses Rage, has a 50% chance to reduce all enemies' Rage Recovery by 50% for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5090.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSpeed Seahorse [2]",
+        "desc": "Passive: Owner: Speed +100, HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5088.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSeahorse Skin (Adult) [2]",
+        "desc": "Passive: At the start of the battle, the owner gains 30% Crit Resist for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5089.png"
+      },
+      {
+        "title": "Awakened Passive / -\nPerfect Dodge [2]",
+        "desc": "Passive: When the owner uses Rage, each enemy has a 75% chance to be Panicked for 2 round(s) (Panic: reduces Rage recovery from all sources by 75%)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5090.png"
+      }
+    ]
+  },
+  {
+    "name": "Seahorse (Elder)",
+    "slug": "seahorse-elder-40",
+    "url": "https://guragon.com/ocean-saga/pets/seahorse-elder-40",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-40.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-40.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Seahorse (Elder)",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1055 - 2663",
+      "Base ATK": "121.8 - 172.9",
+      "Base Defense": "2.1 - 4.2",
+      "Base HP": "844.7 - 1090.7",
+      "Base Speed": "5.9 - 6.6",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nCounterattack Seahorse [1]",
+        "desc": "Passive: Owner: ATK +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5091.png"
+      },
+      {
+        "title": "Passive / -\nSeahorse Skin (Elder) [1]",
+        "desc": "Passive: At the start of the battle, the owner gains 20% Defense Penetration for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5092.png"
+      },
+      {
+        "title": "Passive / -\nValiant [1]",
+        "desc": "Passive: When attacked (Basic Attack, Rage, passive), the owner gains 10% Crit",
+        "icon": "assets/ocean-saga/pets/skills/skill-5093.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCounterattack Seahorse [2]",
+        "desc": "Passive: Owner: ATK +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5091.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSeahorse Skin (Elder) [2]",
+        "desc": "Passive: At the start of each round, the owner increases Defense Penetration by 30% for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5092.png"
+      },
+      {
+        "title": "Awakened Passive / -\nValiant [2]",
+        "desc": "Passive: Each time damage is taken (Basic Attack, Rage, Passive), permanently increase the owner's Crit by 15%.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5093.png"
+      }
+    ]
+  },
+  {
+    "name": "Battle Octopus",
+    "slug": "battle-octopus-41",
+    "url": "https://guragon.com/ocean-saga/pets/battle-octopus-41",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-41.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-41.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Battle Octopus",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1099 - 2635",
+      "Base ATK": "121.8 - 182.8",
+      "Base Defense": "2.1 - 2.6",
+      "Base HP": "859.1 - 1011.6",
+      "Base Speed": "6 - 8.9",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nOctopus Boxing [1]",
+        "desc": "Passive: Owner: True DMG +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5097.png"
+      },
+      {
+        "title": "Passive / -\nGraceful Tentacles [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 40% Defense Penetration for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5098.png"
+      },
+      {
+        "title": "Passive / -\n8 Tentacle Punches [1]",
+        "desc": "Passive: Whenever any hero uses Rage, the owner gains 10% Crit Damage for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5099.png"
+      },
+      {
+        "title": "Awakened Passive / -\nOctopus Boxing [2]",
+        "desc": "Passive: Owner: True DMG +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5097.png"
+      },
+      {
+        "title": "Awakened Passive / -\nGraceful Tentacles [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 60% Defense Penetration for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5098.png"
+      },
+      {
+        "title": "Awakened Passive / -\n8 Tentacle Punches [2]",
+        "desc": "Passive: Whenever any hero uses Rage, the owner gains 20% Crit Damage for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5099.png"
+      }
+    ]
+  },
+  {
+    "name": "Shark",
+    "slug": "shark-42",
+    "url": "https://guragon.com/ocean-saga/pets/shark-42",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-42.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-42.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Shark",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1096 - 2772",
+      "Base ATK": "123.1 - 213.5",
+      "Base Defense": "2.2 - 3",
+      "Base HP": "869.9 - 990.3",
+      "Base Speed": "5.3 - 7.3",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nShark Jaw [1]",
+        "desc": "Passive: Owner: ATK +10%, Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5094.png"
+      },
+      {
+        "title": "Passive / -\nTrace the Trail [1]",
+        "desc": "Passive: At the start of the battle, the enemy with the highest Defense enters Stealth for 1 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5095.png"
+      },
+      {
+        "title": "Passive / -\nPassive Skill 5096",
+        "desc": "Passive: When the owner uses Rage, has a 50% chance to recover 100 Rage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5096.png"
+      },
+      {
+        "title": "Awakened Passive / -\nShark Jaw [2]",
+        "desc": "Passive: Owner: ATK +15%, Speed +150",
+        "icon": "assets/ocean-saga/pets/skills/skill-5094.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTrace the Trail [2]",
+        "desc": "Passive: At the start of the battle, the enemy with the highest Defense enters Stealth for 2 round(s) along with Silence for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5095.png"
+      },
+      {
+        "title": "Awakened Passive / -\nScent of Blood [2]",
+        "desc": "Passive: When the owner uses Rage, has a 75% chance to recover 150 Rage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5096.png"
+      }
+    ]
+  },
+  {
+    "name": "Rainbow Snail",
+    "slug": "rainbow-snail-43",
+    "url": "https://guragon.com/ocean-saga/pets/rainbow-snail-43",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-43.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-43.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Rainbow Snail",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1094 - 2634",
+      "Base ATK": "31.6 - 45.5",
+      "Base Defense": "4.3 - 6.3",
+      "Base HP": "1758.5 - 2912.6",
+      "Base Speed": "3 - 4.8",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nPlump Snail Meat [1]",
+        "desc": "Passive: Owner: Damage Reduction +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5100.png"
+      },
+      {
+        "title": "Passive / -\nHazy Snail Shell [1]",
+        "desc": "Passive: At the start of the battle, reduces the Crit of all enemies by 25% for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5101.png"
+      },
+      {
+        "title": "Passive / -\nIndestructible Shell [1]",
+        "desc": "Passive: The owner takes 30% less end-of-round damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5102.png"
+      },
+      {
+        "title": "Awakened Passive / -\nPlump Snail Meat [2]",
+        "desc": "Passive: Owner: Damage Reduction +30%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5100.png"
+      },
+      {
+        "title": "Awakened Passive / -\nHazy Snail Shell [2]",
+        "desc": "Passive: At the start of the battle, reduces the Crit of all enemies by 40% for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5101.png"
+      },
+      {
+        "title": "Awakened Passive / -\nIndestructible Shell [2]",
+        "desc": "Passive: The owner takes 45% less end-of-round damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5102.png"
+      }
+    ]
+  },
+  {
+    "name": "Boss Rabbit",
+    "slug": "boss-rabbit-44",
+    "url": "https://guragon.com/ocean-saga/pets/boss-rabbit-44",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-44.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-44.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Boss Rabbit",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1105 - 2755",
+      "Base ATK": "30.5 - 49.7",
+      "Base Defense": "4.6 - 7.8",
+      "Base HP": "1730 - 2167.6",
+      "Base Speed": "2.6 - 4.6",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nMighty Muscles [1]",
+        "desc": "Passive: Owner: HP +15%, Damage Reduction +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5103.png"
+      },
+      {
+        "title": "Passive / -\nThick Fur [1]",
+        "desc": "Passive: At the end of each round, recovers 20% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5104.png"
+      },
+      {
+        "title": "Passive / -\nTenacious [1]",
+        "desc": "Passive: The owner takes 30% less single-target damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5105.png"
+      },
+      {
+        "title": "Awakened Passive / -\nMighty Muscles [2]",
+        "desc": "Passive: Owner: HP +25%, Damage Reduction +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5103.png"
+      },
+      {
+        "title": "Awakened Passive / -\nThick Fur [2]",
+        "desc": "Passive: At the end of each round, recovers 30% Max HP",
+        "icon": "assets/ocean-saga/pets/skills/skill-5104.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTenacious [2]",
+        "desc": "Passive: The owner takes 45% less single-target damage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5105.png"
+      }
+    ]
+  },
+  {
+    "name": "Manticore",
+    "slug": "manticore-45",
+    "url": "https://guragon.com/ocean-saga/pets/manticore-45",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-45.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-45.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Manticore",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1101 - 2776",
+      "Base ATK": "125.2 - 215.5",
+      "Base Defense": "2.1 - 2.8",
+      "Base HP": "875.5 - 990.3",
+      "Base Speed": "5.4 - 7.4",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSharp Claw [1]",
+        "desc": "Passive: The owner gains 15% ATK and 30% Defense Penetration",
+        "icon": "assets/ocean-saga/pets/skills/skill-5106.png"
+      },
+      {
+        "title": "Passive / -\nSharp Jaw [1]",
+        "desc": "Passive: At the start of each round, the owner increases True DMG by 30% for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5107.png"
+      },
+      {
+        "title": "Passive / -\nCushion Meat [1]",
+        "desc": "Passive: When self uses Rage, the owner has a 30% chance to recover 100 Rage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5108.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSharp Claw [2]",
+        "desc": "Passive: The owner gains 25% ATK and 45% Defense Penetration",
+        "icon": "assets/ocean-saga/pets/skills/skill-5106.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSharp Jaw [2]",
+        "desc": "Passive: At the start of each round, the owner increases True DMG by 50% for 5 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5107.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCushion Meat [2]",
+        "desc": "Passive: When any hero uses Rage, the owner has a 50% chance to restore 100 Rage",
+        "icon": "assets/ocean-saga/pets/skills/skill-5108.png"
+      }
+    ]
+  },
+  {
+    "name": "Blue Dragon (Attack)",
+    "slug": "blue-dragon-attack-46",
+    "url": "https://guragon.com/ocean-saga/pets/blue-dragon-attack-46",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-46.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-46.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Blue Dragon (Attack)",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1376.3 - 3470",
+      "Base ATK": "156.5 - 269.4",
+      "Base Defense": "2.6 - 3.5",
+      "Base HP": "1094.4 - 1237.9",
+      "Base Speed": "6.8 - 9.3",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nDragon God Fire [1]",
+        "desc": "Passive: The owner gains 20% ATK and 5% Speed",
+        "icon": "assets/ocean-saga/pets/skills/skill-5109.png"
+      },
+      {
+        "title": "Passive / -\nDragon Scale [1]",
+        "desc": "Passive: The owner gains 20% HP and 20% End-of-Round Damage Reduction",
+        "icon": "assets/ocean-saga/pets/skills/skill-5110.png"
+      },
+      {
+        "title": "Passive / -\nDragon Power [1]",
+        "desc": "Passive: When attacking, the owner has a 25% chance to ignore the target's damage-resistance effects (immunity, immortality, etc.).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5111.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDragon God Fire [2]",
+        "desc": "Passive: The owner gains 30% ATK and 8% Speed",
+        "icon": "assets/ocean-saga/pets/skills/skill-5109.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDragon Scale [2]",
+        "desc": "Passive: The owner gains 30% HP and 30% End-of-Round Damage Reduction",
+        "icon": "assets/ocean-saga/pets/skills/skill-5110.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDragon Power [2]",
+        "desc": "Passive: When attacking, the owner has a 40% chance to ignore the target's damage-resistance effects (immunity, immortality, etc.).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5111.png"
+      }
+    ]
+  },
+  {
+    "name": "Basilisk",
+    "slug": "basilisk-47",
+    "url": "https://guragon.com/ocean-saga/pets/basilisk-47",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-47.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-47.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Basilisk",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1111 - 2786",
+      "Base ATK": "70 - 102.5",
+      "Base Defense": "2.4 - 4.2",
+      "Base HP": "870.9 - 1350.5",
+      "Base Speed": "10.9 - 12.7",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nRed Crest [1]",
+        "desc": "Passive: The owner gains 100 Speed and 10% Immunity.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5112.png"
+      },
+      {
+        "title": "Passive / -\nThick Feathers [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 100% Immunity for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5113.png"
+      },
+      {
+        "title": "Passive / -\nSharp Spur [1]",
+        "desc": "Passive: At the end of each round, remove 1 debuff(s) from the owner and permanently gain 20 Speed.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5114.png"
+      },
+      {
+        "title": "Awakened Passive / -\nRed Crest [2]",
+        "desc": "Passive: The owner gains 150 Speed and 20% Immunity.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5112.png"
+      },
+      {
+        "title": "Awakened Passive / -\nThick Feathers [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 200% Immunity for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5113.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSharp Spur [2]",
+        "desc": "Passive: At the end of each round, remove 2 debuff(s) from the owner and permanently gain 40 Speed.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5114.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Sea Turtle",
+    "slug": "red-sea-turtle-48",
+    "url": "https://guragon.com/ocean-saga/pets/red-sea-turtle-48",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-48.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-48.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Red Sea Turtle",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1121 - 2800",
+      "Base ATK": "32.5 - 50.07",
+      "Base Defense": "4.8 - 8.1",
+      "Base HP": "1750 - 2230.6",
+      "Base Speed": "2.7 - 4.7",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nHard Shell [1]",
+        "desc": "Passive: Owner: HP +15%, Direct DMG Reduction +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5115.png"
+      },
+      {
+        "title": "Passive / -\nEnergy [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 100% Crit Resist for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5116.png"
+      },
+      {
+        "title": "Passive / -\nVitality [1]",
+        "desc": "Passive: When the owner is hit by a Basic Attack, Rage or passive, reduces the attacker's ATK by 40% for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5117.png"
+      },
+      {
+        "title": "Awakened Passive / -\nHard Shell [2]",
+        "desc": "Passive: Owner: HP +25%, Direct DMG Reduction +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5115.png"
+      },
+      {
+        "title": "Awakened Passive / -\nEnergy [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 200% Crit Resist for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5116.png"
+      },
+      {
+        "title": "Awakened Passive / -\nVitality [2]",
+        "desc": "Passive: When the owner is hit by a Basic Attack, Rage or passive, reduces the attacker's ATK by 70% for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5117.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Pig King",
+    "slug": "red-pig-king-49",
+    "url": "https://guragon.com/ocean-saga/pets/red-pig-king-49",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-49.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-49.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Red Pig King",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1112 - 2787",
+      "Base ATK": "70.05 - 103",
+      "Base Defense": "2.45 - 4.25",
+      "Base HP": "871.9 - 1351.5",
+      "Base Speed": "11.1 - 12.8",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nCrown [1]",
+        "desc": "Passive: Owner: Speed +100, Crit +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5118.png"
+      },
+      {
+        "title": "Passive / -\nThick Fat [1]",
+        "desc": "Passive: At the start of the battle, grant the owner 50% Crit DMG for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5119.png"
+      },
+      {
+        "title": "Passive / -\nHealing [1]",
+        "desc": "Passive: When the owner is hit by a Basic Attack, Rage or passive, recovers 15% Max HP.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5120.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCrown [2]",
+        "desc": "Passive: Owner: Speed +150, Crit +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5118.png"
+      },
+      {
+        "title": "Awakened Passive / -\nThick Fat [2]",
+        "desc": "Passive: At the start of the battle, grant the owner 100% Crit DMG for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5119.png"
+      },
+      {
+        "title": "Awakened Passive / -\nHealing [2]",
+        "desc": "Passive: When the owner is hit by a Basic Attack, Rage or passive, recovers 25% Max HP.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5120.png"
+      }
+    ]
+  },
+  {
+    "name": "Black Star Turtle",
+    "slug": "black-star-turtle-50",
+    "url": "https://guragon.com/ocean-saga/pets/black-star-turtle-50",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-50.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-50.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Black Star Turtle",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1111 - 2786",
+      "Base ATK": "126.2 - 216.5",
+      "Base Defense": "2.2 - 2.9",
+      "Base HP": "885.5 - 1000.3",
+      "Base Speed": "5.5 - 7.5",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nIronclad [1]",
+        "desc": "Passive: Owner: ATK +15%, Immunity +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5121.png"
+      },
+      {
+        "title": "Passive / -\nBlack Fog [1]",
+        "desc": "Passive: At the start of the battle, make the owner Stealthed for 2 round(s).(Stealth: cannot be targeted, except by single-target attacks)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5122.png"
+      },
+      {
+        "title": "Passive / -\nDivine Power [1]",
+        "desc": "Passive: When an ally uses Rage, the owner gains 15% ATK for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5123.png"
+      },
+      {
+        "title": "Awakened Passive / -\nIronclad [2]",
+        "desc": "Passive: Owner: ATK +25%, Immunity +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5121.png"
+      },
+      {
+        "title": "Awakened Passive / -\nBlack Fog [2]",
+        "desc": "Passive: At the start of the battle, make the owner Stealthed for 3 round(s) and increase ATK by 100% for 2 round(s).(Stealth: cannot be targeted, except by single-target attacks)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5122.png"
+      },
+      {
+        "title": "Awakened Passive / -\nDivine Power [2]",
+        "desc": "Passive: When an ally uses Rage, the owner gains 25% ATK for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5123.png"
+      }
+    ]
+  },
+  {
+    "name": "Golden Pig King",
+    "slug": "golden-pig-king-51",
+    "url": "https://guragon.com/ocean-saga/pets/golden-pig-king-51",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-51.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-51.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Golden Pig King",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1131 - 2850",
+      "Base ATK": "33.5 - 51.07",
+      "Base Defense": "5.1 - 8.3",
+      "Base HP": "1800 - 2300.6",
+      "Base Speed": "2.9 - 4.8",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nTopaz Gem [1]",
+        "desc": "Passive: Owner: HP +15%, Damage Reduction +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5124.png"
+      },
+      {
+        "title": "Passive / -\nPassion Fruit [1]",
+        "desc": "Passive: Each time an ally is defeated, the whole team gains 20% ATK for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5125.png"
+      },
+      {
+        "title": "Passive / -\nGolden Collar [1]",
+        "desc": "Passive: At the start of each round, for every 1% of the owner's Max HP lost, increase the owner's chance to ignore damage resistance when attacking by 0,5%.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5126.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTopaz Gem [2]",
+        "desc": "Passive: Owner: HP +25%, Damage Reduction +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5124.png"
+      },
+      {
+        "title": "Awakened Passive / -\nPassion Fruit [2]",
+        "desc": "Passive: Each time an ally is defeated, the whole team gains 30% ATK for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5125.png"
+      },
+      {
+        "title": "Awakened Passive / -\nGolden Collar [2]",
+        "desc": "Passive: At the start of each round, for every 1% of the owner's Max HP lost, increase the owner's chance to ignore damage resistance when attacking by 0,75%.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5126.png"
+      }
+    ]
+  },
+  {
+    "name": "Rainbow Penguin",
+    "slug": "rainbow-penguin-52",
+    "url": "https://guragon.com/ocean-saga/pets/rainbow-penguin-52",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-52.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-52.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Rainbow Penguin",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1122 - 2817",
+      "Base ATK": "71.05 - 104",
+      "Base Defense": "2.55 - 4.35",
+      "Base HP": "872.9 - 1361.5",
+      "Base Speed": "11.5 - 13.1",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nEnergy Wave [1]",
+        "desc": "Passive: Owner: ATK +15%, HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5127.png"
+      },
+      {
+        "title": "Passive / -\nSeven-Color Whirlwind [1]",
+        "desc": "Passive: When anyone uses Rage, the whole team gains 15 Rage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5128.png"
+      },
+      {
+        "title": "Passive / -\nRare Gene [1]",
+        "desc": "Passive: The owner's attacks have a 35% chance to ignore Immortality, Immunity and Damage Resistance effects if the owner's Speed is higher than the target's.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5129.png"
+      },
+      {
+        "title": "Awakened Passive / -\nEnergy Wave [2]",
+        "desc": "Passive: Owner: ATK +25%, HP +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5127.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSeven-Color Whirlwind [2]",
+        "desc": "Passive: When anyone uses Rage, the whole team gains 15 Rage and the owner gains 10% ATK for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5128.png"
+      },
+      {
+        "title": "Awakened Passive / -\nRare Gene [2]",
+        "desc": "Passive: The owner's attacks have a 50% chance to ignore Immortality, Immunity and Damage Resistance effects if the owner's Speed is higher than the target's.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5129.png"
+      }
+    ]
+  },
+  {
+    "name": "Inuppe",
+    "slug": "inuppe-53",
+    "url": "https://guragon.com/ocean-saga/pets/inuppe-53",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-53.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-53.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Inuppe",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1115 - 2834",
+      "Base ATK": "126.5 - 217.3",
+      "Base Defense": "2.23 - 2.95",
+      "Base HP": "885.3 - 1007.3",
+      "Base Speed": "5.54 - 7.58",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nCross-Breeding [1]",
+        "desc": "Passive: Owner: ATK +15%, Defense Penetration +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5130.png"
+      },
+      {
+        "title": "Passive / -\nEvil Spirit [1]",
+        "desc": "Passive: The owner deals 50% more end-of-round damage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5131.png"
+      },
+      {
+        "title": "Passive / -\nCurse [1]",
+        "desc": "Passive: Before the owner acts, the owner gains 50% True DMG for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5132.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCross-Breeding [2]",
+        "desc": "Passive: Owner: ATK +25%, Defense Penetration +35%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5130.png"
+      },
+      {
+        "title": "Awakened Passive / -\nEvil Spirit [2]",
+        "desc": "Passive: The owner deals 100% more end-of-round damage.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5131.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCurse [2]",
+        "desc": "Passive: Before the owner acts, the owner gains 100% True DMG and 20% Crit for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5132.png"
+      }
+    ]
+  },
+  {
+    "name": "Banana Crocodile",
+    "slug": "banana-crocodile-54",
+    "url": "https://guragon.com/ocean-saga/pets/banana-crocodile-54",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-54.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-54.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Banana Crocodile",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1133 - 2848",
+      "Base ATK": "33.3 - 50.07",
+      "Base Defense": "5.3 - 8.5",
+      "Base HP": "1830 - 2317.6",
+      "Base Speed": "2.8 - 4.7",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nStrong Jaw [1]",
+        "desc": "Passive: Owner: HP +15%, Defense Penetration Resist +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5133.png"
+      },
+      {
+        "title": "Passive / -\nHorn Scale [1]",
+        "desc": "Passive: Damage the owner takes cannot exceed 35% of own Max HP.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5134.png"
+      },
+      {
+        "title": "Passive / -\nBig Tail [1]",
+        "desc": "Passive: When the owner is hit by a Basic Attack or Rage, deals True Damage equal to 10% of Max HP to the attacker (ignores damage immunity, dodge and immortality effects).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5135.png"
+      },
+      {
+        "title": "Awakened Passive / -\nStrong Jaw [2]",
+        "desc": "Passive: Owner: HP +25%, Defense Penetration Resist +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5133.png"
+      },
+      {
+        "title": "Awakened Passive / -\nHorn Scale [2]",
+        "desc": "Passive: Damage the owner takes cannot exceed 25% of own Max HP.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5134.png"
+      },
+      {
+        "title": "Awakened Passive / -\nBig Tail [2]",
+        "desc": "Passive: When the owner is hit by a Basic Attack or Rage, deals True Damage equal to 20% of Max HP to the attacker (ignores damage immunity, dodge and immortality effects).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5135.png"
+      }
+    ]
+  },
+  {
+    "name": "Kung Fu Seal",
+    "slug": "kung-fu-seal-55",
+    "url": "https://guragon.com/ocean-saga/pets/kung-fu-seal-55",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-55.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-55.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Kung Fu Seal",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1132 - 2840",
+      "Base ATK": "72.35 - 106.35",
+      "Base Defense": "2.57 - 4.38",
+      "Base HP": "870.9 - 1365.5",
+      "Base Speed": "11.6 - 13.2",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nNimble [1]",
+        "desc": "Passive: Owner: ATK +15%, Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5136.png"
+      },
+      {
+        "title": "Passive / -\nMartial Arts [1]",
+        "desc": "Passive: Each time the owner uses Rage, the owner's attack increases by 20% for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5137.png"
+      },
+      {
+        "title": "Passive / -\nTalent [1]",
+        "desc": "Passive: The owner's attacks have a 25% chance to ignore the target's per-hit damage cap effect.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5138.png"
+      },
+      {
+        "title": "Awakened Passive / -\nNimble [2]",
+        "desc": "Passive: Owner: ATK +25%, Speed +150",
+        "icon": "assets/ocean-saga/pets/skills/skill-5136.png"
+      },
+      {
+        "title": "Awakened Passive / -\nMartial Arts [2]",
+        "desc": "Passive: Each time the owner uses Rage, the owner's attack increases by 30% for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5137.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTalent [2]",
+        "desc": "Passive: The owner's attacks have a 35% chance to ignore the target's per-hit damage cap effect.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5138.png"
+      }
+    ]
+  },
+  {
+    "name": "Golden Turtle (Elder)",
+    "slug": "golden-turtle-elder-56",
+    "url": "https://guragon.com/ocean-saga/pets/golden-turtle-elder-56",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-56.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-56.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Golden Turtle (Elder)",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1130 - 2835",
+      "Base ATK": "125.5 - 215.3",
+      "Base Defense": "2.25 - 2.97",
+      "Base HP": "888.3 - 1010.3",
+      "Base Speed": "5.52 - 7.55",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nGolden Armor [1]",
+        "desc": "Passive: Owner: ATK +15%, HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5139.png"
+      },
+      {
+        "title": "Passive / -\nBlazing [1]",
+        "desc": "Passive: Each time an enemy uses Rage, restore 10% Max HP to the whole team.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5140.png"
+      },
+      {
+        "title": "Passive / -\nCore [1]",
+        "desc": "Passive: Owner: Pierce Immunity +50%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5141.png"
+      },
+      {
+        "title": "Awakened Passive / -\nGolden Armor [2]",
+        "desc": "Passive: Owner: ATK +25%, HP +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5139.png"
+      },
+      {
+        "title": "Awakened Passive / -\nBlazing [2]",
+        "desc": "Passive: Each time an enemy uses Rage, restore 20% Max HP to the whole team.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5140.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCore [2]",
+        "desc": "Passive: The owner's crowd-control effects ignore the enemy's Immunity.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5141.png"
+      }
+    ]
+  },
+  {
+    "name": "Minokoala",
+    "slug": "minokoala-57",
+    "url": "https://guragon.com/ocean-saga/pets/minokoala-57",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-57.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-57.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Minokoala",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1140 - 2862",
+      "Base ATK": "34.3 - 51.07",
+      "Base Defense": "5.5 - 8.7",
+      "Base HP": "1850 - 2357.6",
+      "Base Speed": "2.9 - 5",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nZoan Awakening [1]",
+        "desc": "Passive: Owner: HP +15%, Rage DMG Reduction +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5142.png"
+      },
+      {
+        "title": "Passive / -\nEucalyptus Leaf [1]",
+        "desc": "Passive: When the owner is hit by a Basic Attack or Rage, reduces the attacker's ATK by 30% for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5143.png"
+      },
+      {
+        "title": "Passive / -\nFerocious [1]",
+        "desc": "Passive: When the owner uses Rage, converts all base stat buffs on the enemies hit into the corresponding stat debuffs",
+        "icon": "assets/ocean-saga/pets/skills/skill-5144.png"
+      },
+      {
+        "title": "Awakened Passive / -\nZoan Awakening [2]",
+        "desc": "Passive: Owner: HP +25%, Rage DMG Reduction +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5142.png"
+      },
+      {
+        "title": "Awakened Passive / -\nEucalyptus Leaf [2]",
+        "desc": "Passive: When the owner is hit by a Basic Attack or Rage, reduces the attacker's ATK by 50% for 4 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5143.png"
+      },
+      {
+        "title": "Awakened Passive / -\nFerocious [2]",
+        "desc": "Passive: When the owner uses Rage, converts all base stat buffs on the enemies into the corresponding stat debuffs and recovers 35% Max HP for the owner.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5144.png"
+      }
+    ]
+  },
+  {
+    "name": "Nora Snake",
+    "slug": "nora-snake-58",
+    "url": "https://guragon.com/ocean-saga/pets/nora-snake-58",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-58.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-58.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Nora Snake",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1135 - 2845",
+      "Base ATK": "73.2 - 107.3",
+      "Base Defense": "2.58 - 4.39",
+      "Base HP": "871.3 - 1366.2",
+      "Base Speed": "11.7 - 13.3",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nNimble [1]",
+        "desc": "Passive: Owner: Speed +150, HP +5%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5145.png"
+      },
+      {
+        "title": "Passive / -\nSoft Body [1]",
+        "desc": "Passive: When an ally is hit by a Basic Attack or Rage, remove 1 stat-reduction effect(s) from the whole team.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5146.png"
+      },
+      {
+        "title": "Passive / -\nVenom Fang [1]",
+        "desc": "Passive: At the start of the battle, the owner becomes immune to basic control effects for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5147.png"
+      },
+      {
+        "title": "Awakened Passive / -\nNimble [2]",
+        "desc": "Passive: Owner: Speed +250, HP +10%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5145.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSoft Body [2]",
+        "desc": "Passive: When an ally is hit by a Basic Attack or Rage, remove 2 stat-reduction effect(s) from the whole team.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5146.png"
+      },
+      {
+        "title": "Awakened Passive / -\nVenom Fang [2]",
+        "desc": "Passive: At the start of the battle, the owner becomes immune to basic control effects and self-control-loss effects for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5147.png"
+      }
+    ]
+  },
+  {
+    "name": "Bepo",
+    "slug": "bepo-59",
+    "url": "https://guragon.com/ocean-saga/pets/bepo-59",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-59.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-59.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Bepo",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1140 - 2865",
+      "Base ATK": "124.5 - 214.3",
+      "Base Defense": "2.3 - 3",
+      "Base HP": "900.3 - 1050.3",
+      "Base Speed": "5.55 - 7.65",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nWhite Fur [1]",
+        "desc": "Passive: Owner: ATK +15%, HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5148.png"
+      },
+      {
+        "title": "Passive / -\nBear Kung Fu [1]",
+        "desc": "Passive: At the start of each round, create a Shield equal to 15% of own Max HP for the whole team for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5149.png"
+      },
+      {
+        "title": "Passive / -\nLively [1]",
+        "desc": "Passive: When using Rage, deals additional damage equal to 100% of own Max HP to the target",
+        "icon": "assets/ocean-saga/pets/skills/skill-5150.png"
+      },
+      {
+        "title": "Awakened Passive / -\nWhite Fur [2]",
+        "desc": "Passive: Owner: ATK +25%, HP +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5148.png"
+      },
+      {
+        "title": "Awakened Passive / -\nBear Kung Fu [2]",
+        "desc": "Passive: At the start of each round, create a Shield equal to 30% of own Max HP for the whole team for 2 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5149.png"
+      },
+      {
+        "title": "Awakened Passive / -\nLively [2]",
+        "desc": "Passive: When using Rage, deals additional damage equal to 200% of own Max HP to the target",
+        "icon": "assets/ocean-saga/pets/skills/skill-5150.png"
+      }
+    ]
+  },
+  {
+    "name": "Sea Cat",
+    "slug": "sea-cat-60",
+    "url": "https://guragon.com/ocean-saga/pets/sea-cat-60",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-60.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-60.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Sea Cat",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1140 - 2865",
+      "Base ATK": "35.5 - 52.1",
+      "Base Defense": "5.6 - 8.8",
+      "Base HP": "1840 - 2345.5",
+      "Base Speed": "3 - 5.1",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nTenacious [1]",
+        "desc": "Passive: Owner: HP +15%, Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5151.png"
+      },
+      {
+        "title": "Passive / -\nFriendly [1]",
+        "desc": "Passive: When the owner uses Rage, reduces all enemies' Rage by 25.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5152.png"
+      },
+      {
+        "title": "Passive / -\nSea Monster [1]",
+        "desc": "Passive: Owner: End-of-Round DMG Reduction +25%, Dodge +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5153.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTenacious [2]",
+        "desc": "Passive: Owner: HP +25%, Speed +200",
+        "icon": "assets/ocean-saga/pets/skills/skill-5151.png"
+      },
+      {
+        "title": "Awakened Passive / -\nFriendly [2]",
+        "desc": "Passive: When the owner uses Rage, reduces all enemies' Rage by 50.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5152.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSea Monster [2]",
+        "desc": "Passive: Owner: End-of-Round DMG Reduction +35%, Dodge +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5153.png"
+      }
+    ]
+  },
+  {
+    "name": "Minorhinoceros",
+    "slug": "minorhinoceros-61",
+    "url": "https://guragon.com/ocean-saga/pets/minorhinoceros-61",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-61.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-61.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Minorhinoceros",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1145 - 2855",
+      "Base ATK": "77.2 - 109.3",
+      "Base Defense": "2.48 - 4.29",
+      "Base HP": "871.3 - 1376.2",
+      "Base Speed": "11.2 - 12.8",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nIron Pestle [1]",
+        "desc": "Passive: Owner: ATK +15%, HP +15%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5154.png"
+      },
+      {
+        "title": "Passive / -\nFierce Wind [1]",
+        "desc": "Passive: When an ally uses Rage, self gains 15% ATK for 3 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5155.png"
+      },
+      {
+        "title": "Passive / -\nSharp Horn [1]",
+        "desc": "Passive: When the owner uses a Basic Attack or Rage, also deals direct damage that ignores Immortality equal to 200% of the ATK difference between self and the target.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5156.png"
+      },
+      {
+        "title": "Awakened Passive / -\nIron Pestle [2]",
+        "desc": "Passive: Owner: ATK +25%, HP +25%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5154.png"
+      },
+      {
+        "title": "Awakened Passive / -\nFierce Wind [2]",
+        "desc": "Passive: When an ally uses Rage, self gains 30% ATK for 5 round(s)",
+        "icon": "assets/ocean-saga/pets/skills/skill-5155.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSharp Horn [2]",
+        "desc": "Passive: When the owner uses a Basic Attack or Rage, also deals direct damage that ignores Immortality equal to 400% of the ATK difference between self and the target.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5156.png"
+      }
+    ]
+  },
+  {
+    "name": "Pappag",
+    "slug": "pappag-62",
+    "url": "https://guragon.com/ocean-saga/pets/pappag-62",
+    "rarity": "ss",
+    "type": "attack",
+    "image_local": "assets/pets/pet-62.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-62.png",
+    "type_icon_local": "assets/icons/atk.png",
+    "info": {
+      "Name": "Pappag",
+      "Type": "Attack",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1143 - 2862",
+      "Base ATK": "123.5 - 213.3",
+      "Base Defense": "2.5 - 3.2",
+      "Base HP": "950.3 - 1100.7",
+      "Base Speed": "5.85 - 7.85",
+      "Summon Shards": "50",
+      "Pet Type": "Attack",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSnowfall [1]",
+        "desc": "Passive: Owner: True DMG +25%, Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5157.png"
+      },
+      {
+        "title": "Passive / -\nCold Air [1]",
+        "desc": "Passive: At the start of the battle, increase own Max HP by 35% and True DMG by 100% for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5158.png"
+      },
+      {
+        "title": "Passive / -\nSnowball [1]",
+        "desc": "Passive: When an ally uses a Basic Attack or Rage, self removes 1 debuff(s) and gains 5% Max HP for 2 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5159.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSnowfall [2]",
+        "desc": "Passive: Owner: True DMG +50%, Speed +150",
+        "icon": "assets/ocean-saga/pets/skills/skill-5157.png"
+      },
+      {
+        "title": "Awakened Passive / -\nCold Air [2]",
+        "desc": "Passive: At the start of the battle, permanently increase own Max HP by 50% and True DMG by 150%.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5158.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSnowball [2]",
+        "desc": "Passive: When an ally uses a Basic Attack or Rage, self removes 2 debuff(s) and gains 10% Max HP for 3 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5159.png"
+      }
+    ]
+  },
+  {
+    "name": "Laboon",
+    "slug": "laboon-63",
+    "url": "https://guragon.com/ocean-saga/pets/laboon-63",
+    "rarity": "ss",
+    "type": "hp",
+    "image_local": "assets/pets/pet-63.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-63.png",
+    "type_icon_local": "assets/icons/hp.png",
+    "info": {
+      "Name": "Laboon",
+      "Type": "HP",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1150 - 2870",
+      "Base ATK": "36.5 - 53.1",
+      "Base Defense": "5.7 - 8.9",
+      "Base HP": "1850 - 2350.5",
+      "Base Speed": "3.1 - 5.2",
+      "Summon Shards": "50",
+      "Pet Type": "HP",
+      "Habitat Group": "2",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nWater Bubble [1]",
+        "desc": "Passive: Owner: HP +15%, Rage DMG +20%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5157.png"
+      },
+      {
+        "title": "Passive / -\nTide [1]",
+        "desc": "Passive: At the start of the battle, the owner gains a Shield equal to 150% of Max HP for 5 round(s).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5158.png"
+      },
+      {
+        "title": "Passive / -\nHeartfelt Wish [1]",
+        "desc": "Passive: When anyone uses Rage, the owner has a 25% chance to remove all incapacitating states and act immediately.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5159.png"
+      },
+      {
+        "title": "Awakened Passive / -\nWater Bubble [2]",
+        "desc": "Passive: Owner: HP +25%, Rage DMG +35%",
+        "icon": "assets/ocean-saga/pets/skills/skill-5157.png"
+      },
+      {
+        "title": "Awakened Passive / -\nTide [2]",
+        "desc": "Passive: At the start of the battle, the owner gains a Shield equal to 200% of Max HP and permanently gains 50% Immunity.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5158.png"
+      },
+      {
+        "title": "Awakened Passive / -\nHeartfelt Wish [2]",
+        "desc": "Passive: When anyone uses Rage, the owner gains 25% ATK for 3 round(s) with a 35% chance to remove all incapacitating states and act immediately.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5159.png"
+      }
+    ]
+  },
+  {
+    "name": "Karoo",
+    "slug": "karoo-64",
+    "url": "https://guragon.com/ocean-saga/pets/karoo-64",
+    "rarity": "ss",
+    "type": "speed",
+    "image_local": "assets/pets/pet-64.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/pets/illustrations/pet-64.png",
+    "type_icon_local": "assets/icons/spd.png",
+    "info": {
+      "Name": "Karoo",
+      "Type": "Speed",
+      "Rarity": "SS",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Growth": "1149 - 2857",
+      "Base ATK": "78.2 - 110.3",
+      "Base Defense": "3.48 - 5.29",
+      "Base HP": "872.3 - 1377.2",
+      "Base Speed": "12.2 - 13.8",
+      "Summon Shards": "50",
+      "Pet Type": "Speed",
+      "Habitat Group": "1",
+      "Source Release": "Released"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nSpeed [1]",
+        "desc": "Passive: Owner: HP +15%, Speed +100",
+        "icon": "assets/ocean-saga/pets/skills/skill-5163.png"
+      },
+      {
+        "title": "Passive / -\nFeather [1]",
+        "desc": "Passive: At the start of each round, increase the whole team's ATK by 30% for 1 round(s) if we act first, or Max HP by 30% for 1 round(s) if the enemy acts first.",
+        "icon": "assets/ocean-saga/pets/skills/skill-5164.png"
+      },
+      {
+        "title": "Passive / -\nDuck Bill [1]",
+        "desc": "Passive: After the owner uses Rage, 35% chance to gain 1 extra action(s) (up to 1 per round).",
+        "icon": "assets/ocean-saga/pets/skills/skill-5165.png"
+      },
+      {
+        "title": "Awakened Passive / -\nSpeed [2]",
+        "desc": "Passive: Owner: HP +25%, Speed +150",
+        "icon": ""
+      },
+      {
+        "title": "Awakened Passive / -\nFeather [2]",
+        "desc": "Passive: At the start of each round, increase the whole team's ATK by 50% for 2 round(s) if we act first, or Max HP by 50% for 2 round(s) if the enemy acts first.",
+        "icon": ""
+      },
+      {
+        "title": "Awakened Passive / -\nDuck Bill [2]",
+        "desc": "Passive: After the owner uses Rage, 65% chance to gain 1 extra action(s) (up to 1 per round).",
+        "icon": ""
+      }
+    ]
+  }
+]

@@ -31,7 +31,8 @@
         "description_th": "เดือดดาล: สร้างความเสียหาย (100% ATK) ศัตรู ทำให้เกิดการเผาไหม้ (48% ATK) 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hai-tac-1__235__Kartu.png"
   },
   {
     "slug": "2-pirates",
@@ -65,7 +66,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรูแบบสุ่ม 1 ตัว ศัตรูนักธนูได้รับความเสียหายเพิ่มเติม (50% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_25.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hai-tac-2__236__Kartu.png"
   },
   {
     "slug": "absalom",
@@ -119,7 +121,8 @@
         "description_th": "ติดตัว: ตนเอง: HP +10% และความเร็ว +20",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Absalom__200__Kartu.png"
   },
   {
     "slug": "ace",
@@ -183,7 +186,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติจากศัตรูที่มีค่าพลังป้องกันต่ำกว่าตนเอง ให้ตอบโต้ด้วย (180% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_240.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ace__107__Kartu.png"
   },
   {
     "slug": "ace-sabo",
@@ -247,7 +251,8 @@
         "description_th": "ติดตัว: ก่อนลงมือ มีโอกาส 50% ที่จะได้รับ 100 Rage, โอกาส 20% ที่จะได้รับ 200 Rage, โอกาส 6% ที่จะได้รับ 300 Rage",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_479.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ace-Sabo__504__Kartu.png"
   },
   {
     "slug": "ace-cerberus",
@@ -311,7 +316,8 @@
         "description_th": "ติดตัว: (ลำดับความสำคัญ) เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Fire Seed ให้กับศัตรูทั้งหมดเป็นเวลา 4 เทิร์น เมื่อตนเองได้รับความเสียหายร้ายแรง จะไม่พ่ายแพ้ แต่จะฟื้นฟู HP สูงสุด 50% จากนั้นลบล้างผลการควบคุมพื้นฐานทั้งหมดที่มีต่อตนเอง (การเปิดใช้งานสูงสุด 4 ครั้งต่อการรบ) (เมล็ดไฟ: เมื่อใดก็ตามที่ศัตรูกระทำการ มีโอกาส 75% ที่จะได้รับ 1 สแต็ก Blazing Flame จะอยู่ได้ 2 เทิร์น) (ลำดับความสำคัญ: เมื่อเริ่มทำงานเมื่อเริ่มการต่อสู้ ข้ามกลไกการเปรียบเทียบความเร็ว)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_571.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ace-Cerberus__561__Kartu.png"
   },
   {
     "slug": "akainu",
@@ -375,7 +381,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรใช้ทักษะ ตนเองจะได้รับความเสียหายจากทักษะ 20% และ Rage 30 หน่วย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Akainu__143__Kartu.png"
   },
   {
     "slug": "akainu-sakazuki",
@@ -439,7 +446,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ให้ทั้งทีมต้านทานการเจาะเกราะ 30% และต้านทานคริติคอล 30% เป็นเวลา 4 เทิร์น และสำหรับ 3 เทิร์นแรกของการต่อสู้ เมื่อได้รับความเสียหายร้ายแรง ตนเองจะไม่พ่ายแพ้และฟื้นฟู HP 75% แทน (สูงสุด 1 ครั้งต่อเทิร์น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_527.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Akainu-Sakazuki__528__Kartu.png"
   },
   {
     "slug": "alwida",
@@ -473,7 +481,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (90% ATK) หากบทบาทของศัตรูอยู่และสตันเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Alwida__228__Kartu.png"
   },
   {
     "slug": "aokiji",
@@ -537,7 +546,8 @@
         "description_th": "ติดตัว: ตนเอง: ภูมิคุ้มกัน +100%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_235.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Aokiji__140__Kartu.png"
   },
   {
     "slug": "aokiji-kuzan",
@@ -601,7 +611,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ลดความเร็วของศัตรูทั้งหมดอย่างถาวร 150; เมื่อทำการโจมตี ความเสียหายของตัวเองจะเพิ่มขึ้น 40% สำหรับแต่ละสแต็ค Frostbite ที่อยู่บนเป้าหมาย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_515.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Aokiji-Kuzan__519__Kartu.png"
   },
   {
     "slug": "apoo",
@@ -665,7 +676,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage มีโอกาส 60% ที่จะติดพิษเท่ากับ (72% ATK) เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_205.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Apoo__126__Kartu.png"
   },
   {
     "slug": "arlong",
@@ -719,7 +731,8 @@
         "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/ArLong__194__Kartu.png"
   },
   {
     "slug": "augur",
@@ -783,7 +796,8 @@
         "description_th": "ติดตัว: เพิ่มการเจาะเกราะ 40%, ATK 40% และ HP 25%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Augur__70__Kartu.png"
   },
   {
     "slug": "baby-5",
@@ -837,7 +851,8 @@
         "description_th": "ติดตัว: หากศัตรูเป็นนักสู้ เพิ่มความเสียหาย (35% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Baby-5__160__Kartu.png"
   },
   {
     "slug": "bandit",
@@ -871,7 +886,8 @@
         "description_th": "สร้างความเสียหายเท่ากับ 126% ATK ไปยังแนวหน้าของศัตรู",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bandit__237__Kartu.png"
   },
   {
     "slug": "bartolomeo",
@@ -925,7 +941,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดดาเมจแท้ (True DMG)ของศัตรูลง 9% เป็นเวลา 3 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bartolomeo__187__Kartu.png"
   },
   {
     "slug": "bartolomeo-wano",
@@ -989,7 +1006,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่ฮีโร่ศัตรูใช้ Rage ได้รับพลังป้องกัน 20% และความเสียหายคริติคอล 20% เป็นเวลา 4 เทิร์น ทั้งทีมจะได้รับค่าต้านทานการเจาะเกราะ 20% เป็นเวลา 4 เทิร์น และมีโอกาส 100% ที่จะสร้างเกราะป้องกันที่บล็อกความเสียหาย 1 ครั้งสำหรับตนเองเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_535.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bartolomeo-Wano__534__Kartu.png"
   },
   {
     "slug": "basil-hawkins",
@@ -1053,7 +1071,8 @@
         "description_th": "ติดตัว: (ลำดับความสำคัญ) เมื่อเริ่มการต่อสู้ ค้นหาศัตรูแบบสุ่มที่จะกลายเป็นแพะรับบาปเป็นเวลา 4 เทิร์น (แพะรับบาป: เมื่อผู้สร้าง Mark ถูกโจมตี รับความเสียหาย 90% ไปแทนที่ (ไม่รวม DMG เมื่อจบเทิร์น) เมื่อกำจัดแพะรับบาปได้ มีโอกาส 75% ที่จะพบแพะรับบาปตัวใหม่ ค้นหาได้สูงสุด 2 ครั้งต่อการต่อสู้ ไม่ซ้อนกันและไม่สามารถลบออกได้) (ลำดับความสำคัญ: เมื่อเริ่มทำงานเมื่อเริ่มการต่อสู้ ข้ามกลไกการเปรียบเทียบความเร็ว)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_583.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Basil-Hawkins__570__Kartu.png"
   },
   {
     "slug": "bellamy",
@@ -1097,7 +1116,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ มีโอกาส 30% ที่จะตอบโต้ สร้างความเสียหาย (67% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bellamy__192__Kartu.png"
   },
   {
     "slug": "benn-beckman",
@@ -1161,7 +1181,8 @@
         "description_th": "ติดตัว: เมื่อใดก็ตามที่ใครก็ตามใช้ Rage ในการต่อสู้ สร้างความเสียหาย (200% ATK) กับศัตรู 3 ตัวที่มี HP ต่ำสุด และมีโอกาส 50% ที่จะโจมตีจุดอ่อนของเป้าหมาย เพื่อสร้างความเสียหายเพิ่มเติม 100% ที่เพิ่งจัดการ",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Benn-Beckman__399__Kartu.png"
   },
   {
     "slug": "bepo",
@@ -1225,7 +1246,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะสร้างพิษเท่ากับ (125% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bepo__124__Kartu.png"
   },
   {
     "slug": "big-mom",
@@ -1289,7 +1311,8 @@
         "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะสร้างความเสียหายโดยตรงเท่ากับ 5% ของ HP สูงสุดของตนเอง ต่อศัตรูแบบสุ่ม 2 ตัว โดยมีโอกาส 25% ที่จะทำให้เป้าหมายกลายเป็นหินหรือสตันเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_355.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Big-Mom__387__Kartu.png"
   },
   {
     "slug": "black-cage-hina",
@@ -1353,7 +1376,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มการลดความเสียหายของตัวเองอย่างถาวร 25%; ความเสียหายที่ได้รับในแต่ละครั้งไม่เกิน 30% ของ HP สูงสุดของตัวเอง (ไม่รวมความเสียหายเมื่อจบเทิร์น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_623.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Black-Cage-Hina__600__Kartu.png"
   },
   {
     "slug": "black-maria",
@@ -1417,7 +1441,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น พันธมิตรทั้งหมดจะได้รับเอฟเฟกต์การซ่อนตัวเป็นเวลา 1 เทิร์น เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage ลดความเสียหายที่ได้รับ 70% หากผู้โจมตีมี DEF ต่ำกว่าตนเอง โดยมีโอกาส 65% ที่จะติดเอฟเฟกต์ Venom กับผู้โจมตีเป็นเวลา 2 เทิร์น (ล่องหน: ไม่สามารถตกเป็นเป้าหมายได้ยกเว้นโดยความเสียหายต่อเป้าหมายเดียว เอฟเฟกต์นี้จะไร้ผลหากตนเองเป็นเพียงคนเดียวที่ยังมีชีวิตอยู่หรือเพื่อนร่วมทีมทั้งหมดมีสถานะนี้)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Black-Maria__603__Kartu.png"
   },
   {
     "slug": "blackbeard",
@@ -1481,7 +1506,8 @@
         "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 50% ฟื้นฟู 300 Rage และ 50% HP สูงสุด และได้รับความเสียหายทักษะ 300% เป็นเวลา 3 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_315.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blackbeard__384__Kartu.png"
   },
   {
     "slug": "blackbeard-yonko",
@@ -1545,7 +1571,8 @@
         "description_th": "ติดตัว: ความเสียหายที่ทำกับศัตรูที่มี ATK ปัจจุบันต่ำกว่าตัวเองจะเพิ่มขึ้น 200% โดยมีโอกาส 40% ที่จะเพิกเฉยต่อความเสียหายและเอฟเฟกต์ที่พวกเขาสร้าง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_551.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blackbeard-Yonko__546__Kartu.png"
   },
   {
     "slug": "blamenco",
@@ -1609,7 +1636,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะรักษาพันธมิตร 1 คนแบบสุ่มเท่ากับ (90% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blamenco__157__Kartu.png"
   },
   {
     "slug": "blueno",
@@ -1663,7 +1691,8 @@
         "description_th": "ติดตัว: เมื่อได้รับคริติคอล มีโอกาส 40% ที่จะทำให้เป้าหมายนั้นมึนงง 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blueno__183__Kartu.png"
   },
   {
     "slug": "boa-lilith",
@@ -1727,7 +1756,8 @@
         "description_th": "ติดตัว: เมื่อใช้อัลติเมท ฟื้นฟู 75 Rage ให้กับตัวเอง และมีโอกาส 80% ที่จะติดเครื่องหมาย Believer คงอยู่ 2 เทิร์นกับศัตรูทั้งหมด (ผู้ศรัทธา: เมื่อศัตรูที่มีเครื่องหมายนี้สร้างความเสียหายให้กับผู้สร้างเครื่องหมาย ความเสียหายที่สร้างทั้งหมดจะถูกแปลงเป็นการรักษา หากภูมิคุ้มกันของเป้าหมายสูงกว่าตนเอง เอฟเฟกต์นี้จะถือเป็นโมฆะ)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_503.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Boa-Lilith__516__Kartu.png"
   },
   {
     "slug": "bonney",
@@ -1791,7 +1821,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจาก Rage และการโจมตีปกติ จะรักษาตัวเองเท่ากับ (75% ATK) และลด Defense Break ของศัตรูลง 25% เป็นเวลา 2 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bonney__127__Kartu.png"
   },
   {
     "slug": "bonney-egghead",
@@ -1855,7 +1886,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่ม ATK ของตัวเอง 50% เป็นเวลา 2 เทิร์น และมีโอกาส 65% ที่จะได้รับเอฟเฟกต์แบบสุ่ม ทำลายไม่ได้ เป็นเวลา 1 เทิร์น หรือ Sun God Simulation คงอยู่ 2 เทิร์น หรือรับทั้งหมด 2 เทิร์น (Sun God Simulation: สะท้อนดีบัฟทั้งหมดที่มุ่งเป้าไปที่ตนเอง) (ทำลายไม่ได้: ต้านทานความเสียหายจากทุกแหล่งโดยสมบูรณ์)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_643.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bonney-Egghead__615__Kartu.png"
   },
   {
     "slug": "borsalino-kizaru",
@@ -1919,7 +1951,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ พันธมิตรในแถวเดียวกันจะมีภูมิคุ้มกันต่อสภาวะสูญเสียการควบคุมตนเองอย่างถาวร ในขณะที่ตัวเองยังมีชีวิตอยู่ ฮีโร่ 2 คน \"อาคาอินุ ซาคาซึกิ\" และ \"อาโอคิจิ คุซัน\" ก็ไม่สามารถเอาชนะได้ เมื่อสิ้นสุดแต่ละเทิร์น สำหรับแต่ละเอฟเฟกต์ Dazzle ที่มีอยู่กับศัตรู เพิ่มตนเองและฮีโร่ 2 ตัวอย่างถาวร \"อาคาอินุ ซาคาซึกิ\" และ \"อาโอกิจิ คุซัน\" เป็น ATK 4% และ HP สูงสุด 4% สูงสุดเป็น ATK 40% และ HP สูงสุด 40%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_639.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Borsalino-Kizaru__612__Kartu.png"
   },
   {
     "slug": "brook",
@@ -1983,7 +2016,8 @@
         "description_th": "ติดตัว: การโจมตีปกติเพิ่มความเสียหายคริติคอล 21%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook__156__Kartu.png"
   },
   {
     "slug": "brook-egghead",
@@ -2047,7 +2081,8 @@
         "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ เมื่อตนเองได้รับความเสียหายที่ไม่สำคัญ ก็จะไม่ถูกพ่ายแพ้ และพันธมิตรที่ได้รับความเสียหายที่ไม่สำคัญจะได้รับความเสียหายลดลง 40% การโจมตีคริติคอลทั้งหมดของตัวเองจะสร้างความเสียหายสามเท่า",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook-Egghead__636__Kartu.png"
   },
   {
     "slug": "brook-n-w",
@@ -2111,7 +2146,8 @@
         "description_th": "ติดตัว: ฮีลตัวเองเมื่อได้รับความเสียหายจากค่า Rage (250% ATK) และเพิ่มความเสียหายทักษะของตัวเอง 25% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_272.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook-N-W__307__Kartu.png"
   },
   {
     "slug": "brook-wano",
@@ -2175,7 +2211,8 @@
         "description_th": "เมื่อเริ่มเทิร์นคี่ บรู๊คได้รับดาเมจแท้ (True DMG)เพิ่มขึ้น 40% เป็นเวลา 4 เทิร์น สำหรับ 1 เทิร์น แต่ละความเสียหายที่เขาได้รับจะถูกจำกัดไว้ที่ 30% ของ HP สูงสุด ไม่รวมความเสียหายเมื่อจบเทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_499.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook-Wano__498__Kartu.png"
   },
   {
     "slug": "buchi",
@@ -2219,7 +2256,8 @@
         "description_th": "ติดตัว: ตนเอง: ป้องกัน +16%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Buchi__220__Kartu.png"
   },
   {
     "slug": "buggy",
@@ -2263,7 +2301,8 @@
         "description_th": "ติดตัว: การโจมตีปกติรักษาตัวเองเท่ากับ (20% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Buggy__203__Kartu.png"
   },
   {
     "slug": "bullet",
@@ -2327,7 +2366,8 @@
         "description_th": "ติดตัว: เมื่อใดก็ตามที่ใช้ทักษะค่า Rageในการต่อสู้ (ไม่รวมตัวเอง) จะได้รับคริติคอล 10% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_463.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bullet__489__Kartu.png"
   },
   {
     "slug": "burgess",
@@ -2391,7 +2431,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะรักษาตัวเอง (440% ATK) 3 เทิร์น (เพียง 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_252.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Burgess__71__Kartu.png"
   },
   {
     "slug": "cabaji",
@@ -2425,7 +2466,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (171% ATK) ศัตรูที่มี HP ต่ำสุด",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cabaji__222__Kartu.png"
   },
   {
     "slug": "caesar",
@@ -2489,7 +2531,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดการเจาะป้องกันลง 15% และทำให้ศัตรูติดพิษเท่ากับ (50% ATK) เป็นเวลา 6 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Caesar__123__Kartu.png"
   },
   {
     "slug": "califa",
@@ -2553,7 +2596,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ทำเครื่องหมายคริติคอลทีมศัตรูทันที เครื่องหมายคริติคอล: เมื่อพันธมิตรได้รับการโจมตีแบบคริติคอล สร้างความเสียหายเพิ่มเติม (55% ATK) (เพียง 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Califa__182__Kartu.png"
   },
   {
     "slug": "cannoneer",
@@ -2587,7 +2631,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (126% ATK) ศัตรูแนวหน้า",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_717.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cannoneer__240__Kartu.png"
   },
   {
     "slug": "capone-bege",
@@ -2651,7 +2696,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรใช้ Rage ป้อมปราการจะมีโอกาส 50% ที่จะโจมตีทีมศัตรู สร้างความเสียหายทั้งหมดเท่ากับ 50% ของ HP สูงสุด โดยแบ่งเท่า ๆ กันระหว่างฮีโร่ศัตรูที่รอดชีวิต (ความเสียหายรวมไม่เกิน (2000% ATK) ด้วยตนเอง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_379.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Capone-Bege__432__Kartu.png"
   },
   {
     "slug": "carina",
@@ -2715,7 +2761,8 @@
         "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น สำหรับฮีโร่ศัตรูแต่ละตัวที่กลายเป็นหิน ตัวเองจะได้รับความเร็ว 50 หน่วยเป็นเวลา 2 เทิร์น และฟื้นฟู 50 Rage",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_293.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Carina__360__Kartu.png"
   },
   {
     "slug": "carrot",
@@ -2779,7 +2826,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% ทั้งทีมจะได้รับ 50 Rage (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Carrot__375__Kartu.png"
   },
   {
     "slug": "carrot-sulong",
@@ -2843,7 +2891,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น แปลง 90% ของ HP ปัจจุบันเป็น Moonlight Shield เป็นเวลา 5 เทิร์น (Moonlight Shield: ขณะที่มีอยู่ จะได้รับลด DMG โดยตรง 65% และเมื่อพังจะสร้าง True DMG เท่ากับ 300% ของมูลค่าของ Moonlight Shield ให้กับผู้โจมตี ซ้อนกันได้ หากหักด้วย DMG เมื่อจบเทิร์นหรือหายไปเอง จะไม่สร้างความเสียหาย)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_547.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Carrot-Sulong__543__Kartu.png"
   },
   {
     "slug": "cavendish",
@@ -2897,7 +2946,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 40% ที่จะเผาไหม้เท่ากับ (37,5% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cavendish__173__Kartu.png"
   },
   {
     "slug": "chaka",
@@ -2941,7 +2991,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 80% ที่จะรักษาตัวเองเท่ากับ (25% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chaka__209__Kartu.png"
   },
   {
     "slug": "chopper",
@@ -3005,7 +3056,8 @@
         "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 20% และ HP 15%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper__176__Kartu.png"
   },
   {
     "slug": "chopper-g-sinh",
@@ -3069,7 +3121,8 @@
         "description_th": "ติดตัว: การโจมตีปกติ สร้าง 150% ATK ต่อศัตรู 3 ตัวที่มี ATK สูงสุด ลดดาเมจแท้ (True DMG)ของเป้าหมายลง 35% เป็นเวลา 3 เทิร์น และมอบ 50 SPD ให้กับพันธมิตรฝั่งเรา 50 SPD เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_443.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper-G-Sinh__462__Kartu.png"
   },
   {
     "slug": "chopper-n-w",
@@ -3133,7 +3186,8 @@
         "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 50% ให้คัดลอก (20% ATK) ของศัตรูทั้งหมดทันทีเป็นเวลา 3 เทิร์น ฟื้นฟู Rage 100 ด้วยตนเอง และลบดีบัฟทั้งหมด (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_301.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper-N-W__297__Kartu.png"
   },
   {
     "slug": "chopper-wano",
@@ -3197,7 +3251,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรใช้ทักษะค่า Rage มีโอกาส 60% ที่จะเรียกใช้ทักษะค่า Rageของตัวเอง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_587.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper-Wano__573__Kartu.png"
   },
   {
     "slug": "chuu",
@@ -3231,7 +3286,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (190% ATK) สุ่มศัตรู 1 ตัวในแนวหลัง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_17.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chuu__216__Kartu.png"
   },
   {
     "slug": "cracker",
@@ -3295,7 +3351,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น มีโอกาส 30% ที่จะชำระล้างพันธมิตรแบบสุ่ม 2 ตัว (ชำระล้าง: ลบดีบัฟทั้งหมด) ตนเองมีโอกาส 50% ที่จะชำระล้างตัวเอง และโอกาส 45% ที่จะได้รับ 200 Rage",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_375.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cracker__429__Kartu.png"
   },
   {
     "slug": "crocodile",
@@ -3359,7 +3416,8 @@
         "description_th": "ติดตัว: เมื่อตาย จะฟื้นคืนชีพทันทีด้วย HP 100% (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_168.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Crocodile__142__Kartu.png"
   },
   {
     "slug": "dalmatian",
@@ -3423,7 +3481,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ได้รับการลดความเสียหาย 24% เป็นเวลา 4 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Dalmatian__169__Kartu.png"
   },
   {
     "slug": "dalton",
@@ -3457,7 +3516,8 @@
         "description_th": "โกรธ: สร้างความเสียหาย (90% ATK) ศัตรู 1 ตัวแบบสุ่ม และแช่แข็งเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_27.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Dalton__214__Kartu.png"
   },
   {
     "slug": "decken",
@@ -3511,7 +3571,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ มีโอกาส 70% ที่จะตอบโต้ด้วย (75% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Decken__167__Kartu.png"
   },
   {
     "slug": "diamante",
@@ -3565,7 +3626,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ โอกาส 50% ที่จะรักษาตัวเองเท่ากับ (55% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Diamante__180__Kartu.png"
   },
   {
     "slug": "doc-q",
@@ -3629,7 +3691,8 @@
         "description_th": "ติดตัว: เมื่อ HP ของตัวเองลดลงต่ำกว่า 50% มีโอกาส 30% ที่จะทำให้ทีมศัตรูกลายเป็นหินทันที 2 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_120.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Doc-Q__66__Kartu.png"
   },
   {
     "slug": "doflamingo",
@@ -3693,7 +3756,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% ตัวเองจะได้รับการลดความเสียหาย 50% และ ATK 100% เป็นเวลา 5 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Doflamingo__131__Kartu.png"
   },
   {
     "slug": "doublefinger",
@@ -3737,7 +3801,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 20% ที่จะเงียบเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Doublefinger__211__Kartu.png"
   },
   {
     "slug": "drake",
@@ -3801,7 +3866,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (130% ATK) ศัตรูที่มี HP ต่ำสุด และรักษาตัวเองด้วย (45% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Drake__112__Kartu.png"
   },
   {
     "slug": "edward-newgate",
@@ -3865,7 +3931,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง Barrier Shield เท่ากับ 35% ของ HP สูงสุดเป็นเวลา 2 เทิร์นกับ 2 พันธมิตรที่มี HP ต่ำที่สุด (ยกเว้นตัวเอง) จากนั้นลบเอฟเฟกต์ทั้งหมดจากการซ่อนตัวของฮีโร่ศัตรูทั้งหมด ศัตรูที่ลบเอฟเฟกต์การซ่อนตัวออกจะสตัน 1 เทิร์นด้วย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_599.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Edward-Newgate__582__Kartu.png"
   },
   {
     "slug": "enel",
@@ -3929,7 +3996,8 @@
         "description_th": "ติดตัว: เมื่อตาย สร้างความเสียหายให้กับทีมศัตรูเท่ากับ (140% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_204.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Enel__74__Kartu.png"
   },
   {
     "slug": "franky",
@@ -3983,7 +4051,8 @@
         "description_th": "ติดตัว: เพิ่มบล็อกตัวเอง 15%, ATK 15% และความเร็ว 30",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_189.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Franky__166__Kartu.png"
   },
   {
     "slug": "franky-s",
@@ -4047,7 +4116,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีด้วยค่า Rageและการโจมตีปกติ มีโอกาส 90% ที่จะเผาไหม้เท่ากับ (120% ATK) เป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Franky-S__110__Kartu.png"
   },
   {
     "slug": "franky-n-w",
@@ -4111,7 +4181,8 @@
         "description_th": "ติดตัว: เมื่อตัวเองบล็อกการโจมตี จะรักษา 30% ของความเสียหายที่เพิ่งได้รับ ตอบโต้ด้วย (110% ATK) และทำให้เลือดออก (200% ATK) 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_276.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Franky-N-W__316__Kartu.png"
   },
   {
     "slug": "fujitora",
@@ -4175,7 +4246,8 @@
         "description_th": "ติดตัว: ตนเอง: HP +40%, ATK +20% และ DMG ทักษะ +37,5%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_233.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Fujitora__104__Kartu.png"
   },
   {
     "slug": "fukuro",
@@ -4229,7 +4301,8 @@
         "description_th": "ติดตัว: เมื่อโจมตีคริติคอล จะรักษาตัวเองเท่ากับ (80% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Fukuro__179__Kartu.png"
   },
   {
     "slug": "garp",
@@ -4293,7 +4366,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ตอบโต้ด้วย (200% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Garp__105__Kartu.png"
   },
   {
     "slug": "gin",
@@ -4337,7 +4411,8 @@
         "description_th": "ติดตัว: ตนเอง: ป้องกัน +16%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gin__224__Kartu.png"
   },
   {
     "slug": "gladius",
@@ -4401,7 +4476,8 @@
         "description_th": "ติดตัว: หลังจากตาย เพิ่ม (27% ATK) ทั้งทีมเป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gladius__171__Kartu.png"
   },
   {
     "slug": "gol-d-roger",
@@ -4465,7 +4541,8 @@
         "description_th": "ติดตัว: ภูมิคุ้มกันต่อเอฟเฟกต์ที่ปิดการใช้งานติดตัว เมื่อโจมตี สำหรับแต่ละเอฟเฟกต์เพิ่มสถานะที่ได้รับ ความเสียหายที่สร้างจะเพิ่มขึ้น 15% เมื่อถูกโจมตี หากมีพันธมิตรมากกว่า 3 ตัวที่ยังมีชีวิตอยู่ จะไม่สามารถเอาชนะตนเองได้",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_631.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gol-D-Roger__606__Kartu.png"
   },
   {
     "slug": "golden-tesoro",
@@ -4529,7 +4606,8 @@
         "description_th": "ติดตัว: แต่ละครั้งที่ถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะได้รับเกราะทองคำ 1 สแต็ก จากนั้นสร้างดาเมจแท้ (True DMG)เท่ากับ 7% ของ HP สูงสุด (สูงสุด 1500% ATK) ของตัวเองต่อศัตรูทั้งหมด (เกราะสีทอง: แต่ละสแต็กจะลด% ความเสียหายตาม HP ทั้งหมดที่สร้างได้ 10% โดยสามารถซ้อนได้สูงสุด 6 สแต็ก และไม่สามารถลบออกได้)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Golden-Tesoro__567__Kartu.png"
   },
   {
     "slug": "gunner",
@@ -4563,7 +4641,8 @@
         "description_th": "โกรธ: สร้างความเสียหาย (100% ATK) ศัตรูและทำให้เลือดออก (48% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_696.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gunner__239__Kartu.png"
   },
   {
     "slug": "hacchan",
@@ -4607,7 +4686,8 @@
         "description_th": "ติดตัว: ตนเอง: คริติคอล +10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hacchan__223__Kartu.png"
   },
   {
     "slug": "hancock",
@@ -4671,7 +4751,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับ (180% ATK) ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_158.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hancock__149__Kartu.png"
   },
   {
     "slug": "hawkins",
@@ -4735,7 +4816,8 @@
         "description_th": "ติดตัว: จากเทิร์นที่ 4 ตัวเองได้รับคริติคอล 60% และความเสียหายคริติคอล 100%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_736.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hawkins__91__Kartu.png"
   },
   {
     "slug": "helmeppo",
@@ -4789,7 +4871,8 @@
         "description_th": "ติดตัว: เมื่อโจมตีปกติ จะรักษาตัวเองเท่ากับ (35% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Helmeppo__163__Kartu.png"
   },
   {
     "slug": "hero-koby",
@@ -4853,7 +4936,8 @@
         "description_th": "ติดตัว: มีโอกาส 60% ที่จะหลบเลี่ยงความเสียหาย และเพิ่มการลดความเสียหายจากการโจมตีปกติ 80%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_647.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hero-Koby__618__Kartu.png"
   },
   {
     "slug": "hidden-black-sanji",
@@ -4917,7 +5001,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น รับ 1 โล่เท่ากับ 500% ATK เป็นเวลา 3 เทิร์น ทุกครั้งที่ศัตรูถูกโจมตีจากฝั่งเรา (Normal, Rage, Passive) มีโอกาส 50% ที่จะได้รับ Black Flame พิเศษ 1 สแต็ค 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_467.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hidden-Black-Sanji__474__Kartu.png"
   },
   {
     "slug": "hina",
@@ -4981,7 +5066,8 @@
         "description_th": "ติดตัว: หลังจากตาย ศัตรูแต่ละคนมีโอกาส 10% ที่จะถูกแช่แข็งเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hina__165__Kartu.png"
   },
   {
     "slug": "hogback",
@@ -5035,7 +5121,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะลดศัตรู (5% ATK) เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hogback__199__Kartu.png"
   },
   {
     "slug": "hordy",
@@ -5099,7 +5186,8 @@
         "description_th": "ติดตัว: การโจมตีปกติเพิ่ม 35% ทักษะ ATK และ 6% True DMG เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_126.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hordy__191__Kartu.png"
   },
   {
     "slug": "ichiji",
@@ -5163,7 +5251,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่ศัตรูบล็อกการโจมตีจากตนเองหรือพันธมิตร จะได้รับความแม่นยำ 15% และการเจาะเกราะ 15% เป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_351.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ichiji__366__Kartu.png"
   },
   {
     "slug": "inazuma",
@@ -5227,7 +5316,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 80% ที่จะลดคริติคอลของศัตรูลง 15% และเพิ่มของตัวเอง (25% ATK) เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_164.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Inazuma__94__Kartu.png"
   },
   {
     "slug": "inuarashi",
@@ -5291,7 +5381,8 @@
         "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหาย (100% ATK) ให้กับศัตรูแบบสุ่ม 3 ตัว โดยมีโอกาส 70% ที่จะสร้าง 1 สแต็คการเผาไฟฟ้า และมีโอกาส 40% ที่ทำให้เป้าหมายมึนงง 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_387.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Inuarashi__438__Kartu.png"
   },
   {
     "slug": "ivankov",
@@ -5355,7 +5446,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่ศัตรูตาย จะรักษาตัวเองเท่ากับ (180% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ivankov__106__Kartu.png"
   },
   {
     "slug": "izo",
@@ -5419,7 +5511,8 @@
         "description_th": "ติดตัว: ศัตรูที่ติดพิษจะได้รับความเสียหายเพิ่มเติม (160% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_171.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Izo__130__Kartu.png"
   },
   {
     "slug": "jabra",
@@ -5473,7 +5566,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage จะได้รับความเสียหายทักษะ 35% เป็นเวลา 2 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jabra__177__Kartu.png"
   },
   {
     "slug": "jack",
@@ -5537,7 +5631,8 @@
         "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติและค่า Rage จะฟื้นฟู HP สูงสุด 3% มีโอกาส 30% ที่จะลบเครื่องหมายดีบัฟ 1 อันออกจากตนเอง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_363.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jack__423__Kartu.png"
   },
   {
     "slug": "jango",
@@ -5581,7 +5676,8 @@
         "description_th": "การโจมตีปกติจะสร้างความเสียหาย 50% ให้กับแนวหลังของศัตรู",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jango__225__Kartu.png"
   },
   {
     "slug": "jinbe",
@@ -5645,7 +5741,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% จะรักษาทีมของเราเป็น (135% ATK) (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jinbe__86__Kartu.png"
   },
   {
     "slug": "jinbe-wano",
@@ -5709,7 +5806,8 @@
         "description_th": "ติดตัว: แต่ละครั้งที่ถูกโจมตีด้วยการโจมตีปกติ ค่า Rage หรือทักษะติดตัว จะได้รับพลังป้องกัน 40% และความต้านทานคริติคอล 15% อย่างถาวร",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_483.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jinbe-Wano__480__Kartu.png"
   },
   {
     "slug": "jozu",
@@ -5773,7 +5871,8 @@
         "description_th": "ติดตัว: เมื่อ HP ของตัวเองลดลงต่ำกว่า 50% จะทำให้ศัตรู 1 ตัวในแนวหลังติดสถานะเลือดออกทันที (200% ATK) เป็นเวลา 4 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jozu__75__Kartu.png"
   },
   {
     "slug": "kaido",
@@ -5837,7 +5936,8 @@
         "description_th": "ติดตัว: เมื่อตนเองถูกโจมตี (รวมถึงการโจมตีปกติหรือค่า Rage) จะสร้างความเสียหาย (200% ATK) บวกกับความเสียหายโดยตรงเท่ากับ 15% HP สูงสุดของตัวเอง (สูงสุด 1800% ATK) กับศัตรูที่เพิ่งโจมตี นอกจากนี้ มีโอกาส 65% ที่จะสร้างอาฟเตอร์ช็อกเพิ่มอีก 1 เทิร์นด้วยความเสียหายเท่ากับ 50% DMG ที่เพิ่งสร้าง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_407.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kaido__408__Kartu.png"
   },
   {
     "slug": "kaido-hybrid",
@@ -5901,7 +6001,8 @@
         "description_th": "ติดตัว: ภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐาน และลดความเสียหายที่ได้รับเมื่อจบเทิร์นลง 60% เมื่อเริ่มแต่ละเทิร์น ได้รับ 1 สแต็ค Dragon Seal และมีโอกาส 25% ที่จะได้รับ 1 สแต็ค Dragon Seal",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_511.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kaido-Hybrid__495__Kartu.png"
   },
   {
     "slug": "kaku",
@@ -5955,7 +6056,8 @@
         "description_th": "ติดตัว: เมื่อได้รับการโจมตีคริติคอล จะรักษาตัวเองเท่ากับ 50% ของ ATK ของศัตรู",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kaku__172__Kartu.png"
   },
   {
     "slug": "karasu",
@@ -6019,7 +6121,8 @@
         "description_th": "ติดตัว: ทริกเกอร์หนึ่งครั้งต่อการต่อสู้: เมื่อ HP ลดลงต่ำกว่า 80% ลบเอฟเฟกต์และดีบัฟทั้งหมดออกจากตัวเอง และสร้าง Coal Dust 1 สแต็คใส่ศัตรูทั้งหมด จากนั้นได้รับเอฟเฟกต์ Indestructible นาน 1 เทิร์น โดยมีโอกาส 50% ที่จะได้รับ Indestructible นาน 2 เทิร์น (ทำลายไม่ได้: ต้านทานความเสียหายทั้งหมด ไม่สามารถลบออกได้)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_559.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Karasu__552__Kartu.png"
   },
   {
     "slug": "katakuri",
@@ -6083,7 +6186,8 @@
         "description_th": "ติดตัว: มีโอกาส 40% ที่จะลบล้างความเสียหายที่ได้รับ (ยกเว้น DMG เมื่อจบเทิร์น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_335.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Katakuri__414__Kartu.png"
   },
   {
     "slug": "kid",
@@ -6147,7 +6251,8 @@
         "description_th": "ตอบโต้ 200% ATK หลังจากได้รับความเสียหายจากทักษะ Rage หรือการโจมตีปกติ",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kid__108__Kartu.png"
   },
   {
     "slug": "kid-wano",
@@ -6211,7 +6316,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage สร้างความเสียหาย 200% ให้กับศัตรูแบบสุ่ม 3 ตัว ใช้งานเลือดออก 1 สแต็ก สร้างความเสียหายเท่ากับ 350% ATK คงอยู่ 5 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_415.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kid-Wano__450__Kartu.png"
   },
   {
     "slug": "killer",
@@ -6275,7 +6381,8 @@
         "description_th": "ติดตัว: การโจมตีปกติกำหนดเป้าหมายศัตรูที่มี HP ต่ำสุดและสร้างความเสียหาย (120% ATK) และคัดลอก (15% ATK) เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Killer__92__Kartu.png"
   },
   {
     "slug": "kin-emon",
@@ -6339,7 +6446,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (200% ATK) กับศัตรู 3 ตัวที่มี ATK สูงสุด เพิ่ม True DMG ของตัวเอง 75% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_359.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kin-emon__420__Kartu.png"
   },
   {
     "slug": "king",
@@ -6403,7 +6511,8 @@
         "description_th": "ติดตัว: เมื่อตนเองถูกโจมตี (รวมถึงการโจมตีปกติและค่า Rage) จะสร้างความเสียหาย (100% ATK) บวก 1 สแต็คของการเผาไหม้เท่ากับ 25% ของ HP สูงสุดของศัตรู (สูงสุด (1000% ATK) ต่อสแต็คการเผาไหม้) เป็นเวลา 3 เทิร์นกับศัตรูแบบสุ่ม 3 ตัว และรักษา 5% ของ HP สูงสุดของตัวเอง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_391.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/King__441__Kartu.png"
   },
   {
     "slug": "kizaru",
@@ -6467,7 +6576,8 @@
         "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหาย (130% ATK) ศัตรูแนวหลัง 1 ตัว และลดค่าค่า Rage 50 หน่วย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kizaru__150__Kartu.png"
   },
   {
     "slug": "koby",
@@ -6521,7 +6631,8 @@
         "description_th": "ติดตัว: ตนเอง: HP +40%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Koby__154__Kartu.png"
   },
   {
     "slug": "kozuki-hiyori",
@@ -6585,7 +6696,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรพ่ายแพ้ สังเวยตัวเอง 50% ของ HP ปัจจุบันเพื่อชุบชีวิตพันธมิตรนั้นด้วย HP สูงสุด 75% ทำให้พวกเขาได้รับ Rage 75 และ ATK 40% เป็นเวลา 2 เทิร์น (ฟื้นคืนชีพได้มากสุด 6 ครั้งต่อการต่อสู้)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_519.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kozuki-Hiyori__522__Kartu.png"
   },
   {
     "slug": "krieg",
@@ -6639,7 +6751,8 @@
         "description_th": "ติดตัว: สำหรับการโจมตีปกติ มีโอกาส 25% ที่จะลดพลังป้องกันของศัตรูลง 20% และเพิ่มพลังป้องกันของตัวเอง 20% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_201.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Krieg__212__Kartu.png"
   },
   {
     "slug": "kuma",
@@ -6703,7 +6816,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มการลดความเสียหาย 50% แบ่งเท่า ๆ กันในหมู่พันธมิตรในแถวเดียวกัน เป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_231.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kuma__148__Kartu.png"
   },
   {
     "slug": "kumadori",
@@ -6767,7 +6881,8 @@
         "description_th": "ติดตัว: การโจมตีปกติทำให้ตนเองได้รับ Rage 30 หน่วย และ DMG ทักษะ 7% เป็นเวลา 3 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kumadori__188__Kartu.png"
   },
   {
     "slug": "kuro",
@@ -6811,7 +6926,8 @@
         "description_th": "ติดตัว: เพิ่ม ATK ของตัวเอง 10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kuro__218__Kartu.png"
   },
   {
     "slug": "kuroobi",
@@ -6855,7 +6971,8 @@
         "description_th": "ติดตัว: ตนเอง: HP +10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kuroobi__217__Kartu.png"
   },
   {
     "slug": "kyrus",
@@ -6899,7 +7016,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 25% ที่จะทำให้ศัตรูแช่แข็งเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kyrus__193__Kartu.png"
   },
   {
     "slug": "lady-perona",
@@ -6963,7 +7081,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ลบเอฟเฟกต์อมตะแบบสุ่ม 1 ถึง 2 รายการออกจากทีมศัตรูทั้งหมด จากนั้นเพิ่มคริติคอลของทีมทั้งหมด 35% และความเสียหายคริติคอล 70% เป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_575.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Lady-Perona__564__Kartu.png"
   },
   {
     "slug": "law",
@@ -7027,7 +7146,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ปิดปากทีมศัตรูเป็นเวลา 1 เทิร์น และได้รับความเสียหายคริติคอล 60% เป็นเวลา 6 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_248.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Law__129__Kartu.png"
   },
   {
     "slug": "law-n-w",
@@ -7091,7 +7211,8 @@
         "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (115% ATK) ไปยังแนวหลังของศัตรู และลดการเจาะป้องกันของเป้าหมาย 35% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_319.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Law-N-W__393__Kartu.png"
   },
   {
     "slug": "law-wano",
@@ -7155,7 +7276,8 @@
         "description_th": "ติดตัว: การโจมตีปกติโจมตีศัตรูแนวหลัง สร้าง 300% ATK บวก 70% DMG ที่เพิ่งสร้าง ลดการรักษาของเป้าหมายที่ได้รับ 99% เป็นเวลา 2 เทิร์น เพิ่ม True DMG ของตัวเอง 50% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_439.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Law-Wano__459__Kartu.png"
   },
   {
     "slug": "lucci",
@@ -7219,7 +7341,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ตัวเองจะได้รับ ATK 28% และคริติคอล 30% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Lucci__128__Kartu.png"
   },
   {
     "slug": "luffy-s",
@@ -7283,7 +7406,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% ตัวเองจะได้รับพลังป้องกัน 120% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_160.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-S__109__Kartu.png"
   },
   {
     "slug": "luffy-bm",
@@ -7347,7 +7471,8 @@
         "description_th": "ติดตัว: Monkey King Rage Cannon เพิ่มความเสียหาย (200% ATK) ต่อเป้าหมายที่มี HP ต่ำกว่าตัวเอง",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-BM__378__Kartu.png"
   },
   {
     "slug": "luffy-kid",
@@ -7401,7 +7526,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ ลดความเสียหายทักษะของศัตรูลง 18,8% เป็นเวลา 3 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Kid__190__Kartu.png"
   },
   {
     "slug": "luffy-n-w",
@@ -7465,7 +7591,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากการโจมตีปกติและค่า Rage จะได้รับการลดความเสียหาย 10% เป็นเวลา 1 เทิร์น และยังโจมตีโต้กลับ สร้าง (200% ATK) กับศัตรูแนวหน้า",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_277.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-N-W__319__Kartu.png"
   },
   {
     "slug": "luffy-nika",
@@ -7529,7 +7656,8 @@
         "description_th": "ติดตัว: เมื่อ HP ของตัวเองลดลงต่ำกว่า 80% ลบดีบัฟทั้งหมดทันทีและดำเนินการทันที จากนั้นมีโอกาส 100% ที่จะได้รับผลของ Indestructible บวกกับเพิ่ม True DMG 70% สำหรับตนเองและพันธมิตรที่มี HP ต่ำสุดเป็นเวลา 2 เทิร์น (ทำลายไม่ได้: ต้านทานความเสียหายจากทุกแหล่งโดยสมบูรณ์)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_491.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Nika__510__Kartu.png"
   },
   {
     "slug": "luffy-reverse",
@@ -7593,7 +7721,8 @@
         "description_th": "ติดตัว: ความเสียหายที่ทำกับศัตรูที่มี ATK ปัจจุบันต่ำกว่าตัวเองจะเพิ่มขึ้น 50% โดยมีโอกาส 40% ที่จะเพิกเฉยต่อความเสียหายและเอฟเฟกต์ที่พวกเขาสร้าง เป็นเวลา 10 เทิร์นของการต่อสู้ เมื่อได้รับความเสียหายร้ายแรง ตนเองจะไม่พ่ายแพ้และเข้าสู่สถานะหมดแรงแทน (ความเหนื่อยล้า: ไม่สามารถดำเนินการหรือตกเป็นเป้าหมายได้ หลังจากการกระทำของพันธมิตรทุก ๆ 4 เทิร์น เอฟเฟกต์จะหายไป ฟื้นฟู HP สูงสุด 100% และเพิ่ม ATK อย่างถาวร 150% และ True DMG 150%; จะถือเป็นโมฆะเมื่อไม่มีพันธมิตรยังมีชีวิตอยู่)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Reverse__633__Kartu.png"
   },
   {
     "slug": "luffy-sm",
@@ -7657,7 +7786,8 @@
         "description_th": "ติดตัว: สร้างความเสียหาย (100% ATK) และมีโอกาส 50% ที่จะจารึก 1 Snake Mark เป็นเวลา 2 เทิร์นกับศัตรู เมื่อใดก็ตามที่พวกเขาถูกโจมตีด้วยการโจมตีปกติหรือค่า Rageของพันธมิตร รักษาตัวเอง 100% ของ ATK ด้วย",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-SM__417__Kartu.png"
   },
   {
     "slug": "luffy-wano",
@@ -7721,7 +7851,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 30% ตัวเองจะลบเอฟเฟกต์ดีบัฟทั้งหมด ฟื้นฟู 300 Rage และได้รับภูมิคุ้มกันต่อความเสียหายเป็นเวลา 5 เทิร์นการกระทำของศัตรู (ทริกเกอร์ 1 ครั้งต่อการต่อสู้)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_451.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Wano__468__Kartu.png"
   },
   {
     "slug": "lulu",
@@ -7765,7 +7896,8 @@
         "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 30% จะได้รับการเจาะเกราะป้องกัน 64% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Lulu__198__Kartu.png"
   },
   {
     "slug": "magellan",
@@ -7829,7 +7961,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับการลดความเสียหายทันที 50% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_256.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Magellan__73__Kartu.png"
   },
   {
     "slug": "marco",
@@ -7893,7 +8026,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 75% ที่จะทำให้ศัตรูติดพิษเท่ากับ (80% ATK) และมีโอกาส 75% ที่จะทำให้ศัตรูเป็นใบ้เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_159.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Marco__122__Kartu.png"
   },
   {
     "slug": "margaret",
@@ -7947,7 +8081,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะทำให้เลือดออกเท่ากับ (50% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Margaret__155__Kartu.png"
   },
   {
     "slug": "marine",
@@ -7981,7 +8116,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Marine__232__Kartu.png"
   },
   {
     "slug": "mecha-franky",
@@ -8045,7 +8181,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สำหรับแต่ละคลาสที่แตกต่างกันในหมู่ฮีโร่พันธมิตร จะได้รับ 80 Rage และทุกๆ 100 Rage ที่เป็นเจ้าของ จะได้รับ 80% Defense Penetration และลด 6% Direct DMG",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mecha-Franky__492__Kartu.png"
   },
   {
     "slug": "mihawk",
@@ -8109,7 +8246,8 @@
         "description_th": "ติดตัว: เมื่อศัตรูตาย ตัวเองจะได้รับดาเมจแท้ (True DMG) 40% เป็นเวลา 3 เทิร์น และฟื้นฟู Rage 100 หน่วย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_259.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mihawk__141__Kartu.png"
   },
   {
     "slug": "mihawk-samurai",
@@ -8173,7 +8311,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น เพิ่มความเร็วอย่างถาวร 70 โดยมีโอกาส 50% ที่จะสร้างภัยคุกคาม และลด DEF 60% สำหรับศัตรูที่มี SPD ต่ำกว่าเป็นเวลา 1 เทิร์น (ข่มขู่: ไม่สามารถกระทำได้, ไม่สามารถฟื้นฟูค่า Rageได้)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_539.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mihawk-Samurai__537__Kartu.png"
   },
   {
     "slug": "miss-law",
@@ -8237,7 +8376,8 @@
         "description_th": "ติดตัว: ขณะที่ตัวเองยังมีชีวิตอยู่ ทั้งทีมจะได้รับเอฟเฟกต์ของ Assist (Assist: ลดความเสียหายโดยตรงที่ได้รับ 25%; เอฟเฟกต์นี้จะเพิ่มเป็นสองเท่าเมื่อโล่ทำงาน)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_619.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Miss-Law__597__Kartu.png"
   },
   {
     "slug": "mohji",
@@ -8281,7 +8421,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 25% ที่จะลดความแม่นยำลง 14% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mohji__226__Kartu.png"
   },
   {
     "slug": "momonga",
@@ -8345,7 +8486,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ตัวเองจะได้รับคริติคอล 10% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Momonga__175__Kartu.png"
   },
   {
     "slug": "monet",
@@ -8389,7 +8531,8 @@
         "description_th": "ติดตัว: ตนเอง: ป้องกัน +32%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Monet__196__Kartu.png"
   },
   {
     "slug": "monkey-d-garp",
@@ -8453,7 +8596,8 @@
         "description_th": "ติดตัว: ภูมิคุ้มกันต่อผลกระทบที่ทำให้สูญเสียการควบคุมตนเอง เมื่อเริ่มการต่อสู้ สร้างเอฟเฟกต์ Oppression กับศัตรู 2 ตัวที่มี HP สูงสุดเป็นเวลา 4 เทิร์น (การกดขี่: สุ่มปิดการใช้งานทักษะติดตัวประเภททริกเกอร์ 1 อัน และในขณะที่มีเอฟเฟกต์อยู่ ผู้ที่ใช้จะไม่สูญเสีย HP)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Monkey-D-Garp__642__Kartu.png"
   },
   {
     "slug": "morgan",
@@ -8487,7 +8631,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (126% ATK) ศัตรูแนวหน้า",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Morgan__230__Kartu.png"
   },
   {
     "slug": "moria",
@@ -8551,7 +8696,8 @@
         "description_th": "ติดตัว: ศัตรูที่ถูกแช่แข็งได้รับความเสียหายเพิ่มขึ้น (160% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_172.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Moria__89__Kartu.png"
   },
   {
     "slug": "mr-1",
@@ -8605,7 +8751,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย (100% ATK) ศัตรูที่มี HP ต่ำสุด",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-1__181__Kartu.png"
   },
   {
     "slug": "mr-2",
@@ -8659,7 +8806,8 @@
         "description_th": "ติดตัว: เมื่อโจมตีปกติ สร้างความเสียหาย (75% ATK) ศัตรู 2 ตัวแบบสุ่ม",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_203.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-2__162__Kartu.png"
   },
   {
     "slug": "mr-4",
@@ -8703,7 +8851,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 10% ที่จะทำให้ศัตรูกลายเป็นหินเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-4__201__Kartu.png"
   },
   {
     "slug": "mr-5",
@@ -8747,7 +8896,8 @@
         "description_th": "ติดตัว: ตนเอง: สร้างดาเมจแท้ (True DMG) +18% และ ATK +20%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-5__213__Kartu.png"
   },
   {
     "slug": "mr-3",
@@ -8801,7 +8951,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะลดคริติคอลของศัตรูลง 5% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-3__204__Kartu.png"
   },
   {
     "slug": "ms-3",
@@ -8845,7 +8996,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 35% ที่จะลดความแม่นยำของศัตรูลง 20% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ms-3__197__Kartu.png"
   },
   {
     "slug": "nami",
@@ -8909,7 +9061,8 @@
         "description_th": "ติดตัว: หลังจากตาย เผาทีมศัตรูทันทีเท่ากับ (27% ATK) จนจบเทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami__161__Kartu.png"
   },
   {
     "slug": "nami-robin",
@@ -8973,7 +9126,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายร้ายแรง ฟื้นฟู 50% ของ HP สูงสุด จากนั้นลบเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด (ทริกเกอร์สูงสุด 4 ครั้งต่อการต่อสู้) หากตนเองเป็นคนสุดท้ายที่พ่ายแพ้ ทำให้เกิดภาพลวงตา มีโอกาส 75% ที่จะเรียกใช้ทักษะติดตัวอีกครั้ง จากนั้นชุบชีวิตฮีโร่ที่ล้มลงทั้งสองข้างด้วย 100% HP และ 100 Rage (ฮีโร่ที่รอดชีวิตจะมีผลทั้งหมดและเครื่องหมายถูกลบออก) ยกเว้นตนเอง ทักษะติดตัวส่วนใหญ่ของฮีโร่ตัวอื่นจะถูกปิดการใช้งาน (ทริกเกอร์ 1 ครั้งต่อการต่อสู้ นับทั้งสองข้าง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_635.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-Robin__609__Kartu.png"
   },
   {
     "slug": "nami-s",
@@ -9037,7 +9191,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับ (29% ATK) ทีมของเราทันที และลดพลังป้องกันของทีมศัตรูลง 29% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-S__85__Kartu.png"
   },
   {
     "slug": "nami-n-w",
@@ -9101,7 +9256,8 @@
         "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น รักษาทั้งทีมเป็น 20% ของ HP สูงสุดของฮีโร่ที่รักษาแล้ว",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_323.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-N-W__402__Kartu.png"
   },
   {
     "slug": "nami-wano",
@@ -9165,7 +9321,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ สมาชิกในทีมแต่ละคนมีโอกาส 40% ที่จะได้รับแช่แข็ง 2 เทิร์น (แช่แข็ง: ทำเครื่องหมาย HP ปัจจุบันของพันธมิตร; เมื่อเครื่องหมายหมดอายุ จะฟื้นฟู HP ของพันธมิตรเป็นจำนวนที่ทำเครื่องหมายไว้ หากพันธมิตรตายก่อนที่เครื่องหมายจะหมดอายุ พวกเขาจะถูกฟื้นคืนชีพและต้านทานความเสียหายสำหรับการดำเนินการของศัตรู 2 เทิร์น เอฟเฟกต์การฟื้นคืนชีพจะทำงานเพียง 1 ครั้งต่อการต่อสู้)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_455.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-Wano__471__Kartu.png"
   },
   {
     "slug": "nekomamushi",
@@ -9229,7 +9386,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรใช้การโจมตีปกติหรือค่า Rage สร้าง (150% ATK) บวก DMG โดยตรงเท่ากับ 20% ของ HP สูงสุดของเป้าหมาย (สูงสุด (1200% ATK)) กับศัตรูแบบสุ่ม 1 ตัว",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_395.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nekomamushi__444__Kartu.png"
   },
   {
     "slug": "new-year-big-mom",
@@ -9293,7 +9451,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรพ่ายแพ้ จะได้รับ 1 สแต็ค Homies และ 40% True DMG เป็นเวลา 2 เทิร์น ในเทิร์นของตัวเอง ใช้สแต็ค Homies ทั้งหมดเพื่อรับแอ็กชันพิเศษมากมาย (สูงสุด 2 สแต็ค Homies)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_523.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/New-Year-Big-Mom__525__Kartu.png"
   },
   {
     "slug": "nezumi",
@@ -9327,7 +9486,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (90% ATK) ศัตรูในแนวหลัง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nezumi__233__Kartu.png"
   },
   {
     "slug": "niji",
@@ -9391,7 +9551,8 @@
         "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage มีโอกาส 20% ที่จะลบดีบัฟออกจากตัวเอง",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_347.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Niji__369__Kartu.png"
   },
   {
     "slug": "oden",
@@ -9455,7 +9616,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้างโล่ 1 อันที่ป้องกันความเสียหาย 2 อัน",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_367.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Oden__411__Kartu.png"
   },
   {
     "slug": "onigumo",
@@ -9509,7 +9671,8 @@
         "description_th": "ติดตัว: ตนเอง: HP +25% และความแม่นยำ +20%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Onigumo__158__Kartu.png"
   },
   {
     "slug": "patty",
@@ -9553,7 +9716,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 25% ที่จะเงียบเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Patty__227__Kartu.png"
   },
   {
     "slug": "paulie",
@@ -9597,7 +9761,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะทำให้เลือดออกเท่ากับ (24% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Paulie__210__Kartu.png"
   },
   {
     "slug": "pearl",
@@ -9641,7 +9806,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะสร้างพิษเท่ากับ (12% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Pearl__215__Kartu.png"
   },
   {
     "slug": "pell",
@@ -9685,7 +9851,8 @@
         "description_th": "ติดตัว: เพิ่มคริติคอลให้ตัวเอง 25% และ HP 125%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Pell__208__Kartu.png"
   },
   {
     "slug": "perona",
@@ -9739,7 +9906,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะเพิ่ม True DMG ของตนเองขึ้น 10.5%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_741.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Perona__189__Kartu.png"
   },
   {
     "slug": "perospero",
@@ -9803,7 +9971,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มต้นแต่ละเทิร์น เพิ่ม DMG เมื่อสิ้นสุดเทิร์นของตัวเองอย่างถาวร 35% จากนั้นลบเอฟเฟกต์อมตะ ทำลายไม่ได้ ภูมิคุ้มกัน ฯลฯ 1 รายการออกจากทีมศัตรูทั้งหมด และสำหรับทุก ๆ 1% การเจาะเกราะป้องกัน เพิ่ม ATK ของตัวเอง 5% เป็นเวลา 1 เทิร์น นอกจากนี้ความเสียหายที่ได้รับในแต่ละครั้งจะไม่เกิน 35% ของ HP สูงสุดของตัวเอง (ไม่รวมความเสียหายเมื่อจบเทิร์น)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Perospero__639__Kartu.png"
   },
   {
     "slug": "phoenix-marco",
@@ -9867,7 +10036,8 @@
         "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage (รวมถึงติดตัวด้วย) ตัวเองจะได้รับ ATK 20% และ HP สูงสุด 10% เป็นเวลา 4 เทิร์น จากนั้นโจมตีตอบโต้ศัตรูด้วยการโจมตีปกติ",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_655.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Phoenix-Marco__624__Kartu.png"
   },
   {
     "slug": "pool-party-pudding",
@@ -9931,7 +10101,8 @@
         "description_th": "ติดตัว: ในระหว่าง 4 เทิร์นแรกของการต่อสู้ ครั้งแรกที่ตนเองได้รับความเสียหายร้ายแรง จะไม่ถูกพ่ายแพ้ และจะฟื้นฟู HP สูงสุด 30% แทน จากนั้นจะลบล้างเอฟเฟกต์การควบคุมพื้นฐานทั้งหมดที่มีต่อตนเอง (เอฟเฟกต์นี้จะรีเฟรชเมื่อเริ่มเทิร์นใหม่แต่ละเทิร์น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_471.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Pool-Party-Pudding__486__Kartu.png"
   },
   {
     "slug": "punk-02-lilith",
@@ -9995,7 +10166,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มต้นแต่ละเทิร์น สำหรับศัตรูแต่ละตัวที่มีเอฟเฟกต์ลดสถิติ เพิ่ม ATK ของตัวเอง 30% และความเร็ว 300 เป็นเวลา 4 เทิร์น (ศัตรูที่มีเอฟเฟกต์หลายตัวนับเป็น 1)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Punk-02-Lilith__585__Kartu.png"
   },
   {
     "slug": "queen",
@@ -10059,7 +10231,8 @@
         "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติและค่า Rage จะทำให้ผู้โจมตีติดโรคระบาด 1 สแต็กเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_371.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Queen__426__Kartu.png"
   },
   {
     "slug": "raizo",
@@ -10123,7 +10296,8 @@
         "description_th": "ติดตัว: ในการโจมตีปกติ โจมตีศัตรูแบบสุ่ม 2 ตัวและสร้างความเสียหาย (130% ATK) บวก DMG โดยตรงเท่ากับ 10% ของ HP สูงสุดของตัวเอง (สูงสุด (1000% ATK) ตัวเอง) และมีโอกาส 30% ที่จะปิดผนึกเป้าหมายเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_383.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Raizo__435__Kartu.png"
   },
   {
     "slug": "rayleigh",
@@ -10187,7 +10361,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ศัตรูแต่ละตัวจะมีโอกาส 75% ที่จะกลายเป็นหินเป็นเวลา 2 เทิร์น (ทริกเกอร์เพียง 1 ครั้ง)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rayleigh__113__Kartu.png"
   },
   {
     "slug": "rebecca",
@@ -10231,7 +10406,8 @@
         "description_th": "ติดตัว: ตนเอง: การป้องกัน +16% และ HP +10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rebecca__202__Kartu.png"
   },
   {
     "slug": "reiju",
@@ -10295,7 +10471,8 @@
         "description_th": "ติดตัว: เมื่อถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะทำให้ศัตรูติดพิษ (200% ATK) เป็นเวลา 5 เทิร์น ซึ่งจะลดค่า Rageลง 20 หน่วย นอกจากนี้ยังเพิ่ม DMG ตัวเองต่อเป้าหมายที่ติดพิษ 50% เป็นเวลา 5 เทิร์น และฟื้นฟูค่า Rage 20 หน่วย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_343.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Reiju__372__Kartu.png"
   },
   {
     "slug": "rich-kid",
@@ -10329,7 +10506,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rich-Kid__234__Kartu.png"
   },
   {
     "slug": "rob-lucci",
@@ -10393,7 +10571,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่หลบการโจมตี ได้รับภูมิคุ้มกัน 15% เป็นเวลา 2 เทิร์น และใช้เครื่องหมาย Predator กับศัตรูที่มี ATK สูงสุดเป็นเวลา 2 เทิร์น จากนั้นจะได้รับ 1 Stacks Hunting Leopard เมื่อสะสมครบ 4 สแต็ค Hunting Leopard ตัวเองจะลบ Stacks Hunting Leopard ทั้งหมดและเรียกใช้ทักษะ Rage ทันที",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rob-Lucci__558__Kartu.png"
   },
   {
     "slug": "robin",
@@ -10457,7 +10636,8 @@
         "description_th": "ติดตัว: เมื่อตาย จะรักษาทีมของเราทันที (120% ATK) และเพิ่มคริติคอลของทีม 11% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_742.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin__185__Kartu.png"
   },
   {
     "slug": "robin-s",
@@ -10521,7 +10701,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 65% ที่จะสตันเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-S__90__Kartu.png"
   },
   {
     "slug": "robin-egghead",
@@ -10585,7 +10766,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ดูดซับ 25% ของ Rage of Marked ศัตรู Believer ในปัจจุบัน จากนั้นลดภูมิคุ้มกันลง 40% ความเร็ว 15% และความเสียหายที่สร้าง 25% เป็นเวลา 2 เทิร์น (ผู้ศรัทธา: เมื่อศัตรูที่มีเครื่องหมายนี้สร้างความเสียหายให้กับผู้สร้างเครื่องหมาย ความเสียหายที่สร้างทั้งหมดจะถูกแปลงเป็นการรักษา หากภูมิคุ้มกันของเป้าหมายสูงกว่าตนเอง เอฟเฟกต์นี้จะไร้ผล)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_663.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-Egghead__630__Kartu.png"
   },
   {
     "slug": "robin-n-w",
@@ -10649,7 +10831,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มพลังป้องกันของทีมทั้งหมด 100% เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-N-W__336__Kartu.png"
   },
   {
     "slug": "robin-wano",
@@ -10713,7 +10896,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะสร้างความเสียหาย 200% ให้กับเป้าหมาย 2 เป้าหมายที่มี ATK สูงสุด ซึ่งจะลดค่า Rageของเป้าหมายลง 25 โดยมีโอกาส 50% ที่จะสร้างเอฟเฟกต์ที่คล้ายกันกับเป้าหมาย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_411.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-Wano__447__Kartu.png"
   },
   {
     "slug": "ryokugyu",
@@ -10777,7 +10961,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับเอฟเฟกต์ Empowered Plants เป็นเวลา 4 เทิร์น จากนั้นลดศัตรู 1 ตัวที่มี ATK สูงสุดลง 150 Rage และ 75% ATK เป็นเวลา 4 เทิร์น หลังจากนั้นพวกมันจะถูกปราบปรามเป็นเวลา 2 เทิร์น (ปราบปราม: ไม่สามารถกระทำได้ ไม่สามารถฟื้นฟูค่า Rageได้ สามารถลบออกได้) (พืชเสริมพลัง: เพิ่ม ATK 12% ของ ATK ทั้งหมดของฮีโร่ศัตรูทั้งหมด)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ryokugyu__594__Kartu.png"
   },
   {
     "slug": "ryuma",
@@ -10841,7 +11026,8 @@
         "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (110% ATK) ศัตรูแนวหลังแบบสุ่ม 1 ตัว",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ryuma__184__Kartu.png"
   },
   {
     "slug": "s-hawk",
@@ -10905,7 +11091,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับโล่ที่จะลบล้างความเสียหาย 7 ครั้ง หากอยู่ในสถานะลิงก์ ไม่สามารถเอาชนะได้ มีภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด และสูญเสียการควบคุมตนเอง และเพิ่มความเสียหายที่ทำได้ 100%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_651.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/S-Hawk__621__Kartu.png"
   },
   {
     "slug": "s-snake",
@@ -10969,7 +11156,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage เพิ่ม ATK ของทั้งทีมอย่างถาวร 4% และการเจาะเกราะป้องกัน 4% และโอกาส 50% สำหรับตัวเองที่จะได้รับเอฟเฟกต์การซ่อนตัวคงอยู่ 1 เทิร์น โดยมีโอกาส 50% ที่จะสร้างเสน่ห์ผู้โจมตีเป็นเวลา 2 เทิร์น (ล่องหน: ไม่สามารถตกเป็นเป้าหมายได้ยกเว้นโดยความเสียหายต่อเป้าหมายเดียว เอฟเฟกต์นี้จะไร้ผลหากตนเองเป็นเพียงคนเดียวที่ยังมีชีวิตอยู่หรือเพื่อนร่วมทีมทั้งหมดมีสถานะนี้)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_595.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/S-Snake__579__Kartu.png"
   },
   {
     "slug": "sabo",
@@ -11033,7 +11221,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่ศัตรูถูกโจมตีด้วยการโจมตีด้วยค่า Rageของสมาชิกลูกเรือที่เป็นพันธมิตร Sabo จะสร้างเอฟเฟกต์ 1 สแต็คให้กับพวกเขา ลุกไหม้",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_243.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sabo__88__Kartu.png"
   },
   {
     "slug": "sanji",
@@ -11087,7 +11276,8 @@
         "description_th": "ติดตัว: การโจมตีปกติจะลด DMG ทักษะของศัตรูลง 25% และเพิ่ม DMG ทักษะของตัวเองลง 25% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_747.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji__174__Kartu.png"
   },
   {
     "slug": "sanji-s",
@@ -11151,7 +11341,8 @@
         "description_th": "ติดตัว: เมื่อโจมตี จะรักษาตัวเองเท่ากับ (112% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_746.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji-S__68__Kartu.png"
   },
   {
     "slug": "sanji-n-w",
@@ -11215,7 +11406,8 @@
         "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น จะทำให้ศัตรูทั้งหมดติดสถานะเผาไหม้ (100% ATK) จนกระทั่งสิ้นสุดการต่อสู้ สำหรับศัตรูที่ลุกไหม้แต่ละตัว Sanji N.W จะได้รับ (5% ATK) และ 4% Skill DMG เป็นเวลา 5 เทิร์น (ศัตรูที่มีเอฟเฟกต์การเผาหลายรายการนับเป็น 1)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_282.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji-N-W__328__Kartu.png"
   },
   {
     "slug": "sanji-vinsmoke",
@@ -11279,7 +11471,8 @@
         "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น การเผาไหม้จะสร้างความเสียหาย 20% ATK เป็นเวลา 5 เทิร์น สำหรับทุก ๆ 1 Rage ที่ศัตรูมี",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji-Vinsmoke__405__Kartu.png"
   },
   {
     "slug": "sengoku",
@@ -11343,7 +11536,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ จะรักษาตัวเองเท่ากับ (40% ATK) และเพิ่ม True ATK 20% เป็นเวลา 3 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sengoku__147__Kartu.png"
   },
   {
     "slug": "sentomaru",
@@ -11397,7 +11591,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับพลังป้องกัน 96% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sentomaru__168__Kartu.png"
   },
   {
     "slug": "sham",
@@ -11431,7 +11626,8 @@
         "description_th": "โกรธ: สร้างความเสียหาย (90% ATK) ศัตรูและสตันเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sham__219__Kartu.png"
   },
   {
     "slug": "shanks",
@@ -11495,7 +11691,8 @@
         "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น ได้รับดาเมจแท้ (True DMG) 30% อย่างถาวร นอกจากนี้ สำหรับศัตรูแต่ละตัวที่อยู่ภายใต้การควบคุมฝูงชน (Stun, Petrify, Freeze, Silence) จะได้รับ ATK 30% และความเสียหายจากทักษะ 30% อย่างถาวร (ศัตรูที่อยู่ภายใต้เอฟเฟกต์ควบคุมฝูงชนหลายรายการนับเป็น 1 เท่านั้น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_327.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shanks__390__Kartu.png"
   },
   {
     "slug": "shiki",
@@ -11559,7 +11756,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่ฮีโร่ใช้ค่า Rage มีโอกาส 50% ที่จะลบดีบัฟทั้งหมดออกจากตัวเองและออกฤทธิ์ทันที จากนั้น มีโอกาส 50% ที่จะติดเครื่องหมาย Lion of Rage กับศัตรูแบบสุ่ม 1 ตัว (Lion of ท่าไม้ตาย: ศัตรูที่มีเครื่องหมายนี้จะได้รับความเสียหายเพิ่มเติม 150% และไม่สามารถฟื้นคืนชีพได้เมื่อผู้สร้าง Mark เสร็จสิ้น)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shiki__531__Kartu.png"
   },
   {
     "slug": "shirahoshi",
@@ -11623,7 +11821,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ เพิ่มความเร็วของตัวเอง 200 และได้รับความเป็นอมตะเป็นเวลา 2 เทิร์น ผลการรักษาของทั้งทีมเพิ่มขึ้น 40% เป็นเวลา 4 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_475.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shirahoshi__501__Kartu.png"
   },
   {
     "slug": "shirahoshi-noel",
@@ -11687,7 +11886,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรใช้การโจมตีปกติหรือค่า Rage ทั้งทีมจะได้รับการลดความเสียหาย 4% และบล็อก 20% เป็นเวลา 4 เทิร์น สร้างความเสียหายให้กับตัวเอง 350% ATK ของฮีโร่ฝ่ายเดียวกันด้วย ATK ปัจจุบันสูงสุด บวกกับความเสียหายเท่ากับ 120% HP สูงสุดของตัวเอง จากนั้นมีโอกาส 80% ที่จะใช้เอฟเฟกต์ Frost คงอยู่ 2 เทิร์นกับศัตรูที่ถูกโจมตี (ฟรอสต์: จำกัดเป้าหมายให้แสดงได้ไม่เกิน 1 ครั้งภายใน 1 เทิร์น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_659.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shirahoshi-Noel__627__Kartu.png"
   },
   {
     "slug": "shiryu",
@@ -11751,7 +11951,8 @@
         "description_th": "ติดตัว: ในการโจมตีปกติ สร้างความเสียหาย (150% ATK) ศัตรูที่มี HP ต่ำสุด และรักษาตัวเองด้วย (200% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_748.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shiryu__67__Kartu.png"
   },
   {
     "slug": "smoker",
@@ -11805,7 +12006,8 @@
         "description_th": "ติดตัว: การโจมตีปกติเพิ่มความเสียหายทักษะ 21.9%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Smoker__186__Kartu.png"
   },
   {
     "slug": "smoker-s",
@@ -11869,7 +12071,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ทั้งทีมจะได้รับพลังป้องกัน 100% ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_749.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Smoker-S__87__Kartu.png"
   },
   {
     "slug": "sogeking",
@@ -11933,7 +12136,8 @@
         "description_th": "ติดตัว: การโจมตีปกติสร้างความเสียหายให้กับศัตรูแนวหน้าเท่ากับ (95% ATK) และลดความแม่นยำลง 20% เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_165.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sogeking__93__Kartu.png"
   },
   {
     "slug": "spearman",
@@ -11967,7 +12171,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู 1 ตัว",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Spearman__229__Kartu.png"
   },
   {
     "slug": "sugar",
@@ -12031,7 +12236,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายร้ายแรง ตนเองจะได้รับผลของ Immortal เป็นเวลา 2 เทิร์น ลบดีบัฟทั้งหมด และเพิ่มการเจาะเกราะป้องกัน 100% และเพิ่มดาเมจแท้ (True DMG) 100% อย่างถาวร",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sugar__540__Kartu.png"
   },
   {
     "slug": "sugar-the-water-sprite",
@@ -12095,7 +12301,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรถูกโจมตีด้วยการโจมตีปกติหรือค่า Rage จะรักษาเท่ากับ 150% ATK ตนเองได้รับพลังโจมตี 40% เป็นเวลา 2 เทิร์น จากนั้นมีโอกาส 35% ที่จะใช้เอฟเฟกต์รีเฟรชกับผู้โจมตีเป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_607.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sugar-the-Water-Sprite__588__Kartu.png"
   },
   {
     "slug": "swordsman",
@@ -12129,7 +12336,8 @@
         "description_th": "โกรธ: สร้างความเสียหาย (100% ATK) ศัตรู และสร้างพิษ (48% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_35.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Swordsman__238__Kartu.png"
   },
   {
     "slug": "swordsman-238",
@@ -12163,7 +12371,8 @@
         "description_th": "ท่าไม้ตาย: สร้างความเสียหาย (180% ATK) ศัตรู 1 ตัว",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_706.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Swordsman__238__Kartu.png"
   },
   {
     "slug": "t-bone",
@@ -12217,7 +12426,8 @@
         "description_th": "ติดตัว: เมื่ออยู่ในแนวหลัง เพิ่ม (40% ATK) แต่ลดพลังป้องกัน 40%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/T-Bone__159__Kartu.png"
   },
   {
     "slug": "tashigis",
@@ -12271,7 +12481,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 50% ที่จะเผาไหม้เท่ากับ (48% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Tashigis__170__Kartu.png"
   },
   {
     "slug": "tilestone",
@@ -12325,7 +12536,8 @@
         "description_th": "ติดตัว: พิษจากการโจมตีปกติคริติคอลเท่ากับ (18% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Tilestone__207__Kartu.png"
   },
   {
     "slug": "ulti",
@@ -12389,7 +12601,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับเอฟเฟกต์พลังงานโบราณคงอยู่ 4 เทิร์น (พลังงานโบราณ: เมื่อใดก็ตามที่ได้รับความเสียหาย Direct DMG ที่ได้รับจะถูกลบล้างโดย Defense x 800 ของผู้สร้าง Mark และไม่ซ้อนทับกัน)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_611.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ulti__591__Kartu.png"
   },
   {
     "slug": "urouge",
@@ -12453,7 +12666,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% ตัวเองจะได้รับการลดความเสียหาย 45% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_237.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Urouge__111__Kartu.png"
   },
   {
     "slug": "usop-wano",
@@ -12517,7 +12731,8 @@
         "description_th": "ติดตัว: มีโอกาส 65% ที่จะหลบเลี่ยงความเสียหาย (ไม่รวม DMG เมื่อจบเทิร์น)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_487.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Usop-Wano__507__Kartu.png"
   },
   {
     "slug": "usopp",
@@ -12571,7 +12786,8 @@
         "description_th": "ติดตัว: ตนเอง: ความเสียหายคริติคอล +60%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_103.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Usopp__178__Kartu.png"
   },
   {
     "slug": "usopp-n-w",
@@ -12635,7 +12851,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% จะลด Rage ของศัตรูทั้งหมดลง 50 ทันที และสร้างจุดอ่อนให้กับพวกเขาเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_265.png"
       }
-    ]
+    ],
+    "portrait_local": ""
   },
   {
     "slug": "uta",
@@ -12699,7 +12916,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรโจมตี (รวมถึงการโจมตีปกติหรือค่า Rage) สร้าง 300% ATK บวก DMG โดยตรงเท่ากับ 15% ของ HP สูงสุดของเป้าหมาย (สูงสุด 600% ATK) กับศัตรู 3 ตัวที่มี ATK สูงสุด บวกเพิ่ม True DMG ของตัวเอง 25% เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_435.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Uta__456__Kartu.png"
   },
   {
     "slug": "uta-last-wish",
@@ -12763,7 +12981,8 @@
         "description_th": "ติดตัว: ภูมิคุ้มกันต่อเอฟเฟกต์ที่ปิดการใช้งานติดตัว เมื่อใดก็ตามที่ใครก็ตามใช้ Rage ทั้งทีมจะได้รับผลการรักษา 40% เป็นเวลา 4 เทิร์น และ Encourage จะคงอยู่ไปจนกว่าจะสิ้นสุดเทิร์นแอ็คชั่นถัดไป (ส่งเสริม: แต่ละสแต็คจะเพิ่ม HP สูงสุด 40% และ ATK 40% ซ้อนได้สูงสุด 5 สแต็ก)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Uta-Last-Wish__645__Kartu.png"
   },
   {
     "slug": "valentine",
@@ -12807,7 +13026,8 @@
         "description_th": "ติดตัว: การโจมตีปกติมีโอกาส 30% ที่จะเงียบเป็นเวลา 1 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Valentine__195__Kartu.png"
   },
   {
     "slug": "vergo",
@@ -12871,7 +13091,8 @@
         "description_th": "ติดตัว: เมื่อ HP ต่ำกว่า 50% จะเพิ่ม (29% ATK) ทั้งทีมทันที และลดพลังป้องกันของทีมศัตรูลง 29% เป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Vergo__125__Kartu.png"
   },
   {
     "slug": "violet",
@@ -12925,7 +13146,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหาย มีโอกาส 30% ที่จะเผาพวกมันเท่ากับ (20% ATK) เป็นเวลา 2 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Violet__206__Kartu.png"
   },
   {
     "slug": "vista",
@@ -12989,7 +13211,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 50% จะได้รับ (100% ATK) ทันทีเป็นเวลา 3 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Vista__72__Kartu.png"
   },
   {
     "slug": "vivi-festival",
@@ -13053,7 +13276,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่ตัวเองได้รับความเสียหายจากการโจมตีปกติหรือค่า Rage (รวมถึงทักษะติดตัว) ทั้งทีมจะได้รับการลดความเสียหาย 4% และการลดความเสียหายสูงสุด 10% เป็นเวลา 2 เทิร์น จากนั้นมีโอกาส 85% ที่จะสร้างเอฟเฟกต์ฟองอย่างถาวรกับใครก็ตามที่เพิ่งโจมตี (บับเบิ้ล: ศัตรูที่มีเอฟเฟกต์นี้จะได้รับความเสียหายเพิ่มเติม 100% จากการโจมตีปกติและพาสซีฟ เอฟเฟกต์นี้จะหายไปทันทีหลังจากที่ศัตรูได้รับความเสียหายเพิ่มเติมจากเอฟเฟกต์นี้)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Vivi-Festival__513__Kartu.png"
   },
   {
     "slug": "whitebeard",
@@ -13117,7 +13341,8 @@
         "description_th": "ติดตัว: เมื่อสิ้นสุดแต่ละเทิร์น ลบ 1 (เครื่องหมาย) ที่สร้างความเสียหายให้กับตนเองออก สร้าง 2 Marks Shock ที่แนวหน้าของศัตรูด้วย",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_311.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Whitebeard__381__Kartu.png"
   },
   {
     "slug": "yamato",
@@ -13181,7 +13406,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น สร้าง Icy Breath กับพันธมิตร 3 ตัวที่มี HP ต่ำที่สุด (ไม่รวมตัวเอง) เป็นเวลา 1 เทิร์น ตนเองมีโอกาส 75% ที่จะได้รับสถานะ Divine Guard 1 เทิร์น (Divine Guard: ความเสียหายที่ได้รับต่อครั้งต้องไม่เกิน 5% ของ HP สูงสุด ไม่รวม DMG เมื่อจบเทิร์น) (Icy Breath: ในขณะที่มี Mark อยู่ เมื่อใดก็ตามที่ได้รับความเสียหาย 75% ของความเสียหายจะถูกโอนไปยังผู้สร้าง Mark; จะไม่ซ้อนกันและจะไม่มีผลหากเป้าหมายมี Mark ชนิดเดียวกันอยู่แล้ว)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_447.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yamato__465__Kartu.png"
   },
   {
     "slug": "yasopp",
@@ -13245,7 +13471,8 @@
         "description_th": "ติดตัว: เมื่อพันธมิตรสร้างความเสียหายแบบคริติคอล (รวมถึงการโจมตีปกติหรือค่า Rage) จะสร้าง (250% ATK) ให้กับศัตรูแบบสุ่ม 3 ตัว หากเป้าหมายอยู่ในแนวหลัง ก็จะได้รับความเสียหาย 50% ที่เพิ่งทำไป",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_403.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yasopp__396__Kartu.png"
   },
   {
     "slug": "yonko-buggy",
@@ -13309,7 +13536,8 @@
         "description_th": "ติดตัว: แต่ละครั้งที่มีการพยายามบัฟหรือดีบัฟ 1 ครั้งกับตัวเอง (รวมถึงการเพิ่ม/ลดสถานะ เครื่องหมายทุกชนิด ฯลฯ ไม่ว่าจะสำเร็จหรือไม่ก็ตาม) มีโอกาส 35% ที่จะเพิ่ม Max HP อย่างถาวร 1%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_459.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yonko-Buggy__477__Kartu.png"
   },
   {
     "slug": "yonko-shanks",
@@ -13373,7 +13601,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มแต่ละเทิร์น ฟื้นฟู Rage 35 หน่วย และใช้เอฟเฟกต์ Overawe กับศัตรูที่มี ATK สูงสุดและศัตรูที่มี SPD สูงสุดเป็นเวลา 1 เทิร์น ตนเองมีภูมิคุ้มกันต่อเอฟเฟกต์การควบคุมพื้นฐานทั้งหมด (Overawe: Rage ที่จำเป็นในการใช้ทักษะ Rage เพิ่มขึ้นเป็น 150 แทนที่จะเป็น 100 ดั้งเดิม และจะไม่ซ้อนทับกัน)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_563.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yonko-Shanks__555__Kartu.png"
   },
   {
     "slug": "zambai",
@@ -13407,7 +13636,8 @@
         "description_th": "ค่า ท่าไม้ตาย: สร้างความเสียหาย (190% ATK) ศัตรูแบบสุ่ม",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zambai__221__Kartu.png"
   },
   {
     "slug": "zeff",
@@ -13451,7 +13681,8 @@
         "description_th": "ติดตัว: เมื่อได้รับความเสียหายจากค่า Rageและการโจมตีปกติ มีโอกาส 30% ที่จะตอบโต้ด้วย (67% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zeff__205__Kartu.png"
   },
   {
     "slug": "zephyr",
@@ -13515,7 +13746,8 @@
         "description_th": "ติดตัว: ทุกครั้งที่พันธมิตรพ่ายแพ้ ลบดีบัฟ 2 อันออกจากทั้งทีม ฟื้นฟู HP สูงสุด 35% ได้รับการลดความเสียหาย 15% เป็นเวลา 4 เทิร์น และโล่ที่บล็อกความเสียหาย 2 ครั้ง",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zephyr__549__Kartu.png"
   },
   {
     "slug": "zoro",
@@ -13579,7 +13811,8 @@
         "description_th": "ติดตัว: เมื่อบล็อกการโจมตีได้สำเร็จ เพิ่ม (12% ATK) เป็นเวลา 3 เทิร์น",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_744.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro__164__Kartu.png"
   },
   {
     "slug": "zoro-s",
@@ -13643,7 +13876,8 @@
         "description_th": "ติดตัว: เมื่อ HP ลดลงต่ำกว่า 80% จะได้รับค่าเจาะเกราะ 40% และคริติคอล 20% ยังรักษา (400% ATK) เป็นเวลา 5 เทิร์น (ทริกเกอร์ 1 ครั้ง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_743.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-S__69__Kartu.png"
   },
   {
     "slug": "zoro-king-of-hell",
@@ -13707,7 +13941,8 @@
         "description_th": "ติดตัว: เมื่อตัวเองใช้ Rage มีโอกาส 40% ที่จะเรียกใช้ทักษะ Rage เพิ่มเติม 1 ครั้ง; หากทักษะ Rage เอาชนะเป้าหมายได้ โอกาสทริกเกอร์จะเพิ่มขึ้นเป็น 80% (ทริกเกอร์ได้สูงสุด 1 ครั้งต่อเทิร์น)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-King-Of-Hell__576__Kartu.png"
   },
   {
     "slug": "zoro-n-w",
@@ -13771,7 +14006,8 @@
         "description_th": "ติดตัว: เมื่อเริ่มการต่อสู้ ตนเองจะได้รับภูมิคุ้มกัน 50% เป็นเวลา 5 เทิร์น สำหรับ 5 เทิร์นแรกของการต่อสู้ เมื่อสิ้นสุดแต่ละเทิร์น ตนเองจะได้รับ ATK 25% และการเจาะเกราะ 25% อย่างถาวร และรักษา 25% ของ HP สูงสุด",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_287.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-N-W__331__Kartu.png"
   },
   {
     "slug": "zoro-wano",
@@ -13835,6 +14071,7 @@
         "description_th": "ติดตัว: เมื่อใดก็ตามที่ฮีโร่ใช้ Rage ได้รับ 20% ATK และ 30% True Damage เป็นเวลา 5 เทิร์น และยังสร้าง ATK 300% บวกกับความเสียหายโดยตรงเท่ากับ 20% HP สูงสุดของเป้าหมายที่มี HP สูงสุด ถึง 3 เป้าหมายที่มี ATK สูงสุด (สูงสุด 2000% ATK ด้วยตนเอง)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_419.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-Wano__453__Kartu.png"
   }
 ]

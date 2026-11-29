@@ -1,0 +1,377 @@
+[
+  {
+    "name": "Observation [1]",
+    "slug": "haki-1",
+    "url": "https://guragon.com/ocean-saga/haki/haki-1",
+    "image_local": "assets/haki/haki-1.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-1.png",
+    "info": {
+      "Name": "Observation [1]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "1",
+      "Choice": "1"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nObservation [1]",
+        "desc": "Passive: Increases HP by 12%.",
+        "icon": "assets/ocean-saga/review/haki/haki-1.png"
+      }
+    ]
+  },
+  {
+    "name": "Armament [1]",
+    "slug": "haki-2",
+    "url": "https://guragon.com/ocean-saga/haki/haki-2",
+    "image_local": "assets/haki/haki-2.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-2.png",
+    "info": {
+      "Name": "Armament [1]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "1",
+      "Choice": "2"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nArmament [1]",
+        "desc": "Passive: Increases ATK by 10%.",
+        "icon": "assets/ocean-saga/review/haki/haki-2.png"
+      }
+    ]
+  },
+  {
+    "name": "Overlord [1]",
+    "slug": "haki-3",
+    "url": "https://guragon.com/ocean-saga/haki/haki-3",
+    "image_local": "assets/haki/haki-3.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-3.png",
+    "info": {
+      "Name": "Overlord [1]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "1",
+      "Choice": "3"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nOverlord [1]",
+        "desc": "Passive: Increases Speed by 30.",
+        "icon": "assets/ocean-saga/review/haki/haki-3.png"
+      }
+    ]
+  },
+  {
+    "name": "Observation [2]",
+    "slug": "haki-4",
+    "url": "https://guragon.com/ocean-saga/haki/haki-4",
+    "image_local": "assets/haki/haki-4.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-4.png",
+    "info": {
+      "Name": "Observation [2]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "2",
+      "Choice": "1"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nObservation [2]",
+        "desc": "Passive: Reduces damage taken from Crits by 15%.",
+        "icon": "assets/ocean-saga/review/haki/haki-4.png"
+      }
+    ]
+  },
+  {
+    "name": "Armament [2]",
+    "slug": "haki-5",
+    "url": "https://guragon.com/ocean-saga/haki/haki-5",
+    "image_local": "assets/haki/haki-5.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-5.png",
+    "info": {
+      "Name": "Armament [2]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "2",
+      "Choice": "2"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nArmament [2]",
+        "desc": "Passive: Reduces Burn, Poison and Bleed damage by 15%.",
+        "icon": "assets/ocean-saga/review/haki/haki-5.png"
+      }
+    ]
+  },
+  {
+    "name": "Overlord [2]",
+    "slug": "haki-6",
+    "url": "https://guragon.com/ocean-saga/haki/haki-6",
+    "image_local": "assets/haki/haki-6.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-6.png",
+    "info": {
+      "Name": "Overlord [2]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "2",
+      "Choice": "3"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nOverlord [2]",
+        "desc": "Passive: Increases healing received by 15%.",
+        "icon": "assets/ocean-saga/review/haki/haki-6.png"
+      }
+    ]
+  },
+  {
+    "name": "Observation [3]",
+    "slug": "haki-7",
+    "url": "https://guragon.com/ocean-saga/haki/haki-7",
+    "image_local": "assets/haki/haki-7.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-7.png",
+    "info": {
+      "Name": "Observation [3]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "3",
+      "Choice": "1"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nObservation [3]",
+        "desc": "Passive: Recovers 15% of lost HP at the end of each round.",
+        "icon": "assets/ocean-saga/review/haki/haki-7.png"
+      }
+    ]
+  },
+  {
+    "name": "Armament [3]",
+    "slug": "haki-8",
+    "url": "https://guragon.com/ocean-saga/haki/haki-8",
+    "image_local": "assets/haki/haki-8.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-8.png",
+    "info": {
+      "Name": "Armament [3]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "3",
+      "Choice": "2"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nArmament [3]",
+        "desc": "Passive: At the end of each round, increases own ATK by 3% for every surviving hero (including those on 2 sides).",
+        "icon": "assets/ocean-saga/review/haki/haki-8.png"
+      }
+    ]
+  },
+  {
+    "name": "Overlord [3]",
+    "slug": "haki-9",
+    "url": "https://guragon.com/ocean-saga/haki/haki-9",
+    "image_local": "assets/haki/haki-9.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-9.png",
+    "info": {
+      "Name": "Overlord [3]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "3",
+      "Choice": "3"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nOverlord [3]",
+        "desc": "Passive: At the end of each round, 50% chance to remove 1 random debuff(s) from self.",
+        "icon": "assets/ocean-saga/review/haki/haki-9.png"
+      }
+    ]
+  },
+  {
+    "name": "Observation [4]",
+    "slug": "haki-13",
+    "url": "https://guragon.com/ocean-saga/haki/haki-13",
+    "image_local": "assets/haki/haki-13.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-13.png",
+    "info": {
+      "Name": "Observation [4]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "4",
+      "Choice": "1"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nObservation [4]",
+        "desc": "Passive: Increases ATK by 20% and Immunity by 10%.",
+        "icon": "assets/ocean-saga/review/haki/haki-13.png"
+      }
+    ]
+  },
+  {
+    "name": "Armament [4]",
+    "slug": "haki-14",
+    "url": "https://guragon.com/ocean-saga/haki/haki-14",
+    "image_local": "assets/haki/haki-14.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-14.png",
+    "info": {
+      "Name": "Armament [4]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "4",
+      "Choice": "2"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nArmament [4]",
+        "desc": "Passive: Increases HP by 20% and DMG Reduction by 10%.",
+        "icon": "assets/ocean-saga/review/haki/haki-14.png"
+      }
+    ]
+  },
+  {
+    "name": "Overlord [4]",
+    "slug": "haki-12",
+    "url": "https://guragon.com/ocean-saga/haki/haki-12",
+    "image_local": "assets/haki/haki-12.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-12.png",
+    "info": {
+      "Name": "Overlord [4]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "4",
+      "Choice": "3"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nOverlord [4]",
+        "desc": "Passive: Increases Speed by 100.",
+        "icon": "assets/ocean-saga/review/haki/haki-12.png"
+      }
+    ]
+  },
+  {
+    "name": "Observation [5]",
+    "slug": "haki-10",
+    "url": "https://guragon.com/ocean-saga/haki/haki-10",
+    "image_local": "assets/haki/haki-10.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-10.png",
+    "info": {
+      "Name": "Observation [5]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "5",
+      "Choice": "1"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nObservation [5]",
+        "desc": "Passive: On a normal attack or ultimate: if it Crits, heal 15% of damage dealt; if it does not Crit, deal an extra 100% damage.",
+        "icon": "assets/ocean-saga/review/haki/haki-10.png"
+      }
+    ]
+  },
+  {
+    "name": "Armament [5]",
+    "slug": "haki-11",
+    "url": "https://guragon.com/ocean-saga/haki/haki-11",
+    "image_local": "assets/haki/haki-11.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-11.png",
+    "info": {
+      "Name": "Armament [5]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "5",
+      "Choice": "2"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nArmament [5]",
+        "desc": "Passive: When HP is below 50%, becomes immune to all damage for 3 hits (triggers only 1 time(s)).",
+        "icon": "assets/ocean-saga/review/haki/haki-11.png"
+      }
+    ]
+  },
+  {
+    "name": "Overlord [5]",
+    "slug": "haki-15",
+    "url": "https://guragon.com/ocean-saga/haki/haki-15",
+    "image_local": "assets/haki/haki-15.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/haki/haki-15.png",
+    "info": {
+      "Name": "Overlord [5]",
+      "Type": "Haki",
+      "Rarity": "",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Haki Stage": "5",
+      "Choice": "3"
+    },
+    "skills": [
+      {
+        "title": "Passive / -\nOverlord [5]",
+        "desc": "Passive: When using a skill, 30% chance to recover 100 Rage.",
+        "icon": "assets/ocean-saga/review/haki/haki-15.png"
+      }
+    ]
+  }
+]

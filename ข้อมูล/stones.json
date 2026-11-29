@@ -1,0 +1,394 @@
+[
+  {
+    "name": "Blue Stone",
+    "slug": "blue-stone",
+    "url": "https://guragon.com/ocean-saga/stones/blue-stone",
+    "rarity": "blue",
+    "image_local": "assets/stones/stone-1.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-1.png",
+    "info": {
+      "Name": "Blue Stone",
+      "Type": "Stone",
+      "Rarity": "Blue",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "2",
+      "Alternate Max Stars": "2"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 55 Attack\n- Increase 450 HP\n\nUpgrade Gold: 10000\nUpgrade Dust: 36\nConversion Gold: 500\nConversion Dust: 2",
+        "icon": "assets/ocean-saga/review/stones/stone-1.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 72 Attack\n- Increase 582 HP\n\nUpgrade Gold: 20000\nUpgrade Dust: 108\nConversion Gold: 1000\nConversion Dust: 4",
+        "icon": "assets/ocean-saga/review/stones/stone-1.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 55 Attack\n- Increase 450 HP\n\nUpgrade Gold: 10000\nUpgrade Dust: 36\nConversion Gold: 500\nConversion Dust: 2",
+        "icon": "assets/ocean-saga/review/stones/stone-1.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 72 Attack\n- Increase 582 HP\n\nUpgrade Gold: 20000\nUpgrade Dust: 108\nConversion Gold: 1000\nConversion Dust: 4",
+        "icon": "assets/ocean-saga/review/stones/stone-1.png"
+      }
+    ]
+  },
+  {
+    "name": "Yellow Stone",
+    "slug": "yellow-stone",
+    "url": "https://guragon.com/ocean-saga/stones/yellow-stone",
+    "rarity": "yellow",
+    "image_local": "assets/stones/stone-2.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-2.png",
+    "info": {
+      "Name": "Yellow Stone",
+      "Type": "Stone",
+      "Rarity": "Yellow",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "2",
+      "Alternate Max Stars": "2"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 110 Attack\n- Increase 50 Attack, 2% Accuracy\n- Increase 880 HP\n\nUpgrade Gold: 40000\nUpgrade Dust: 180\nConversion Gold: 2000\nConversion Dust: 10",
+        "icon": "assets/ocean-saga/review/stones/stone-2.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 150 Attack\n- Increase 70 Attack, 3% Accuracy\n- Increase 1120 HP\n\nUpgrade Gold: 80000\nUpgrade Dust: 360\nConversion Gold: 4000\nConversion Dust: 18",
+        "icon": "assets/ocean-saga/review/stones/stone-2.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 110 Attack\n- Increase 50 Attack, 2% Accuracy\n- Increase 880 HP\n\nUpgrade Gold: 40000\nUpgrade Dust: 180\nConversion Gold: 2000\nConversion Dust: 10",
+        "icon": "assets/ocean-saga/review/stones/stone-2.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 150 Attack\n- Increase 70 Attack, 3% Accuracy\n- Increase 1120 HP\n\nUpgrade Gold: 80000\nUpgrade Dust: 360\nConversion Gold: 4000\nConversion Dust: 18",
+        "icon": "assets/ocean-saga/review/stones/stone-2.png"
+      }
+    ]
+  },
+  {
+    "name": "Purple Stone",
+    "slug": "purple-stone",
+    "url": "https://guragon.com/ocean-saga/stones/purple-stone",
+    "rarity": "purple",
+    "image_local": "assets/stones/stone-3.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-3.png",
+    "info": {
+      "Name": "Purple Stone",
+      "Type": "Stone",
+      "Rarity": "Purple",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "3",
+      "Alternate Max Stars": "3"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 210 Attack, 4% Attack\n- Increase 125 Attack, 5% Accuracy\n- Increase 125 Attack, 8% Armor break\n- Increase 1480 HP, 7% HP\n- Increase 920 HP, 7% Block\n- Increase 920 HP, 5% Crit\n\nUpgrade Gold: 160000\nUpgrade Dust: 540\nConversion Gold: 8000\nConversion Dust: 36",
+        "icon": "assets/ocean-saga/review/stones/stone-3.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 270 Attack, 5% Attack\n- Increase 155 Attack, 6% Accuracy\n- Increase 155 Attack, 11% Armor break\n- Increase 1960 HP, 8% HP\n- Increase 1200 HP, 8% Block\n- Increase 1200 HP, 6% Crit\n\nUpgrade Gold: 320000\nUpgrade Dust: 720\nConversion Gold: 16000\nConversion Dust: 54",
+        "icon": "assets/ocean-saga/review/stones/stone-3.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 330 Attack, 6% Attack\n- Increase 185 Attack, 7% Accuracy\n- Increase 185 Attack, 14% Armor break\n- Increase 2440 HP, 9% HP\n- Increase 1480 HP, 9% Block\n- Increase 1480 HP, 7% Crit\n\nUpgrade Gold: 500000\nUpgrade Dust: 1440\nConversion Gold: 32000\nConversion Dust: 72",
+        "icon": "assets/ocean-saga/review/stones/stone-3.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 210 Attack, 4% Attack\n- Increase 125 Attack, 5% Accuracy\n- Increase 125 Attack, 8% Armor break\n- Increase 1480 HP, 7% HP\n- Increase 920 HP, 7% Block\n- Increase 920 HP, 5% Crit\n\nUpgrade Gold: 160000\nUpgrade Dust: 540\nConversion Gold: 8000\nConversion Dust: 36",
+        "icon": "assets/ocean-saga/review/stones/stone-3.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 270 Attack, 5% Attack\n- Increase 155 Attack, 6% Accuracy\n- Increase 155 Attack, 11% Armor break\n- Increase 1960 HP, 8% HP\n- Increase 1200 HP, 8% Block\n- Increase 1200 HP, 6% Crit\n\nUpgrade Gold: 320000\nUpgrade Dust: 720\nConversion Gold: 16000\nConversion Dust: 54",
+        "icon": "assets/ocean-saga/review/stones/stone-3.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 330 Attack, 6% Attack\n- Increase 185 Attack, 7% Accuracy\n- Increase 185 Attack, 14% Armor break\n- Increase 2440 HP, 9% HP\n- Increase 1480 HP, 9% Block\n- Increase 1480 HP, 7% Crit\n\nUpgrade Gold: 500000\nUpgrade Dust: 1440\nConversion Gold: 32000\nConversion Dust: 72",
+        "icon": "assets/ocean-saga/review/stones/stone-3.png"
+      }
+    ]
+  },
+  {
+    "name": "Green Stone",
+    "slug": "green-stone",
+    "url": "https://guragon.com/ocean-saga/stones/green-stone",
+    "rarity": "green",
+    "image_local": "assets/stones/stone-4.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-4.png",
+    "info": {
+      "Name": "Green Stone",
+      "Type": "Stone",
+      "Rarity": "Green",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "3",
+      "Alternate Max Stars": "3"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 450 Attack, 8% Attack\n- Increase 225 Attack, 9% Accuracy\n- Increase 3% Crit, 9% Crit damage\n- Increase 225 Attack, 18% Armor break\n- Increase 3% Accuracy, 10% Skill damage\n- Increase 3260 HP, 11% HP\n- Increase 1680 HP, 10% Block\n- Increase 1680 HP, 9% Crit\n\nUpgrade Gold: 1200000\nUpgrade Dust: 1800\nConversion Gold: 50000\nConversion Dust: 86",
+        "icon": "assets/ocean-saga/review/stones/stone-4.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 500 Attack, 9.5% Attack\n- Increase 265 Attack, 10% Accuracy\n- Increase 4% Crit, 14% Crit damage\n- Increase 265 Attack, 21% Armor break\n- Increase 4% Accuracy, 11.5% Skill damage\n- Increase 3680 HP, 13% HP\n- Increase 1980 HP, 11% Block\n- Increase 1980 HP, 10% Crit\n\nUpgrade Gold: 1800000\nUpgrade Dust: 2160\nConversion Gold: 120000\nConversion Dust: 108",
+        "icon": "assets/ocean-saga/review/stones/stone-4.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 560 Attack, 11% Attack\n- Increase 305 Attack, 11% Accuracy\n- Increase 5% Crit, 18% Crit damage\n- Increase 305 Attack, 24% Armor break\n- Increase 5% Accuracy, 13% Skill damage\n- Increase 4120 HP, 15% HP\n- Increase 2280 HP, 12% Block\n- Increase 2280 HP, 11% Crit\n\nUpgrade Gold: 2500000\nUpgrade Dust: 4320\nConversion Gold: 180000\nConversion Dust: 129",
+        "icon": "assets/ocean-saga/review/stones/stone-4.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 450 Attack, 8% Attack\n- Increase 225 Attack, 9% Accuracy\n- Increase 3% Crit, 9% Crit damage\n- Increase 225 Attack, 18% Armor break\n- Increase 3% Accuracy, 10% Skill damage\n- Increase 3260 HP, 11% HP\n- Increase 1680 HP, 10% Block\n- Increase 1680 HP, 9% Crit\n\nUpgrade Gold: 1200000\nUpgrade Dust: 1800\nConversion Gold: 50000\nConversion Dust: 86",
+        "icon": "assets/ocean-saga/review/stones/stone-4.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 500 Attack, 9.5% Attack\n- Increase 265 Attack, 10% Accuracy\n- Increase 4% Crit, 14% Crit damage\n- Increase 265 Attack, 21% Armor break\n- Increase 4% Accuracy, 11.5% Skill damage\n- Increase 3680 HP, 13% HP\n- Increase 1980 HP, 11% Block\n- Increase 1980 HP, 10% Crit\n\nUpgrade Gold: 1800000\nUpgrade Dust: 2160\nConversion Gold: 120000\nConversion Dust: 108",
+        "icon": "assets/ocean-saga/review/stones/stone-4.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 560 Attack, 11% Attack\n- Increase 305 Attack, 11% Accuracy\n- Increase 5% Crit, 18% Crit damage\n- Increase 305 Attack, 24% Armor break\n- Increase 5% Accuracy, 13% Skill damage\n- Increase 4120 HP, 15% HP\n- Increase 2280 HP, 12% Block\n- Increase 2280 HP, 11% Crit\n\nUpgrade Gold: 2500000\nUpgrade Dust: 4320\nConversion Gold: 180000\nConversion Dust: 129",
+        "icon": "assets/ocean-saga/review/stones/stone-4.png"
+      }
+    ]
+  },
+  {
+    "name": "Red Stone",
+    "slug": "red-stone",
+    "url": "https://guragon.com/ocean-saga/stones/red-stone",
+    "rarity": "red",
+    "image_local": "assets/stones/stone-5.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-5.png",
+    "info": {
+      "Name": "Red Stone",
+      "Type": "Stone",
+      "Rarity": "Red",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "4",
+      "Alternate Max Stars": "4"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 640 Attack, 13.5% Attack\n- Increase 7% Crit, 24% Crit damage\n- Increase 640 Attack, 10% Attack, 2% Accuracy\n- Increase 360 Attack, 28% Armor break\n- Increase 7% Accuracy, 15.5% Skill damage\n- Increase 360 Attack, 11% True damage\n- Increase 4820 HP, 18% HP\n- Increase 2980 HP, 14% Block\n- Increase 2980 HP, 13% Crit\n- Increase 4820 HP, 14% HP, 2% Accuracy\n- Increase 8% HP, 10 Speed\n\nUpgrade Gold: 6000000\nUpgrade Dust: 5040\nConversion Gold: 250000\nConversion Dust: 259",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 720 Attack, 15% Attack\n- Increase 8% Crit, 26% Crit damage\n- Increase 720 Attack, 11% Attack, 2.5% Accuracy\n- Increase 420 Attack, 31% Armor break\n- Increase 8% Accuracy, 17% Skill damage\n- Increase 420 Attack, 13% True damage\n- Increase 5420 HP, 20% HP\n- Increase 3460 HP, 15% Block\n- Increase 3460 HP, 13% Crit\n- Increase 5420 HP, 16% HP, 2.5% Accuracy\n- Increase 9% HP, 20 Speed\n\nUpgrade Gold: 9000000\nUpgrade Dust: 5760\nConversion Gold: 600000\nConversion Dust: 302",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 800 Attack, 16.5% Attack\n- Increase 9% Crit, 30% Crit damage\n- Increase 800 Attack, 12.5% Attack, 3% Accuracy\n- Increase 480 Attack, 34% Armor break\n- Increase 9% Accuracy, 18.5% Skill damage\n- Increase 480 Attack, 15% True damage\n- Increase 6120 HP, 22% HP\n- Increase 3980 HP, 16% Block\n- Increase 3980 HP, 15% Crit\n- Increase 6120 HP, 18% HP, 3% Accuracy\n- Increase 10% HP, 30 Speed\n\nUpgrade Gold: 12000000\nUpgrade Dust: 6480\nConversion Gold: 900000\nConversion Dust: 345",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 4 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 880 Attack, 18% Attack\n- Increase 10% Crit, 34% Crit damage\n- Increase 16% Accuracy, 540 Attack\n- Increase 540 Attack, 37% Armor break\n- Increase 10% Accuracy, 20% Skill damage\n- Increase 540 Attack, 17% True damage\n- Increase 6760 HP, 24% HP\n- Increase 4460 HP, 17% Block\n- Increase 4460 HP, 16% Crit\n- Increase 6760 HP, 20% HP, 3.5% Accuracy\n- Increase 11% HP, 40 Speed\n\nUpgrade Gold: 15000000\nUpgrade Dust: 8640\nConversion Gold: 1200000\nConversion Dust: 388",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 640 Attack, 13.5% Attack\n- Increase 7% Crit, 24% Crit damage\n- Increase 640 Attack, 10% Attack, 2% Accuracy\n- Increase 360 Attack, 28% Armor break\n- Increase 7% Accuracy, 15.5% Skill damage\n- Increase 360 Attack, 11% True damage\n- Increase 4820 HP, 18% HP\n- Increase 2980 HP, 14% Block\n- Increase 2980 HP, 13% Crit\n- Increase 4820 HP, 14% HP, 2% Accuracy\n- Increase 8% HP, 10 Speed\n\nUpgrade Gold: 6000000\nUpgrade Dust: 5040\nConversion Gold: 250000\nConversion Dust: 259",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 720 Attack, 15% Attack\n- Increase 8% Crit, 26% Crit damage\n- Increase 720 Attack, 11% Attack, 2.5% Accuracy\n- Increase 420 Attack, 31% Armor break\n- Increase 8% Accuracy, 17% Skill damage\n- Increase 420 Attack, 13% True damage\n- Increase 5420 HP, 20% HP\n- Increase 3460 HP, 15% Block\n- Increase 3460 HP, 13% Crit\n- Increase 5420 HP, 16% HP, 2.5% Accuracy\n- Increase 9% HP, 20 Speed\n\nUpgrade Gold: 9000000\nUpgrade Dust: 5760\nConversion Gold: 600000\nConversion Dust: 302",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 800 Attack, 16.5% Attack\n- Increase 9% Crit, 30% Crit damage\n- Increase 800 Attack, 12.5% Attack, 3% Accuracy\n- Increase 480 Attack, 34% Armor break\n- Increase 9% Accuracy, 18.5% Skill damage\n- Increase 480 Attack, 15% True damage\n- Increase 6120 HP, 22% HP\n- Increase 3980 HP, 16% Block\n- Increase 3980 HP, 15% Crit\n- Increase 6120 HP, 18% HP, 3% Accuracy\n- Increase 10% HP, 30 Speed\n\nUpgrade Gold: 12000000\nUpgrade Dust: 6480\nConversion Gold: 900000\nConversion Dust: 345",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 4 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 880 Attack, 18% Attack\n- Increase 10% Crit, 34% Crit damage\n- Increase 16% Accuracy, 540 Attack\n- Increase 540 Attack, 37% Armor break\n- Increase 10% Accuracy, 20% Skill damage\n- Increase 540 Attack, 17% True damage\n- Increase 6760 HP, 24% HP\n- Increase 4460 HP, 17% Block\n- Increase 4460 HP, 16% Crit\n- Increase 6760 HP, 20% HP, 3.5% Accuracy\n- Increase 11% HP, 40 Speed\n\nUpgrade Gold: 15000000\nUpgrade Dust: 8640\nConversion Gold: 1200000\nConversion Dust: 388",
+        "icon": "assets/ocean-saga/review/stones/stone-5.png"
+      }
+    ]
+  },
+  {
+    "name": "Orange Stone",
+    "slug": "orange-stone",
+    "url": "https://guragon.com/ocean-saga/stones/orange-stone",
+    "rarity": "orange",
+    "image_local": "assets/stones/stone-6.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-6.png",
+    "info": {
+      "Name": "Orange Stone",
+      "Type": "Stone",
+      "Rarity": "Orange",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "6",
+      "Alternate Max Stars": "6"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 1020 Attack, 20.5% Attack\n- Increase 12% Crit, 40% Crit damage\n- Increase 12% Accuracy, 24% Crit damage\n- Increase 620 Attack, 7% Attack, 41% Armor break\n- Increase 590 Attack, 8% Attack, 18% Accuracy\n- Increase 620 Attack, 9% HP, 20% True damage\n- Increase 7820 HP, 27% HP\n- Increase 11% HP, 18% Block\n- Increase 10% HP, 18% Crit\n- Increase 7260 HP, 22% HP, 5% Accuracy\n- Increase 13% HP, 55 Speed\n\nUpgrade Gold: 18000000\nUpgrade Dust: 9360\nConversion Gold: 1500000\nConversion Dust: 518",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 1200 Attack, 22% Attack\n- Increase 13% Crit, 44% Crit damage\n- Increase 13% Accuracy, 26% Crit damage\n- Increase 620 Attack, 9% Attack, 44% Armor break\n- Increase 620 Attack, 9% Attack, 19% Accuracy\n- Increase 620 Attack, 12% HP, 22% True damage\n- Increase 8960 HP, 29% HP\n- Increase 14% HP, 19% Block\n- Increase 13% HP, 19% Crit\n- Increase 7960 HP, 24% HP, 7% Accuracy\n- Increase 14.5% HP, 70 Speed\n\nUpgrade Gold: 21000000\nUpgrade Dust: 12960\nConversion Gold: 1800000\nConversion Dust: 561",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 1600 Attack, 25% Attack\n- Increase 14% Crit, 48% Crit damage\n- Increase 15% Accuracy, 30% Crit damage\n- Increase 740 Attack, 12% Attack, 44% Armor break\n- Increase 740 Attack, 12% Attack, 20% Accuracy\n- Increase 740 Attack, 15% HP, 26% True damage\n- Increase 10160 HP, 31% HP\n- Increase 17% HP, 20% Block\n- Increase 15% HP, 20% Crit\n- Increase 8480 HP, 25% HP, 10% Accuracy\n- Increase 16% HP, 80 Speed\n\nUpgrade Gold: 24000000\nUpgrade Dust: 15000\nConversion Gold: 2100000\nConversion Dust: 777",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 4 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 2000 Attack, 27% Attack\n- Increase 15% Crit, 52% Crit damage\n- Increase 17% Accuracy, 34% Crit damage\n- Increase 860 Attack, 14% Attack, 44% Armor break\n- Increase 860 Attack, 14% Attack, 21% Accuracy\n- Increase 860 Attack, 18% HP, 30% True damage\n- Increase 12000 HP, 33% HP\n- Increase 20% HP, 22% Block\n- Increase 18% HP, 20% Crit\n- Increase 9040 HP, 27% HP, 12% Accuracy\n- Increase 18% HP, 90 Speed\n\nUpgrade Gold: 27000000\nUpgrade Dust: 19000\nConversion Gold: 2400000\nConversion Dust: 950",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 5 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 2400 Attack, 29% Attack\n- Increase 17% Crit, 52% Crit damage, 2% Attack\n- Increase 20% Accuracy, 40% Crit damage\n- Increase 980 Attack, 16% Attack, 44% Armor break\n- Increase 980 Attack, 16% Attack, 21% Accuracy\n- Increase 980 Attack, 20% HP, 30% True damage\n- Increase 14000 HP, 35% HP\n- Increase 23% HP, 23% Block\n- Increase 21% HP, 20% Crit\n- Increase 9510 HP, 28% HP, 15% Accuracy\n- Increase 20% HP, 100 Speed\n\nUpgrade Gold: 30000000\nUpgrade Dust: 23000\nConversion Gold: 3000000\nConversion Dust: 1166",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 6 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 2800 Attack, 31% Attack\n- Increase 20% Crit, 52% Crit damage, 4% Attack\n- Increase 20% Accuracy, 50% Crit damage\n- Increase 1100 Attack, 18% Attack, 44% Armor break\n- Increase 1100 Attack, 18% Attack, 21% Accuracy\n- Increase 1100 Attack, 22% HP, 30% True damage\n- Increase 16000 HP, 37% HP\n- Increase 26% HP, 25% Block\n- Increase 24% HP, 20% Crit\n- Increase 10260 HP, 30% HP, 17% Accuracy\n- Increase 23% HP, 100 Speed\n\nUpgrade Gold: 50000000\nUpgrade Dust: 40000\nConversion Gold: 3000000\nConversion Dust: 1425",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 1020 Attack, 20.5% Attack\n- Increase 12% Crit, 40% Crit damage\n- Increase 12% Accuracy, 24% Crit damage\n- Increase 620 Attack, 7% Attack, 41% Armor break\n- Increase 590 Attack, 8% Attack, 18% Accuracy\n- Increase 620 Attack, 9% HP, 20% True damage\n- Increase 7820 HP, 27% HP\n- Increase 11% HP, 18% Block\n- Increase 10% HP, 18% Crit\n- Increase 7260 HP, 22% HP, 5% Accuracy\n- Increase 13% HP, 55 Speed\n\nUpgrade Gold: 18000000\nUpgrade Dust: 9360\nConversion Gold: 1500000\nConversion Dust: 518",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 1200 Attack, 22% Attack\n- Increase 13% Crit, 44% Crit damage\n- Increase 13% Accuracy, 26% Crit damage\n- Increase 620 Attack, 9% Attack, 44% Armor break\n- Increase 620 Attack, 9% Attack, 19% Accuracy\n- Increase 620 Attack, 12% HP, 22% True damage\n- Increase 8960 HP, 29% HP\n- Increase 14% HP, 19% Block\n- Increase 13% HP, 19% Crit\n- Increase 7960 HP, 24% HP, 7% Accuracy\n- Increase 14.5% HP, 70 Speed\n\nUpgrade Gold: 21000000\nUpgrade Dust: 12960\nConversion Gold: 1800000\nConversion Dust: 561",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 1600 Attack, 25% Attack\n- Increase 14% Crit, 48% Crit damage\n- Increase 15% Accuracy, 30% Crit damage\n- Increase 740 Attack, 12% Attack, 44% Armor break\n- Increase 740 Attack, 12% Attack, 20% Accuracy\n- Increase 740 Attack, 15% HP, 26% True damage\n- Increase 10160 HP, 31% HP\n- Increase 17% HP, 20% Block\n- Increase 15% HP, 20% Crit\n- Increase 8480 HP, 25% HP, 10% Accuracy\n- Increase 16% HP, 80 Speed\n\nUpgrade Gold: 24000000\nUpgrade Dust: 15000\nConversion Gold: 2100000\nConversion Dust: 777",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 4 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 2000 Attack, 27% Attack\n- Increase 15% Crit, 52% Crit damage\n- Increase 17% Accuracy, 34% Crit damage\n- Increase 860 Attack, 14% Attack, 44% Armor break\n- Increase 860 Attack, 14% Attack, 21% Accuracy\n- Increase 860 Attack, 18% HP, 30% True damage\n- Increase 12000 HP, 33% HP\n- Increase 20% HP, 22% Block\n- Increase 18% HP, 20% Crit\n- Increase 9040 HP, 27% HP, 12% Accuracy\n- Increase 18% HP, 90 Speed\n\nUpgrade Gold: 27000000\nUpgrade Dust: 19000\nConversion Gold: 2400000\nConversion Dust: 950",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 5 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 2400 Attack, 29% Attack\n- Increase 17% Crit, 52% Crit damage, 2% Attack\n- Increase 20% Accuracy, 40% Crit damage\n- Increase 980 Attack, 16% Attack, 44% Armor break\n- Increase 980 Attack, 16% Attack, 21% Accuracy\n- Increase 980 Attack, 20% HP, 30% True damage\n- Increase 14000 HP, 35% HP\n- Increase 23% HP, 23% Block\n- Increase 21% HP, 20% Crit\n- Increase 9510 HP, 28% HP, 15% Accuracy\n- Increase 20% HP, 100 Speed\n\nUpgrade Gold: 30000000\nUpgrade Dust: 23000\nConversion Gold: 3000000\nConversion Dust: 1166",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 6 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 2800 Attack, 31% Attack\n- Increase 20% Crit, 52% Crit damage, 4% Attack\n- Increase 20% Accuracy, 50% Crit damage\n- Increase 1100 Attack, 18% Attack, 44% Armor break\n- Increase 1100 Attack, 18% Attack, 21% Accuracy\n- Increase 1100 Attack, 22% HP, 30% True damage\n- Increase 16000 HP, 37% HP\n- Increase 26% HP, 25% Block\n- Increase 24% HP, 20% Crit\n- Increase 10260 HP, 30% HP, 17% Accuracy\n- Increase 23% HP, 100 Speed\n\nUpgrade Gold: 34000000\nUpgrade Dust: 26000\nConversion Gold: 3500000\nConversion Dust: 1684",
+        "icon": "assets/ocean-saga/review/stones/stone-6.png"
+      }
+    ]
+  },
+  {
+    "name": "Golden Stone",
+    "slug": "golden-stone",
+    "url": "https://guragon.com/ocean-saga/stones/golden-stone",
+    "rarity": "golden",
+    "image_local": "assets/stones/stone-7.png",
+    "image_url": "https://guragon.com/assets/ocean-saga/review/stones/stone-7.png",
+    "info": {
+      "Name": "Golden Stone",
+      "Type": "Stone",
+      "Rarity": "Golden",
+      "Tier": "-",
+      "Attribute": "",
+      "Role": "",
+      "Game": "Ocean Saga",
+      "Standard Max Stars": "6",
+      "Alternate Max Stars": "3"
+    },
+    "skills": [
+      {
+        "title": "Stone / -\nStandard / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 3200 Attack, 33% Attack\n- Increase 22% Crit, 54% Crit damage, 7% Attack\n- Increase 26% Accuracy, 53% Crit damage\n- Increase 1350 Attack, 20% Attack, 46% Armor break\n- Increase 1350 Attack, 21% Attack, 25% Accuracy\n- Increase 1350 Attack, 24% HP, 34% True damage\n- Increase 105 Speed, 21% Accuracy\n- Increase 105 Speed, 22% Attack\n- Increase 105 Speed, 43% Armor break\n- Increase 40% Skill damage, 32% True damage\n- Increase 40% Skill damage, 21% Accuracy\n- Increase 21% Crit, 21% Accuracy\n- Increase 21% Crit, 46% Armor break\n- Increase 24% Block, 24% Attack\n- Increase 31% HP, 38% True damage\n- Increase 31% HP, 22% Attack\n- Increase 1250 Attack, 24% HP, 35% Block\n- Increase 1250 Attack, 40% Skill damage, 22% Attack\n- Increase 1250 Attack, 22% Attack, 32% True damage\n- Increase 19000 HP, 40% HP\n- Increase 30% HP, 28% Block\n- Increase 28% HP, 22% Crit\n- Increase 14000 HP, 33% HP, 23% Accuracy\n- Increase 27% HP, 105 Speed\n\nUpgrade Gold: 100000000\nUpgrade Dust: 80000\nConversion Gold: 4000000\nConversion Dust: 2000",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 3800 Attack, 37% Attack\n- Increase 24% Crit, 56% Crit damage, 9% Attack\n- Increase 32% Accuracy, 56% Crit damage\n- Increase 1600 Attack, 22% Attack, 48% Armor break\n- Increase 1600 Attack, 24% Attack, 30% Accuracy\n- Increase 1600 Attack, 26% HP, 38% True damage\n- Increase 115 Speed, 32% Accuracy\n- Increase 110 Speed, 24% Attack\n- Increase 110 Speed, 46% Armor break\n- Increase 45% Skill damage, 34% True damage\n- Increase 45% Skill damage, 30% Accuracy\n- Increase 27% Crit, 40% Accuracy\n- Increase 23% Crit, 48% Armor break\n- Increase 27% Block, 26% Attack\n- Increase 33% HP, 41% True damage\n- Increase 34% HP, 24% Attack\n- Increase 1500 Attack, 26% HP, 40% Block\n- Increase 1500 Attack, 45% Skill damage, 25% Attack\n- Increase 1400 Attack, 24% Attack, 35% True damage\n- Increase 22000 HP, 43% HP\n- Increase 34% HP, 31% Block\n- Increase 32% HP, 23% Crit\n- Increase 18000 HP, 36% HP, 29% Accuracy\n- Increase 31% HP, 110 Speed\n\nUpgrade Gold: 200000000\nUpgrade Dust: 140000\nConversion Gold: 6000000\nConversion Dust: 3000",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 4400 Attack, 41% Attack\n- Increase 27% Crit, 59% Crit damage, 12% Attack\n- Increase 39% Accuracy, 60% Crit damage\n- Increase 1900 Attack, 25% Attack, 51% Armor break\n- Increase 1900 Attack, 28% Attack, 36% Accuracy\n- Increase 1900 Attack, 29% HP, 43% True damage\n- Increase 122 Speed, 43% Accuracy\n- Increase 116 Speed, 27% Attack\n- Increase 116 Speed, 50% Armor break\n- Increase 55% Skill damage, 37% True damage\n- Increase 55% Skill damage, 40% Accuracy\n- Increase 31% Crit, 46% Accuracy\n- Increase 26% Crit, 51% Armor break\n- Increase 31% Block, 29% Attack\n- Increase 36% HP, 44% True damage\n- Increase 38% HP, 27% Attack\n- Increase 1850 Attack, 29% HP, 45% Block\n- Increase 1800 Attack, 52% Skill damage, 29% Attack\n- Increase 1650 Attack, 27% Attack, 39% True damage\n- Increase 26000 HP, 47% HP\n- Increase 39% HP, 35% Block\n- Increase 37% HP, 25% Crit\n- Increase 23000 HP, 40% HP, 37% Accuracy\n- Increase 36% HP, 116 Speed\n\nUpgrade Gold: 400000000\nUpgrade Dust: 280000\nConversion Gold: 10000000\nConversion Dust: 4000",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 4 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 5000 Attack, 45% Attack\n- Increase 30% Crit, 62% Crit damage, 15% Attack\n- Increase 46% Accuracy, 64% Crit damage\n- Increase 2200 Attack, 29% Attack, 54% Armor break\n- Increase 2200 Attack, 32% Attack, 42% Accuracy\n- Increase 2200 Attack, 32% HP, 48% True damage\n- Increase 129 Speed, 54% Accuracy\n- Increase 122 Speed, 30% Attack\n- Increase 122 Speed, 54% Armor break\n- Increase 65% Skill damage, 40% True damage\n- Increase 65% Skill damage, 50% Accuracy\n- Increase 35% Crit, 52% Accuracy\n- Increase 29% Crit, 54% Armor break\n- Increase 35% Block, 32% Attack\n- Increase 39% HP, 48% True damage\n- Increase 42% HP, 30% Attack\n- Increase 2200 Attack, 32% HP, 50% Block\n- Increase 2100 Attack, 59% Skill damage, 33% Attack\n- Increase 1900 Attack, 30% Attack, 43% True damage\n- Increase 30000 HP, 51% HP\n- Increase 44% HP, 39% Block\n- Increase 41% HP, 27% Crit\n- Increase 28000 HP, 44% HP, 45% Accuracy\n- Increase 41% HP, 122 Speed\n\nUpgrade Gold: 800000000\nUpgrade Dust: 540000\nConversion Gold: 16000000\nConversion Dust: 5000",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 5 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 5700 Attack, 50% Attack\n- Increase 34% Crit, 66% Crit damage, 19% Attack\n- Increase 54% Accuracy, 69% Crit damage\n- Increase 2600 Attack, 34% Attack, 58% Armor break\n- Increase 2600 Attack, 37% Attack, 49% Accuracy\n- Increase 2600 Attack, 36% HP, 54% True damage\n- Increase 137 Speed, 65% Accuracy\n- Increase 129 Speed, 34% Attack\n- Increase 129 Speed, 58% Armor break\n- Increase 80% Skill damage, 44% True damage\n- Increase 80% Skill damage, 61% Accuracy\n- Increase 40% Crit, 59% Accuracy\n- Increase 33% Crit, 58% Armor break\n- Increase 40% Block, 36% Attack\n- Increase 43% HP, 520% True damage\n- Increase 47% HP, 34% Attack\n- Increase 1700 Attack, 36% HP, 55% Block\n- Increase 2500 Attack, 68% Skill damage, 38% Attack\n- Increase 2250 Attack, 34% Attack, 48% True damage\n- Increase 35000 HP, 56% HP\n- Increase 50% HP, 44% Block\n- Increase 46% HP, 29% Crit\n- Increase 34000 HP, 49% HP, 54% Accuracy\n- Increase 47% HP, 129 Speed\n\nUpgrade Gold: 1400000000\nUpgrade Dust: 1080000\nConversion Gold: 24000000\nConversion Dust: 6000",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nStandard / 6 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 6700 Attack, 55% Attack\n- Increase 38% Crit, 70% Crit damage, 23% Attack\n- Increase 62% Accuracy, 74% Crit damage\n- Increase 3000 Attack, 39% Attack, 62% Armor break\n- Increase 3100 Attack, 42% Attack, 56% Accuracy\n- Increase 3000 Attack, 40% HP, 60% True damage\n- Increase 144 Speed, 76% Accuracy\n- Increase 136 Speed, 38% Attack\n- Increase 136 Speed, 62% Armor break\n- Increase 95% Skill damage, 48% True damage\n- Increase 95% Skill damage, 72% Accuracy\n- Increase 45% Crit, 66% Accuracy\n- Increase 37% Crit, 62% Armor break\n- Increase 45% Block, 40% Attack\n- Increase 47% HP, 56% True damage\n- Increase 52% HP, 38% Attack\n- Increase 3200 Attack, 40% HP, 60% Block\n- Increase 2900 Attack, 77% Skill damage, 43% Attack\n- Increase 2600 Attack, 38% Attack, 53% True damage\n- Increase 40000 HP, 60% HP\n- Increase 56% HP, 49% Block\n- Increase 51% HP, 31% Crit\n- Increase 40000 HP, 54% HP, 63% Accuracy\n- Increase 53% HP, 136 Speed\n\nUpgrade Gold: 0\nUpgrade Dust: 0\nConversion Gold: 36000000\nConversion Dust: 7000",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 1 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 3200 Attack, 33% Attack\n- Increase 1250 Attack, 20% Attack, 22% Accuracy\n- Increase 1250 Attack, 20% Attack, 46% Armor break\n- Increase 21% Crit, 53% Crit damage, 6% Attack\n- Increase 21% Accuracy, 51% Crit damage\n- Increase 1250 Attack, 23% HP, 32% True damage\n- Increase 105 Speed, 21% Accuracy\n- Increase 105 Speed, 22% Attack\n- Increase 105 Speed, 23% Healing\n- Increase 40% Skill damage, 32% True damage\n- Increase 40% Skill damage, 21% Accuracy\n- Increase 21% Crit, 21% Accuracy\n- Increase 21% Crit, 46% Armor break\n- Increase 24% Block, 24% Attack\n- Increase 31% HP, 27% Healing\n- Increase 31% HP, 22% Attack\n- Increase 1250 Attack, 24% HP, 27% Healing\n- Increase 1250 Attack, 40% Skill damage, 22% Attack\n- Increase 1250 Attack, 22% Attack, 32% True damage\n- Increase 19000 HP, 40% HP\n- Increase 29% HP, 26% Block\n- Increase 27% HP, 21% Crit\n- Increase 13180 HP, 32% HP, 18% Accuracy\n- Increase 26% HP, 105 Speed\n\nUpgrade Gold: 40000000\nUpgrade Dust: 30000\nConversion Gold: 4100000\nConversion Dust: 1812",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 2 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 3600 Attack, 35% Attack\n- Increase 1400 Attack, 22% Attack, 23% Accuracy\n- Increase 1400 Attack, 22% Attack, 48% Armor break\n- Increase 22% Crit, 54% Crit damage, 8% Attack\n- Increase 22% Accuracy, 52% Crit damage\n- Increase 1400 Attack, 24% HP, 34% True damage\n- Increase 110 Speed, 22% Accuracy\n- Increase 110 Speed, 24% Attack\n- Increase 110 Speed, 26% Healing\n- Increase 60% Skill damage, 34% True damage\n- Increase 60% Skill damage, 22% Accuracy\n- Increase 22% Crit, 22% Accuracy\n- Increase 22% Crit, 48% Armor break\n- Increase 26% Block, 26% Attack\n- Increase 32% HP, 28% Healing\n- Increase 32% HP, 24% Attack\n- Increase 1400 Attack, 26% HP, 28% Healing\n- Increase 1400 Attack, 60% Skill damage, 23% Attack\n- Increase 1400 Attack, 23% Attack, 34% True damage\n- Increase 22000 HP, 43% HP\n- Increase 32% HP, 27% Block\n- Increase 30% HP, 22% Crit\n- Increase 16100 HP, 34% HP, 19% Accuracy\n- Increase 29% HP, 110 Speed\n\nUpgrade Gold: 48000000\nUpgrade Dust: 35000\nConversion Gold: 4700000\nConversion Dust: 1940",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      },
+      {
+        "title": "Stone / -\nAlternate / 3 stars",
+        "desc": "Possible rolls (one alternative):\n- Increase 4000 Attack, 37% Attack\n- Increase 1550 Attack, 24% Attack, 24% Accuracy\n- Increase 1550 Attack, 24% Attack, 50% Armor break\n- Increase 23% Crit, 55% Crit damage, 10% Attack\n- Increase 23% Accuracy, 53% Crit damage\n- Increase 1550 Attack, 25% HP, 36% True damage\n- Increase 115 Speed, 23% Accuracy\n- Increase 115 Speed, 26% Attack\n- Increase 115 Speed, 29% Healing\n- Increase 80% Skill damage, 36% True damage\n- Increase 80% Skill damage, 23% Accuracy\n- Increase 23% Crit, 23% Accuracy\n- Increase 23% Crit, 48% Armor break\n- Increase 28% Block, 26% Attack\n- Increase 33% HP, 29% Healing\n- Increase 33% HP, 26% Attack\n- Increase 1550 Attack, 28% HP, 29% Healing\n- Increase 1550 Attack, 80% Skill damage, 24% Attack\n- Increase 1550 Attack, 24% Attack, 36% True damage\n- Increase 15000 HP, 46% HP\n- Increase 35% HP, 28% Block\n- Increase 33% HP, 23% Crit\n- Increase 19000 HP, 36% HP, 20% Accuracy\n- Increase 32% HP, 115 Speed\n\nUpgrade Gold: 0\nUpgrade Dust: 0\nConversion Gold: 5400000\nConversion Dust: 2068",
+        "icon": "assets/ocean-saga/review/stones/stone-7.png"
+      }
+    ]
+  }
+]

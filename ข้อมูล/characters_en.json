@@ -25,7 +25,8 @@
         "description": "Rage: Deals damage (100% ATK) enemy, inflicting burn (48% ATK) 2 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hai-tac-1__235__Kartu.png"
   },
   {
     "slug": "2-pirates",
@@ -53,7 +54,8 @@
         "description": "Rage: Deals damage (180% ATK) 1 random enemies. Archer enemies take extra damage (50% ATK).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_25.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hai-tac-2__236__Kartu.png"
   },
   {
     "slug": "absalom",
@@ -95,7 +97,8 @@
         "description": "Passive: Self: HP +10% and Speed +20",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Absalom__200__Kartu.png"
   },
   {
     "slug": "ace",
@@ -144,7 +147,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage from an enemy with lower Defense than self, counter with (180% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_240.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ace__107__Kartu.png"
   },
   {
     "slug": "ace-sabo",
@@ -193,7 +197,8 @@
         "description": "Passive: Before acting, 50% chance to gain 100 Rage, 20% chance to gain 200 Rage, 6% chance to gain 300 Rage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_479.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ace-Sabo__504__Kartu.png"
   },
   {
     "slug": "ace-cerberus",
@@ -242,7 +247,8 @@
         "description": "Passive: (Priority) At the start of battle, creates the effect Fire Seed on all enemies for 4 rounds. When self takes fatal damage it will not be defeated but will recover 50% Max HP, then dispel all basic control effects on self. (Max 4 activations per battle). (Fire Seed: Whenever an enemy acts, 75% chance to gain 1 stack(s) Blazing Flame lasts 2 rounds). (Priority: When triggered at the start of battle, skips the Speed comparison mechanic)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_571.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ace-Cerberus__561__Kartu.png"
   },
   {
     "slug": "akainu",
@@ -291,7 +297,8 @@
         "description": "Passive: When an ally uses a skill, self gains 20% skill damage and 30 Rage",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Akainu__143__Kartu.png"
   },
   {
     "slug": "akainu-sakazuki",
@@ -340,7 +347,8 @@
         "description": "Passive: At the start of the battle, grant the whole team 30% Defense Penetration Resist and 30% Crit Resist for 4 round(s), and for the first 3 round(s) of the battle, when taking lethal damage, self is not defeated and instead restores 75% HP (up to 1 times per round).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_527.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Akainu-Sakazuki__528__Kartu.png"
   },
   {
     "slug": "alwida",
@@ -368,7 +376,8 @@
         "description": "Rage: Deals damage (90% ATK) If the enemy's role is and stun for 2 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Alwida__228__Kartu.png"
   },
   {
     "slug": "aokiji",
@@ -417,7 +426,8 @@
         "description": "Passive: Self: Immunity +100%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_235.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Aokiji__140__Kartu.png"
   },
   {
     "slug": "aokiji-kuzan",
@@ -466,7 +476,8 @@
         "description": "Passive: At the start of the battle, permanently reduce all enemies' Speed by 150; when attacking, own damage increases by 40% for each stack Frostbite currently on the target.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_515.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Aokiji-Kuzan__519__Kartu.png"
   },
   {
     "slug": "apoo",
@@ -515,7 +526,8 @@
         "description": "Passive: When taking damage from a Basic Attack or Rage, 60% chance to poison equal to (72% ATK) for 3 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_205.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Apoo__126__Kartu.png"
   },
   {
     "slug": "arlong",
@@ -557,7 +569,8 @@
         "description": "Passive: Increase self 10% ATK",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/ArLong__194__Kartu.png"
   },
   {
     "slug": "augur",
@@ -606,7 +619,8 @@
         "description": "Passive: Increase Defense Penetration 40%, ATK 40% and HP 25%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Augur__70__Kartu.png"
   },
   {
     "slug": "baby-5",
@@ -648,7 +662,8 @@
         "description": "Passive: If the enemy is a Fighter, increase damage (35% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Baby-5__160__Kartu.png"
   },
   {
     "slug": "bandit",
@@ -676,7 +691,8 @@
         "description": "Deals damage equal to 126% ATK to the enemy front line.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bandit__237__Kartu.png"
   },
   {
     "slug": "bartolomeo",
@@ -718,7 +734,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, reduce enemy True DMG by 9% for 3 round(s)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bartolomeo__187__Kartu.png"
   },
   {
     "slug": "bartolomeo-wano",
@@ -767,7 +784,8 @@
         "description": "Passive: Each time an enemy hero uses Rage, gain 20% Defense and 20% Crit DMG for 4 round(s), the whole team gains 20% Defense Penetration Resist for 4 round(s), and 100% chance to create a Barrier Shield that blocks 1 hit(s) of damage for self for 2 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_535.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bartolomeo-Wano__534__Kartu.png"
   },
   {
     "slug": "basil-hawkins",
@@ -816,7 +834,8 @@
         "description": "Passive: (Priority) At the start of battle, finds a random enemy to become Scapegoat lasts 4 rounds. (Scapegoat: When the Mark's creator is attacked, takes 90% of the damage in their place (excluding end-of-round DMG), when Scapegoat is defeated, there is a 75% chance to find Scapegoat new ones, searching at most 2 times per battle, does not stack and cannot be removed). (Priority: When triggered at the start of battle, skips the Speed comparison mechanic).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_583.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Basil-Hawkins__570__Kartu.png"
   },
   {
     "slug": "bellamy",
@@ -851,7 +870,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, 30% chance to counter, dealing (67% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bellamy__192__Kartu.png"
   },
   {
     "slug": "benn-beckman",
@@ -900,7 +920,8 @@
         "description": "Passive: Whenever anyone uses Rage in battle, deal (200% ATK) on 3 enemies with the lowest HP, and has 50% chance to hit the target's Weak Point for extra 100% DMG just dealt.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Benn-Beckman__399__Kartu.png"
   },
   {
     "slug": "bepo",
@@ -949,7 +970,8 @@
         "description": "Passive: Basic Attack has 50% chance to poison equal to (125% ATK) for 2 rounds.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bepo__124__Kartu.png"
   },
   {
     "slug": "big-mom",
@@ -998,7 +1020,8 @@
         "description": "Passive: When hit by a Basic Attack or Rage, deals direct damage equal to 5% of own Max HP to 2 random enemies, with a 25% chance to petrify or stun the target for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_355.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Big-Mom__387__Kartu.png"
   },
   {
     "slug": "black-cage-hina",
@@ -1047,7 +1070,8 @@
         "description": "Passive: At the start of the battle, permanently increase own Damage Reduction by 25%; damage taken each time does not exceed 30% of own Max HP (excluding end-of-round damage)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_623.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Black-Cage-Hina__600__Kartu.png"
   },
   {
     "slug": "black-maria",
@@ -1096,7 +1120,8 @@
         "description": "Passive: At the start of each round, all allies gain the effect Stealth lasts 1 rounds. When hit by a Normal Attack or Rage, reduce damage taken by 70% if the attacker has lower DEF than self, with 65% chance to apply the effect Venom on the attacker for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Black-Maria__603__Kartu.png"
   },
   {
     "slug": "blackbeard",
@@ -1145,7 +1170,8 @@
         "description": "Passive: When HP is below 50%, restore 300 Rage and 50% Max HP and gain 300% Skill DMG for 3 round(s) (triggers only 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_315.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blackbeard__384__Kartu.png"
   },
   {
     "slug": "blackbeard-yonko",
@@ -1194,7 +1220,8 @@
         "description": "Passive: Damage dealt to enemies with lower current ATK than self increases by 200%, with a 40% chance to ignore damage and effects they inflict.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_551.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blackbeard-Yonko__546__Kartu.png"
   },
   {
     "slug": "blamenco",
@@ -1243,7 +1270,8 @@
         "description": "Passive: Basic Attack heals 1 random allies equal to (90% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blamenco__157__Kartu.png"
   },
   {
     "slug": "blueno",
@@ -1285,7 +1313,8 @@
         "description": "Passive: When landing a Crit, has a 40% chance to stun that target for 1 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Blueno__183__Kartu.png"
   },
   {
     "slug": "boa-lilith",
@@ -1334,7 +1363,8 @@
         "description": "Passive: When using Ultimate, restore 75 Rage to self and have a 80% chance to apply a mark Believer lasts 2 rounds on all enemies. (Believer: When an enemy with this Mark deals damage to the Mark's creator, all damage dealt is converted into healing. If the target's Immunity is higher than own, this effect is nullified)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_503.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Boa-Lilith__516__Kartu.png"
   },
   {
     "slug": "bonney",
@@ -1383,7 +1413,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (75% ATK) and reduce the enemy's Defense Break by 25% for 2 rounds",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bonney__127__Kartu.png"
   },
   {
     "slug": "bonney-egghead",
@@ -1432,7 +1463,8 @@
         "description": "Passive: At the start of each round, increase own ATK by 50% for 2 round(s) and 65% chance to gain a random effect Indestructible lasts 1 rounds or Sun God Simulation lasts 2 rounds or receive all of 2. (Sun God Simulation: Reflects all debuffs aimed at self). (Indestructible: Completely immune to damage from all sources)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_643.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bonney-Egghead__615__Kartu.png"
   },
   {
     "slug": "borsalino-kizaru",
@@ -1481,7 +1513,8 @@
         "description": "Passive: At the start of the battle, allies in the same row become permanently immune to self-control-loss states. While self is alive, 2 heroes \"Akainu Sakazuki\" and \"Aokiji Kuzan\" cannot be defeated. At the end of each round, for each effect Dazzle that exist on enemies, permanently increase self and 2 heroes \"Akainu Sakazuki\" and \"Aokiji Kuzan\" by ATK 4% and Max HP 4%, up to a max of ATK 40% and Max HP 40%.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_639.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Borsalino-Kizaru__612__Kartu.png"
   },
   {
     "slug": "brook",
@@ -1530,7 +1563,8 @@
         "description": "Passive: Basic Attack increases 21% Crit Damage",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook__156__Kartu.png"
   },
   {
     "slug": "brook-egghead",
@@ -1579,7 +1613,8 @@
         "description": "Passive: During the first 4 round(s) of battle, when self takes non-critical damage it will not be defeated, and allies taking non-critical damage have that damage reduced by 40%. All of self's critical hits deal triple damage.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook-Egghead__636__Kartu.png"
   },
   {
     "slug": "brook-n-w",
@@ -1628,7 +1663,8 @@
         "description": "Passive: Heals self when taking Rage damage (250% ATK) and increase own Skill DMG by 25% for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_272.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook-N-W__307__Kartu.png"
   },
   {
     "slug": "brook-wano",
@@ -1677,7 +1713,8 @@
         "description": "At the start of odd rounds, Brook gets 40% more True DMG for 4 rounds. For 1 round, each instance of damage he takes is capped at 30% of his Max HP, excluding end-of-round damage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_499.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Brook-Wano__498__Kartu.png"
   },
   {
     "slug": "buchi",
@@ -1712,7 +1749,8 @@
         "description": "Passive: Self: Defense +16%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Buchi__220__Kartu.png"
   },
   {
     "slug": "buggy",
@@ -1747,7 +1785,8 @@
         "description": "Passive: Basic Attack self-heals equal to (20% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Buggy__203__Kartu.png"
   },
   {
     "slug": "bullet",
@@ -1796,7 +1835,8 @@
         "description": "Passive: Whenever a Rage skill is used in battle (excluding self), gain 10% Crit for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_463.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Bullet__489__Kartu.png"
   },
   {
     "slug": "burgess",
@@ -1845,7 +1885,8 @@
         "description": "Passive: When HP falls below 50%, heal self (440% ATK) 3 round(s) (Only 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_252.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Burgess__71__Kartu.png"
   },
   {
     "slug": "cabaji",
@@ -1873,7 +1914,8 @@
         "description": "Rage: Deals damage (171% ATK) the enemy with the lowest HP",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cabaji__222__Kartu.png"
   },
   {
     "slug": "caesar",
@@ -1922,7 +1964,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, reduce Defense Penetration by 15% and poison that enemy equal to (50% ATK) for 6 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Caesar__123__Kartu.png"
   },
   {
     "slug": "califa",
@@ -1971,7 +2014,8 @@
         "description": "Passive: When HP drops below 50%, instantly Crit Mark the enemy team. Crit Mark: When an ally lands a critical hit, deal extra damage (55% ATK) (Only 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Califa__182__Kartu.png"
   },
   {
     "slug": "cannoneer",
@@ -1999,7 +2043,8 @@
         "description": "Rage: Deals damage (126% ATK) front-line enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_717.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cannoneer__240__Kartu.png"
   },
   {
     "slug": "capone-bege",
@@ -2048,7 +2093,8 @@
         "description": "Passive: When an ally uses Rage, the fortress has a 50% chance to attack the enemy team, dealing total damage equal to 50% of its Max HP split evenly among surviving enemy heroes. (Total damage cannot exceed (2000% ATK) self)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_379.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Capone-Bege__432__Kartu.png"
   },
   {
     "slug": "carina",
@@ -2097,7 +2143,8 @@
         "description": "Passive: At the end of each round, for each enemy hero that is petrified, self gains 50 Speed for 2 round(s) and recovers 50 Rage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_293.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Carina__360__Kartu.png"
   },
   {
     "slug": "carrot",
@@ -2146,7 +2193,8 @@
         "description": "Passive: When HP drops below 80%, the whole team gains 50 Rage (Triggers 1 time(s)).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Carrot__375__Kartu.png"
   },
   {
     "slug": "carrot-sulong",
@@ -2195,7 +2243,8 @@
         "description": "Passive: At the start of each round, convert 90% of current HP into Moonlight Shield lasts 5 rounds (Moonlight Shield: while it exists, gains 65% Direct DMG Reduction, and when broken, deals True DMG equal to 300% of the value of Moonlight Shield to the attacker, stackable; if broken by End-of-Round DMG or it disappears on its own, it will not deal damage).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_547.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Carrot-Sulong__543__Kartu.png"
   },
   {
     "slug": "cavendish",
@@ -2237,7 +2286,8 @@
         "description": "Passive: Basic Attack has a 40% chance to burn equal to (37,5% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cavendish__173__Kartu.png"
   },
   {
     "slug": "chaka",
@@ -2272,7 +2322,8 @@
         "description": "Passive: Basic Attack has a 80% chance to self-heal equal to (25% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chaka__209__Kartu.png"
   },
   {
     "slug": "chopper",
@@ -2321,7 +2372,8 @@
         "description": "Passive: Increase self 20% ATK and 15% HP",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper__176__Kartu.png"
   },
   {
     "slug": "chopper-g-sinh",
@@ -2370,7 +2422,8 @@
         "description": "Passive: Basic Attack, deals 150% ATK on 3 enemies with the highest ATK, reducing the target's True DMG by 35% for 3 rounds, and give allies on our side 50 SPD for 2 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_443.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper-G-Sinh__462__Kartu.png"
   },
   {
     "slug": "chopper-n-w",
@@ -2419,7 +2472,8 @@
         "description": "Passive: When HP is below 50%, immediately copy (20% ATK) of all enemies for 3 rounds. Self recovers 100 Rage and removes all debuffs (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_301.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper-N-W__297__Kartu.png"
   },
   {
     "slug": "chopper-wano",
@@ -2468,7 +2522,8 @@
         "description": "Passive: Each time an ally uses a Rage skill, 60% chance to trigger own Rage skill.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_587.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chopper-Wano__573__Kartu.png"
   },
   {
     "slug": "chuu",
@@ -2496,7 +2551,8 @@
         "description": "Rage: Deals damage (190% ATK) 1 random back-line enemies",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_17.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Chuu__216__Kartu.png"
   },
   {
     "slug": "cracker",
@@ -2545,7 +2601,8 @@
         "description": "Passive: At the start of each round, 30% chance to purify 2 random ally(ies) (Purify: remove all debuffs). Self has 50% chance to self-purify and 45% chance to gain 200 Rage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_375.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Cracker__429__Kartu.png"
   },
   {
     "slug": "crocodile",
@@ -2594,7 +2651,8 @@
         "description": "Passive: When dying, instantly revives with 100% HP (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_168.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Crocodile__142__Kartu.png"
   },
   {
     "slug": "dalmatian",
@@ -2643,7 +2701,8 @@
         "description": "Passive: When HP drops below 50%, gains 24% Damage Reduction for 4 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Dalmatian__169__Kartu.png"
   },
   {
     "slug": "dalton",
@@ -2671,7 +2730,8 @@
         "description": "Rage: Deals damage (90% ATK) 1 random enemies and freeze for 2 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_27.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Dalton__214__Kartu.png"
   },
   {
     "slug": "decken",
@@ -2713,7 +2773,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, 70% chance to counter with (75% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Decken__167__Kartu.png"
   },
   {
     "slug": "diamante",
@@ -2755,7 +2816,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, 50% chance to self-heal equal to (55% ATK).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Diamante__180__Kartu.png"
   },
   {
     "slug": "doc-q",
@@ -2804,7 +2866,8 @@
         "description": "Passive: When self HP drops below 50%, instantly has a 30% chance to petrify the enemy team for 2 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_120.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Doc-Q__66__Kartu.png"
   },
   {
     "slug": "doflamingo",
@@ -2853,7 +2916,8 @@
         "description": "Passive: When HP drops below 80%, self gains 50% Damage Reduction and 100% ATK for 5 round(s) (triggers only 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Doflamingo__131__Kartu.png"
   },
   {
     "slug": "doublefinger",
@@ -2888,7 +2952,8 @@
         "description": "Passive: Basic Attack has a 20% chance to silence for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Doublefinger__211__Kartu.png"
   },
   {
     "slug": "drake",
@@ -2937,7 +3002,8 @@
         "description": "Passive: Basic Attack deals damage (130% ATK) the enemy with the lowest HP and heal self by (45% ATK).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Drake__112__Kartu.png"
   },
   {
     "slug": "edward-newgate",
@@ -2986,7 +3052,8 @@
         "description": "Passive: At the start of each round, create Barrier Shield equal to 35% of Max HP for 2 rounds on the 2 allies with the lowest HP (except self), then remove all effects Stealth of all enemy heroes; the enemies who had effects removed Stealth will also Stun for 1 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_599.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Edward-Newgate__582__Kartu.png"
   },
   {
     "slug": "enel",
@@ -3035,7 +3102,8 @@
         "description": "Passive: When dying, deals damage to the enemy team equal to (140% ATK).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_204.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Enel__74__Kartu.png"
   },
   {
     "slug": "franky",
@@ -3077,7 +3145,8 @@
         "description": "Passive: Increase self 15% Block, 15% ATK and 30 Speed",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_189.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Franky__166__Kartu.png"
   },
   {
     "slug": "franky-s",
@@ -3126,7 +3195,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, 90% chance to burn equal to (120% ATK) for 1 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Franky-S__110__Kartu.png"
   },
   {
     "slug": "franky-n-w",
@@ -3175,7 +3245,8 @@
         "description": "Passive: When self blocks an attack, heals for 30% of the damage just received. Also counterattacks with (110% ATK) and inflict bleed (200% ATK) 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_276.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Franky-N-W__316__Kartu.png"
   },
   {
     "slug": "fujitora",
@@ -3224,7 +3295,8 @@
         "description": "Passive: Self: HP +40%, ATK +20% and Skill DMG +37,5%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_233.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Fujitora__104__Kartu.png"
   },
   {
     "slug": "fukuro",
@@ -3266,7 +3338,8 @@
         "description": "Passive: On a critical hit, self-heal equal to (80% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Fukuro__179__Kartu.png"
   },
   {
     "slug": "garp",
@@ -3315,7 +3388,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, counter with (200% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Garp__105__Kartu.png"
   },
   {
     "slug": "gin",
@@ -3350,7 +3424,8 @@
         "description": "Passive: Self: Defense +16%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gin__224__Kartu.png"
   },
   {
     "slug": "gladius",
@@ -3399,7 +3474,8 @@
         "description": "Passive: After death, increase (27% ATK) the whole team for 3 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gladius__171__Kartu.png"
   },
   {
     "slug": "gol-d-roger",
@@ -3448,7 +3524,8 @@
         "description": "Passive: Immune to effects that disable passives. When attacking, for each stat-boosting effect owned, damage dealt increases by 15%. When attacked, if more than 3 allies besides self are alive, self cannot be defeated.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_631.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gol-D-Roger__606__Kartu.png"
   },
   {
     "slug": "golden-tesoro",
@@ -3497,7 +3574,8 @@
         "description": "Passive: Each time hit by a Basic Attack or Rage, gain 1 stack(s) Golden Armor, then deals True DMG equal to 7% of Max HP (max 1500% ATK) of own to all enemies. (Golden Armor: Each stack reduces all% HP-based damage dealt by 10%, stacking up to 6 stack(s), cannot be removed).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Golden-Tesoro__567__Kartu.png"
   },
   {
     "slug": "gunner",
@@ -3525,7 +3603,8 @@
         "description": "Rage: Deals damage (100% ATK) enemies and inflict bleed (48% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_696.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Gunner__239__Kartu.png"
   },
   {
     "slug": "hacchan",
@@ -3560,7 +3639,8 @@
         "description": "Passive: Self: Crit +10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hacchan__223__Kartu.png"
   },
   {
     "slug": "hancock",
@@ -3609,7 +3689,8 @@
         "description": "Passive: When HP drops below 50%, instantly gains (180% ATK) for 3 rounds (triggers 1 times)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_158.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hancock__149__Kartu.png"
   },
   {
     "slug": "hawkins",
@@ -3658,7 +3739,8 @@
         "description": "Passive: From round 4, self gains 60% Crit and 100% Crit DMG",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_736.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hawkins__91__Kartu.png"
   },
   {
     "slug": "helmeppo",
@@ -3700,7 +3782,8 @@
         "description": "Passive: On Basic Attack, self-heals equal to (35% ATK)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Helmeppo__163__Kartu.png"
   },
   {
     "slug": "hero-koby",
@@ -3749,7 +3832,8 @@
         "description": "Passive: Has a 60% chance to Dodge damage and increases Normal Attack DMG Reduction by 80%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_647.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hero-Koby__618__Kartu.png"
   },
   {
     "slug": "hidden-black-sanji",
@@ -3798,7 +3882,8 @@
         "description": "Passive: At the start of each round, receive 1 Shield equal to 500% ATK for 3 rounds. Each time an enemy is attacked by our side (Normal, Rage, Passive), it has 50% chance to receive an extra 1 stacks Black Flame 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_467.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hidden-Black-Sanji__474__Kartu.png"
   },
   {
     "slug": "hina",
@@ -3847,7 +3932,8 @@
         "description": "Passive: After death, each enemy has a 10% chance to be frozen for 2 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hina__165__Kartu.png"
   },
   {
     "slug": "hogback",
@@ -3889,7 +3975,8 @@
         "description": "Passive: Basic Attack reduces (5% ATK) enemies for 3 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hogback__199__Kartu.png"
   },
   {
     "slug": "hordy",
@@ -3938,7 +4025,8 @@
         "description": "Passive: Basic Attack increases 35% Skill ATK and 6% True DMG for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_126.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Hordy__191__Kartu.png"
   },
   {
     "slug": "ichiji",
@@ -3987,7 +4075,8 @@
         "description": "Passive: Each time an enemy blocks an attack from self or an ally, gain 15% Accuracy and 15% Defense Penetration for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_351.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ichiji__366__Kartu.png"
   },
   {
     "slug": "inazuma",
@@ -4036,7 +4125,8 @@
         "description": "Passive: Basic Attack has a 80% chance to reduce enemy Crit by 15% and increase own (25% ATK) for 3 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_164.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Inazuma__94__Kartu.png"
   },
   {
     "slug": "inuarashi",
@@ -4085,7 +4175,8 @@
         "description": "Passive: Basic Attack deals (100% ATK) to 3 random enemies, with 70% chance to create 1 stacks Electric Burn and has 40% Stun the target for 1 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_387.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Inuarashi__438__Kartu.png"
   },
   {
     "slug": "ivankov",
@@ -4134,7 +4225,8 @@
         "description": "Passive: Each time an enemy dies, self-heal equal to (180% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ivankov__106__Kartu.png"
   },
   {
     "slug": "izo",
@@ -4183,7 +4275,8 @@
         "description": "Passive: Poisoned enemies take extra damage (160% ATK).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_171.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Izo__130__Kartu.png"
   },
   {
     "slug": "jabra",
@@ -4225,7 +4318,8 @@
         "description": "Passive: When taking damage from a Basic Attack or Rage, gain 35% Skill DMG for 2 round(s)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jabra__177__Kartu.png"
   },
   {
     "slug": "jack",
@@ -4274,7 +4368,8 @@
         "description": "Passive: When hit by Basic Attacks and Rage, recovers 3% Max HP. Also has a 30% chance to remove 1 debuff mark(s) from self.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_363.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jack__423__Kartu.png"
   },
   {
     "slug": "jango",
@@ -4309,7 +4404,8 @@
         "description": "Basic attacks deal 50% damage to the enemy back line.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jango__225__Kartu.png"
   },
   {
     "slug": "jinbe",
@@ -4358,7 +4454,8 @@
         "description": "Passive: When HP drops below 30%, heals our team for (135% ATK) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jinbe__86__Kartu.png"
   },
   {
     "slug": "jinbe-wano",
@@ -4407,7 +4504,8 @@
         "description": "Passive: Each time hit by a Basic Attack, Rage or Passive skill damage, permanently gain 40% Defense and 15% Crit Resistance.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_483.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jinbe-Wano__480__Kartu.png"
   },
   {
     "slug": "jozu",
@@ -4456,7 +4554,8 @@
         "description": "Passive: When self HP drops below 50%, instantly inflicts Bleed on 1 back-line enemies with (200% ATK) for 4 rounds. (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Jozu__75__Kartu.png"
   },
   {
     "slug": "kaido",
@@ -4505,7 +4604,8 @@
         "description": "Passive: When self is attacked (including Basic Attacks or Rage), deals (200% ATK), plus direct damage equal to 15% Max HP of self (max 1800% ATK) on the enemy that just attacked. Also 65% chance to create 1 extra round(s) Aftershock with damage equal to 50% DMG just created.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_407.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kaido__408__Kartu.png"
   },
   {
     "slug": "kaido-hybrid",
@@ -4554,7 +4654,8 @@
         "description": "Passive: Immune to basic control effects and reduces end-of-round damage taken by 60%. At the start of each round, gains 1 stack(s) Dragon Seal and has 25% chance to receive an extra 1 stacks Dragon Seal.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_511.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kaido-Hybrid__495__Kartu.png"
   },
   {
     "slug": "kaku",
@@ -4596,7 +4697,8 @@
         "description": "Passive: When taking a critical hit, self-heal equal to 50% of the enemy's ATK",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kaku__172__Kartu.png"
   },
   {
     "slug": "karasu",
@@ -4645,7 +4747,8 @@
         "description": "Passive: Triggers once per battle: when HP drops below 80%, remove all effects and debuffs from self and inflict 1 stack(s) Coal Dust on all enemies, then receive the effect Indestructible lasts 1 rounds, with 50% chance to receive Indestructible lasts 2 rounds (Indestructible: Immune to all damage, cannot be removed)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_559.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Karasu__552__Kartu.png"
   },
   {
     "slug": "katakuri",
@@ -4694,7 +4797,8 @@
         "description": "Passive: Has a 40% chance to negate damage taken (except end-of-round DMG)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_335.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Katakuri__414__Kartu.png"
   },
   {
     "slug": "kid",
@@ -4743,7 +4847,8 @@
         "description": "Counters for 200% ATK after taking damage from a Rage skill or basic attack.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kid__108__Kartu.png"
   },
   {
     "slug": "kid-wano",
@@ -4792,7 +4897,8 @@
         "description": "Passive: When an ally is hit by a Basic Attack or Rage, deal 200% ATK To 3 random enemies, applies 1 stack(s) of Bleed dealing damage equal to 350% ATK Lasts 5 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_415.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kid-Wano__450__Kartu.png"
   },
   {
     "slug": "killer",
@@ -4841,7 +4947,8 @@
         "description": "Passive: Basic Attack targets the lowest-HP enemy and deals damage (120% ATK) and copy (15% ATK) for 3 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Killer__92__Kartu.png"
   },
   {
     "slug": "kin-emon",
@@ -4890,7 +4997,8 @@
         "description": "Passive: Basic Attack deals damage (200% ATK) on 3 enemies with the highest ATK. Increase own True DMG by 75% for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_359.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kin-emon__420__Kartu.png"
   },
   {
     "slug": "king",
@@ -4939,7 +5047,8 @@
         "description": "Passive: When self is attacked (including Basic Attacks and Rage), deals (100% ATK) plus 1 stacks of Burn equal to 25% of the enemy's Max HP (max (1000% ATK) per Burn stack) for 3 round(s) on 3 random enemies, and heal 5% of own Max HP.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_391.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/King__441__Kartu.png"
   },
   {
     "slug": "kizaru",
@@ -4988,7 +5097,8 @@
         "description": "Passive: Basic Attack deals damage (130% ATK) 1 back-line enemies and reduce 50 Rage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kizaru__150__Kartu.png"
   },
   {
     "slug": "koby",
@@ -5030,7 +5140,8 @@
         "description": "Passive: Self: HP +40%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Koby__154__Kartu.png"
   },
   {
     "slug": "kozuki-hiyori",
@@ -5079,7 +5190,8 @@
         "description": "Passive: When an ally is defeated, self sacrifices 50% of current HP to revive that ally with 75% Max HP, grants them 75 Rage and 40% ATK for 2 round(s). (Revives at most 6 time(s) per battle).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_519.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kozuki-Hiyori__522__Kartu.png"
   },
   {
     "slug": "krieg",
@@ -5121,7 +5233,8 @@
         "description": "Passive: On Basic Attack, 25% chance to reduce enemy Defense by 20% and increase own Defense by 20% for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_201.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Krieg__212__Kartu.png"
   },
   {
     "slug": "kuma",
@@ -5170,7 +5283,8 @@
         "description": "Passive: At the start of the battle, increase damage reduction by 50%, shared equally among allies in the same row, for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_231.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kuma__148__Kartu.png"
   },
   {
     "slug": "kumadori",
@@ -5219,7 +5333,8 @@
         "description": "Passive: Basic Attack grants self 30 Rage and 7% Skill DMG for 3 round(s).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kumadori__188__Kartu.png"
   },
   {
     "slug": "kuro",
@@ -5254,7 +5369,8 @@
         "description": "Passive: Increase self 10% ATK",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kuro__218__Kartu.png"
   },
   {
     "slug": "kuroobi",
@@ -5289,7 +5405,8 @@
         "description": "Passive: Self: HP +10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kuroobi__217__Kartu.png"
   },
   {
     "slug": "kyrus",
@@ -5324,7 +5441,8 @@
         "description": "Passive: Basic Attack has a 25% chance to freeze the enemy for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Kyrus__193__Kartu.png"
   },
   {
     "slug": "lady-perona",
@@ -5373,7 +5491,8 @@
         "description": "Passive: At the start of each round, remove 1 to 2 random Immortality effect(s) from the whole enemy team, then increase the whole team's Crit by 35% and Crit DMG by 70% for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_575.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Lady-Perona__564__Kartu.png"
   },
   {
     "slug": "law",
@@ -5422,7 +5541,8 @@
         "description": "Passive: When HP drops below 50%, silences the enemy team for 1 round(s) and gains 60% Crit Damage for 6 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_248.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Law__129__Kartu.png"
   },
   {
     "slug": "law-n-w",
@@ -5471,7 +5591,8 @@
         "description": "Passive: On Basic Attack, deal damage (115% ATK) to the enemy back line and reduce the target's Defense Penetration by 35% for 3 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_319.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Law-N-W__393__Kartu.png"
   },
   {
     "slug": "law-wano",
@@ -5520,7 +5641,8 @@
         "description": "Passive: Basic Attack hits the enemy back-line, dealing 300% ATK Plus 70% DMG just created, reduce the target's healing received by 99% for 2 round(s). Also increase own True DMG by 50% for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_439.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Law-Wano__459__Kartu.png"
   },
   {
     "slug": "lucci",
@@ -5569,7 +5691,8 @@
         "description": "Passive: When HP drops below 50%, self instantly gains 28% ATK and 30% Crit for 3 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Lucci__128__Kartu.png"
   },
   {
     "slug": "luffy-s",
@@ -5618,7 +5741,8 @@
         "description": "Passive: When HP drops below 30%, self instantly gains 120% Defense for 3 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_160.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-S__109__Kartu.png"
   },
   {
     "slug": "luffy-bm",
@@ -5667,7 +5791,8 @@
         "description": "Passive: Monkey King Rage Cannon increase damage (200% ATK) on targets with lower HP than self.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-BM__378__Kartu.png"
   },
   {
     "slug": "luffy-kid",
@@ -5709,7 +5834,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, reduce enemy Skill DMG by 18,8% for 3 round(s)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Kid__190__Kartu.png"
   },
   {
     "slug": "luffy-n-w",
@@ -5758,7 +5884,8 @@
         "description": "Passive: When taking damage from Basic Attacks and Rage, gain 10% Damage Reduction for 1 round(s), and also counterattack, dealing (200% ATK) on front-line enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_277.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-N-W__319__Kartu.png"
   },
   {
     "slug": "luffy-nika",
@@ -5807,7 +5934,8 @@
         "description": "Passive: When self HP drops below 80%, instantly remove all debuffs and act immediately, then have a 100% chance to gain the effect of Indestructible plus increase True DMG by 70% for self and the ally with the lowest HP for 2 rounds. (Indestructible: Completely immune to damage from all sources)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_491.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Nika__510__Kartu.png"
   },
   {
     "slug": "luffy-reverse",
@@ -5856,7 +5984,8 @@
         "description": "Passive: Damage dealt to enemies with lower current ATK than self increases by 50%, with a 40% chance to ignore damage and effects they inflict. For 10 round(s) of battle, when taking lethal damage, self is not defeated and instead enters the state Exhaustion (Exhaustion: cannot act or be targeted. After every 4 round(s) of ally actions the effect disappears, restoring 100% Max HP and permanently increasing ATK by 150% and True DMG by 150%; nullified when no allies remain alive).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Reverse__633__Kartu.png"
   },
   {
     "slug": "luffy-sm",
@@ -5905,7 +6034,8 @@
         "description": "Passive: Deals damage (100% ATK) and has 50% chance to inscribe 1 Snake Mark for 2 rounds on enemies whenever they are hit by an ally's Normal Attack or Rage. Also heal self for 100% of ATK.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-SM__417__Kartu.png"
   },
   {
     "slug": "luffy-wano",
@@ -5954,7 +6084,8 @@
         "description": "Passive: When HP drops below 30%, self removes all debuff effects, recovers 300 Rage and becomes immune to damage for 5 of the enemy's action turn(s). (Triggers 1 time(s) per battle)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_451.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Luffy-Wano__468__Kartu.png"
   },
   {
     "slug": "lulu",
@@ -5989,7 +6120,8 @@
         "description": "Passive: When below 30% HP, instantly gains 64% Defense Penetration for 3 round(s) (triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Lulu__198__Kartu.png"
   },
   {
     "slug": "magellan",
@@ -6038,7 +6170,8 @@
         "description": "Passive: When HP falls below 50%, immediately gain 50% Damage Reduction for 3 round(s) (triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_256.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Magellan__73__Kartu.png"
   },
   {
     "slug": "marco",
@@ -6087,7 +6220,8 @@
         "description": "Passive: Basic Attack has a 75% chance to poison enemies equal to (80% ATK) and has 75% chance to Silence enemies for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_159.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Marco__122__Kartu.png"
   },
   {
     "slug": "margaret",
@@ -6129,7 +6263,8 @@
         "description": "Passive: Basic Attack has a 50% chance to cause bleed equal to (50% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Margaret__155__Kartu.png"
   },
   {
     "slug": "marine",
@@ -6157,7 +6292,8 @@
         "description": "Rage: Deals damage (180% ATK) enemy",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Marine__232__Kartu.png"
   },
   {
     "slug": "mecha-franky",
@@ -6206,7 +6342,8 @@
         "description": "Passive: At the start of the battle, for each different class among allied heroes, gain 80 Rage, and for every 100 Rage owned, gain 80% Defense Penetration and 6% Direct DMG Reduction.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mecha-Franky__492__Kartu.png"
   },
   {
     "slug": "mihawk",
@@ -6255,7 +6392,8 @@
         "description": "Passive: When an enemy dies, self gains 40% True Damage for 3 round(s) and recovers 100 Rage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_259.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mihawk__141__Kartu.png"
   },
   {
     "slug": "mihawk-samurai",
@@ -6304,7 +6442,8 @@
         "description": "Passive: At the start of each round, permanently increase Speed by 70 with 50% chance to inflict Intimidate and reduce DEF by 60% on enemies with lower SPD for 1 rounds. (Intimidate: cannot act, cannot recover Rage).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_539.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mihawk-Samurai__537__Kartu.png"
   },
   {
     "slug": "miss-law",
@@ -6353,7 +6492,8 @@
         "description": "Passive: While self is alive, the whole team gains the effect of Assist (Assist: Reduces direct damage taken by 25%; this effect is doubled when a Shield is active).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_619.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Miss-Law__597__Kartu.png"
   },
   {
     "slug": "mohji",
@@ -6388,7 +6528,8 @@
         "description": "Passive: Basic Attack has a 25% chance to reduce Accuracy by 14% for 3 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mohji__226__Kartu.png"
   },
   {
     "slug": "momonga",
@@ -6437,7 +6578,8 @@
         "description": "Passive: When HP drops below 50%, self gains 10% Crit for 3 round(s) (Triggers 1 time(s)).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Momonga__175__Kartu.png"
   },
   {
     "slug": "monet",
@@ -6472,7 +6614,8 @@
         "description": "Passive: Self: Defense +32%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Monet__196__Kartu.png"
   },
   {
     "slug": "monkey-d-garp",
@@ -6521,7 +6664,8 @@
         "description": "Passive: Immune to effects that cause loss of self-control. At the start of battle, inflicts the effect Oppression on 2 enemies with the highest HP for 4 rounds (Oppression: Randomly disables 1 trigger-type passive skill(s), and while the effect exists, the one who applied it cannot lose HP).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Monkey-D-Garp__642__Kartu.png"
   },
   {
     "slug": "morgan",
@@ -6549,7 +6693,8 @@
         "description": "Rage: Deals damage (126% ATK) front-line enemies.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Morgan__230__Kartu.png"
   },
   {
     "slug": "moria",
@@ -6598,7 +6743,8 @@
         "description": "Passive: Frozen enemies take increased damage (160% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_172.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Moria__89__Kartu.png"
   },
   {
     "slug": "mr-1",
@@ -6640,7 +6786,8 @@
         "description": "Passive: Basic Attack deals damage (100% ATK) the enemy with the lowest HP",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-1__181__Kartu.png"
   },
   {
     "slug": "mr-2",
@@ -6682,7 +6829,8 @@
         "description": "Passive: On Basic Attack, deal damage (75% ATK) 2 random enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_203.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-2__162__Kartu.png"
   },
   {
     "slug": "mr-4",
@@ -6717,7 +6865,8 @@
         "description": "Passive: Basic Attack has a 10% chance to petrify the enemy for 1 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-4__201__Kartu.png"
   },
   {
     "slug": "mr-5",
@@ -6752,7 +6901,8 @@
         "description": "Passive: Self: True DMG +18% and ATK +20%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-5__213__Kartu.png"
   },
   {
     "slug": "mr-3",
@@ -6794,7 +6944,8 @@
         "description": "Passive: Basic Attack reduces enemy Crit by 5% for 3 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Mr-3__204__Kartu.png"
   },
   {
     "slug": "ms-3",
@@ -6829,7 +6980,8 @@
         "description": "Passive: Basic Attack has a 35% chance to reduce enemy Accuracy by 20% for 3 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ms-3__197__Kartu.png"
   },
   {
     "slug": "nami",
@@ -6878,7 +7030,8 @@
         "description": "Passive: After death, immediately burn the enemy team equal to (27% ATK) until the end of the round.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami__161__Kartu.png"
   },
   {
     "slug": "nami-robin",
@@ -6927,7 +7080,8 @@
         "description": "Passive: When taking lethal damage, restores 50% of Max HP and then removes all basic control effects (triggers up to 4 time(s) per battle). If self is the last to be defeated, triggers It's All an Illusion, Own 75% chance to re-trigger the passive skill, then revive all fallen heroes on both sides with 100% HP and 100 Rage (surviving heroes will have all their effects and Marks removed). Except for self, most passive skills of other heroes are disabled (Triggers 1 time(s) per battle, counting both 2 sides)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_635.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-Robin__609__Kartu.png"
   },
   {
     "slug": "nami-s",
@@ -6976,7 +7130,8 @@
         "description": "Passive: When HP drops below 50%, instantly gains (29% ATK) our team and reduce the enemy team's Defense by 29% for 3 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-S__85__Kartu.png"
   },
   {
     "slug": "nami-n-w",
@@ -7025,7 +7180,8 @@
         "description": "Passive: At the end of each round, heal the whole team for 20% of the healed hero's max HP.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_323.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-N-W__402__Kartu.png"
   },
   {
     "slug": "nami-wano",
@@ -7074,7 +7230,8 @@
         "description": "Passive: At the start of the battle, each team member has a 40% chance to gain Freeze 2 round(s). (Freeze: Marks the ally's current HP; when the Mark expires, it restores the ally's HP to the marked amount. If the ally dies before the Mark expires, they are revived and become immune to damage for 2 enemy action round(s). The revive effect only works 1 time(s) per battle)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_455.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nami-Wano__471__Kartu.png"
   },
   {
     "slug": "nekomamushi",
@@ -7123,7 +7280,8 @@
         "description": "Passive: When an ally uses a Basic Attack or Rage, deal (150% ATK) plus direct DMG equal to 20% of the target's Max HP (max (1200% ATK)) on 1 random enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_395.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nekomamushi__444__Kartu.png"
   },
   {
     "slug": "new-year-big-mom",
@@ -7172,7 +7330,8 @@
         "description": "Passive: Each time an ally is defeated, gain 1 Homies stack(s) and 40% True DMG for 2 round(s). On own turn, consume all Homies stacks to gain that many extra actions (up to 2 Homies stacks).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_523.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/New-Year-Big-Mom__525__Kartu.png"
   },
   {
     "slug": "nezumi",
@@ -7200,7 +7359,8 @@
         "description": "Rage: Deals damage (90% ATK) back-line enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Nezumi__233__Kartu.png"
   },
   {
     "slug": "niji",
@@ -7249,7 +7409,8 @@
         "description": "Passive: When hit by a Basic Attack or Rage, has a 20% chance to remove debuffs from self.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_347.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Niji__369__Kartu.png"
   },
   {
     "slug": "oden",
@@ -7298,7 +7459,8 @@
         "description": "Passive: At the start of each round, create 1 shield(s) that block 2 instance(s) of damage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_367.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Oden__411__Kartu.png"
   },
   {
     "slug": "onigumo",
@@ -7340,7 +7502,8 @@
         "description": "Passive: Self: HP +25% and Accuracy +20%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Onigumo__158__Kartu.png"
   },
   {
     "slug": "patty",
@@ -7375,7 +7538,8 @@
         "description": "Passive: Basic Attack has a 25% chance to silence for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Patty__227__Kartu.png"
   },
   {
     "slug": "paulie",
@@ -7410,7 +7574,8 @@
         "description": "Passive: Basic Attack has a 50% chance to cause bleed equal to (24% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Paulie__210__Kartu.png"
   },
   {
     "slug": "pearl",
@@ -7445,7 +7610,8 @@
         "description": "Passive: Basic Attack has a 50% chance to poison equal to (12% ATK) for 2 rounds",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Pearl__215__Kartu.png"
   },
   {
     "slug": "pell",
@@ -7480,7 +7646,8 @@
         "description": "Passive: Increase self 25% Crit and 125% HP",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Pell__208__Kartu.png"
   },
   {
     "slug": "perona",
@@ -7522,7 +7689,8 @@
         "description": "Passive: Basic Attack increases own True DMG by 10,5%.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_741.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Perona__189__Kartu.png"
   },
   {
     "slug": "perospero",
@@ -7571,7 +7739,8 @@
         "description": "Passive: At the start of each round, permanently increase own End-of-Round DMG dealt by 35%, then remove 1 Immortality, Indestructible, Immunity, etc. effect(s) from the whole enemy team, and for every 1% Defense Penetration, increase own ATK by 5% for 1 round(s). Also damage taken each time does not exceed 35% of own Max HP (excluding end-of-round damage).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Perospero__639__Kartu.png"
   },
   {
     "slug": "phoenix-marco",
@@ -7620,7 +7789,8 @@
         "description": "Passive: When hit by a Basic Attack or Rage (including passives), self gains 20% ATK and 10% Max HP for 4 round(s), then counterattacks the enemy with a Basic Attack.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_655.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Phoenix-Marco__624__Kartu.png"
   },
   {
     "slug": "pool-party-pudding",
@@ -7669,7 +7839,8 @@
         "description": "Passive: During the first 4 round(s) of battle, the first time self takes lethal damage it will not be defeated and instead restores 30% Max HP, then dispels all basic control effects on self. (This effect refreshes at the start of each new round).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_471.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Pool-Party-Pudding__486__Kartu.png"
   },
   {
     "slug": "punk-02-lilith",
@@ -7718,7 +7889,8 @@
         "description": "Passive: At the start of each round, for each enemy with a stat-reduction effect, increase own ATK by 30% and Speed by 300 for 4 round(s). (An enemy with multiple effects counts as 1).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Punk-02-Lilith__585__Kartu.png"
   },
   {
     "slug": "queen",
@@ -7767,7 +7939,8 @@
         "description": "Passive: When hit by Basic Attacks and Rage, applies 1 stack(s) of Plague on the attacker for 2 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_371.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Queen__426__Kartu.png"
   },
   {
     "slug": "raizo",
@@ -7816,7 +7989,8 @@
         "description": "Passive: On Basic Attack, attack 2 random enemies and deal damage (130% ATK) plus direct DMG equal to 10% of own Max HP (max (1000% ATK) self), and has 30% chance to Seal the target for 1 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_383.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Raizo__435__Kartu.png"
   },
   {
     "slug": "rayleigh",
@@ -7865,7 +8039,8 @@
         "description": "Passive: When HP drops below 50%, each enemy has a 75% chance to be petrified for 2 round(s) (triggers only 1 time(s))",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rayleigh__113__Kartu.png"
   },
   {
     "slug": "rebecca",
@@ -7900,7 +8075,8 @@
         "description": "Passive: Self: Defense +16% and HP +10%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rebecca__202__Kartu.png"
   },
   {
     "slug": "reiju",
@@ -7949,7 +8125,8 @@
         "description": "Passive: When hit by a Basic Attack or Rage, inflicts Poison (200% ATK) to enemies for 5 rounds, reducing their Rage by 20. Also increase self DMG against poisoned targets by 50% for 5 rounds and recover 20 Rage.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_343.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Reiju__372__Kartu.png"
   },
   {
     "slug": "rich-kid",
@@ -7977,7 +8154,8 @@
         "description": "Rage: Deals damage (180% ATK) enemy",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rich-Kid__234__Kartu.png"
   },
   {
     "slug": "rob-lucci",
@@ -8026,7 +8204,8 @@
         "description": "Passive: Each time an attack is dodged, gain 15% Immunity for 2 round(s) and apply a mark Predator on the enemy with the highest ATK for 2 rounds, then receive 1 stacks Hunting Leopard, when 4 stacks are accumulated Hunting Leopard self removes all stacks Hunting Leopard and immediately trigger the Rage skill.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Rob-Lucci__558__Kartu.png"
   },
   {
     "slug": "robin",
@@ -8075,7 +8254,8 @@
         "description": "Passive: When dying, instantly heals our team for (120% ATK) and increase team Crit by 11% for 3 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_742.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin__185__Kartu.png"
   },
   {
     "slug": "robin-s",
@@ -8124,7 +8304,8 @@
         "description": "Passive: Basic Attack has a 65% chance to stun for 2 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-S__90__Kartu.png"
   },
   {
     "slug": "robin-egghead",
@@ -8173,7 +8354,8 @@
         "description": "Passive: At the start of each round, absorb 25% of the current Rage of Marked enemies Believer, then reduces their Immunity by 40%, Speed by 15% and damage dealt by 25% for 2 round(s). (Believer: When an enemy with this Mark deals damage to the Mark's creator, all damage dealt is converted into healing. If the target's Immunity is higher than own, this effect is nullified).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_663.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-Egghead__630__Kartu.png"
   },
   {
     "slug": "robin-n-w",
@@ -8222,7 +8404,8 @@
         "description": "Passive: At the start of the battle, increase the whole team's Defense by 100% for 2 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-N-W__336__Kartu.png"
   },
   {
     "slug": "robin-wano",
@@ -8271,7 +8454,8 @@
         "description": "Passive: Basic Attack deals 200% ATK to 2 targets with the highest ATK, reducing the target's Rage by 25, with 50% chance to apply a similar effect to the target.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_411.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Robin-Wano__447__Kartu.png"
   },
   {
     "slug": "ryokugyu",
@@ -8320,7 +8504,8 @@
         "description": "Passive: At the start of the battle, self receives the effect Empowered Plants lasts 4 rounds, then reduce the 1 enemies with the highest ATK by 150 Rage and 75% ATK for 4 rounds, after which they are Suppression for 2 rounds. (Suppression: cannot act, cannot recover Rage, can be removed). (Empowered Plants: Increases ATK by 12% of the total ATK of all enemy heroes).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ryokugyu__594__Kartu.png"
   },
   {
     "slug": "ryuma",
@@ -8369,7 +8554,8 @@
         "description": "Passive: On Basic Attack, deal damage (110% ATK) 1 random back-line enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ryuma__184__Kartu.png"
   },
   {
     "slug": "s-hawk",
@@ -8418,7 +8604,8 @@
         "description": "Passive: At the start of the battle, self gains a shield that nullifies 7 hit(s) of damage. If in the state of Link, cannot be defeated, is immune to all basic control effects and loses self-control, and increases damage dealt by 100%.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_651.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/S-Hawk__621__Kartu.png"
   },
   {
     "slug": "s-snake",
@@ -8467,7 +8654,8 @@
         "description": "Passive: Each time an ally is hit by a Basic Attack or Rage, permanently increase the whole team's ATK by 4% and Defense Penetration by 4%, and 50% chance for self to gain the effect Stealth lasts 1 rounds, with 50% chance to Charm the attacker for 2 rounds. (Stealth: Cannot be targeted except by single-target damage. This effect is nullified if self is the only one alive or all teammates have this status)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_595.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/S-Snake__579__Kartu.png"
   },
   {
     "slug": "sabo",
@@ -8516,7 +8704,8 @@
         "description": "Passive: Each time an enemy is hit by an allied crew member's Rage attack, Sabo applies 1 stack(s) of the effect to them Ignite.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_243.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sabo__88__Kartu.png"
   },
   {
     "slug": "sanji",
@@ -8558,7 +8747,8 @@
         "description": "Passive: Basic Attack reduces enemy Skill DMG by 25% and increases own Skill DMG by 25% for 3 round(s)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_747.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji__174__Kartu.png"
   },
   {
     "slug": "sanji-s",
@@ -8607,7 +8797,8 @@
         "description": "Passive: On attack, self-heal equal to (112% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_746.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji-S__68__Kartu.png"
   },
   {
     "slug": "sanji-n-w",
@@ -8656,7 +8847,8 @@
         "description": "Passive: At the end of each round, inflicts Burn (100% ATK) to all enemies until the end of battle. For each burning enemy, Sanji N.W gains (5% ATK) and 4% Skill DMG for 5 round(s) (Enemies with multiple Burn effects count as 1)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_282.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji-N-W__328__Kartu.png"
   },
   {
     "slug": "sanji-vinsmoke",
@@ -8705,7 +8897,8 @@
         "description": "Passive: At the end of each round, burn deals 20% ATK damage for 5 round(s) for every 1 Rage the enemy has.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sanji-Vinsmoke__405__Kartu.png"
   },
   {
     "slug": "sengoku",
@@ -8754,7 +8947,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, self-heal equal to (40% ATK) and increase True ATK by 20% for 3 round(s)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sengoku__147__Kartu.png"
   },
   {
     "slug": "sentomaru",
@@ -8796,7 +8990,8 @@
         "description": "Passive: When HP drops below 50%, instantly gains 96% Defense for 3 round(s) (triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sentomaru__168__Kartu.png"
   },
   {
     "slug": "sham",
@@ -8824,7 +9019,8 @@
         "description": "Rage: Deals damage (90% ATK) enemies and stun for 2 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sham__219__Kartu.png"
   },
   {
     "slug": "shanks",
@@ -8873,7 +9069,8 @@
         "description": "Passive: At the end of each round, permanently gain 30% True Damage. Also, for each enemy under crowd control (Stun, Petrify, Freeze, Silence), permanently gain 30% ATK and 30% Skill Damage. (An enemy under multiple crowd-control effects counts only as 1)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_327.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shanks__390__Kartu.png"
   },
   {
     "slug": "shiki",
@@ -8922,7 +9119,8 @@
         "description": "Passive: Each time a hero uses Rage, 50% chance to remove all debuffs from self and act immediately, then 50% chance to apply a mark Lion of Rage on 1 random enemies. (Lion of Rage: enemies with this Mark take 150% extra DMG and cannot be revived when finished off by the Mark's creator).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shiki__531__Kartu.png"
   },
   {
     "slug": "shirahoshi",
@@ -8971,7 +9169,8 @@
         "description": "Passive: At the start of the battle, increase own Speed by 200 and gain Immortality for 2 round(s). The whole team's healing effect increases by 40% for 4 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_475.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shirahoshi__501__Kartu.png"
   },
   {
     "slug": "shirahoshi-noel",
@@ -9020,7 +9219,8 @@
         "description": "Passive: When an ally uses a Basic Attack or Rage, the whole team gains 4% Damage Reduction and 20% Block for 4 round(s). Self deals damage 350% ATK of the ally hero with the highest current ATK, plus damage equal to 120% HP own max, then has 80% chance to apply the effect Frost lasts 2 rounds on the enemy that was hit. (Frost: Limits the target to acting no more than 1 time(s) within 1 round(s)).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_659.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shirahoshi-Noel__627__Kartu.png"
   },
   {
     "slug": "shiryu",
@@ -9069,7 +9269,8 @@
         "description": "Passive: On Basic Attack, deal damage (150% ATK) the enemy with the lowest HP and heal self by (200% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_748.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Shiryu__67__Kartu.png"
   },
   {
     "slug": "smoker",
@@ -9111,7 +9312,8 @@
         "description": "Passive: Basic Attack increases 21,9% Skill DMG",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Smoker__186__Kartu.png"
   },
   {
     "slug": "smoker-s",
@@ -9160,7 +9362,8 @@
         "description": "Passive: When HP drops below 50%, the whole team instantly gains 100% Defense for 3 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_749.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Smoker-S__87__Kartu.png"
   },
   {
     "slug": "sogeking",
@@ -9209,7 +9412,8 @@
         "description": "Passive: Basic Attack deals damage to front-line enemies equal to (95% ATK) and reduce Accuracy by 20% for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_165.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sogeking__93__Kartu.png"
   },
   {
     "slug": "spearman",
@@ -9237,7 +9441,8 @@
         "description": "Rage: Deals damage (180% ATK) 1 enemies",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Spearman__229__Kartu.png"
   },
   {
     "slug": "sugar",
@@ -9286,7 +9491,8 @@
         "description": "Passive: When taking fatal damage, self gains the effect of Immortal lasts 2 rounds, removes all debuffs and permanently increases Defense Penetration 100% and True DMG 100%.",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sugar__540__Kartu.png"
   },
   {
     "slug": "sugar-the-water-sprite",
@@ -9335,7 +9541,8 @@
         "description": "Passive: Each time an ally is hit by a Basic Attack or Rage, heal equal to 150% ATK. Self gains 40% ATK for 2 round(s), then 35% chance to apply the effect Refreshment to the attacker for 2 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_607.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Sugar-the-Water-Sprite__588__Kartu.png"
   },
   {
     "slug": "swordsman",
@@ -9363,7 +9570,8 @@
         "description": "Rage: Deals damage (100% ATK) enemies and inflict poison (48% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_35.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Swordsman__231__Kartu.png"
   },
   {
     "slug": "swordsman-238",
@@ -9391,7 +9599,8 @@
         "description": "Rage: Deals damage (180% ATK) 1 enemies.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_706.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Swordsman__238__Kartu.png"
   },
   {
     "slug": "t-bone",
@@ -9433,7 +9642,8 @@
         "description": "Passive: When in the back line, increases (40% ATK) but reduce Defense by 40%.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/T-Bone__159__Kartu.png"
   },
   {
     "slug": "tashigis",
@@ -9475,7 +9685,8 @@
         "description": "Passive: Basic Attack has a 50% chance to burn equal to (48% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Tashigis__170__Kartu.png"
   },
   {
     "slug": "tilestone",
@@ -9517,7 +9728,8 @@
         "description": "Passive: A critical Basic Attack poisons equal to (18% ATK) for 2 rounds",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Tilestone__207__Kartu.png"
   },
   {
     "slug": "ulti",
@@ -9566,7 +9778,8 @@
         "description": "Passive: At the start of the battle, self receives the effect Ancient Energy lasts 4 rounds (Ancient Energy: Whenever damage is taken, the Direct DMG received is negated by Defense x 800 of the Mark creator and does not stack)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_611.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Ulti__591__Kartu.png"
   },
   {
     "slug": "urouge",
@@ -9615,7 +9828,8 @@
         "description": "Passive: When HP drops below 50%, self gains 45% Damage Reduction for 3 round(s) (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_237.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Urouge__111__Kartu.png"
   },
   {
     "slug": "usop-wano",
@@ -9664,7 +9878,8 @@
         "description": "Passive: Has a 65% chance to Dodge damage (excluding end-of-round DMG).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_487.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Usop-Wano__507__Kartu.png"
   },
   {
     "slug": "usopp",
@@ -9706,7 +9921,8 @@
         "description": "Passive: Self: Crit DMG +60%",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_103.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Usopp__178__Kartu.png"
   },
   {
     "slug": "usopp-n-w",
@@ -9755,7 +9971,8 @@
         "description": "Passive: When HP drops below 80%, instantly reduces all enemies' Rage by 50 and deals Weakness to them for 3 rounds. (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_265.png"
       }
-    ]
+    ],
+    "portrait_local": ""
   },
   {
     "slug": "uta",
@@ -9804,7 +10021,8 @@
         "description": "Passive: When an ally attacks (including Basic Attack or Rage), deal 300% ATK plus direct DMG equal to 15% of the target's Max HP (max 600% ATK) on the 3 enemy(ies) with the highest ATK, plus increases own True DMG by 25% for 3 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_435.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Uta__456__Kartu.png"
   },
   {
     "slug": "uta-last-wish",
@@ -9853,7 +10071,8 @@
         "description": "Passive: Immune to effects that disable passives. Whenever anyone uses Rage, the whole team receives 40% healing effect for 4 round(s), plus Encourage lasts until the end of the next action round. (Encourage: Each stack increases Max HP by 40% and ATK by 40%, stacking up to 5 stack(s)).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Uta-Last-Wish__645__Kartu.png"
   },
   {
     "slug": "valentine",
@@ -9888,7 +10107,8 @@
         "description": "Passive: Basic Attack has a 30% chance to silence for 1 round(s).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Valentine__195__Kartu.png"
   },
   {
     "slug": "vergo",
@@ -9937,7 +10157,8 @@
         "description": "Passive: When HP is below 50%, immediately increases (29% ATK) the whole team and reduce the enemy team's Defense by 29% for 3 rounds (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Vergo__125__Kartu.png"
   },
   {
     "slug": "violet",
@@ -9979,7 +10200,8 @@
         "description": "Passive: When taking damage, 30% chance to burn them equal to (20% ATK) for 2 rounds",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Violet__206__Kartu.png"
   },
   {
     "slug": "vista",
@@ -10028,7 +10250,8 @@
         "description": "Passive: When HP drops below 50%, instantly gains (100% ATK) for 3 rounds (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Vista__72__Kartu.png"
   },
   {
     "slug": "vivi-festival",
@@ -10077,7 +10300,8 @@
         "description": "Passive: Each time self takes damage from a Basic Attack or Rage (including Passive skills), the whole team gains 4% Damage Reduction and 10% Damage Reduction cap for 2 round(s), then 85% chance to permanently create the effect Bubble on whoever just attacked. (Bubble: Enemies with this effect take 100% extra damage from normal attacks and passives. This effect disappears immediately after the enemy takes the extra damage from the effect).",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Vivi-Festival__513__Kartu.png"
   },
   {
     "slug": "whitebeard",
@@ -10126,7 +10350,8 @@
         "description": "Passive: At the end of each round, remove 1 (Mark) detrimental to self. Also create 2 Marks Shock on the enemy front line.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_311.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Whitebeard__381__Kartu.png"
   },
   {
     "slug": "yamato",
@@ -10175,7 +10400,8 @@
         "description": "Passive: At the start of each round, create Icy Breath on the 3 allies with the lowest HP (excluding self) for 1 rounds. Self has 75% chance to receive the status Divine Guard 1 round(s). (Divine Guard: Damage taken per instance cannot exceed 5% of Max HP, excluding end-of-round DMG). (Icy Breath: While the Mark exists, whenever damage is taken, 75% of the damage is transferred to the Mark's creator; does not stack and is nullified if the target already has the same kind of Mark)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_447.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yamato__465__Kartu.png"
   },
   {
     "slug": "yasopp",
@@ -10224,7 +10450,8 @@
         "description": "Passive: When an ally deals critical damage (including Basic Attack or Rage), deal (250% ATK) to 3 random enemies; if the target is in the back line it receives 50% DMG just dealt.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_403.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yasopp__396__Kartu.png"
   },
   {
     "slug": "yonko-buggy",
@@ -10273,7 +10500,8 @@
         "description": "Passive: Each time 1 buffs or debuffs are attempted on self (including stat increases/decreases, marks of all kinds, etc., whether or not they succeed), 35% chance to permanently increase Max HP by 1%.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_459.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yonko-Buggy__477__Kartu.png"
   },
   {
     "slug": "yonko-shanks",
@@ -10322,7 +10550,8 @@
         "description": "Passive: At the start of each round, restore 35 Rage and apply the effect Overawe on the enemy with the highest ATK and the enemy with the highest SPD for 1 rounds. Self is immune to all basic control effects. (Overawe: The Rage required to use a Rage skill increases to 150 instead of the original 100, does not stack).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_563.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Yonko-Shanks__555__Kartu.png"
   },
   {
     "slug": "zambai",
@@ -10350,7 +10579,8 @@
         "description": "Rage: Deals damage (190% ATK) random enemies",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zambai__221__Kartu.png"
   },
   {
     "slug": "zeff",
@@ -10385,7 +10615,8 @@
         "description": "Passive: When taking Rage & Basic Attack damage, 30% chance to counter with (67% ATK)",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zeff__205__Kartu.png"
   },
   {
     "slug": "zephyr",
@@ -10434,7 +10665,8 @@
         "description": "Passive: Each time an ally is defeated, remove 2 debuff(s) from the whole team, restore 35% Max HP, gain 15% Damage Reduction for 4 round(s) and a shield that blocks 2 hit(s) of damage",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zephyr__549__Kartu.png"
   },
   {
     "slug": "zoro",
@@ -10483,7 +10715,8 @@
         "description": "Passive: When blocking an attack successfully, increases (12% ATK) for 3 rounds.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_744.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro__164__Kartu.png"
   },
   {
     "slug": "zoro-s",
@@ -10532,7 +10765,8 @@
         "description": "Passive: When HP drops below 80%, gains 40% Defense Penetration and 20% Crit. Also heals for (400% ATK) for 5 rounds (Triggers 1 time(s))",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_743.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-S__69__Kartu.png"
   },
   {
     "slug": "zoro-king-of-hell",
@@ -10581,7 +10815,8 @@
         "description": "Passive: When self uses Rage, has a 40% chance to trigger the Rage skill 1 additional time(s); if the Rage skill defeats a target, the trigger chance increases to 80%. (Triggers at most 1 time(s) per round)",
         "icon_url": ""
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-King-Of-Hell__576__Kartu.png"
   },
   {
     "slug": "zoro-n-w",
@@ -10630,7 +10865,8 @@
         "description": "Passive: At the start of the battle, self gains 50% Immunity for 5 round(s). For the first 5 round(s) of battle, at the end of each round, self permanently gains 25% ATK and 25% Defense Penetration, and heals for 25% of Max HP.",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_287.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-N-W__331__Kartu.png"
   },
   {
     "slug": "zoro-wano",
@@ -10679,6 +10915,7 @@
         "description": "Passive: Whenever any hero uses Rage, gain 20% ATK and 30% True Damage for 5 round(s), and also deal 300% ATK, plus direct damage equal to 20% Max HP of the target with the highest HP to 3 targets with the highest ATK (max 2000% ATK self).",
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_419.png"
       }
-    ]
+    ],
+    "portrait_local": "assets/characters/Zoro-Wano__453__Kartu.png"
   }
 ]

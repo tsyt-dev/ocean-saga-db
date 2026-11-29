@@ -10,13 +10,26 @@
   - `characters_en.json` / `characters_en.csv` — ฐานข้อมูลตัวละคร + สกิลต้นฉบับครบ **237 ตัว (815 สกิล)** จาก `https://guragon.com/ocean-saga/characters`
   - `characters_th.json` / `characters_th.csv` — ฐานข้อมูลตัวละคร + สกิล **แปลภาษาไทยครบทั้ง 237 ตัว**
   - `analysis_results.json` — ผลคำนวณคะแนนความน่าปั้น 5 มิติ (เต็ม 100) และ Effective Burst Damage ของทั้ง 237 ตัว
+  - `artifacts.json` — ข้อมูลอาร์ติแฟกต์ครบ 447 ชิ้น (สเตตัส, เอฟเฟกต์ 1-6 ดาว, เงื่อนไขโบนัสฝ่าย/อาชีพ, ราคาขาย)
+  - `pets.json` — ข้อมูลสัตว์เลี้ยงครบ 64 ตัว (สเตตัส Growth, ATK, DEF, HP, Speed, แหล่งดรอป, สกิลติดตัว)
+  - `stones.json` — ข้อมูลหินอัปเกรด 7 ชนิด (ตารางสุ่มสเตตัส 1-10 ดาว, ค่าใช้จ่าย Gold/Dust, อัตราแปลง)
+  - `haki.json` — ข้อมูลระบบฮาคิ 15 ระดับ (บัฟสเตตัส และสกิลติดตัว)
+  - `tier_list_guragon.json` — เทียร์ลิสต์จาก Guragon จัดเกรด 193 ตัวละคร (T0 - T5 และ Unranked)
   - `Ocean_Saga_AI_Context_Export.md` & `Ocean_Saga_AI_Context_Export.json` — ไฟล์สรุปบริบทสำหรับนำเข้าให้ AI เครื่องอื่น
+- **โฟลเดอร์ `assets/` (คลังภาพและไอคอนทั้งหมด 779 ไฟล์ ~32.5 MB):**
+  - `assets/characters/` — ภาพการ์ดตัวละครครบ 237 ภาพ (มี field `portrait_local` เชื่อมต่อใน JSON)
+  - `assets/artifacts/` — ไอคอนอาร์ติแฟกต์ครบ 447 ไอคอน
+  - `assets/pets/` — ภาพวาดสัตว์เลี้ยงครบ 64 ภาพ
+  - `assets/stones/` — ภาพหินอัปเกรดครบ 7 ภาพ
+  - `assets/haki/` — ภาพไอคอนฮาคิครบ 15 ภาพ
+  - `assets/icons/` — ไอคอนองค์ประกอบ/หมวดหมู่ 9 ภาพ
 - **โฟลเดอร์ `ทีม/`:**
   - `Real_Tier_List.png` — ภาพเทียร์ลิสต์ที่ผู้เล่นในเซิร์ฟเวอร์ใช้กันจริง (แพตช์ `Ace & Sabo` + `Boa Lilith`)
   - `Ocean_Saga_NewID_Team_TH.pdf` & `Ocean_Saga_NewID_Team_TH.png` — แผนทีมหลักแนะนำของ ID ใหม่ (PDF 1 หน้า + รูป PNG)
   - `Ocean_Saga_Tier_List_TH.pdf` — รายงานวิเคราะห์ & Tier List ฉบับเต็ม 237 ตัว (PDF)
 - **โฟลเดอร์ `โปรแกรม/`:**
   - `roster_gui.py` — โปรแกรม GUI จัดการตัวละครระดับ SS (เพิ่ม/แก้ไข/ลบ และบันทึกอัปเดตไฟล์อัตโนมัติ)
+  - `crawler.py` — สคริปต์ดึงข้อมูลและรูปภาพจาก Guragon แบบ Polite Crawler กันโดนบล็อค IP
 - **โฟลเดอร์ `อื่นๆ/`:**
   - `Ocean_Saga_AI_AutoSync_HowTo_TH.pdf` — คู่มือการตั้งค่า Auto-Sync
 - **ด้านหน้าโฟลเดอร์หลัก (Root):**
