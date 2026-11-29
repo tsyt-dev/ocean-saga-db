@@ -4,9 +4,9 @@
   "name_en": "Akainu",
   "name_th": "Akainu",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "intelligence",
+  "profession": "captain",
+  "tier_real": "T4",
   "tier_guragon": "T4",
   "portrait": "/assets/characters/Akainu__143__Kartu.png",
   "stats": {

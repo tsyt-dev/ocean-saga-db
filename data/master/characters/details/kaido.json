@@ -4,9 +4,9 @@
   "name_en": "Kaido",
   "name_th": "Kaido",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "psycho",
+  "profession": "captain",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Kaido__408__Kartu.png",
   "stats": {

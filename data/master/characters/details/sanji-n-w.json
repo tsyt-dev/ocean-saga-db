@@ -4,9 +4,9 @@
   "name_en": "Sanji N.W",
   "name_th": "Sanji N.W",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "strength",
+  "profession": "fighter",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Sanji-N-W__328__Kartu.png",
   "stats": {

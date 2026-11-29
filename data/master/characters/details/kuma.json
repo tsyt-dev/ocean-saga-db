@@ -4,9 +4,9 @@
   "name_en": "Kuma",
   "name_th": "Kuma",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "Unranked",
+  "element": "psycho",
+  "profession": "fighter",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Kuma__148__Kartu.png",
   "stats": {

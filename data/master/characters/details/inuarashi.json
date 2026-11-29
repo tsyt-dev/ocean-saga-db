@@ -4,9 +4,9 @@
   "name_en": "Inuarashi",
   "name_th": "Inuarashi",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "strength",
+  "profession": "captain",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Inuarashi__438__Kartu.png",
   "stats": {

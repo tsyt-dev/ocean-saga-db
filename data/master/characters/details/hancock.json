@@ -4,9 +4,9 @@
   "name_en": "Hancock",
   "name_th": "Hancock",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "psycho",
+  "profession": "shooter",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Hancock__149__Kartu.png",
   "stats": {

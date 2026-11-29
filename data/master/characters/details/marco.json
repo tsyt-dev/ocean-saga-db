@@ -4,9 +4,9 @@
   "name_en": "Marco",
   "name_th": "Marco",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "dexterity",
+  "profession": "fighter",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Marco__122__Kartu.png",
   "stats": {

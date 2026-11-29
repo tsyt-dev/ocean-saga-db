@@ -4,9 +4,9 @@
   "name_en": "Nami N.W",
   "name_th": "Nami N.W",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "dexterity",
+  "profession": "support",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Nami-N-W__402__Kartu.png",
   "stats": {

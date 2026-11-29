@@ -4,9 +4,9 @@
   "name_en": "Rayleigh",
   "name_th": "Rayleigh",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "intelligence",
+  "profession": "support",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Rayleigh__113__Kartu.png",
   "stats": {

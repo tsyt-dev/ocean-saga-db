@@ -183,7 +183,7 @@ function renderRoster() {
       return (b.extraCopies || 0) - (a.extraCopies || 0);
     }
     if (sort === 'tier_desc') {
-      const order = { 'T0': 10, 'SSS': 9, 'S': 8, 'A': 7, 'B': 6, 'D': 5, 'Unranked': 1 };
+      const order = { 'T0': 10, 'T1': 9, 'SSS': 9, 'T2': 8, 'S': 8, 'T3': 7, 'A': 7, 'T4': 6, 'B': 6, 'T5': 5, 'D': 5, 'Unranked': 1 };
       return (order[b.tier_real] || 0) - (order[a.tier_real] || 0);
     }
     if (sort === 'name_asc') {
@@ -316,7 +316,7 @@ function filterModalCharacters() {
 
   // Sort pool: SS characters first, then Real Tier
   pool.sort((a, b) => {
-    const order = { 'T0': 10, 'SSS': 9, 'S': 8, 'A': 7, 'B': 6, 'D': 5, 'Unranked': 1 };
+    const order = { 'T0': 10, 'T1': 9, 'SSS': 9, 'T2': 8, 'S': 8, 'T3': 7, 'A': 7, 'T4': 6, 'B': 6, 'T5': 5, 'D': 5, 'Unranked': 1 };
     return (order[b.tier_real] || 0) - (order[a.tier_real] || 0);
   });
 
@@ -933,10 +933,15 @@ function switchTab(tabName) {
 function getTierBadgeClass(tier) {
   switch (tier) {
     case 'T0': return 'bg-gradient-to-r from-amber-400 to-yellow-500 text-ocean-950 shadow-sm shadow-amber-500/50 font-black';
-    case 'SSS': return 'bg-rose-500 text-white font-extrabold';
+    case 'T1':
+    case 'SSS': return 'bg-rose-500 text-white font-extrabold shadow-sm shadow-rose-500/30';
+    case 'T2':
     case 'S': return 'bg-amber-600 text-white font-bold';
+    case 'T3':
     case 'A': return 'bg-indigo-500 text-white font-bold';
+    case 'T4':
     case 'B': return 'bg-cyan-600 text-white font-medium';
+    case 'T5':
     case 'D': return 'bg-slate-700 text-slate-300';
     default: return 'bg-slate-800 text-slate-400';
   }
@@ -979,23 +984,16 @@ function renderTierListView() {
   const filterProfession = document.getElementById('tier-filter-profession')?.value || 'all';
 
   const tierMetaReal = [
-    { key: 'T0', label: 'T0 — ระดับพระเจ้า / เทพเจ้าไร้เทียมทาน (God Tier)', color: 'border-amber-500/80 bg-amber-500/10 text-amber-400', badgeClass: 'bg-gradient-to-r from-amber-400 to-yellow-500 text-ocean-950 font-black' },
-    { key: 'SSS', label: 'SSS — ระดับเมต้าสูงสุดของเซิร์ฟเวอร์ (Meta Absolute)', color: 'border-rose-500/80 bg-rose-500/10 text-rose-400', badgeClass: 'bg-rose-500 text-white font-extrabold' },
-    { key: 'S', label: 'S — ระดับท็อปเซิร์ฟเวอร์ แข็งแกร่งมาก (Top Tier)', color: 'border-orange-500/80 bg-orange-500/10 text-orange-400', badgeClass: 'bg-orange-500 text-white font-bold' },
-    { key: 'A', label: 'A — ระดับเก่งมาก มีบทบาทสำคัญในทีม (Strong Tier)', color: 'border-indigo-500/80 bg-indigo-500/10 text-indigo-400', badgeClass: 'bg-indigo-500 text-white font-bold' },
-    { key: 'B', label: 'B — ระดับใช้งานได้ ตัวเลือกรอง (Viable Tier)', color: 'border-cyan-500/80 bg-cyan-500/10 text-cyan-400', badgeClass: 'bg-cyan-500 text-white font-medium' },
-    { key: 'D', label: 'D — ตัวละครทั่วไป / ล้าสมัย (Situational / Outdated)', color: 'border-slate-700/80 bg-slate-800/40 text-slate-400', badgeClass: 'bg-slate-700 text-slate-300' }
+    { key: 'T0', label: 'T0 — ระดับเทพเจ้า / ตัวท็อปเมต้าล่าสุด (God Tier / Top Meta)', color: 'border-amber-500/80 bg-amber-500/10 text-amber-400', badgeClass: 'bg-gradient-to-r from-amber-400 to-yellow-500 text-ocean-950 font-black shadow' },
+    { key: 'T1', label: 'T1 — ระดับเมต้าสูงสุด แข็งแกร่งมาก (High Priority Meta)', color: 'border-rose-500/80 bg-rose-500/10 text-rose-400', badgeClass: 'bg-rose-500 text-white font-extrabold' },
+    { key: 'T2', label: 'T2 — ระดับแนะนำ น่าปั้นใช้งาน (Recommended Tier)', color: 'border-orange-500/80 bg-orange-500/10 text-orange-400', badgeClass: 'bg-orange-500 text-white font-bold' },
+    { key: 'T3', label: 'T3 — ระดับปานกลาง ใช้งานได้ดี (Average Viable Tier)', color: 'border-indigo-500/80 bg-indigo-500/10 text-indigo-400', badgeClass: 'bg-indigo-500 text-white font-bold' },
+    { key: 'T4', label: 'T4 — ระดับตัวเลือกเฉพาะทาง (Situational Tier)', color: 'border-cyan-500/80 bg-cyan-500/10 text-cyan-400', badgeClass: 'bg-cyan-500 text-white font-medium' },
+    { key: 'T5', label: 'T5 — ระดับล่าง ความสำคัญน้อย (Low Priority Tier)', color: 'border-slate-600/80 bg-slate-800/40 text-slate-400', badgeClass: 'bg-slate-600 text-slate-300' },
+    { key: 'Unranked', label: 'Unranked — รอปั้น / ยังไม่จัดเกรด', color: 'border-slate-800 bg-slate-900/40 text-slate-500', badgeClass: 'bg-slate-800 text-slate-400' }
   ];
 
-  const tierMetaGuragon = [
-    { key: 'T0', label: 'T0 — Guragon Highest Grade', color: 'border-amber-500/80 bg-amber-500/10 text-amber-400', badgeClass: 'bg-amber-500 text-ocean-900 font-black' },
-    { key: 'T1', label: 'T1 — High Priority', color: 'border-sky-500/80 bg-sky-500/10 text-sky-400', badgeClass: 'bg-sky-500 text-white font-bold' },
-    { key: 'T2', label: 'T2 — Recommended', color: 'border-emerald-500/80 bg-emerald-500/10 text-emerald-400', badgeClass: 'bg-emerald-500 text-white font-bold' },
-    { key: 'T3', label: 'T3 — Average Viable', color: 'border-purple-500/80 bg-purple-500/10 text-purple-400', badgeClass: 'bg-purple-500 text-white font-medium' },
-    { key: 'T4', label: 'T4 — Situational', color: 'border-blue-500/80 bg-blue-500/10 text-blue-400', badgeClass: 'bg-blue-500 text-white font-medium' },
-    { key: 'T5', label: 'T5 — Low Priority', color: 'border-slate-600/80 bg-slate-800/40 text-slate-400', badgeClass: 'bg-slate-600 text-slate-300' },
-    { key: 'Unranked', label: 'Unranked — ยังไม่จัดเกรดในระบบ', color: 'border-slate-800 bg-slate-900/40 text-slate-500', badgeClass: 'bg-slate-800 text-slate-400' }
-  ];
+  const tierMetaGuragon = tierMetaReal;
 
   const activeTiers = state.tierListMode === 'real' ? tierMetaReal : tierMetaGuragon;
   let html = '';
@@ -1003,15 +1001,7 @@ function renderTierListView() {
   activeTiers.forEach(t => {
     // Find characters in this tier
     let charsInTier = [];
-    if (state.tierListMode === 'real') {
-      const allowedNames = (state.realTiers[t.key] || []).map(n => n.toLowerCase().trim());
-      charsInTier = state.characters.filter(c => {
-        const en = (c.name_en || '').toLowerCase().trim();
-        return allowedNames.includes(en);
-      });
-    } else {
-      charsInTier = state.characters.filter(c => (c.tier_guragon || 'Unranked') === t.key);
-    }
+    charsInTier = state.characters.filter(c => (c.tier || c.tier_guragon || 'Unranked') === t.key);
 
     // Apply Filters
     if (search) {

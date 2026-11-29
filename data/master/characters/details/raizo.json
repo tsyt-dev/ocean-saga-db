@@ -4,9 +4,9 @@
   "name_en": "Raizo",
   "name_th": "Raizo",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "dexterity",
+  "profession": "shooter",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Raizo__435__Kartu.png",
   "stats": {

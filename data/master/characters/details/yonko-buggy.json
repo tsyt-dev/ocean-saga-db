@@ -4,9 +4,9 @@
   "name_en": "Yonko Buggy",
   "name_th": "Yonko Buggy",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "vitality",
+  "profession": "captain",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Yonko-Buggy__477__Kartu.png",
   "stats": {

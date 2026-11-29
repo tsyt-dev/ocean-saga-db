@@ -4,9 +4,9 @@
   "name_en": "Ace",
   "name_th": "Ace",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "strength",
+  "profession": "fighter",
+  "tier_real": "T4",
   "tier_guragon": "T4",
   "portrait": "/assets/characters/Ace__107__Kartu.png",
   "stats": {

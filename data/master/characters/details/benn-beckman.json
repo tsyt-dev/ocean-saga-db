@@ -4,9 +4,9 @@
   "name_en": "Benn Beckman",
   "name_th": "Benn Beckman",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "intelligence",
+  "profession": "shooter",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Benn-Beckman__399__Kartu.png",
   "stats": {

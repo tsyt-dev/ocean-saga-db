@@ -4,9 +4,9 @@
   "name_en": "Hidden Black Sanji",
   "name_th": "Hidden Black Sanji",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "psycho",
+  "profession": "shooter",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Hidden-Black-Sanji__474__Kartu.png",
   "stats": {

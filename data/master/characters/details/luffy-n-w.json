@@ -4,9 +4,9 @@
   "name_en": "Luffy N.W",
   "name_th": "Luffy N.W",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "intelligence",
+  "profession": "captain",
+  "tier_real": "T4",
   "tier_guragon": "T4",
   "portrait": "/assets/characters/Luffy-N-W__319__Kartu.png",
   "stats": {

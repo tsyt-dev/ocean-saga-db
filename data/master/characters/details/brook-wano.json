@@ -4,9 +4,9 @@
   "name_en": "Brook Wano",
   "name_th": "Brook Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "S",
+  "element": "strength",
+  "profession": "slasher",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Brook-Wano__498__Kartu.png",
   "stats": {

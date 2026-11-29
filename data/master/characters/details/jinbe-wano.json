@@ -4,9 +4,9 @@
   "name_en": "Jinbe Wano",
   "name_th": "Jinbe Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "S",
+  "element": "dexterity",
+  "profession": "fighter",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Jinbe-Wano__480__Kartu.png",
   "stats": {

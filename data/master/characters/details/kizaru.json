@@ -4,9 +4,9 @@
   "name_en": "Kizaru",
   "name_th": "Kizaru",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "psycho",
+  "profession": "shooter",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Kizaru__150__Kartu.png",
   "stats": {

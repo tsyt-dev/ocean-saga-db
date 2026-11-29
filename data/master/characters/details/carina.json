@@ -4,9 +4,9 @@
   "name_en": "Carina",
   "name_th": "Carina",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "vitality",
+  "profession": "support",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Carina__360__Kartu.png",
   "stats": {

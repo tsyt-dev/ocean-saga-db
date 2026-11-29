@@ -4,9 +4,9 @@
   "name_en": "Uta",
   "name_th": "Uta",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "intelligence",
+  "profession": "captain",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Uta__456__Kartu.png",
   "stats": {

@@ -4,9 +4,9 @@
   "name_en": "Niji",
   "name_th": "Niji",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "strength",
+  "profession": "slasher",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Niji__369__Kartu.png",
   "stats": {

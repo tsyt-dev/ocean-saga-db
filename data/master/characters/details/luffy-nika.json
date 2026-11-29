@@ -4,9 +4,9 @@
   "name_en": "Luffy Nika",
   "name_th": "Luffy Nika",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "SSS",
+  "element": "intelligence",
+  "profession": "captain",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Luffy-Nika__510__Kartu.png",
   "stats": {

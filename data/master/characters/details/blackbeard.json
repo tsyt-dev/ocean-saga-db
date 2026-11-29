@@ -4,9 +4,9 @@
   "name_en": "Blackbeard",
   "name_th": "Blackbeard",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "psycho",
+  "profession": "captain",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Blackbeard__384__Kartu.png",
   "stats": {

@@ -4,9 +4,9 @@
   "name_en": "Aokiji Kuzan",
   "name_th": "Aokiji Kuzan",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "Unranked",
+  "element": "agility",
+  "profession": "shooter",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Aokiji-Kuzan__519__Kartu.png",
   "stats": {

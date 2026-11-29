@@ -4,9 +4,9 @@
   "name_en": "Mihawk",
   "name_th": "Mihawk",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "intelligence",
+  "profession": "slasher",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Mihawk__141__Kartu.png",
   "stats": {

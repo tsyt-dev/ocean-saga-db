@@ -4,9 +4,9 @@
   "name_en": "Fujitora",
   "name_th": "Fujitora",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "strength",
+  "profession": "slasher",
+  "tier_real": "T5",
   "tier_guragon": "T5",
   "portrait": "/assets/characters/Fujitora__104__Kartu.png",
   "stats": {

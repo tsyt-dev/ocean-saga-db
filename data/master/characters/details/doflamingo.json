@@ -4,9 +4,9 @@
   "name_en": "Doflamingo",
   "name_th": "Doflamingo",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "dexterity",
+  "profession": "fighter",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Doflamingo__131__Kartu.png",
   "stats": {

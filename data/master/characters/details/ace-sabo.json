@@ -4,9 +4,9 @@
   "name_en": "Ace & Sabo",
   "name_th": "Ace & Sabo",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "SSS",
+  "element": "psycho",
+  "profession": "captain",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Ace-Sabo__504__Kartu.png",
   "stats": {

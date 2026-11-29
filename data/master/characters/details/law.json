@@ -4,9 +4,9 @@
   "name_en": "Law",
   "name_th": "Law",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "dexterity",
+  "profession": "support",
+  "tier_real": "T5",
   "tier_guragon": "T5",
   "portrait": "/assets/characters/Law__129__Kartu.png",
   "stats": {

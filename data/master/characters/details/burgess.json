@@ -4,9 +4,9 @@
   "name_en": "Burgess",
   "name_th": "Burgess",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "Unranked",
+  "element": "vitality",
+  "profession": "fighter",
+  "tier_real": "T4",
   "tier_guragon": "T4",
   "portrait": "/assets/characters/Burgess__71__Kartu.png",
   "stats": {

@@ -4,9 +4,9 @@
   "name_en": "Usop Wano",
   "name_th": "Usop Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "vitality",
+  "profession": "shooter",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Usop-Wano__507__Kartu.png",
   "stats": {

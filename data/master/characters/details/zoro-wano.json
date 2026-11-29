@@ -4,9 +4,9 @@
   "name_en": "Zoro Wano",
   "name_th": "Zoro Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "strength",
+  "profession": "slasher",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Zoro-Wano__453__Kartu.png",
   "stats": {

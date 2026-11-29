@@ -4,9 +4,9 @@
   "name_en": "Sabo",
   "name_th": "Sabo",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "strength",
+  "profession": "shooter",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Sabo__88__Kartu.png",
   "stats": {

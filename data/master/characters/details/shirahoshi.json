@@ -4,9 +4,9 @@
   "name_en": "Shirahoshi",
   "name_th": "Shirahoshi",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "SSS",
+  "element": "agility",
+  "profession": "support",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Shirahoshi__501__Kartu.png",
   "stats": {

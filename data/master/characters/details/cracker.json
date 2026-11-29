@@ -4,9 +4,9 @@
   "name_en": "Cracker",
   "name_th": "Cracker",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "agility",
+  "profession": "captain",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Cracker__429__Kartu.png",
   "stats": {

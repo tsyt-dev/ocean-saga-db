@@ -4,9 +4,9 @@
   "name_en": "Sengoku",
   "name_th": "Sengoku",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "psycho",
+  "profession": "captain",
+  "tier_real": "T4",
   "tier_guragon": "T4",
   "portrait": "/assets/characters/Sengoku__147__Kartu.png",
   "stats": {

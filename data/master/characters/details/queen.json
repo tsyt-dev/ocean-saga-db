@@ -4,9 +4,9 @@
   "name_en": "Queen",
   "name_th": "Queen",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "dexterity",
+  "profession": "fighter",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Queen__426__Kartu.png",
   "stats": {

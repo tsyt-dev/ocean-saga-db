@@ -4,9 +4,9 @@
   "name_en": "Kin emon",
   "name_th": "Kin emon",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "vitality",
+  "profession": "slasher",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Kin-emon__420__Kartu.png",
   "stats": {

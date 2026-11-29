@@ -4,9 +4,9 @@
   "name_en": "Shanks",
   "name_th": "Shanks",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "intelligence",
+  "profession": "slasher",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Shanks__390__Kartu.png",
   "stats": {

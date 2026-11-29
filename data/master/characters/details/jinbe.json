@@ -4,9 +4,9 @@
   "name_en": "Jinbe",
   "name_th": "Jinbe",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "Unranked",
+  "element": "agility",
+  "profession": "fighter",
+  "tier_real": "T5",
   "tier_guragon": "T5",
   "portrait": "/assets/characters/Jinbe__86__Kartu.png",
   "stats": {

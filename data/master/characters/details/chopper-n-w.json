@@ -4,9 +4,9 @@
   "name_en": "Chopper N.W",
   "name_th": "Chopper N.W",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "psycho",
+  "profession": "support",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Chopper-N-W__297__Kartu.png",
   "stats": {

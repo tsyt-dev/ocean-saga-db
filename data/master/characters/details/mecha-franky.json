@@ -4,9 +4,9 @@
   "name_en": "Mecha Franky",
   "name_th": "Mecha Franky",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "dexterity",
+  "profession": "fighter",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Mecha-Franky__492__Kartu.png",
   "stats": {

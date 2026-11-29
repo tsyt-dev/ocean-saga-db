@@ -5,7 +5,7 @@
     "name": "1 Pirates",
     "rarity": "D",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -26,7 +26,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_703.png"
       }
     ],
-    "portrait_local": "assets/characters/Hai-tac-1__235__Kartu.png"
+    "portrait_local": "assets/characters/Hai-tac-1__235__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "2-pirates",
@@ -34,7 +36,7 @@
     "name": "2 Pirates",
     "rarity": "D",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -55,7 +57,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_25.png"
       }
     ],
-    "portrait_local": "assets/characters/Hai-tac-2__236__Kartu.png"
+    "portrait_local": "assets/characters/Hai-tac-2__236__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "absalom",
@@ -63,7 +67,7 @@
     "name": "Absalom",
     "rarity": "",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -98,7 +102,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_192.png"
       }
     ],
-    "portrait_local": "assets/characters/Absalom__200__Kartu.png"
+    "portrait_local": "assets/characters/Absalom__200__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "ace",
@@ -106,7 +112,7 @@
     "name": "Ace",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -148,7 +154,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_240.png"
       }
     ],
-    "portrait_local": "assets/characters/Ace__107__Kartu.png"
+    "portrait_local": "assets/characters/Ace__107__Kartu.png",
+    "profession": "fighter",
+    "tier": "T4"
   },
   {
     "slug": "ace-sabo",
@@ -156,7 +164,7 @@
     "name": "Ace & Sabo",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -198,7 +206,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_479.png"
       }
     ],
-    "portrait_local": "assets/characters/Ace-Sabo__504__Kartu.png"
+    "portrait_local": "assets/characters/Ace-Sabo__504__Kartu.png",
+    "profession": "captain",
+    "tier": "T0"
   },
   {
     "slug": "ace-cerberus",
@@ -206,7 +216,7 @@
     "name": "Ace Cerberus",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -248,7 +258,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_571.png"
       }
     ],
-    "portrait_local": "assets/characters/Ace-Cerberus__561__Kartu.png"
+    "portrait_local": "assets/characters/Ace-Cerberus__561__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "akainu",
@@ -256,7 +268,7 @@
     "name": "Akainu",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -298,7 +310,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
       }
     ],
-    "portrait_local": "assets/characters/Akainu__143__Kartu.png"
+    "portrait_local": "assets/characters/Akainu__143__Kartu.png",
+    "profession": "captain",
+    "tier": "T4"
   },
   {
     "slug": "akainu-sakazuki",
@@ -306,7 +320,7 @@
     "name": "Akainu Sakazuki",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -348,7 +362,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_527.png"
       }
     ],
-    "portrait_local": "assets/characters/Akainu-Sakazuki__528__Kartu.png"
+    "portrait_local": "assets/characters/Akainu-Sakazuki__528__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "alwida",
@@ -356,7 +372,7 @@
     "name": "Alwida",
     "rarity": "C",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -377,7 +393,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
     ],
-    "portrait_local": "assets/characters/Alwida__228__Kartu.png"
+    "portrait_local": "assets/characters/Alwida__228__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "aokiji",
@@ -385,7 +403,7 @@
     "name": "Aokiji",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -427,7 +445,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_235.png"
       }
     ],
-    "portrait_local": "assets/characters/Aokiji__140__Kartu.png"
+    "portrait_local": "assets/characters/Aokiji__140__Kartu.png",
+    "profession": "captain",
+    "tier": "T3"
   },
   {
     "slug": "aokiji-kuzan",
@@ -435,7 +455,7 @@
     "name": "Aokiji Kuzan",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -477,7 +497,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_515.png"
       }
     ],
-    "portrait_local": "assets/characters/Aokiji-Kuzan__519__Kartu.png"
+    "portrait_local": "assets/characters/Aokiji-Kuzan__519__Kartu.png",
+    "profession": "shooter",
+    "tier": "T0"
   },
   {
     "slug": "apoo",
@@ -485,7 +507,7 @@
     "name": "Apoo",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -527,7 +549,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_205.png"
       }
     ],
-    "portrait_local": "assets/characters/Apoo__126__Kartu.png"
+    "portrait_local": "assets/characters/Apoo__126__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "arlong",
@@ -535,7 +559,7 @@
     "name": "ArLong",
     "rarity": "",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -570,7 +594,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
     ],
-    "portrait_local": "assets/characters/ArLong__194__Kartu.png"
+    "portrait_local": "assets/characters/ArLong__194__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "augur",
@@ -578,7 +604,7 @@
     "name": "Augur",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -620,7 +646,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_196.png"
       }
     ],
-    "portrait_local": "assets/characters/Augur__70__Kartu.png"
+    "portrait_local": "assets/characters/Augur__70__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "baby-5",
@@ -628,7 +656,7 @@
     "name": "Baby 5",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -663,7 +691,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_129.png"
       }
     ],
-    "portrait_local": "assets/characters/Baby-5__160__Kartu.png"
+    "portrait_local": "assets/characters/Baby-5__160__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "bandit",
@@ -671,7 +701,7 @@
     "name": "Bandit",
     "rarity": "D",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -692,7 +722,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Bandit__237__Kartu.png"
+    "portrait_local": "assets/characters/Bandit__237__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "bartolomeo",
@@ -700,7 +732,7 @@
     "name": "Bartolomeo",
     "rarity": "A",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -735,7 +767,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Bartolomeo__187__Kartu.png"
+    "portrait_local": "assets/characters/Bartolomeo__187__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "bartolomeo-wano",
@@ -743,7 +777,7 @@
     "name": "Bartolomeo Wano",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -785,7 +819,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_535.png"
       }
     ],
-    "portrait_local": "assets/characters/Bartolomeo-Wano__534__Kartu.png"
+    "portrait_local": "assets/characters/Bartolomeo-Wano__534__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "basil-hawkins",
@@ -793,7 +829,7 @@
     "name": "Basil Hawkins",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -835,7 +871,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_583.png"
       }
     ],
-    "portrait_local": "assets/characters/Basil-Hawkins__570__Kartu.png"
+    "portrait_local": "assets/characters/Basil-Hawkins__570__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "bellamy",
@@ -843,7 +881,7 @@
     "name": "Bellamy",
     "rarity": "",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -871,7 +909,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
     ],
-    "portrait_local": "assets/characters/Bellamy__192__Kartu.png"
+    "portrait_local": "assets/characters/Bellamy__192__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "benn-beckman",
@@ -879,7 +919,7 @@
     "name": "Benn Beckman",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -921,7 +961,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Benn-Beckman__399__Kartu.png"
+    "portrait_local": "assets/characters/Benn-Beckman__399__Kartu.png",
+    "profession": "shooter",
+    "tier": "T2"
   },
   {
     "slug": "bepo",
@@ -929,7 +971,7 @@
     "name": "Bepo",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -971,7 +1013,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Bepo__124__Kartu.png"
+    "portrait_local": "assets/characters/Bepo__124__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "big-mom",
@@ -979,7 +1023,7 @@
     "name": "Big Mom",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -1021,7 +1065,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_355.png"
       }
     ],
-    "portrait_local": "assets/characters/Big-Mom__387__Kartu.png"
+    "portrait_local": "assets/characters/Big-Mom__387__Kartu.png",
+    "profession": "support",
+    "tier": "T4"
   },
   {
     "slug": "black-cage-hina",
@@ -1029,7 +1075,7 @@
     "name": "Black Cage Hina",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -1071,7 +1117,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_623.png"
       }
     ],
-    "portrait_local": "assets/characters/Black-Cage-Hina__600__Kartu.png"
+    "portrait_local": "assets/characters/Black-Cage-Hina__600__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "black-maria",
@@ -1079,7 +1127,7 @@
     "name": "Black Maria",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -1121,7 +1169,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Black-Maria__603__Kartu.png"
+    "portrait_local": "assets/characters/Black-Maria__603__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "blackbeard",
@@ -1129,7 +1179,7 @@
     "name": "Blackbeard",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -1171,7 +1221,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_315.png"
       }
     ],
-    "portrait_local": "assets/characters/Blackbeard__384__Kartu.png"
+    "portrait_local": "assets/characters/Blackbeard__384__Kartu.png",
+    "profession": "captain",
+    "tier": "T3"
   },
   {
     "slug": "blackbeard-yonko",
@@ -1179,7 +1231,7 @@
     "name": "Blackbeard Yonko",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -1221,7 +1273,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_551.png"
       }
     ],
-    "portrait_local": "assets/characters/Blackbeard-Yonko__546__Kartu.png"
+    "portrait_local": "assets/characters/Blackbeard-Yonko__546__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "blamenco",
@@ -1229,7 +1283,7 @@
     "name": "Blamenco",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -1271,7 +1325,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Blamenco__157__Kartu.png"
+    "portrait_local": "assets/characters/Blamenco__157__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "blueno",
@@ -1279,7 +1335,7 @@
     "name": "Blueno",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -1314,7 +1370,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
       }
     ],
-    "portrait_local": "assets/characters/Blueno__183__Kartu.png"
+    "portrait_local": "assets/characters/Blueno__183__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "boa-lilith",
@@ -1322,7 +1380,7 @@
     "name": "Boa Lilith",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -1364,7 +1422,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_503.png"
       }
     ],
-    "portrait_local": "assets/characters/Boa-Lilith__516__Kartu.png"
+    "portrait_local": "assets/characters/Boa-Lilith__516__Kartu.png",
+    "profession": "support",
+    "tier": "T0"
   },
   {
     "slug": "bonney",
@@ -1372,7 +1432,7 @@
     "name": "Bonney",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -1414,7 +1474,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Bonney__127__Kartu.png"
+    "portrait_local": "assets/characters/Bonney__127__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "bonney-egghead",
@@ -1422,7 +1484,7 @@
     "name": "Bonney Egghead",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -1464,7 +1526,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_643.png"
       }
     ],
-    "portrait_local": "assets/characters/Bonney-Egghead__615__Kartu.png"
+    "portrait_local": "assets/characters/Bonney-Egghead__615__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "borsalino-kizaru",
@@ -1472,7 +1536,7 @@
     "name": "Borsalino Kizaru",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -1514,7 +1578,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_639.png"
       }
     ],
-    "portrait_local": "assets/characters/Borsalino-Kizaru__612__Kartu.png"
+    "portrait_local": "assets/characters/Borsalino-Kizaru__612__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "brook",
@@ -1522,7 +1588,7 @@
     "name": "Brook",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -1564,7 +1630,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_125.png"
       }
     ],
-    "portrait_local": "assets/characters/Brook__156__Kartu.png"
+    "portrait_local": "assets/characters/Brook__156__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "brook-egghead",
@@ -1572,7 +1640,7 @@
     "name": "Brook Egghead",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -1614,7 +1682,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Brook-Egghead__636__Kartu.png"
+    "portrait_local": "assets/characters/Brook-Egghead__636__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "brook-n-w",
@@ -1622,7 +1692,7 @@
     "name": "Brook N.W",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Agility",
+    "element": "agility",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -1664,7 +1734,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_272.png"
       }
     ],
-    "portrait_local": "assets/characters/Brook-N-W__307__Kartu.png"
+    "portrait_local": "assets/characters/Brook-N-W__307__Kartu.png",
+    "profession": "slasher",
+    "tier": "T3"
   },
   {
     "slug": "brook-wano",
@@ -1672,7 +1744,7 @@
     "name": "Brook Wano",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -1714,7 +1786,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_499.png"
       }
     ],
-    "portrait_local": "assets/characters/Brook-Wano__498__Kartu.png"
+    "portrait_local": "assets/characters/Brook-Wano__498__Kartu.png",
+    "profession": "slasher",
+    "tier": "T0"
   },
   {
     "slug": "buchi",
@@ -1722,7 +1796,7 @@
     "name": "Buchi",
     "rarity": "C",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -1750,7 +1824,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
     ],
-    "portrait_local": "assets/characters/Buchi__220__Kartu.png"
+    "portrait_local": "assets/characters/Buchi__220__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "buggy",
@@ -1758,7 +1834,7 @@
     "name": "Buggy",
     "rarity": "",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -1786,7 +1862,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Buggy__203__Kartu.png"
+    "portrait_local": "assets/characters/Buggy__203__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "bullet",
@@ -1794,7 +1872,7 @@
     "name": "Bullet",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -1836,7 +1914,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_463.png"
       }
     ],
-    "portrait_local": "assets/characters/Bullet__489__Kartu.png"
+    "portrait_local": "assets/characters/Bullet__489__Kartu.png",
+    "profession": "fighter",
+    "tier": "T1"
   },
   {
     "slug": "burgess",
@@ -1844,7 +1924,7 @@
     "name": "Burgess",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -1886,7 +1966,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_252.png"
       }
     ],
-    "portrait_local": "assets/characters/Burgess__71__Kartu.png"
+    "portrait_local": "assets/characters/Burgess__71__Kartu.png",
+    "profession": "fighter",
+    "tier": "T4"
   },
   {
     "slug": "cabaji",
@@ -1894,7 +1976,7 @@
     "name": "Cabaji",
     "rarity": "C",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -1915,7 +1997,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Cabaji__222__Kartu.png"
+    "portrait_local": "assets/characters/Cabaji__222__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "caesar",
@@ -1923,7 +2007,7 @@
     "name": "Caesar",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -1965,7 +2049,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_170.png"
       }
     ],
-    "portrait_local": "assets/characters/Caesar__123__Kartu.png"
+    "portrait_local": "assets/characters/Caesar__123__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "califa",
@@ -1973,7 +2059,7 @@
     "name": "Califa",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2015,7 +2101,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
     ],
-    "portrait_local": "assets/characters/Califa__182__Kartu.png"
+    "portrait_local": "assets/characters/Califa__182__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "cannoneer",
@@ -2023,7 +2111,7 @@
     "name": "Cannoneer",
     "rarity": "D",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -2044,7 +2132,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_717.png"
       }
     ],
-    "portrait_local": "assets/characters/Cannoneer__240__Kartu.png"
+    "portrait_local": "assets/characters/Cannoneer__240__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "capone-bege",
@@ -2052,7 +2142,7 @@
     "name": "Capone Bege",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -2094,7 +2184,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_379.png"
       }
     ],
-    "portrait_local": "assets/characters/Capone-Bege__432__Kartu.png"
+    "portrait_local": "assets/characters/Capone-Bege__432__Kartu.png",
+    "profession": "shooter",
+    "tier": "T2"
   },
   {
     "slug": "carina",
@@ -2102,7 +2194,7 @@
     "name": "Carina",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2144,7 +2236,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_293.png"
       }
     ],
-    "portrait_local": "assets/characters/Carina__360__Kartu.png"
+    "portrait_local": "assets/characters/Carina__360__Kartu.png",
+    "profession": "support",
+    "tier": "T3"
   },
   {
     "slug": "carrot",
@@ -2152,7 +2246,7 @@
     "name": "Carrot",
     "rarity": "SS",
     "site_tier": "T5",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2194,7 +2288,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Carrot__375__Kartu.png"
+    "portrait_local": "assets/characters/Carrot__375__Kartu.png",
+    "profession": "support",
+    "tier": "T5"
   },
   {
     "slug": "carrot-sulong",
@@ -2202,7 +2298,7 @@
     "name": "Carrot Sulong",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -2244,7 +2340,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_547.png"
       }
     ],
-    "portrait_local": "assets/characters/Carrot-Sulong__543__Kartu.png"
+    "portrait_local": "assets/characters/Carrot-Sulong__543__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "cavendish",
@@ -2252,7 +2350,7 @@
     "name": "Cavendish",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -2287,7 +2385,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
       }
     ],
-    "portrait_local": "assets/characters/Cavendish__173__Kartu.png"
+    "portrait_local": "assets/characters/Cavendish__173__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "chaka",
@@ -2295,7 +2395,7 @@
     "name": "Chaka",
     "rarity": "",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2323,7 +2423,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Chaka__209__Kartu.png"
+    "portrait_local": "assets/characters/Chaka__209__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "chopper",
@@ -2331,7 +2433,7 @@
     "name": "Chopper",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2373,7 +2475,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
       }
     ],
-    "portrait_local": "assets/characters/Chopper__176__Kartu.png"
+    "portrait_local": "assets/characters/Chopper__176__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "chopper-g-sinh",
@@ -2381,7 +2485,7 @@
     "name": "Chopper G.Sinh",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2423,7 +2527,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_443.png"
       }
     ],
-    "portrait_local": "assets/characters/Chopper-G-Sinh__462__Kartu.png"
+    "portrait_local": "assets/characters/Chopper-G-Sinh__462__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "chopper-n-w",
@@ -2431,7 +2537,7 @@
     "name": "Chopper N.W",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2473,7 +2579,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_301.png"
       }
     ],
-    "portrait_local": "assets/characters/Chopper-N-W__297__Kartu.png"
+    "portrait_local": "assets/characters/Chopper-N-W__297__Kartu.png",
+    "profession": "support",
+    "tier": "T1"
   },
   {
     "slug": "chopper-wano",
@@ -2481,7 +2589,7 @@
     "name": "Chopper Wano",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -2523,7 +2631,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_587.png"
       }
     ],
-    "portrait_local": "assets/characters/Chopper-Wano__573__Kartu.png"
+    "portrait_local": "assets/characters/Chopper-Wano__573__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "chuu",
@@ -2531,7 +2641,7 @@
     "name": "Chuu",
     "rarity": "C",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -2552,7 +2662,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_17.png"
       }
     ],
-    "portrait_local": "assets/characters/Chuu__216__Kartu.png"
+    "portrait_local": "assets/characters/Chuu__216__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "cracker",
@@ -2560,7 +2672,7 @@
     "name": "Cracker",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -2602,7 +2714,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_375.png"
       }
     ],
-    "portrait_local": "assets/characters/Cracker__429__Kartu.png"
+    "portrait_local": "assets/characters/Cracker__429__Kartu.png",
+    "profession": "captain",
+    "tier": "T3"
   },
   {
     "slug": "crocodile",
@@ -2610,7 +2724,7 @@
     "name": "Crocodile",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -2652,7 +2766,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_168.png"
       }
     ],
-    "portrait_local": "assets/characters/Crocodile__142__Kartu.png"
+    "portrait_local": "assets/characters/Crocodile__142__Kartu.png",
+    "profession": "captain",
+    "tier": "T4"
   },
   {
     "slug": "dalmatian",
@@ -2660,7 +2776,7 @@
     "name": "Dalmatian",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -2702,7 +2818,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
       }
     ],
-    "portrait_local": "assets/characters/Dalmatian__169__Kartu.png"
+    "portrait_local": "assets/characters/Dalmatian__169__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "dalton",
@@ -2710,7 +2828,7 @@
     "name": "Dalton",
     "rarity": "C",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -2731,7 +2849,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_27.png"
       }
     ],
-    "portrait_local": "assets/characters/Dalton__214__Kartu.png"
+    "portrait_local": "assets/characters/Dalton__214__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "decken",
@@ -2739,7 +2859,7 @@
     "name": "Decken",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -2774,7 +2894,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
     ],
-    "portrait_local": "assets/characters/Decken__167__Kartu.png"
+    "portrait_local": "assets/characters/Decken__167__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "diamante",
@@ -2782,7 +2904,7 @@
     "name": "Diamante",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2817,7 +2939,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Diamante__180__Kartu.png"
+    "portrait_local": "assets/characters/Diamante__180__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "doc-q",
@@ -2825,7 +2949,7 @@
     "name": "Doc Q",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -2867,7 +2991,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_120.png"
       }
     ],
-    "portrait_local": "assets/characters/Doc-Q__66__Kartu.png"
+    "portrait_local": "assets/characters/Doc-Q__66__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "doflamingo",
@@ -2875,7 +3001,7 @@
     "name": "Doflamingo",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -2917,7 +3043,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
     ],
-    "portrait_local": "assets/characters/Doflamingo__131__Kartu.png"
+    "portrait_local": "assets/characters/Doflamingo__131__Kartu.png",
+    "profession": "fighter",
+    "tier": "T2"
   },
   {
     "slug": "doublefinger",
@@ -2925,7 +3053,7 @@
     "name": "Doublefinger",
     "rarity": "",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -2953,7 +3081,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
     ],
-    "portrait_local": "assets/characters/Doublefinger__211__Kartu.png"
+    "portrait_local": "assets/characters/Doublefinger__211__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "drake",
@@ -2961,7 +3091,7 @@
     "name": "Drake",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -3003,7 +3133,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
     ],
-    "portrait_local": "assets/characters/Drake__112__Kartu.png"
+    "portrait_local": "assets/characters/Drake__112__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "edward-newgate",
@@ -3011,7 +3143,7 @@
     "name": "Edward Newgate",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -3053,7 +3185,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_599.png"
       }
     ],
-    "portrait_local": "assets/characters/Edward-Newgate__582__Kartu.png"
+    "portrait_local": "assets/characters/Edward-Newgate__582__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "enel",
@@ -3061,7 +3195,7 @@
     "name": "Enel",
     "rarity": "SS",
     "site_tier": "T5",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3103,7 +3237,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_204.png"
       }
     ],
-    "portrait_local": "assets/characters/Enel__74__Kartu.png"
+    "portrait_local": "assets/characters/Enel__74__Kartu.png",
+    "profession": "shooter",
+    "tier": "T5"
   },
   {
     "slug": "franky",
@@ -3111,7 +3247,7 @@
     "name": "Franky",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3146,7 +3282,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_189.png"
       }
     ],
-    "portrait_local": "assets/characters/Franky__166__Kartu.png"
+    "portrait_local": "assets/characters/Franky__166__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "franky-s",
@@ -3154,7 +3292,7 @@
     "name": "Franky - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3196,7 +3334,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
     ],
-    "portrait_local": "assets/characters/Franky-S__110__Kartu.png"
+    "portrait_local": "assets/characters/Franky-S__110__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "franky-n-w",
@@ -3204,7 +3344,7 @@
     "name": "Franky N.W",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3246,7 +3386,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_276.png"
       }
     ],
-    "portrait_local": "assets/characters/Franky-N-W__316__Kartu.png"
+    "portrait_local": "assets/characters/Franky-N-W__316__Kartu.png",
+    "profession": "shooter",
+    "tier": "T4"
   },
   {
     "slug": "fujitora",
@@ -3254,7 +3396,7 @@
     "name": "Fujitora",
     "rarity": "SS",
     "site_tier": "T5",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -3296,7 +3438,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_233.png"
       }
     ],
-    "portrait_local": "assets/characters/Fujitora__104__Kartu.png"
+    "portrait_local": "assets/characters/Fujitora__104__Kartu.png",
+    "profession": "slasher",
+    "tier": "T5"
   },
   {
     "slug": "fukuro",
@@ -3304,7 +3448,7 @@
     "name": "Fukuro",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -3339,7 +3483,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Fukuro__179__Kartu.png"
+    "portrait_local": "assets/characters/Fukuro__179__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "garp",
@@ -3347,7 +3493,7 @@
     "name": "Garp",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -3389,7 +3535,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
     ],
-    "portrait_local": "assets/characters/Garp__105__Kartu.png"
+    "portrait_local": "assets/characters/Garp__105__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "gin",
@@ -3397,7 +3545,7 @@
     "name": "Gin",
     "rarity": "C",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -3425,7 +3573,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
     ],
-    "portrait_local": "assets/characters/Gin__224__Kartu.png"
+    "portrait_local": "assets/characters/Gin__224__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "gladius",
@@ -3433,7 +3583,7 @@
     "name": "Gladius",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -3475,7 +3625,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_150.png"
       }
     ],
-    "portrait_local": "assets/characters/Gladius__171__Kartu.png"
+    "portrait_local": "assets/characters/Gladius__171__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "gol-d-roger",
@@ -3483,7 +3635,7 @@
     "name": "Gol D.Roger",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -3525,7 +3677,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_631.png"
       }
     ],
-    "portrait_local": "assets/characters/Gol-D-Roger__606__Kartu.png"
+    "portrait_local": "assets/characters/Gol-D-Roger__606__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "golden-tesoro",
@@ -3533,7 +3687,7 @@
     "name": "Golden Tesoro",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -3575,7 +3729,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Golden-Tesoro__567__Kartu.png"
+    "portrait_local": "assets/characters/Golden-Tesoro__567__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "gunner",
@@ -3583,7 +3739,7 @@
     "name": "Gunner",
     "rarity": "D",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3604,7 +3760,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_696.png"
       }
     ],
-    "portrait_local": "assets/characters/Gunner__239__Kartu.png"
+    "portrait_local": "assets/characters/Gunner__239__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "hacchan",
@@ -3612,7 +3770,7 @@
     "name": "Hacchan",
     "rarity": "C",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -3640,7 +3798,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
       }
     ],
-    "portrait_local": "assets/characters/Hacchan__223__Kartu.png"
+    "portrait_local": "assets/characters/Hacchan__223__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "hancock",
@@ -3648,7 +3808,7 @@
     "name": "Hancock",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3690,7 +3850,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_158.png"
       }
     ],
-    "portrait_local": "assets/characters/Hancock__149__Kartu.png"
+    "portrait_local": "assets/characters/Hancock__149__Kartu.png",
+    "profession": "shooter",
+    "tier": "T3"
   },
   {
     "slug": "hawkins",
@@ -3698,7 +3860,7 @@
     "name": "Hawkins",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -3740,7 +3902,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_736.png"
       }
     ],
-    "portrait_local": "assets/characters/Hawkins__91__Kartu.png"
+    "portrait_local": "assets/characters/Hawkins__91__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "helmeppo",
@@ -3748,7 +3912,7 @@
     "name": "Helmeppo",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -3783,7 +3947,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Helmeppo__163__Kartu.png"
+    "portrait_local": "assets/characters/Helmeppo__163__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "hero-koby",
@@ -3791,7 +3957,7 @@
     "name": "Hero Koby",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -3833,7 +3999,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_647.png"
       }
     ],
-    "portrait_local": "assets/characters/Hero-Koby__618__Kartu.png"
+    "portrait_local": "assets/characters/Hero-Koby__618__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "hidden-black-sanji",
@@ -3841,7 +4009,7 @@
     "name": "Hidden Black Sanji",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -3883,7 +4051,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_467.png"
       }
     ],
-    "portrait_local": "assets/characters/Hidden-Black-Sanji__474__Kartu.png"
+    "portrait_local": "assets/characters/Hidden-Black-Sanji__474__Kartu.png",
+    "profession": "shooter",
+    "tier": "T1"
   },
   {
     "slug": "hina",
@@ -3891,7 +4061,7 @@
     "name": "Hina",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -3933,7 +4103,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_111.png"
       }
     ],
-    "portrait_local": "assets/characters/Hina__165__Kartu.png"
+    "portrait_local": "assets/characters/Hina__165__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "hogback",
@@ -3941,7 +4113,7 @@
     "name": "Hogback",
     "rarity": "",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -3976,7 +4148,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_133.png"
       }
     ],
-    "portrait_local": "assets/characters/Hogback__199__Kartu.png"
+    "portrait_local": "assets/characters/Hogback__199__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "hordy",
@@ -3984,7 +4158,7 @@
     "name": "Hordy",
     "rarity": "A",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -4026,7 +4200,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_126.png"
       }
     ],
-    "portrait_local": "assets/characters/Hordy__191__Kartu.png"
+    "portrait_local": "assets/characters/Hordy__191__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "ichiji",
@@ -4034,7 +4210,7 @@
     "name": "Ichiji",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -4076,7 +4252,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_351.png"
       }
     ],
-    "portrait_local": "assets/characters/Ichiji__366__Kartu.png"
+    "portrait_local": "assets/characters/Ichiji__366__Kartu.png",
+    "profession": "shooter",
+    "tier": "T2"
   },
   {
     "slug": "inazuma",
@@ -4084,7 +4262,7 @@
     "name": "Inazuma",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -4126,7 +4304,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_164.png"
       }
     ],
-    "portrait_local": "assets/characters/Inazuma__94__Kartu.png"
+    "portrait_local": "assets/characters/Inazuma__94__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "inuarashi",
@@ -4134,7 +4314,7 @@
     "name": "Inuarashi",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -4176,7 +4356,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_387.png"
       }
     ],
-    "portrait_local": "assets/characters/Inuarashi__438__Kartu.png"
+    "portrait_local": "assets/characters/Inuarashi__438__Kartu.png",
+    "profession": "captain",
+    "tier": "T2"
   },
   {
     "slug": "ivankov",
@@ -4184,7 +4366,7 @@
     "name": "Ivankov",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -4226,7 +4408,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_122.png"
       }
     ],
-    "portrait_local": "assets/characters/Ivankov__106__Kartu.png"
+    "portrait_local": "assets/characters/Ivankov__106__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "izo",
@@ -4234,7 +4418,7 @@
     "name": "Izo",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -4276,7 +4460,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_171.png"
       }
     ],
-    "portrait_local": "assets/characters/Izo__130__Kartu.png"
+    "portrait_local": "assets/characters/Izo__130__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "jabra",
@@ -4284,7 +4470,7 @@
     "name": "Jabra",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4319,7 +4505,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Jabra__177__Kartu.png"
+    "portrait_local": "assets/characters/Jabra__177__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "jack",
@@ -4327,7 +4515,7 @@
     "name": "Jack",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -4369,7 +4557,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_363.png"
       }
     ],
-    "portrait_local": "assets/characters/Jack__423__Kartu.png"
+    "portrait_local": "assets/characters/Jack__423__Kartu.png",
+    "profession": "slasher",
+    "tier": "T3"
   },
   {
     "slug": "jango",
@@ -4377,7 +4567,7 @@
     "name": "Jango",
     "rarity": "C",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -4405,7 +4595,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
     ],
-    "portrait_local": "assets/characters/Jango__225__Kartu.png"
+    "portrait_local": "assets/characters/Jango__225__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "jinbe",
@@ -4413,7 +4605,7 @@
     "name": "Jinbe",
     "rarity": "SS",
     "site_tier": "T5",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4455,7 +4647,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_713.png"
       }
     ],
-    "portrait_local": "assets/characters/Jinbe__86__Kartu.png"
+    "portrait_local": "assets/characters/Jinbe__86__Kartu.png",
+    "profession": "fighter",
+    "tier": "T5"
   },
   {
     "slug": "jinbe-wano",
@@ -4463,7 +4657,7 @@
     "name": "Jinbe Wano",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4505,7 +4699,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_483.png"
       }
     ],
-    "portrait_local": "assets/characters/Jinbe-Wano__480__Kartu.png"
+    "portrait_local": "assets/characters/Jinbe-Wano__480__Kartu.png",
+    "profession": "fighter",
+    "tier": "T0"
   },
   {
     "slug": "jozu",
@@ -4513,7 +4709,7 @@
     "name": "Jozu",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4555,7 +4751,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_227.png"
       }
     ],
-    "portrait_local": "assets/characters/Jozu__75__Kartu.png"
+    "portrait_local": "assets/characters/Jozu__75__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "kaido",
@@ -4563,7 +4761,7 @@
     "name": "Kaido",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -4605,7 +4803,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_407.png"
       }
     ],
-    "portrait_local": "assets/characters/Kaido__408__Kartu.png"
+    "portrait_local": "assets/characters/Kaido__408__Kartu.png",
+    "profession": "captain",
+    "tier": "T1"
   },
   {
     "slug": "kaido-hybrid",
@@ -4613,7 +4813,7 @@
     "name": "Kaido Hybrid",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -4655,7 +4855,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_511.png"
       }
     ],
-    "portrait_local": "assets/characters/Kaido-Hybrid__495__Kartu.png"
+    "portrait_local": "assets/characters/Kaido-Hybrid__495__Kartu.png",
+    "profession": "captain",
+    "tier": "T0"
   },
   {
     "slug": "kaku",
@@ -4663,7 +4865,7 @@
     "name": "Kaku",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4698,7 +4900,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Kaku__172__Kartu.png"
+    "portrait_local": "assets/characters/Kaku__172__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "karasu",
@@ -4706,7 +4910,7 @@
     "name": "Karasu",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -4748,7 +4952,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_559.png"
       }
     ],
-    "portrait_local": "assets/characters/Karasu__552__Kartu.png"
+    "portrait_local": "assets/characters/Karasu__552__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "katakuri",
@@ -4756,7 +4962,7 @@
     "name": "Katakuri",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4798,7 +5004,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_335.png"
       }
     ],
-    "portrait_local": "assets/characters/Katakuri__414__Kartu.png"
+    "portrait_local": "assets/characters/Katakuri__414__Kartu.png",
+    "profession": "fighter",
+    "tier": "T1"
   },
   {
     "slug": "kid",
@@ -4806,7 +5014,7 @@
     "name": "Kid",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4848,7 +5056,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
     ],
-    "portrait_local": "assets/characters/Kid__108__Kartu.png"
+    "portrait_local": "assets/characters/Kid__108__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "kid-wano",
@@ -4856,7 +5066,7 @@
     "name": "Kid Wano",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -4898,7 +5108,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_415.png"
       }
     ],
-    "portrait_local": "assets/characters/Kid-Wano__450__Kartu.png"
+    "portrait_local": "assets/characters/Kid-Wano__450__Kartu.png",
+    "profession": "fighter",
+    "tier": "T1"
   },
   {
     "slug": "killer",
@@ -4906,7 +5118,7 @@
     "name": "Killer",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -4948,7 +5160,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
     ],
-    "portrait_local": "assets/characters/Killer__92__Kartu.png"
+    "portrait_local": "assets/characters/Killer__92__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "kin-emon",
@@ -4956,7 +5170,7 @@
     "name": "Kin emon",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -4998,7 +5212,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_359.png"
       }
     ],
-    "portrait_local": "assets/characters/Kin-emon__420__Kartu.png"
+    "portrait_local": "assets/characters/Kin-emon__420__Kartu.png",
+    "profession": "slasher",
+    "tier": "T1"
   },
   {
     "slug": "king",
@@ -5006,7 +5222,7 @@
     "name": "King",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -5048,7 +5264,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_391.png"
       }
     ],
-    "portrait_local": "assets/characters/King__441__Kartu.png"
+    "portrait_local": "assets/characters/King__441__Kartu.png",
+    "profession": "fighter",
+    "tier": "T1"
   },
   {
     "slug": "kizaru",
@@ -5056,7 +5274,7 @@
     "name": "Kizaru",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -5098,7 +5316,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_264.png"
       }
     ],
-    "portrait_local": "assets/characters/Kizaru__150__Kartu.png"
+    "portrait_local": "assets/characters/Kizaru__150__Kartu.png",
+    "profession": "shooter",
+    "tier": "T3"
   },
   {
     "slug": "koby",
@@ -5106,7 +5326,7 @@
     "name": "Koby",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -5141,7 +5361,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
       }
     ],
-    "portrait_local": "assets/characters/Koby__154__Kartu.png"
+    "portrait_local": "assets/characters/Koby__154__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "kozuki-hiyori",
@@ -5149,7 +5371,7 @@
     "name": "Kozuki Hiyori",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -5191,7 +5413,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_519.png"
       }
     ],
-    "portrait_local": "assets/characters/Kozuki-Hiyori__522__Kartu.png"
+    "portrait_local": "assets/characters/Kozuki-Hiyori__522__Kartu.png",
+    "profession": "support",
+    "tier": "T0"
   },
   {
     "slug": "krieg",
@@ -5199,7 +5423,7 @@
     "name": "Krieg",
     "rarity": "",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5234,7 +5458,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_201.png"
       }
     ],
-    "portrait_local": "assets/characters/Krieg__212__Kartu.png"
+    "portrait_local": "assets/characters/Krieg__212__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "kuma",
@@ -5242,7 +5468,7 @@
     "name": "Kuma",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -5284,7 +5510,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_231.png"
       }
     ],
-    "portrait_local": "assets/characters/Kuma__148__Kartu.png"
+    "portrait_local": "assets/characters/Kuma__148__Kartu.png",
+    "profession": "fighter",
+    "tier": "T2"
   },
   {
     "slug": "kumadori",
@@ -5292,7 +5520,7 @@
     "name": "Kumadori",
     "rarity": "A",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -5334,7 +5562,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Kumadori__188__Kartu.png"
+    "portrait_local": "assets/characters/Kumadori__188__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "kuro",
@@ -5342,7 +5572,7 @@
     "name": "Kuro",
     "rarity": "C",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5370,7 +5600,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
     ],
-    "portrait_local": "assets/characters/Kuro__218__Kartu.png"
+    "portrait_local": "assets/characters/Kuro__218__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "kuroobi",
@@ -5378,7 +5610,7 @@
     "name": "Kuroobi",
     "rarity": "C",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -5406,7 +5638,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_102.png"
       }
     ],
-    "portrait_local": "assets/characters/Kuroobi__217__Kartu.png"
+    "portrait_local": "assets/characters/Kuroobi__217__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "kyrus",
@@ -5414,7 +5648,7 @@
     "name": "Kyrus",
     "rarity": "",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -5442,7 +5676,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_109.png"
       }
     ],
-    "portrait_local": "assets/characters/Kyrus__193__Kartu.png"
+    "portrait_local": "assets/characters/Kyrus__193__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "lady-perona",
@@ -5450,7 +5686,7 @@
     "name": "Lady Perona",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -5492,7 +5728,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_575.png"
       }
     ],
-    "portrait_local": "assets/characters/Lady-Perona__564__Kartu.png"
+    "portrait_local": "assets/characters/Lady-Perona__564__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "law",
@@ -5500,7 +5738,7 @@
     "name": "Law",
     "rarity": "SS",
     "site_tier": "T5",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -5542,7 +5780,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_248.png"
       }
     ],
-    "portrait_local": "assets/characters/Law__129__Kartu.png"
+    "portrait_local": "assets/characters/Law__129__Kartu.png",
+    "profession": "support",
+    "tier": "T5"
   },
   {
     "slug": "law-n-w",
@@ -5550,7 +5790,7 @@
     "name": "Law N.W",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -5592,7 +5832,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_319.png"
       }
     ],
-    "portrait_local": "assets/characters/Law-N-W__393__Kartu.png"
+    "portrait_local": "assets/characters/Law-N-W__393__Kartu.png",
+    "profession": "slasher",
+    "tier": "T1"
   },
   {
     "slug": "law-wano",
@@ -5600,7 +5842,7 @@
     "name": "Law Wano",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -5642,7 +5884,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_439.png"
       }
     ],
-    "portrait_local": "assets/characters/Law-Wano__459__Kartu.png"
+    "portrait_local": "assets/characters/Law-Wano__459__Kartu.png",
+    "profession": "slasher",
+    "tier": "T1"
   },
   {
     "slug": "lucci",
@@ -5650,7 +5894,7 @@
     "name": "Lucci",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -5692,7 +5936,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
     ],
-    "portrait_local": "assets/characters/Lucci__128__Kartu.png"
+    "portrait_local": "assets/characters/Lucci__128__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "luffy-s",
@@ -5700,7 +5946,7 @@
     "name": "Luffy - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5742,7 +5988,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_160.png"
       }
     ],
-    "portrait_local": "assets/characters/Luffy-S__109__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-S__109__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "luffy-bm",
@@ -5750,7 +5998,7 @@
     "name": "Luffy BM",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5792,7 +6040,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Luffy-BM__378__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-BM__378__Kartu.png",
+    "profession": "captain",
+    "tier": "T3"
   },
   {
     "slug": "luffy-kid",
@@ -5800,7 +6050,7 @@
     "name": "Luffy Kid",
     "rarity": "A",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -5835,7 +6085,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Luffy-Kid__190__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-Kid__190__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "luffy-n-w",
@@ -5843,7 +6095,7 @@
     "name": "Luffy N.W",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5885,7 +6137,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_277.png"
       }
     ],
-    "portrait_local": "assets/characters/Luffy-N-W__319__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-N-W__319__Kartu.png",
+    "profession": "captain",
+    "tier": "T4"
   },
   {
     "slug": "luffy-nika",
@@ -5893,7 +6147,7 @@
     "name": "Luffy Nika",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5935,7 +6189,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_491.png"
       }
     ],
-    "portrait_local": "assets/characters/Luffy-Nika__510__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-Nika__510__Kartu.png",
+    "profession": "captain",
+    "tier": "T0"
   },
   {
     "slug": "luffy-reverse",
@@ -5943,7 +6199,7 @@
     "name": "Luffy Reverse",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -5985,7 +6241,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Luffy-Reverse__633__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-Reverse__633__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "luffy-sm",
@@ -5993,7 +6251,7 @@
     "name": "Luffy SM",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -6035,7 +6293,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Luffy-SM__417__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-SM__417__Kartu.png",
+    "profession": "shooter",
+    "tier": "T2"
   },
   {
     "slug": "luffy-wano",
@@ -6043,7 +6303,7 @@
     "name": "Luffy Wano",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -6085,7 +6345,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_451.png"
       }
     ],
-    "portrait_local": "assets/characters/Luffy-Wano__468__Kartu.png"
+    "portrait_local": "assets/characters/Luffy-Wano__468__Kartu.png",
+    "profession": "captain",
+    "tier": "T2"
   },
   {
     "slug": "lulu",
@@ -6093,7 +6355,7 @@
     "name": "Lulu",
     "rarity": "",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -6121,7 +6383,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_118.png"
       }
     ],
-    "portrait_local": "assets/characters/Lulu__198__Kartu.png"
+    "portrait_local": "assets/characters/Lulu__198__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "magellan",
@@ -6129,7 +6393,7 @@
     "name": "Magellan",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -6171,7 +6435,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_256.png"
       }
     ],
-    "portrait_local": "assets/characters/Magellan__73__Kartu.png"
+    "portrait_local": "assets/characters/Magellan__73__Kartu.png",
+    "profession": "fighter",
+    "tier": "T4"
   },
   {
     "slug": "marco",
@@ -6179,7 +6445,7 @@
     "name": "Marco",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -6221,7 +6487,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_159.png"
       }
     ],
-    "portrait_local": "assets/characters/Marco__122__Kartu.png"
+    "portrait_local": "assets/characters/Marco__122__Kartu.png",
+    "profession": "fighter",
+    "tier": "T2"
   },
   {
     "slug": "margaret",
@@ -6229,7 +6497,7 @@
     "name": "Margaret",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -6264,7 +6532,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
       }
     ],
-    "portrait_local": "assets/characters/Margaret__155__Kartu.png"
+    "portrait_local": "assets/characters/Margaret__155__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "marine",
@@ -6272,7 +6542,7 @@
     "name": "Marine",
     "rarity": "D",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -6293,7 +6563,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Marine__232__Kartu.png"
+    "portrait_local": "assets/characters/Marine__232__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "mecha-franky",
@@ -6301,7 +6573,7 @@
     "name": "Mecha Franky",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -6343,7 +6615,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Mecha-Franky__492__Kartu.png"
+    "portrait_local": "assets/characters/Mecha-Franky__492__Kartu.png",
+    "profession": "fighter",
+    "tier": "T1"
   },
   {
     "slug": "mihawk",
@@ -6351,7 +6625,7 @@
     "name": "Mihawk",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -6393,7 +6667,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_259.png"
       }
     ],
-    "portrait_local": "assets/characters/Mihawk__141__Kartu.png"
+    "portrait_local": "assets/characters/Mihawk__141__Kartu.png",
+    "profession": "slasher",
+    "tier": "T2"
   },
   {
     "slug": "mihawk-samurai",
@@ -6401,7 +6677,7 @@
     "name": "Mihawk Samurai",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -6443,7 +6719,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_539.png"
       }
     ],
-    "portrait_local": "assets/characters/Mihawk-Samurai__537__Kartu.png"
+    "portrait_local": "assets/characters/Mihawk-Samurai__537__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "miss-law",
@@ -6451,7 +6729,7 @@
     "name": "Miss Law",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -6493,7 +6771,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_619.png"
       }
     ],
-    "portrait_local": "assets/characters/Miss-Law__597__Kartu.png"
+    "portrait_local": "assets/characters/Miss-Law__597__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "mohji",
@@ -6501,7 +6781,7 @@
     "name": "Mohji",
     "rarity": "C",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -6529,7 +6809,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
       }
     ],
-    "portrait_local": "assets/characters/Mohji__226__Kartu.png"
+    "portrait_local": "assets/characters/Mohji__226__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "momonga",
@@ -6537,7 +6819,7 @@
     "name": "Momonga",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -6579,7 +6861,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_101.png"
       }
     ],
-    "portrait_local": "assets/characters/Momonga__175__Kartu.png"
+    "portrait_local": "assets/characters/Momonga__175__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "monet",
@@ -6587,7 +6871,7 @@
     "name": "Monet",
     "rarity": "",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -6615,7 +6899,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_154.png"
       }
     ],
-    "portrait_local": "assets/characters/Monet__196__Kartu.png"
+    "portrait_local": "assets/characters/Monet__196__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "monkey-d-garp",
@@ -6623,7 +6909,7 @@
     "name": "Monkey D. Garp",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -6665,7 +6951,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Monkey-D-Garp__642__Kartu.png"
+    "portrait_local": "assets/characters/Monkey-D-Garp__642__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "morgan",
@@ -6673,7 +6961,7 @@
     "name": "Morgan",
     "rarity": "D",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -6694,7 +6982,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Morgan__230__Kartu.png"
+    "portrait_local": "assets/characters/Morgan__230__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "moria",
@@ -6702,7 +6992,7 @@
     "name": "Moria",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -6744,7 +7034,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_172.png"
       }
     ],
-    "portrait_local": "assets/characters/Moria__89__Kartu.png"
+    "portrait_local": "assets/characters/Moria__89__Kartu.png",
+    "profession": "captain",
+    "tier": "T3"
   },
   {
     "slug": "mr-1",
@@ -6752,7 +7044,7 @@
     "name": "Mr 1",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -6787,7 +7079,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_161.png"
       }
     ],
-    "portrait_local": "assets/characters/Mr-1__181__Kartu.png"
+    "portrait_local": "assets/characters/Mr-1__181__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "mr-2",
@@ -6795,7 +7089,7 @@
     "name": "Mr 2",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -6830,7 +7124,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_203.png"
       }
     ],
-    "portrait_local": "assets/characters/Mr-2__162__Kartu.png"
+    "portrait_local": "assets/characters/Mr-2__162__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "mr-4",
@@ -6838,7 +7134,7 @@
     "name": "Mr 4",
     "rarity": "",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -6866,7 +7162,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_110.png"
       }
     ],
-    "portrait_local": "assets/characters/Mr-4__201__Kartu.png"
+    "portrait_local": "assets/characters/Mr-4__201__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "mr-5",
@@ -6874,7 +7172,7 @@
     "name": "Mr 5",
     "rarity": "",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -6902,7 +7200,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_176.png"
       }
     ],
-    "portrait_local": "assets/characters/Mr-5__213__Kartu.png"
+    "portrait_local": "assets/characters/Mr-5__213__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "mr-3",
@@ -6910,7 +7210,7 @@
     "name": "Mr. 3",
     "rarity": "",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -6945,7 +7245,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_134.png"
       }
     ],
-    "portrait_local": "assets/characters/Mr-3__204__Kartu.png"
+    "portrait_local": "assets/characters/Mr-3__204__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "ms-3",
@@ -6953,7 +7255,7 @@
     "name": "Ms. 3",
     "rarity": "",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -6981,7 +7283,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_198.png"
       }
     ],
-    "portrait_local": "assets/characters/Ms-3__197__Kartu.png"
+    "portrait_local": "assets/characters/Ms-3__197__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "nami",
@@ -6989,7 +7293,7 @@
     "name": "Nami",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7031,7 +7335,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
     ],
-    "portrait_local": "assets/characters/Nami__161__Kartu.png"
+    "portrait_local": "assets/characters/Nami__161__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "nami-robin",
@@ -7039,7 +7345,7 @@
     "name": "Nami & Robin",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7081,7 +7387,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_635.png"
       }
     ],
-    "portrait_local": "assets/characters/Nami-Robin__609__Kartu.png"
+    "portrait_local": "assets/characters/Nami-Robin__609__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "nami-s",
@@ -7089,7 +7397,7 @@
     "name": "Nami - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7131,7 +7439,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
     ],
-    "portrait_local": "assets/characters/Nami-S__85__Kartu.png"
+    "portrait_local": "assets/characters/Nami-S__85__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "nami-n-w",
@@ -7139,7 +7449,7 @@
     "name": "Nami N.W",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7181,7 +7491,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_323.png"
       }
     ],
-    "portrait_local": "assets/characters/Nami-N-W__402__Kartu.png"
+    "portrait_local": "assets/characters/Nami-N-W__402__Kartu.png",
+    "profession": "support",
+    "tier": "T1"
   },
   {
     "slug": "nami-wano",
@@ -7189,7 +7501,7 @@
     "name": "Nami Wano",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7231,7 +7543,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_455.png"
       }
     ],
-    "portrait_local": "assets/characters/Nami-Wano__471__Kartu.png"
+    "portrait_local": "assets/characters/Nami-Wano__471__Kartu.png",
+    "profession": "support",
+    "tier": "T1"
   },
   {
     "slug": "nekomamushi",
@@ -7239,7 +7553,7 @@
     "name": "Nekomamushi",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Agility",
+    "element": "agility",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -7281,7 +7595,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_395.png"
       }
     ],
-    "portrait_local": "assets/characters/Nekomamushi__444__Kartu.png"
+    "portrait_local": "assets/characters/Nekomamushi__444__Kartu.png",
+    "profession": "slasher",
+    "tier": "T1"
   },
   {
     "slug": "new-year-big-mom",
@@ -7289,7 +7605,7 @@
     "name": "New Year Big Mom",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -7331,7 +7647,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_523.png"
       }
     ],
-    "portrait_local": "assets/characters/New-Year-Big-Mom__525__Kartu.png"
+    "portrait_local": "assets/characters/New-Year-Big-Mom__525__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "nezumi",
@@ -7339,7 +7657,7 @@
     "name": "Nezumi",
     "rarity": "D",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -7360,7 +7678,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_5.png"
       }
     ],
-    "portrait_local": "assets/characters/Nezumi__233__Kartu.png"
+    "portrait_local": "assets/characters/Nezumi__233__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "niji",
@@ -7368,7 +7688,7 @@
     "name": "Niji",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -7410,7 +7730,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_347.png"
       }
     ],
-    "portrait_local": "assets/characters/Niji__369__Kartu.png"
+    "portrait_local": "assets/characters/Niji__369__Kartu.png",
+    "profession": "slasher",
+    "tier": "T2"
   },
   {
     "slug": "oden",
@@ -7418,7 +7740,7 @@
     "name": "Oden",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -7460,7 +7782,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_367.png"
       }
     ],
-    "portrait_local": "assets/characters/Oden__411__Kartu.png"
+    "portrait_local": "assets/characters/Oden__411__Kartu.png",
+    "profession": "slasher",
+    "tier": "T2"
   },
   {
     "slug": "onigumo",
@@ -7468,7 +7792,7 @@
     "name": "Onigumo",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -7503,7 +7827,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_199.png"
       }
     ],
-    "portrait_local": "assets/characters/Onigumo__158__Kartu.png"
+    "portrait_local": "assets/characters/Onigumo__158__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "patty",
@@ -7511,7 +7837,7 @@
     "name": "Patty",
     "rarity": "C",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -7539,7 +7865,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
     ],
-    "portrait_local": "assets/characters/Patty__227__Kartu.png"
+    "portrait_local": "assets/characters/Patty__227__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "paulie",
@@ -7547,7 +7875,7 @@
     "name": "Paulie",
     "rarity": "",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -7575,7 +7903,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_112.png"
       }
     ],
-    "portrait_local": "assets/characters/Paulie__210__Kartu.png"
+    "portrait_local": "assets/characters/Paulie__210__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "pearl",
@@ -7583,7 +7913,7 @@
     "name": "Pearl",
     "rarity": "C",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7611,7 +7941,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Pearl__215__Kartu.png"
+    "portrait_local": "assets/characters/Pearl__215__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "pell",
@@ -7619,7 +7951,7 @@
     "name": "Pell",
     "rarity": "",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -7647,7 +7979,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_115.png"
       }
     ],
-    "portrait_local": "assets/characters/Pell__208__Kartu.png"
+    "portrait_local": "assets/characters/Pell__208__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "perona",
@@ -7655,7 +7989,7 @@
     "name": "Perona",
     "rarity": "A",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -7690,7 +8024,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_741.png"
       }
     ],
-    "portrait_local": "assets/characters/Perona__189__Kartu.png"
+    "portrait_local": "assets/characters/Perona__189__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "perospero",
@@ -7698,7 +8034,7 @@
     "name": "Perospero",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -7740,7 +8076,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Perospero__639__Kartu.png"
+    "portrait_local": "assets/characters/Perospero__639__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "phoenix-marco",
@@ -7748,7 +8086,7 @@
     "name": "Phoenix Marco",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -7790,7 +8128,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_655.png"
       }
     ],
-    "portrait_local": "assets/characters/Phoenix-Marco__624__Kartu.png"
+    "portrait_local": "assets/characters/Phoenix-Marco__624__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "pool-party-pudding",
@@ -7798,7 +8138,7 @@
     "name": "Pool Party Pudding",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -7840,7 +8180,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_471.png"
       }
     ],
-    "portrait_local": "assets/characters/Pool-Party-Pudding__486__Kartu.png"
+    "portrait_local": "assets/characters/Pool-Party-Pudding__486__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "punk-02-lilith",
@@ -7848,7 +8190,7 @@
     "name": "Punk-02 Lilith",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -7890,7 +8232,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Punk-02-Lilith__585__Kartu.png"
+    "portrait_local": "assets/characters/Punk-02-Lilith__585__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "queen",
@@ -7898,7 +8242,7 @@
     "name": "Queen",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -7940,7 +8284,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_371.png"
       }
     ],
-    "portrait_local": "assets/characters/Queen__426__Kartu.png"
+    "portrait_local": "assets/characters/Queen__426__Kartu.png",
+    "profession": "fighter",
+    "tier": "T3"
   },
   {
     "slug": "raizo",
@@ -7948,7 +8294,7 @@
     "name": "Raizo",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -7990,7 +8336,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_383.png"
       }
     ],
-    "portrait_local": "assets/characters/Raizo__435__Kartu.png"
+    "portrait_local": "assets/characters/Raizo__435__Kartu.png",
+    "profession": "shooter",
+    "tier": "T3"
   },
   {
     "slug": "rayleigh",
@@ -7998,7 +8346,7 @@
     "name": "Rayleigh",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8040,7 +8388,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Rayleigh__113__Kartu.png"
+    "portrait_local": "assets/characters/Rayleigh__113__Kartu.png",
+    "profession": "support",
+    "tier": "T3"
   },
   {
     "slug": "rebecca",
@@ -8048,7 +8398,7 @@
     "name": "Rebecca",
     "rarity": "",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -8076,7 +8426,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_183.png"
       }
     ],
-    "portrait_local": "assets/characters/Rebecca__202__Kartu.png"
+    "portrait_local": "assets/characters/Rebecca__202__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "reiju",
@@ -8084,7 +8436,7 @@
     "name": "Reiju",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8126,7 +8478,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_343.png"
       }
     ],
-    "portrait_local": "assets/characters/Reiju__372__Kartu.png"
+    "portrait_local": "assets/characters/Reiju__372__Kartu.png",
+    "profession": "support",
+    "tier": "T2"
   },
   {
     "slug": "rich-kid",
@@ -8134,7 +8488,7 @@
     "name": "Rich Kid",
     "rarity": "D",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -8155,7 +8509,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
     ],
-    "portrait_local": "assets/characters/Rich-Kid__234__Kartu.png"
+    "portrait_local": "assets/characters/Rich-Kid__234__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "rob-lucci",
@@ -8163,7 +8519,7 @@
     "name": "Rob Lucci",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -8205,7 +8561,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Rob-Lucci__558__Kartu.png"
+    "portrait_local": "assets/characters/Rob-Lucci__558__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "robin",
@@ -8213,7 +8571,7 @@
     "name": "Robin",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8255,7 +8613,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_742.png"
       }
     ],
-    "portrait_local": "assets/characters/Robin__185__Kartu.png"
+    "portrait_local": "assets/characters/Robin__185__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "robin-s",
@@ -8263,7 +8623,7 @@
     "name": "Robin - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8305,7 +8665,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_739.png"
       }
     ],
-    "portrait_local": "assets/characters/Robin-S__90__Kartu.png"
+    "portrait_local": "assets/characters/Robin-S__90__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "robin-egghead",
@@ -8313,7 +8675,7 @@
     "name": "Robin Egghead",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8355,7 +8717,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_663.png"
       }
     ],
-    "portrait_local": "assets/characters/Robin-Egghead__630__Kartu.png"
+    "portrait_local": "assets/characters/Robin-Egghead__630__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "robin-n-w",
@@ -8363,7 +8727,7 @@
     "name": "Robin N.W",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8405,7 +8769,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_166.png"
       }
     ],
-    "portrait_local": "assets/characters/Robin-N-W__336__Kartu.png"
+    "portrait_local": "assets/characters/Robin-N-W__336__Kartu.png",
+    "profession": "support",
+    "tier": "T3"
   },
   {
     "slug": "robin-wano",
@@ -8413,7 +8779,7 @@
     "name": "Robin Wano",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8455,7 +8821,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_411.png"
       }
     ],
-    "portrait_local": "assets/characters/Robin-Wano__447__Kartu.png"
+    "portrait_local": "assets/characters/Robin-Wano__447__Kartu.png",
+    "profession": "support",
+    "tier": "T1"
   },
   {
     "slug": "ryokugyu",
@@ -8463,7 +8831,7 @@
     "name": "Ryokugyu",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -8505,7 +8873,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Ryokugyu__594__Kartu.png"
+    "portrait_local": "assets/characters/Ryokugyu__594__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "ryuma",
@@ -8513,7 +8883,7 @@
     "name": "Ryuma",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -8555,7 +8925,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_200.png"
       }
     ],
-    "portrait_local": "assets/characters/Ryuma__184__Kartu.png"
+    "portrait_local": "assets/characters/Ryuma__184__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "s-hawk",
@@ -8563,7 +8935,7 @@
     "name": "S-Hawk",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -8605,7 +8977,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_651.png"
       }
     ],
-    "portrait_local": "assets/characters/S-Hawk__621__Kartu.png"
+    "portrait_local": "assets/characters/S-Hawk__621__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "s-snake",
@@ -8613,7 +8987,7 @@
     "name": "S-Snake",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -8655,7 +9029,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_595.png"
       }
     ],
-    "portrait_local": "assets/characters/S-Snake__579__Kartu.png"
+    "portrait_local": "assets/characters/S-Snake__579__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "sabo",
@@ -8663,7 +9039,7 @@
     "name": "Sabo",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -8705,7 +9081,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_243.png"
       }
     ],
-    "portrait_local": "assets/characters/Sabo__88__Kartu.png"
+    "portrait_local": "assets/characters/Sabo__88__Kartu.png",
+    "profession": "shooter",
+    "tier": "T3"
   },
   {
     "slug": "sanji",
@@ -8713,7 +9091,7 @@
     "name": "Sanji",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -8748,7 +9126,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_747.png"
       }
     ],
-    "portrait_local": "assets/characters/Sanji__174__Kartu.png"
+    "portrait_local": "assets/characters/Sanji__174__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "sanji-s",
@@ -8756,7 +9136,7 @@
     "name": "Sanji - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -8798,7 +9178,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_746.png"
       }
     ],
-    "portrait_local": "assets/characters/Sanji-S__68__Kartu.png"
+    "portrait_local": "assets/characters/Sanji-S__68__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "sanji-n-w",
@@ -8806,7 +9188,7 @@
     "name": "Sanji N.W",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -8848,7 +9230,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_282.png"
       }
     ],
-    "portrait_local": "assets/characters/Sanji-N-W__328__Kartu.png"
+    "portrait_local": "assets/characters/Sanji-N-W__328__Kartu.png",
+    "profession": "fighter",
+    "tier": "T3"
   },
   {
     "slug": "sanji-vinsmoke",
@@ -8856,7 +9240,7 @@
     "name": "Sanji Vinsmoke",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -8898,7 +9282,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Sanji-Vinsmoke__405__Kartu.png"
+    "portrait_local": "assets/characters/Sanji-Vinsmoke__405__Kartu.png",
+    "profession": "fighter",
+    "tier": "T2"
   },
   {
     "slug": "sengoku",
@@ -8906,7 +9292,7 @@
     "name": "Sengoku",
     "rarity": "SS",
     "site_tier": "T4",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -8948,7 +9334,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Sengoku__147__Kartu.png"
+    "portrait_local": "assets/characters/Sengoku__147__Kartu.png",
+    "profession": "captain",
+    "tier": "T4"
   },
   {
     "slug": "sentomaru",
@@ -8956,7 +9344,7 @@
     "name": "Sentomaru",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -8991,7 +9379,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
     ],
-    "portrait_local": "assets/characters/Sentomaru__168__Kartu.png"
+    "portrait_local": "assets/characters/Sentomaru__168__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "sham",
@@ -8999,7 +9389,7 @@
     "name": "Sham",
     "rarity": "C",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9020,7 +9410,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
     ],
-    "portrait_local": "assets/characters/Sham__219__Kartu.png"
+    "portrait_local": "assets/characters/Sham__219__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "shanks",
@@ -9028,7 +9420,7 @@
     "name": "Shanks",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -9070,7 +9462,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_327.png"
       }
     ],
-    "portrait_local": "assets/characters/Shanks__390__Kartu.png"
+    "portrait_local": "assets/characters/Shanks__390__Kartu.png",
+    "profession": "slasher",
+    "tier": "T2"
   },
   {
     "slug": "shiki",
@@ -9078,7 +9472,7 @@
     "name": "Shiki",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -9120,7 +9514,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Shiki__531__Kartu.png"
+    "portrait_local": "assets/characters/Shiki__531__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "shirahoshi",
@@ -9128,7 +9524,7 @@
     "name": "Shirahoshi",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Agility",
+    "element": "agility",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -9170,7 +9566,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_475.png"
       }
     ],
-    "portrait_local": "assets/characters/Shirahoshi__501__Kartu.png"
+    "portrait_local": "assets/characters/Shirahoshi__501__Kartu.png",
+    "profession": "support",
+    "tier": "T1"
   },
   {
     "slug": "shirahoshi-noel",
@@ -9178,7 +9576,7 @@
     "name": "Shirahoshi Noel",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9220,7 +9618,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_659.png"
       }
     ],
-    "portrait_local": "assets/characters/Shirahoshi-Noel__627__Kartu.png"
+    "portrait_local": "assets/characters/Shirahoshi-Noel__627__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "shiryu",
@@ -9228,7 +9628,7 @@
     "name": "Shiryu",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -9270,7 +9670,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_748.png"
       }
     ],
-    "portrait_local": "assets/characters/Shiryu__67__Kartu.png"
+    "portrait_local": "assets/characters/Shiryu__67__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "smoker",
@@ -9278,7 +9680,7 @@
     "name": "Smoker",
     "rarity": "A",
     "site_tier": "",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -9313,7 +9715,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_128.png"
       }
     ],
-    "portrait_local": "assets/characters/Smoker__186__Kartu.png"
+    "portrait_local": "assets/characters/Smoker__186__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "smoker-s",
@@ -9321,7 +9725,7 @@
     "name": "Smoker - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9363,7 +9767,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_749.png"
       }
     ],
-    "portrait_local": "assets/characters/Smoker-S__87__Kartu.png"
+    "portrait_local": "assets/characters/Smoker-S__87__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "sogeking",
@@ -9371,7 +9777,7 @@
     "name": "Sogeking",
     "rarity": "S",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -9413,7 +9819,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_165.png"
       }
     ],
-    "portrait_local": "assets/characters/Sogeking__93__Kartu.png"
+    "portrait_local": "assets/characters/Sogeking__93__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "spearman",
@@ -9421,7 +9829,7 @@
     "name": "Spearman",
     "rarity": "D",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9442,7 +9850,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
     ],
-    "portrait_local": "assets/characters/Spearman__229__Kartu.png"
+    "portrait_local": "assets/characters/Spearman__229__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "sugar",
@@ -9450,7 +9860,7 @@
     "name": "Sugar",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -9492,7 +9902,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Sugar__540__Kartu.png"
+    "portrait_local": "assets/characters/Sugar__540__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "sugar-the-water-sprite",
@@ -9500,7 +9912,7 @@
     "name": "Sugar the Water Sprite",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -9542,7 +9954,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_607.png"
       }
     ],
-    "portrait_local": "assets/characters/Sugar-the-Water-Sprite__588__Kartu.png"
+    "portrait_local": "assets/characters/Sugar-the-Water-Sprite__588__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "swordsman",
@@ -9550,7 +9964,7 @@
     "name": "Swordsman",
     "rarity": "D",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -9571,7 +9985,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_35.png"
       }
     ],
-    "portrait_local": "assets/characters/Swordsman__231__Kartu.png"
+    "portrait_local": "assets/characters/Swordsman__231__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "swordsman-238",
@@ -9579,7 +9995,7 @@
     "name": "Swordsman",
     "rarity": "D",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -9600,7 +10016,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_706.png"
       }
     ],
-    "portrait_local": "assets/characters/Swordsman__238__Kartu.png"
+    "portrait_local": "assets/characters/Swordsman__238__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "t-bone",
@@ -9608,7 +10026,7 @@
     "name": "T Bone",
     "rarity": "A",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9643,7 +10061,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_117.png"
       }
     ],
-    "portrait_local": "assets/characters/T-Bone__159__Kartu.png"
+    "portrait_local": "assets/characters/T-Bone__159__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "tashigis",
@@ -9651,7 +10071,7 @@
     "name": "Tashigis",
     "rarity": "A",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -9686,7 +10106,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_108.png"
       }
     ],
-    "portrait_local": "assets/characters/Tashigis__170__Kartu.png"
+    "portrait_local": "assets/characters/Tashigis__170__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "tilestone",
@@ -9694,7 +10116,7 @@
     "name": "Tilestone",
     "rarity": "",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -9729,7 +10151,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Tilestone__207__Kartu.png"
+    "portrait_local": "assets/characters/Tilestone__207__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "ulti",
@@ -9737,7 +10161,7 @@
     "name": "Ulti",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9779,7 +10203,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_611.png"
       }
     ],
-    "portrait_local": "assets/characters/Ulti__591__Kartu.png"
+    "portrait_local": "assets/characters/Ulti__591__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "urouge",
@@ -9787,7 +10213,7 @@
     "name": "Urouge",
     "rarity": "S",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -9829,7 +10255,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_237.png"
       }
     ],
-    "portrait_local": "assets/characters/Urouge__111__Kartu.png"
+    "portrait_local": "assets/characters/Urouge__111__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "usop-wano",
@@ -9837,7 +10265,7 @@
     "name": "Usop Wano",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -9879,7 +10307,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_487.png"
       }
     ],
-    "portrait_local": "assets/characters/Usop-Wano__507__Kartu.png"
+    "portrait_local": "assets/characters/Usop-Wano__507__Kartu.png",
+    "profession": "shooter",
+    "tier": "T1"
   },
   {
     "slug": "usopp",
@@ -9887,7 +10317,7 @@
     "name": "Usopp",
     "rarity": "A",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -9922,7 +10352,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_103.png"
       }
     ],
-    "portrait_local": "assets/characters/Usopp__178__Kartu.png"
+    "portrait_local": "assets/characters/Usopp__178__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "usopp-n-w",
@@ -9930,7 +10362,7 @@
     "name": "Usopp N.W",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -9972,7 +10404,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_265.png"
       }
     ],
-    "portrait_local": ""
+    "portrait_local": "assets/characters/Usopp-N-W__339__Kartu.png",
+    "profession": "shooter",
+    "tier": "T3"
   },
   {
     "slug": "uta",
@@ -9980,7 +10414,7 @@
     "name": "Uta",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -10022,7 +10456,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_435.png"
       }
     ],
-    "portrait_local": "assets/characters/Uta__456__Kartu.png"
+    "portrait_local": "assets/characters/Uta__456__Kartu.png",
+    "profession": "captain",
+    "tier": "T0"
   },
   {
     "slug": "uta-last-wish",
@@ -10030,7 +10466,7 @@
     "name": "Uta Last Wish",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -10072,7 +10508,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Uta-Last-Wish__645__Kartu.png"
+    "portrait_local": "assets/characters/Uta-Last-Wish__645__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "valentine",
@@ -10080,7 +10518,7 @@
     "name": "Valentine",
     "rarity": "",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -10108,7 +10546,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_197.png"
       }
     ],
-    "portrait_local": "assets/characters/Valentine__195__Kartu.png"
+    "portrait_local": "assets/characters/Valentine__195__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "vergo",
@@ -10116,7 +10556,7 @@
     "name": "Vergo",
     "rarity": "S",
     "site_tier": "",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -10158,7 +10598,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_104.png"
       }
     ],
-    "portrait_local": "assets/characters/Vergo__125__Kartu.png"
+    "portrait_local": "assets/characters/Vergo__125__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "violet",
@@ -10166,7 +10608,7 @@
     "name": "Violet",
     "rarity": "",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -10201,7 +10643,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_163.png"
       }
     ],
-    "portrait_local": "assets/characters/Violet__206__Kartu.png"
+    "portrait_local": "assets/characters/Violet__206__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "vista",
@@ -10209,7 +10653,7 @@
     "name": "Vista",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -10251,7 +10695,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_202.png"
       }
     ],
-    "portrait_local": "assets/characters/Vista__72__Kartu.png"
+    "portrait_local": "assets/characters/Vista__72__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "vivi-festival",
@@ -10259,7 +10705,7 @@
     "name": "Vivi Festival",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -10301,7 +10747,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Vivi-Festival__513__Kartu.png"
+    "portrait_local": "assets/characters/Vivi-Festival__513__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "whitebeard",
@@ -10309,7 +10757,7 @@
     "name": "Whitebeard",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -10351,7 +10799,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_311.png"
       }
     ],
-    "portrait_local": "assets/characters/Whitebeard__381__Kartu.png"
+    "portrait_local": "assets/characters/Whitebeard__381__Kartu.png",
+    "profession": "fighter",
+    "tier": "T2"
   },
   {
     "slug": "yamato",
@@ -10359,7 +10809,7 @@
     "name": "Yamato",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Intelligence",
+    "element": "intelligence",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -10401,7 +10851,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_447.png"
       }
     ],
-    "portrait_local": "assets/characters/Yamato__465__Kartu.png"
+    "portrait_local": "assets/characters/Yamato__465__Kartu.png",
+    "profession": "fighter",
+    "tier": "T0"
   },
   {
     "slug": "yasopp",
@@ -10409,7 +10861,7 @@
     "name": "Yasopp",
     "rarity": "SS",
     "site_tier": "T2",
-    "element": "Dexterity",
+    "element": "dexterity",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -10451,7 +10903,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_403.png"
       }
     ],
-    "portrait_local": "assets/characters/Yasopp__396__Kartu.png"
+    "portrait_local": "assets/characters/Yasopp__396__Kartu.png",
+    "profession": "shooter",
+    "tier": "T2"
   },
   {
     "slug": "yonko-buggy",
@@ -10459,7 +10913,7 @@
     "name": "Yonko Buggy",
     "rarity": "SS",
     "site_tier": "T1",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -10501,7 +10955,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_459.png"
       }
     ],
-    "portrait_local": "assets/characters/Yonko-Buggy__477__Kartu.png"
+    "portrait_local": "assets/characters/Yonko-Buggy__477__Kartu.png",
+    "profession": "captain",
+    "tier": "T1"
   },
   {
     "slug": "yonko-shanks",
@@ -10509,7 +10965,7 @@
     "name": "Yonko Shanks",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -10551,7 +11007,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_563.png"
       }
     ],
-    "portrait_local": "assets/characters/Yonko-Shanks__555__Kartu.png"
+    "portrait_local": "assets/characters/Yonko-Shanks__555__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "zambai",
@@ -10559,7 +11017,7 @@
     "name": "Zambai",
     "rarity": "C",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Shooter",
     "role": "",
     "attack_type": "",
@@ -10580,7 +11038,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_41.png"
       }
     ],
-    "portrait_local": "assets/characters/Zambai__221__Kartu.png"
+    "portrait_local": "assets/characters/Zambai__221__Kartu.png",
+    "profession": "shooter",
+    "tier": "Unranked"
   },
   {
     "slug": "zeff",
@@ -10588,7 +11048,7 @@
     "name": "Zeff",
     "rarity": "",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Fighter",
     "role": "",
     "attack_type": "",
@@ -10616,7 +11076,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_114.png"
       }
     ],
-    "portrait_local": "assets/characters/Zeff__205__Kartu.png"
+    "portrait_local": "assets/characters/Zeff__205__Kartu.png",
+    "profession": "fighter",
+    "tier": "Unranked"
   },
   {
     "slug": "zephyr",
@@ -10624,7 +11086,7 @@
     "name": "Zephyr",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Strength",
+    "element": "strength",
     "class": "Support",
     "role": "",
     "attack_type": "",
@@ -10666,7 +11128,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Zephyr__549__Kartu.png"
+    "portrait_local": "assets/characters/Zephyr__549__Kartu.png",
+    "profession": "support",
+    "tier": "Unranked"
   },
   {
     "slug": "zoro",
@@ -10674,7 +11138,7 @@
     "name": "Zoro",
     "rarity": "A",
     "site_tier": "",
-    "element": "Agility",
+    "element": "agility",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -10716,7 +11180,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_744.png"
       }
     ],
-    "portrait_local": "assets/characters/Zoro__164__Kartu.png"
+    "portrait_local": "assets/characters/Zoro__164__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "zoro-s",
@@ -10724,7 +11190,7 @@
     "name": "Zoro - S",
     "rarity": "S",
     "site_tier": "",
-    "element": "Vitality",
+    "element": "vitality",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -10766,7 +11232,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/pack-skillicon__skill_743.png"
       }
     ],
-    "portrait_local": "assets/characters/Zoro-S__69__Kartu.png"
+    "portrait_local": "assets/characters/Zoro-S__69__Kartu.png",
+    "profession": "slasher",
+    "tier": "Unranked"
   },
   {
     "slug": "zoro-king-of-hell",
@@ -10774,7 +11242,7 @@
     "name": "Zoro King Of Hell",
     "rarity": "SS",
     "site_tier": "",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Captain",
     "role": "",
     "attack_type": "",
@@ -10816,7 +11284,9 @@
         "icon_url": ""
       }
     ],
-    "portrait_local": "assets/characters/Zoro-King-Of-Hell__576__Kartu.png"
+    "portrait_local": "assets/characters/Zoro-King-Of-Hell__576__Kartu.png",
+    "profession": "captain",
+    "tier": "Unranked"
   },
   {
     "slug": "zoro-n-w",
@@ -10824,7 +11294,7 @@
     "name": "Zoro N.W",
     "rarity": "SS",
     "site_tier": "T3",
-    "element": "Psycho",
+    "element": "psycho",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -10866,7 +11336,9 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_287.png"
       }
     ],
-    "portrait_local": "assets/characters/Zoro-N-W__331__Kartu.png"
+    "portrait_local": "assets/characters/Zoro-N-W__331__Kartu.png",
+    "profession": "slasher",
+    "tier": "T3"
   },
   {
     "slug": "zoro-wano",
@@ -10874,7 +11346,7 @@
     "name": "Zoro Wano",
     "rarity": "SS",
     "site_tier": "T0",
-    "element": "Strength",
+    "element": "strength",
     "class": "Slasher",
     "role": "",
     "attack_type": "",
@@ -10916,6 +11388,8 @@
         "icon_url": "https://guragon.com/assets/ocean-saga/skills/skilliconex_111__skill_419.png"
       }
     ],
-    "portrait_local": "assets/characters/Zoro-Wano__453__Kartu.png"
+    "portrait_local": "assets/characters/Zoro-Wano__453__Kartu.png",
+    "profession": "slasher",
+    "tier": "T1"
   }
 ]

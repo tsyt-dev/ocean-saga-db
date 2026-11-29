@@ -4,9 +4,9 @@
   "name_en": "Ichiji",
   "name_th": "Ichiji",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "dexterity",
+  "profession": "shooter",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Ichiji__366__Kartu.png",
   "stats": {

@@ -4,9 +4,9 @@
   "name_en": "Zoro N.W",
   "name_th": "Zoro N.W",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "D",
+  "element": "psycho",
+  "profession": "slasher",
+  "tier_real": "T3",
   "tier_guragon": "T3",
   "portrait": "/assets/characters/Zoro-N-W__331__Kartu.png",
   "stats": {

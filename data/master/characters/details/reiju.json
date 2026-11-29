@@ -4,9 +4,9 @@
   "name_en": "Reiju",
   "name_th": "Reiju",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "agility",
+  "profession": "support",
+  "tier_real": "T2",
   "tier_guragon": "T2",
   "portrait": "/assets/characters/Reiju__372__Kartu.png",
   "stats": {

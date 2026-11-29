@@ -4,9 +4,9 @@
   "name_en": "Law N.W",
   "name_th": "Law N.W",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "strength",
+  "profession": "slasher",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Law-N-W__393__Kartu.png",
   "stats": {

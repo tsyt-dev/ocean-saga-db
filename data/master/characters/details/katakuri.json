@@ -4,9 +4,9 @@
   "name_en": "Katakuri",
   "name_th": "Katakuri",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "S",
+  "element": "psycho",
+  "profession": "fighter",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Katakuri__414__Kartu.png",
   "stats": {

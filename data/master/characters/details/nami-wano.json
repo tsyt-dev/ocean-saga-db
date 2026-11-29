@@ -4,9 +4,9 @@
   "name_en": "Nami Wano",
   "name_th": "Nami Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "A",
+  "element": "agility",
+  "profession": "support",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Nami-Wano__471__Kartu.png",
   "stats": {

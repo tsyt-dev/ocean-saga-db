@@ -4,9 +4,9 @@
   "name_en": "Kaido Hybrid",
   "name_th": "Kaido Hybrid",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "S",
+  "element": "intelligence",
+  "profession": "captain",
+  "tier_real": "T0",
   "tier_guragon": "T0",
   "portrait": "/assets/characters/Kaido-Hybrid__495__Kartu.png",
   "stats": {

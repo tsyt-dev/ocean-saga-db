@@ -4,9 +4,9 @@
   "name_en": "Bullet",
   "name_th": "Bullet",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "strength",
+  "profession": "fighter",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Bullet__489__Kartu.png",
   "stats": {

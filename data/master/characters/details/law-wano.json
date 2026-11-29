@@ -4,9 +4,9 @@
   "name_en": "Law Wano",
   "name_th": "Law Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "dexterity",
+  "profession": "slasher",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Law-Wano__459__Kartu.png",
   "stats": {

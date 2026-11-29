@@ -4,9 +4,9 @@
   "name_en": "Kid Wano",
   "name_th": "Kid Wano",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "vitality",
+  "profession": "fighter",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Kid-Wano__450__Kartu.png",
   "stats": {

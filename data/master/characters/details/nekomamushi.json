@@ -4,9 +4,9 @@
   "name_en": "Nekomamushi",
   "name_th": "Nekomamushi",
   "rarity": "SS",
-  "element": null,
-  "profession": null,
-  "tier_real": "B",
+  "element": "agility",
+  "profession": "slasher",
+  "tier_real": "T1",
   "tier_guragon": "T1",
   "portrait": "/assets/characters/Nekomamushi__444__Kartu.png",
   "stats": {
