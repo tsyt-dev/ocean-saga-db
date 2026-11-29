@@ -708,16 +708,14 @@ async function checkSupabaseSession() {
 function updateAuthUI() {
   const userDisplay = document.getElementById('user-display-email');
   const loginText = document.getElementById('btn-login-text');
-  const cloudAccountStatus = document.getElementById('cloud-account-status');
 
   if (state.user) {
-    if (userDisplay) userDisplay.textContent = state.user.email;
+    const username = state.user.user_metadata?.username || state.user.email.split('@')[0];
+    if (userDisplay) userDisplay.textContent = username;
     if (loginText) loginText.textContent = "ออกจากระบบ";
-    if (cloudAccountStatus) cloudAccountStatus.textContent = `${state.user.email} (คลาวด์ 100%)`;
   } else {
-    if (userDisplay) userDisplay.textContent = "Guest (เครื่องนี้)";
+    if (userDisplay) userDisplay.textContent = "Guest (โหมดทั่วไป)";
     if (loginText) loginText.textContent = "เข้าสู่ระบบ / สมัคร";
-    if (cloudAccountStatus) cloudAccountStatus.textContent = "Guest (จัดเก็บในเครื่อง - พร้อมซิงค์)";
   }
 }
 
@@ -759,43 +757,82 @@ function toggleAuthMode() {
 }
 
 async function handleAuthSubmit() {
-  const email = document.getElementById('auth-email')?.value.trim();
+  const rawUsername = (document.getElementById('auth-username')?.value || '').trim();
   const password = document.getElementById('auth-password')?.value;
   const errorElem = document.getElementById('auth-error-msg');
   errorElem.classList.add('hidden');
 
-  if (!email || !password) {
-    errorElem.textContent = "กรุณากรอกอีเมลและรหัสผ่าน";
+  const cleanUsername = rawUsername.toLowerCase().replace(/[^a-z0-9_]/g, '');
+
+  if (!cleanUsername || cleanUsername.length < 3) {
+    errorElem.textContent = "ชื่อผู้ใช้ต้องมีความยาวอย่างน้อย 3 ตัวอักษร (ใช้ภาษาอังกฤษ a-z, 0-9 หรือ _)";
     errorElem.classList.remove('hidden');
     return;
   }
 
+  if (!password || password.length < 6) {
+    errorElem.textContent = "รหัสผ่านต้องมีความยาวอย่างน้อย 6 ตัวอักษร";
+    errorElem.classList.remove('hidden');
+    return;
+  }
+
+  // Virtual email mapping for Supabase (no email confirmation needed)
+  const virtualEmail = `${cleanUsername}@oceansaga.app`;
+
   if (!state.supabaseClient) {
-    // Local mock login for offline / zero-setup mode!
-    state.user = { email, id: 'local_' + btoa(email).slice(0, 8) };
+    state.user = { 
+      id: 'local_' + btoa(cleanUsername).slice(0, 8),
+      email: virtualEmail,
+      user_metadata: { username: cleanUsername }
+    };
     updateAuthUI();
     closeAuthModal();
-    alert(`เข้าสู่ระบบสำเร็จในโหมด Cloud-Local สำหรับ: ${email}`);
+    alert(`เข้าสู่ระบบสำเร็จสำหรับ: ${cleanUsername}`);
     return;
   }
 
   try {
     if (state.authMode === 'register') {
-      const { data, error } = await state.supabaseClient.auth.signUp({ email, password });
+      const { data, error } = await state.supabaseClient.auth.signUp({
+        email: virtualEmail,
+        password: password,
+        options: {
+          data: { username: cleanUsername }
+        }
+      });
       if (error) throw error;
-      alert("ลงทะเบียนสำเร็จ! กรุณาตรวจสอบอีเมลหรือเข้าสู่ระบบ");
-      toggleAuthMode();
+
+      // Auto login immediately without email verification
+      if (data.session || data.user) {
+        state.user = data.user || data.session?.user;
+        updateAuthUI();
+        closeAuthModal();
+        await loadRosterFromSupabase();
+        alert(`สมัครสมาชิกและเข้าสู่ระบบสำเร็จ! ยินดีต้อนรับ: ${cleanUsername}`);
+      } else {
+        alert("ลงทะเบียนสำเร็จ! สามารถกดเข้าสู่ระบบได้ทันที");
+        toggleAuthMode();
+      }
     } else {
-      const { data, error } = await state.supabaseClient.auth.signInWithPassword({ email, password });
+      const { data, error } = await state.supabaseClient.auth.signInWithPassword({
+        email: virtualEmail,
+        password: password
+      });
       if (error) throw error;
       state.user = data.user;
       updateAuthUI();
       closeAuthModal();
       await loadRosterFromSupabase();
-      alert(`ยินดีต้อนรับกลับ: ${state.user.email}`);
+      alert(`เข้าสู่ระบบสำเร็จ! ยินดีต้อนรับ: ${cleanUsername}`);
     }
   } catch (err) {
-    errorElem.textContent = err.message || "เกิดข้อผิดพลาดในการเข้าสู่ระบบ";
+    let msg = err.message || "เกิดข้อผิดพลาดในการเข้าสู่ระบบ";
+    if (msg.includes("Invalid login credentials")) {
+      msg = "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง";
+    } else if (msg.includes("User already registered")) {
+      msg = "ชื่อผู้ใช้นี้มีคนใช้แล้ว กรุณาเลือกชื่ออื่น หรือเข้าสู่ระบบ";
+    }
+    errorElem.textContent = msg;
     errorElem.classList.remove('hidden');
   }
 }
