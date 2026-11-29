@@ -665,13 +665,28 @@ function closeCharDetailModal() {
 // -------------------------------------------------------------
 // 7. SUPABASE CLOUD & AUTHENTICATION
 // -------------------------------------------------------------
+const DEFAULT_SUPABASE_URL = 'https://hgqlnofetqgpibfzvyuf.supabase.co';
+const DEFAULT_SUPABASE_KEY = 'sb_publishable_ch9YNa7pP0SgMCXBopHC-w_zKqIzT5b';
+
 function initSupabase() {
-  const url = localStorage.getItem('ocean_saga_supabase_url');
-  const key = localStorage.getItem('ocean_saga_supabase_key');
+  const url = localStorage.getItem('ocean_saga_supabase_url') || DEFAULT_SUPABASE_URL;
+  const key = localStorage.getItem('ocean_saga_supabase_key') || DEFAULT_SUPABASE_KEY;
   if (url && key && window.supabase) {
     try {
       state.supabaseClient = window.supabase.createClient(url, key);
-      console.log("Supabase client initialized");
+      console.log("Supabase client connected:", url);
+      
+      const backendElem = document.getElementById('cloud-backend-status');
+      if (backendElem) {
+        backendElem.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-400"></span> Supabase Cloud Online (hgqlnofetqgpibfzvyuf)';
+      }
+      
+      // Auto pre-fill settings inputs
+      const urlInput = document.getElementById('supabase-url');
+      const keyInput = document.getElementById('supabase-anon-key');
+      if (urlInput && !urlInput.value) urlInput.value = url;
+      if (keyInput && !keyInput.value) keyInput.value = key;
+
       checkSupabaseSession();
     } catch (e) {
       console.warn("Supabase init failed:", e);
